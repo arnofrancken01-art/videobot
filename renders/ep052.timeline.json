@@ -1,0 +1,330 @@
+{
+ "id": "ep052",
+ "title": "Bangladesh \ud83c\udde7\ud83c\udde9 facts that sound fake but are true",
+ "topic": "Bangladesh: sounds fake, but true",
+ "headline": "Check your *T-shirt* label",
+ "description": "Three Bangladesh facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": [
+  "bangladesh",
+  "bangladesh facts",
+  "cox's bazar",
+  "sundarbans",
+  "made in bangladesh",
+  "bangladesh garments",
+  "sounds fake but true",
+  "fun facts"
+ ],
+ "source": "Wikipedia: Textile industry in Bangladesh, Cox's Bazar Beach, Sundarbans. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "bangladesh",
+  "facts",
+  "soundsfakebuttrue",
+  "didyouknow"
+ ],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "you",
+ "cover": {
+  "badge": "ALL TRUE"
+ },
+ "localizations": {
+  "bn": {
+   "title": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \ud83c\udde7\ud83c\udde9: \u09b6\u09c1\u09a8\u09a4\u09c7 \u09ae\u09bf\u09a5\u09cd\u09af\u09be, \u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u09b8\u09a4\u09cd\u09af\u09bf",
+   "description": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6\u09c7\u09b0 \u09a4\u09bf\u09a8\u099f\u09bf \u09a4\u09a5\u09cd\u09af \u09af\u09be \u09b6\u09c1\u09a8\u09a4\u09c7 \u09ac\u09be\u09a8\u09be\u09a8\u09cb \u09ae\u09a8\u09c7 \u09b9\u09af\u09bc, \u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u09b8\u09a4\u09cd\u09af\u09bf\u0964 \u0995\u09cb\u09a8\u099f\u09be \u0986\u0997\u09c7 \u099c\u09be\u09a8\u09a4\u09c7\u09a8? \u0995\u09ae\u09c7\u09a8\u09cd\u099f\u09c7 \u09a8\u09ae\u09cd\u09ac\u09b0 \u09b2\u09bf\u0996\u09c1\u09a8\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "Check your T-shirt. Bangladesh is the second-biggest clothes exporter on Earth.",
+   "props": {
+    "image": {
+     "wiki": "Textile industry in Bangladesh"
+    },
+    "kicker": "Made in Bangladesh",
+    "flag": "bd",
+    "big": "*2nd* biggest clothes exporter",
+    "num": 1,
+    "at": "second",
+    "source": {
+     "wiki": "Textile industry in Bangladesh",
+     "check": [
+      "second-largest"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 3.739,
+   "words": [
+    {
+     "word": "Check",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "your",
+     "start": 0.16,
+     "end": 0.34
+    },
+    {
+     "word": "T-shirt.",
+     "start": 0.34,
+     "end": 1.28
+    },
+    {
+     "word": "Bangladesh",
+     "start": 1.28,
+     "end": 1.28
+    },
+    {
+     "word": "is",
+     "start": 1.28,
+     "end": 1.7
+    },
+    {
+     "word": "the",
+     "start": 1.7,
+     "end": 1.84
+    },
+    {
+     "word": "second-biggest",
+     "start": 1.84,
+     "end": 2.38
+    },
+    {
+     "word": "clothes",
+     "start": 2.38,
+     "end": 2.7
+    },
+    {
+     "word": "exporter",
+     "start": 2.7,
+     "end": 3.16
+    },
+    {
+     "word": "on",
+     "start": 3.16,
+     "end": 3.38
+    },
+    {
+     "word": "Earth.",
+     "start": 3.38,
+     "end": 3.58
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "It has the longest natural sea beach in Asia. One hundred twenty kilometres.",
+   "props": {
+    "image": {
+     "wiki": "Cox's Bazar Beach"
+    },
+    "kicker": "Cox's Bazar, Bangladesh",
+    "flag": "bd",
+    "big": "*120 km* of beach",
+    "num": 2,
+    "at": "hundred",
+    "source": {
+     "wiki": "Cox's Bazar Beach",
+     "check": [
+      "longest natural sea beach",
+      "120"
+     ]
+    }
+   },
+   "start": 3.799,
+   "end": 8.394,
+   "words": [
+    {
+     "word": "It",
+     "start": 3.88,
+     "end": 3.9
+    },
+    {
+     "word": "has",
+     "start": 3.9,
+     "end": 4.12
+    },
+    {
+     "word": "the",
+     "start": 4.12,
+     "end": 4.28
+    },
+    {
+     "word": "longest",
+     "start": 4.28,
+     "end": 4.64
+    },
+    {
+     "word": "natural",
+     "start": 4.64,
+     "end": 4.92
+    },
+    {
+     "word": "sea",
+     "start": 4.92,
+     "end": 5.34
+    },
+    {
+     "word": "beach",
+     "start": 5.34,
+     "end": 5.6
+    },
+    {
+     "word": "in",
+     "start": 5.6,
+     "end": 5.86
+    },
+    {
+     "word": "Asia.",
+     "start": 5.86,
+     "end": 6.1
+    },
+    {
+     "word": "One",
+     "start": 6.1,
+     "end": 6.68
+    },
+    {
+     "word": "hundred",
+     "start": 6.68,
+     "end": 7.26
+    },
+    {
+     "word": "twenty",
+     "start": 7.26,
+     "end": 7.84
+    },
+    {
+     "word": "kilometres.",
+     "start": 7.84,
+     "end": 8.42
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "And it shares the biggest mangrove forest on Earth with India.",
+   "props": {
+    "image": {
+     "wiki": "Sundarbans"
+    },
+    "kicker": "Sundarbans, Bangladesh",
+    "flag": "bd",
+    "big": "The *biggest* mangrove forest",
+    "num": 3,
+    "at": "mangrove",
+    "source": {
+     "wiki": "Sundarbans",
+     "check": [
+      "largest",
+      "mangrove"
+     ]
+    }
+   },
+   "start": 8.454,
+   "end": 11.332,
+   "words": [
+    {
+     "word": "And",
+     "start": 8.42,
+     "end": 8.66
+    },
+    {
+     "word": "it",
+     "start": 8.66,
+     "end": 8.82
+    },
+    {
+     "word": "shares",
+     "start": 8.82,
+     "end": 8.98
+    },
+    {
+     "word": "the",
+     "start": 8.98,
+     "end": 9.2
+    },
+    {
+     "word": "biggest",
+     "start": 9.2,
+     "end": 9.34
+    },
+    {
+     "word": "mangrove",
+     "start": 9.34,
+     "end": 9.98
+    },
+    {
+     "word": "forest",
+     "start": 9.98,
+     "end": 10.12
+    },
+    {
+     "word": "on",
+     "start": 10.12,
+     "end": 10.36
+    },
+    {
+     "word": "Earth",
+     "start": 10.36,
+     "end": 10.58
+    },
+    {
+     "word": "with",
+     "start": 10.58,
+     "end": 10.74
+    },
+    {
+     "word": "India.",
+     "start": 10.74,
+     "end": 11.04
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which one did you know?",
+   "props": {},
+   "start": 11.392,
+   "end": 12.344,
+   "words": [
+    {
+     "word": "Which",
+     "start": 11.42,
+     "end": 11.5
+    },
+    {
+     "word": "one",
+     "start": 11.5,
+     "end": 11.68
+    },
+    {
+     "word": "did",
+     "start": 11.68,
+     "end": 11.84
+    },
+    {
+     "word": "you",
+     "start": 11.84,
+     "end": 11.94
+    },
+    {
+     "word": "know?",
+     "start": 11.94,
+     "end": 12.18
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 391,
+ "fps": 30,
+ "aligned": true,
+ "credits": [
+  "Remi Holdings LEED certified factories in Bangladesh.jpg by Fahad Faisal (CC BY-SA 4.0), via Wikimedia Commons",
+  "Cox's Bazaar Sunset Sep2019.jpg by Mehediabedin (CC BY-SA 4.0), via Wikimedia Commons",
+  "Save the sundarbans 20.jpg by Shihabur Rahman (CC BY-SA 4.0), via Wikimedia Commons"
+ ]
+}
