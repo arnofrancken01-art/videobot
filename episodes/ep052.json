@@ -1,0 +1,27 @@
+{
+ "id": "ep052",
+ "title": "Bangladesh 🇧🇩 facts that sound fake but are true",
+ "topic": "Bangladesh: sounds fake, but true",
+ "headline": "Check your *T-shirt* label",
+ "description": "Three Bangladesh facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": ["bangladesh", "bangladesh facts", "cox's bazar", "sundarbans", "made in bangladesh", "bangladesh garments", "sounds fake but true", "fun facts"],
+ "source": "Wikipedia: Textile industry in Bangladesh, Cox's Bazar Beach, Sundarbans. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["bangladesh", "facts", "soundsfakebuttrue", "didyouknow"],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "you",
+ "cover": {"badge": "ALL TRUE"},
+ "localizations": {
+  "bn": {
+   "title": "বাংলাদেশ 🇧🇩: শুনতে মিথ্যা, কিন্তু সত্যি",
+   "description": "বাংলাদেশের তিনটি তথ্য যা শুনতে বানানো মনে হয়, কিন্তু সত্যি। কোনটা আগে জানতেন? কমেন্টে নম্বর লিখুন।"
+  }
+ },
+ "segments": [
+  {"scene": "photo", "text": "Check your T-shirt. Bangladesh is the second-biggest clothes exporter on Earth.", "props": {"image": {"wiki": "Textile industry in Bangladesh"}, "kicker": "Made in Bangladesh", "flag": "bd", "big": "*2nd* biggest clothes exporter", "num": 1, "at": "second", "source": {"wiki": "Textile industry in Bangladesh", "check": ["second-largest"]}}},
+  {"scene": "photo", "text": "It has the longest natural sea beach in Asia. One hundred twenty kilometres.", "props": {"image": {"wiki": "Cox's Bazar Beach"}, "kicker": "Cox's Bazar, Bangladesh", "flag": "bd", "big": "*120 km* of beach", "num": 2, "at": "hundred", "source": {"wiki": "Cox's Bazar Beach", "check": ["longest natural sea beach", "120"]}}},
+  {"scene": "photo", "text": "And it shares the biggest mangrove forest on Earth with India.", "props": {"image": {"wiki": "Sundarbans"}, "kicker": "Sundarbans, Bangladesh", "flag": "bd", "big": "The *biggest* mangrove forest", "num": 3, "at": "mangrove", "source": {"wiki": "Sundarbans", "check": ["largest", "mangrove"]}}},
+  {"scene": "outro", "text": "Which one did you know?", "props": {}}
+ ]
+}
