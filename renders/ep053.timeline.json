@@ -1,0 +1,457 @@
+{
+ "id": "ep053",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Japan \ud83c\uddef\ud83c\uddf5: who wins? (Part 2)",
+ "topic": "India vs Japan, part 2",
+ "headline": "India or *Japan*?",
+ "description": "India against Japan, part 2: economic growth, exports and the economy adjusted for prices. Three new rounds of real World Bank data. India or Japan? Comment your flag.",
+ "tags": [
+  "india vs japan",
+  "japan vs india",
+  "india vs japan part 2",
+  "india vs japan economy",
+  "india gdp ppp",
+  "india growth 2025",
+  "japan exports",
+  "country comparison",
+  "geography quiz"
+ ],
+ "source": "World Bank: GDP growth (2025), exports of goods and services (2024), GDP adjusted for prices, PPP (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "japan",
+  "indiavsjapan",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "jp"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091c\u093e\u092a\u093e\u0928 \ud83c\uddef\ud83c\uddf5: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092d\u093e\u0917 2)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u091c\u093e\u092a\u093e\u0928, \u092d\u093e\u0917 2: \u0906\u0930\u094d\u0925\u093f\u0915 \u0935\u093f\u0915\u093e\u0938, \u0928\u093f\u0930\u094d\u092f\u093e\u0924 \u0914\u0930 \u0915\u0940\u092e\u0924\u094b\u0902 \u0915\u0947 \u0939\u093f\u0938\u093e\u092c \u0938\u0947 \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e\u0964 \u0905\u0938\u0932\u0940 \u0906\u0902\u0915\u0921\u093c\u0947, \u0924\u0940\u0928 \u0928\u090f \u0930\u093e\u0909\u0902\u0921\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Japan. Part two. Whose economy grows faster?",
+   "props": {
+    "question": "Whose economy grows faster?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 7.6
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 1.2
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.034,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "or",
+     "start": 0.26,
+     "end": 0.48
+    },
+    {
+     "word": "Japan.",
+     "start": 0.48,
+     "end": 0.68
+    },
+    {
+     "word": "Part",
+     "start": 1.36,
+     "end": 1.38
+    },
+    {
+     "word": "two.",
+     "start": 1.38,
+     "end": 1.96
+    },
+    {
+     "word": "Whose",
+     "start": 1.96,
+     "end": 1.96
+    },
+    {
+     "word": "economy",
+     "start": 1.96,
+     "end": 2.2
+    },
+    {
+     "word": "grows",
+     "start": 2.2,
+     "end": 2.46
+    },
+    {
+     "word": "faster?",
+     "start": 2.46,
+     "end": 2.78
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than six times faster.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.694,
+   "end": 6.978,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.7,
+     "end": 4.88
+    },
+    {
+     "word": "More",
+     "start": 5.22,
+     "end": 5.44
+    },
+    {
+     "word": "than",
+     "start": 5.44,
+     "end": 5.62
+    },
+    {
+     "word": "six",
+     "start": 5.62,
+     "end": 5.88
+    },
+    {
+     "word": "times",
+     "start": 5.88,
+     "end": 6.16
+    },
+    {
+     "word": "faster.",
+     "start": 6.16,
+     "end": 6.52
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Who sells more to the world? India or Japan?",
+   "props": {
+    "question": "Who exports more?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 830
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 921
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 7.038,
+   "end": 10.389,
+   "words": [
+    {
+     "word": "Round",
+     "start": 7.16,
+     "end": 7.18
+    },
+    {
+     "word": "two.",
+     "start": 7.18,
+     "end": 7.9
+    },
+    {
+     "word": "Who",
+     "start": 7.9,
+     "end": 8.08
+    },
+    {
+     "word": "sells",
+     "start": 8.08,
+     "end": 8.22
+    },
+    {
+     "word": "more",
+     "start": 8.22,
+     "end": 8.52
+    },
+    {
+     "word": "to",
+     "start": 8.52,
+     "end": 8.7
+    },
+    {
+     "word": "the",
+     "start": 8.7,
+     "end": 8.78
+    },
+    {
+     "word": "world?",
+     "start": 8.78,
+     "end": 8.98
+    },
+    {
+     "word": "India",
+     "start": 9.3,
+     "end": 9.46
+    },
+    {
+     "word": "or",
+     "start": 9.46,
+     "end": 9.8
+    },
+    {
+     "word": "Japan?",
+     "start": 9.8,
+     "end": 10.02
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Japan. By ninety-one billion dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.049,
+   "end": 14.343,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 11.66,
+     "end": 12.22
+    },
+    {
+     "word": "By",
+     "start": 12.58,
+     "end": 12.76
+    },
+    {
+     "word": "ninety-one",
+     "start": 12.76,
+     "end": 13.08
+    },
+    {
+     "word": "billion",
+     "start": 13.08,
+     "end": 13.62
+    },
+    {
+     "word": "dollars.",
+     "start": 13.62,
+     "end": 14.32
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Adjusted for prices, whose economy is bigger? India or Japan?",
+   "props": {
+    "question": "Bigger economy, adjusted for prices?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 17.2
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 6.8
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 14.403,
+   "end": 19.478,
+   "words": [
+    {
+     "word": "Final",
+     "start": 14.32,
+     "end": 14.54
+    },
+    {
+     "word": "round.",
+     "start": 14.54,
+     "end": 14.96
+    },
+    {
+     "word": "Adjusted",
+     "start": 15.58,
+     "end": 15.72
+    },
+    {
+     "word": "for",
+     "start": 15.72,
+     "end": 16.08
+    },
+    {
+     "word": "prices,",
+     "start": 16.08,
+     "end": 16.32
+    },
+    {
+     "word": "whose",
+     "start": 16.86,
+     "end": 16.94
+    },
+    {
+     "word": "economy",
+     "start": 16.94,
+     "end": 17.24
+    },
+    {
+     "word": "is",
+     "start": 17.24,
+     "end": 17.56
+    },
+    {
+     "word": "bigger?",
+     "start": 17.56,
+     "end": 17.76
+    },
+    {
+     "word": "India",
+     "start": 18.22,
+     "end": 18.44
+    },
+    {
+     "word": "or",
+     "start": 18.44,
+     "end": 18.82
+    },
+    {
+     "word": "Japan?",
+     "start": 18.82,
+     "end": 19.04
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Two and a half times bigger.",
+   "props": {
+    "reveal": true
+   },
+   "start": 21.338,
+   "end": 23.693,
+   "words": [
+    {
+     "word": "India.",
+     "start": 21.02,
+     "end": 21.58
+    },
+    {
+     "word": "Two",
+     "start": 21.58,
+     "end": 22.36
+    },
+    {
+     "word": "and",
+     "start": 22.36,
+     "end": 22.56
+    },
+    {
+     "word": "a",
+     "start": 22.56,
+     "end": 22.6
+    },
+    {
+     "word": "half",
+     "start": 22.6,
+     "end": 22.8
+    },
+    {
+     "word": "times",
+     "start": 22.8,
+     "end": 23.14
+    },
+    {
+     "word": "bigger.",
+     "start": 23.14,
+     "end": 23.38
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Japan? Comment your flag.",
+   "props": {},
+   "start": 23.753,
+   "end": 25.855,
+   "words": [
+    {
+     "word": "India",
+     "start": 23.78,
+     "end": 23.88
+    },
+    {
+     "word": "or",
+     "start": 23.88,
+     "end": 24.36
+    },
+    {
+     "word": "Japan?",
+     "start": 24.36,
+     "end": 24.56
+    },
+    {
+     "word": "Comment",
+     "start": 24.56,
+     "end": 25.2
+    },
+    {
+     "word": "your",
+     "start": 25.2,
+     "end": 25.38
+    },
+    {
+     "word": "flag.",
+     "start": 25.38,
+     "end": 25.58
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 796,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
