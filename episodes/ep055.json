@@ -1,0 +1,27 @@
+{
+ "id": "ep055",
+ "title": "Pakistan 🇵🇰 facts that sound fake but are true (Part 2)",
+ "topic": "Pakistan: sounds fake, but true",
+ "headline": "Built *4,500* years ago",
+ "description": "Three more Pakistan facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": ["pakistan", "pakistan facts", "mohenjo-daro", "karakoram highway", "edhi foundation", "sounds fake but true", "fun facts", "pakistan history"],
+ "source": "Wikipedia: Mohenjo-daro, Karakoram Highway, Edhi Foundation. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["pakistan", "facts", "soundsfakebuttrue", "didyouknow"],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "number",
+ "cover": {"badge": "PART 2"},
+ "localizations": {
+  "ur": {
+   "title": "پاکستان 🇵🇰: سننے میں جھوٹ، مگر سچ (حصہ 2)",
+   "description": "پاکستان کے تین حقائق جو سننے میں بنائے ہوئے لگتے ہیں مگر سچ ہیں۔ آپ کو کون سا پہلے معلوم تھا؟ کمنٹ میں نمبر لکھیں۔"
+  }
+ },
+ "segments": [
+  {"scene": "photo", "text": "This city in Pakistan was built four and a half thousand years ago.", "props": {"image": {"wiki": "Mohenjo-daro"}, "kicker": "Mohenjo-daro, Pakistan", "flag": "pk", "big": "*4,500* years old", "num": 1, "at": "four", "source": {"wiki": "Mohenjo-daro", "check": ["2500"]}}},
+  {"scene": "photo", "text": "It has one of the highest paved roads on Earth.", "props": {"image": {"wiki": "Karakoram Highway"}, "kicker": "Karakoram Highway, Pakistan", "flag": "pk", "big": "One of the *highest* roads", "num": 2, "at": "highest", "source": {"wiki": "Karakoram Highway", "check": ["highest", "paved"]}}},
+  {"scene": "photo", "text": "And a Pakistani charity ran the biggest volunteer ambulance network on Earth.", "props": {"image": {"wiki": "Edhi Foundation"}, "kicker": "Edhi Foundation, Pakistan", "flag": "pk", "big": "*Biggest* volunteer ambulances", "num": 3, "at": "biggest", "source": {"wiki": "Edhi Foundation", "check": ["largest", "ambulance"]}}},
+  {"scene": "outro", "text": "Which one did you know?", "props": {}}
+ ]
+}

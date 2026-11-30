@@ -1,0 +1,28 @@
+{
+ "id": "ep056",
+ "title": "India 🇮🇳 vs China 🇨🇳: who wins? 3 rounds, real data",
+ "topic": "India vs China",
+ "headline": "India or *China*?",
+ "description": "India against China in three rounds: people, railways and the size of the army. Real World Bank data. India or China? Comment your flag.",
+ "tags": ["india vs china", "china vs india", "india vs china comparison", "india population 2025", "india vs china army", "india railways", "country comparison", "geography quiz"],
+ "source": "World Bank: population (2025), rail lines (2021), armed forces personnel (2020), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "china", "indiavschina", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "cn"], "vs": true, "badge": "3 ROUNDS"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 vs चीन 🇨🇳: कौन जीतेगा? 3 राउंड", "description": "भारत या चीन? आबादी, रेलवे और सेना: असली आंकड़े, तीन राउंड। अपना झंडा कमेंट करें।"}
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or China. Three rounds. Who has more people?", "props": {"question": "Who has more people?", "format": {"suffix": "B", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 1.46}, {"label": "China", "flag": "cn", "value": 1.41}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. By fifty-seven million people.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. Who has more railway track? India or China?", "props": {"question": "Who has more railway track?", "format": {"suffix": "k km", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 68.1}, {"label": "China", "flag": "cn", "value": 109.8}], "pause": 1.6}},
+  {"scene": "quiz", "text": "China. By over forty thousand kilometres.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. Who has the bigger army? India or China?", "props": {"question": "Who has the bigger army?", "format": {"suffix": "M", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 3.07}, {"label": "China", "flag": "cn", "value": 2.54}], "pause": 1.8}},
+  {"scene": "quiz", "text": "India. By over half a million soldiers.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or China? Comment your flag.", "props": {}}
+ ]
+}
