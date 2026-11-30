@@ -42,7 +42,7 @@ export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wi
           De foto ligt er al onder (PhotoLayer); hier alleen wat schaduw voor de tekst en een kleine vlag. */}
       {posterO > 0.01 && photo && (
         <AbsoluteFill style={{ opacity: posterO }}>
-          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.35) 40%, rgba(0,0,0,0.7) 100%)" }} />
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.18) 40%, rgba(0,0,0,0.5) 100%)" }} />
           {flags.length > 0 && (
             <div style={{ position: "absolute", top: 560, width: "100%", display: "flex", justifyContent: "center", gap: 24, transform: `scale(${0.9 + 0.1 * punch})` }}>
               {flags.slice(0, 2).map((c) => (
