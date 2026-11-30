@@ -1,0 +1,330 @@
+{
+ "id": "ep055",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0 facts that sound fake but are true (Part 2)",
+ "topic": "Pakistan: sounds fake, but true",
+ "headline": "Built *4,500* years ago",
+ "description": "Three more Pakistan facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": [
+  "pakistan",
+  "pakistan facts",
+  "mohenjo-daro",
+  "karakoram highway",
+  "edhi foundation",
+  "sounds fake but true",
+  "fun facts",
+  "pakistan history"
+ ],
+ "source": "Wikipedia: Mohenjo-daro, Karakoram Highway, Edhi Foundation. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "facts",
+  "soundsfakebuttrue",
+  "didyouknow"
+ ],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "number",
+ "cover": {
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0: \u0633\u0646\u0646\u06d2 \u0645\u06cc\u06ba \u062c\u06be\u0648\u0679\u060c \u0645\u06af\u0631 \u0633\u0686 (\u062d\u0635\u06c1 2)",
+   "description": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u06a9\u06d2 \u062a\u06cc\u0646 \u062d\u0642\u0627\u0626\u0642 \u062c\u0648 \u0633\u0646\u0646\u06d2 \u0645\u06cc\u06ba \u0628\u0646\u0627\u0626\u06d2 \u06c1\u0648\u0626\u06d2 \u0644\u06af\u062a\u06d2 \u06c1\u06cc\u06ba \u0645\u06af\u0631 \u0633\u0686 \u06c1\u06cc\u06ba\u06d4 \u0622\u067e \u06a9\u0648 \u06a9\u0648\u0646 \u0633\u0627 \u067e\u06c1\u0644\u06d2 \u0645\u0639\u0644\u0648\u0645 \u062a\u06be\u0627\u061f \u06a9\u0645\u0646\u0679 \u0645\u06cc\u06ba \u0646\u0645\u0628\u0631 \u0644\u06a9\u06be\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "This city in Pakistan was built four and a half thousand years ago.",
+   "props": {
+    "image": {
+     "wiki": "Mohenjo-daro"
+    },
+    "kicker": "Mohenjo-daro, Pakistan",
+    "flag": "pk",
+    "big": "*4,500* years old",
+    "num": 1,
+    "at": "four",
+    "source": {
+     "wiki": "Mohenjo-daro",
+     "check": [
+      "2500"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 3.273,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "city",
+     "start": 0.14,
+     "end": 0.36
+    },
+    {
+     "word": "in",
+     "start": 0.36,
+     "end": 0.54
+    },
+    {
+     "word": "Pakistan",
+     "start": 0.54,
+     "end": 0.8
+    },
+    {
+     "word": "was",
+     "start": 0.8,
+     "end": 1.24
+    },
+    {
+     "word": "built",
+     "start": 1.24,
+     "end": 1.44
+    },
+    {
+     "word": "four",
+     "start": 1.44,
+     "end": 1.76
+    },
+    {
+     "word": "and",
+     "start": 1.76,
+     "end": 1.94
+    },
+    {
+     "word": "a",
+     "start": 1.94,
+     "end": 2.02
+    },
+    {
+     "word": "half",
+     "start": 2.02,
+     "end": 2.2
+    },
+    {
+     "word": "thousand",
+     "start": 2.2,
+     "end": 2.5
+    },
+    {
+     "word": "years",
+     "start": 2.5,
+     "end": 2.74
+    },
+    {
+     "word": "ago.",
+     "start": 2.74,
+     "end": 3.0
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "It has one of the highest paved roads on Earth.",
+   "props": {
+    "image": {
+     "wiki": "Karakoram Highway"
+    },
+    "kicker": "Karakoram Highway, Pakistan",
+    "flag": "pk",
+    "big": "One of the *highest* roads",
+    "num": 2,
+    "at": "highest",
+    "source": {
+     "wiki": "Karakoram Highway",
+     "check": [
+      "highest",
+      "paved"
+     ]
+    }
+   },
+   "start": 3.333,
+   "end": 5.506,
+   "words": [
+    {
+     "word": "It",
+     "start": 3.34,
+     "end": 3.42
+    },
+    {
+     "word": "has",
+     "start": 3.42,
+     "end": 3.58
+    },
+    {
+     "word": "one",
+     "start": 3.58,
+     "end": 3.76
+    },
+    {
+     "word": "of",
+     "start": 3.76,
+     "end": 3.86
+    },
+    {
+     "word": "the",
+     "start": 3.86,
+     "end": 3.98
+    },
+    {
+     "word": "highest",
+     "start": 3.98,
+     "end": 4.22
+    },
+    {
+     "word": "paved",
+     "start": 4.22,
+     "end": 4.56
+    },
+    {
+     "word": "roads",
+     "start": 4.56,
+     "end": 4.9
+    },
+    {
+     "word": "on",
+     "start": 4.9,
+     "end": 5.12
+    },
+    {
+     "word": "Earth.",
+     "start": 5.12,
+     "end": 5.36
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "And a Pakistani charity ran the biggest volunteer ambulance network on Earth.",
+   "props": {
+    "image": {
+     "wiki": "Edhi Foundation"
+    },
+    "kicker": "Edhi Foundation, Pakistan",
+    "flag": "pk",
+    "big": "*Biggest* volunteer ambulances",
+    "num": 3,
+    "at": "biggest",
+    "source": {
+     "wiki": "Edhi Foundation",
+     "check": [
+      "largest",
+      "ambulance"
+     ]
+    }
+   },
+   "start": 5.566,
+   "end": 9.404,
+   "words": [
+    {
+     "word": "And",
+     "start": 5.6,
+     "end": 5.72
+    },
+    {
+     "word": "a",
+     "start": 5.72,
+     "end": 5.84
+    },
+    {
+     "word": "Pakistani",
+     "start": 5.84,
+     "end": 6.1
+    },
+    {
+     "word": "charity",
+     "start": 6.1,
+     "end": 6.64
+    },
+    {
+     "word": "ran",
+     "start": 6.64,
+     "end": 6.9
+    },
+    {
+     "word": "the",
+     "start": 6.9,
+     "end": 7.04
+    },
+    {
+     "word": "biggest",
+     "start": 7.04,
+     "end": 7.28
+    },
+    {
+     "word": "volunteer",
+     "start": 7.28,
+     "end": 7.58
+    },
+    {
+     "word": "ambulance",
+     "start": 7.58,
+     "end": 8.06
+    },
+    {
+     "word": "network",
+     "start": 8.06,
+     "end": 8.54
+    },
+    {
+     "word": "on",
+     "start": 8.54,
+     "end": 8.84
+    },
+    {
+     "word": "Earth.",
+     "start": 8.84,
+     "end": 9.12
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which one did you know?",
+   "props": {},
+   "start": 9.464,
+   "end": 10.386,
+   "words": [
+    {
+     "word": "Which",
+     "start": 9.46,
+     "end": 9.56
+    },
+    {
+     "word": "one",
+     "start": 9.56,
+     "end": 9.74
+    },
+    {
+     "word": "did",
+     "start": 9.74,
+     "end": 9.9
+    },
+    {
+     "word": "you",
+     "start": 9.9,
+     "end": 10.02
+    },
+    {
+     "word": "know?",
+     "start": 10.02,
+     "end": 10.18
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 332,
+ "fps": 30,
+ "aligned": true,
+ "credits": [
+  "Mohenjodaro - view of the stupa mound.JPG by Saqib Qayyum (CC BY-SA 3.0), via Wikimedia Commons",
+  "Karakorum-carretera-d08.jpg by Colegota (CC BY-SA 2.5 es), via Wikimedia Commons",
+  "Edhi Foundation Pakistan.jpg by This media is in the public domain in the United States because it solely consis (Public domain), via Wikimedia Commons"
+ ]
+}
