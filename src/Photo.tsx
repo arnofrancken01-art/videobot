@@ -16,10 +16,11 @@ export const imageOf = (s: Seg): string | null => {
   return im.flag ? `flags/${im.flag}.svg` : `img/${slug(im.wiki ?? im.file ?? "")}.jpg`;
 };
 
-const KenBurns: React.FC<{ src: string; dur: number; dir: number }> = ({ src, dur, dir }) => {
+const KenBurns: React.FC<{ src: string; dur: number; dir: number; first?: boolean }> = ({ src, dur, dir, first }) => {
   const f = useCurrentFrame();
   const t = f / Math.max(1, dur);
-  const fade = interpolate(f, [0, 6], [0, 1], { extrapolateRight: "clamp" });
+  // De eerste foto staat er meteen vol op (frame 0 is wat de scroller ziet); de volgende faden kort in.
+  const fade = first ? 1 : interpolate(f, [0, 6], [0, 1], { extrapolateRight: "clamp" });
   const scale = 1.08 + 0.14 * t;
   const x = dir * (-30 + 60 * t);
   return (
@@ -44,7 +45,7 @@ export const PhotoLayer: React.FC<{ segments: Seg[]; fps: number; total: number 
         const end = nxt ? Math.round(nxt.s.start * fps) + 6 : after ? Math.round(after.start * fps) + 6 : total;
         return (
           <Sequence key={k} from={from} durationInFrames={Math.max(1, end - from)}>
-            <KenBurns src={x.img!} dur={end - from} dir={k % 2 ? -1 : 1} />
+            <KenBurns src={x.img!} dur={end - from} dir={k % 2 ? -1 : 1} first={from === 0} />
           </Sequence>
         );
       })}

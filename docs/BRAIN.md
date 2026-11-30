@@ -104,6 +104,7 @@ en blijft hij de hele video staan. Onderaan draait een wereldbol die naar elk la
   video de eerste twee vlaggen uit de eerste scene. Bij een raadsel waar het land geheim moet blijven: `{"flags": []}`
   (dan komt er een blauw beeld met alleen de vraag).
 - De eerste gesproken zin zegt hetzelfde als de headline, in andere woorden, en begint meteen (geen "Did you know").
+- Sinds 2026-11-30 is de headline liever de clou dan een vraag: zie "De hook" hieronder.
 
 ## De drie reeksen (hier zetten we op in)
 
@@ -159,6 +160,7 @@ omdat maar een derde blijft kijken, gaat de video daarna niet verder. **Daarom i
   licentie, de naam van de fotograaf komt vanzelf in de beschrijving). Kies een artikel met een sprekende foto: een plek, een
   gebouw, een biljet, een ding ("Burj Khalifa", "Bugatti Veyron", "Golden Temple"), geen abstract begrip of munt-artikel
   (daar staat vaak een grafiek). Gaat het weetje over een vlag, gebruik dan `image: {"flag": "np"}` (onze eigen vlag).
+- **Headline = het eerste weetje** ("Indonesia has *real dragons*"), met `cover.badge: "ALL TRUE"`. Niet "... sounds fake".
 - **Opbouw**: het sterkste weetje eerst (dat is de hook), dan nog 2 tot 4, het laatste is het gekste. Per weetje 1 zin van max.
   12 woorden, plus de clou in `big` (max. 34 tekens, één *geel* woord). Geen inleiding, geen "Did you know".
 - **Eén land per video, en het land met vlag vooraan in de titel** (verplicht vanaf ep046). De eerste weetjes-video ("Money facts
@@ -215,6 +217,23 @@ de eerste zin werkt**, zodat kijkers een tweede keer kijken zonder het te merken
 Zeg nooit "Follow for more": dat is het sein om weg te vegen. De vraag dient ook als reactie onder de video.
 
 ## De hook (eerste 2 seconden beslissen alles)
+
+**Stand 2026-11-30 (onderzoek + eigen cijfers):** wie blijft, kijkt goed: gemiddeld 75 tot 140% van de video. Maar maar 30 tot 48%
+blijft na de eerste seconde ("viewed vs swiped away"), en YouTube toont een Short pas aan meer mensen dan de testgroep van ~1.000
+vanaf ongeveer **70% blijvers** (80%+ = viraal; bronnen: 1of10, Joyspace, Paddy Galloway via Virvid). Al onze winst zit dus in de
+eerste seconde, niet in de rest van de video. Daarom:
+
+1. **De headline is de clou zelf, geen etiket.** Niet "Indonesia sounds fake" of "3 rounds, real data", wel het straffste feit in
+   3 tot 6 woorden met een getal of een schokwoord: "Indonesia has *real dragons*", "India: *132,000* seats", "*$1* = 3,300 rupees".
+   Het etiket mag in `cover.badge` ("ALL TRUE", "PART 2").
+2. **Beeld, tekst en stem zeggen in de eerste seconde hetzelfde.** De eerste zin herhaalt de headline in max. 8 woorden en
+   begint op 0,0 s. Verboden openers: "Did you know", "Here are", "Today", "Let's", "In this video", "Welcome", "Have you ever".
+3. **Een echt beeld wint van een vlag.** Een `facts`-video begint met de straffste foto (die staat nu schermvullend op frame 0).
+4. **Zin 2 opent een lus**: "And number four is even crazier." / "But round three flips it." Zo blijft wie gebleven is tot het einde.
+5. **Simpele woorden**, zodat een kind van 10 het snapt: "richer", "more money", "bigger army", niet "GDP", "PPP" of "per capita"
+   in de hook (in de titel mag het erachter).
+6. **Schrijf vijf hooks en kies er één** met deze vragen: staat er een getal of schokwoord in? Gaat het over het land van de kijker?
+   Is het onder 8 woorden? Zou de helft "no way" zeggen? Zet de vier andere niet in de video.
 
 - Spreek de kijker aan of zet hem voor een keuze: "Japan or Spain. Who is richer?", "Twenty dollars. How many Big Macs?",
   "In 1990, China was smaller than Italy."

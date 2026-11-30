@@ -18,7 +18,7 @@ import { Grid } from "./scenes/Grid";
 import { Choice, Clues, TrueFalse } from "./scenes/Games";
 import { Battle, Bubbles, Dots, Podium, Receipt, ThenNow, Ticker } from "./scenes/Charts";
 import { TrueSize, WorldSplit } from "./scenes/Maps";
-import { PhotoFact, PhotoLayer } from "./Photo";
+import { PhotoFact, PhotoLayer, imageOf } from "./Photo";
 import TRACKS from "./music.json";
 import type { SceneProps } from "./scenes/common";
 
@@ -231,7 +231,7 @@ const Head: React.FC = () => {
   const f = useCurrentFrame();
   const ch = [...chapters].reverse().find((c) => c.at <= f && c.at > HOLD);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  return <Headline text={ch ? ch.text : headline} flags={coverFlags} vs={coverVs} wide={LONG} badge={ch ? undefined : (cover as any).badge} />;
+  return <Headline text={ch ? ch.text : headline} flags={coverFlags} vs={coverVs} wide={LONG} badge={ch ? undefined : (cover as any).badge} photo={!LONG && !!timeline.segments[0] && !!imageOf(timeline.segments[0])} />;
 };
 
 export const Video: React.FC = () => (

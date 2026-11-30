@@ -23,7 +23,7 @@ const Words: React.FC<{ text: string }> = ({ text }) => (
 export const outline = (w: number, c = "#000") =>
   [...Array(16)].map((_, i) => `${(Math.cos((i * Math.PI) / 8) * w).toFixed(1)}px ${(Math.sin((i * Math.PI) / 8) * w).toFixed(1)}px 0 ${c}`).join(", ");
 
-export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wide?: boolean; badge?: string }> = ({ text, flags, vs, wide, badge }) => {
+export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wide?: boolean; badge?: string; photo?: boolean }> = ({ text, flags, vs, wide, badge, photo }) => {
   const f = useCurrentFrame();
   const { durationInFrames, fps } = useVideoConfig();
   const dock = interpolate(f, [HOLD, HOLD + DOCK], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (t) => 1 - Math.pow(1 - t, 3) });
@@ -38,7 +38,21 @@ export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wi
   return (
     <AbsoluteFill>
       {/* Schermvullende vlaggen achter het openingsbeeld */}
-      {posterO > 0.01 && (
+      {/* Begint de video met een echte foto (weetjes), dan is die foto het openingsbeeld: een komodovaraan stopt de duim beter dan een vlag.
+          De foto ligt er al onder (PhotoLayer); hier alleen wat schaduw voor de tekst en een kleine vlag. */}
+      {posterO > 0.01 && photo && (
+        <AbsoluteFill style={{ opacity: posterO }}>
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.35) 40%, rgba(0,0,0,0.7) 100%)" }} />
+          {flags.length > 0 && (
+            <div style={{ position: "absolute", top: 560, width: "100%", display: "flex", justifyContent: "center", gap: 24, transform: `scale(${0.9 + 0.1 * punch})` }}>
+              {flags.slice(0, 2).map((c) => (
+                <Img key={c} src={staticFile(`flags/${c}.svg`)} style={{ height: 150, width: 225, objectFit: "cover", borderRadius: 20, border: "6px solid #FFFFFF", boxShadow: "0 20px 60px rgba(0,0,0,0.7)", transform: "rotate(-4deg)" }} />
+              ))}
+            </div>
+          )}
+        </AbsoluteFill>
+      )}
+      {posterO > 0.01 && !photo && (
         <AbsoluteFill style={{ opacity: posterO }}>
           {flags.length === 0 && (
             <>

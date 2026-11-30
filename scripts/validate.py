@@ -142,6 +142,17 @@ if fmt in NEW:
         errors.append(f"{fmt}: {need[1]} tot {need[2]} segmenten met '{need[0]}' (nu {n(need[0])})")
 if fmt == "podium" and [q.get("place") for q in (s.get("props", {}) for s in segs) if "place" in q] != [3, 2, 1]:
     errors.append("podium: de volgorde is place 3, dan 2, dan 1")
+# Hook-regels (onderzoek 2026-11-30): vanaf ep058 geen lege openers en bij weetjes de clou als headline.
+if (m2 := re.fullmatch(r"ep(\d+)", path.stem)) and int(m2.group(1)) >= 58 and segs:
+    first = segs[0].get("text", "").strip().lower()
+    for bad in ("did you know", "here are", "today", "let's", "in this video", "welcome", "have you ever"):
+        if first.startswith(bad):
+            errors.append(f"hook: de eerste zin begint met '{bad}'; begin meteen met de clou (zie BRAIN, De hook)")
+    zin = re.split(r"(?<=[.!?])\s", first)[0]
+    if len(zin.split()) > 10:
+        errors.append(f"hook: de eerste zin heeft {len(zin.split())} woorden; max. 10, liefst 8")
+    if fmt == "facts" and "sounds fake" in ep.get("headline", "").lower():
+        errors.append("facts: de headline is het eerste weetje zelf ('Indonesia has *real dragons*'), niet 'sounds fake'")
 if fmt == "facts":
     ph = [s.get("props", {}) for s in segs if s.get("scene") == "photo"]
     if scenes[0] != "photo":
