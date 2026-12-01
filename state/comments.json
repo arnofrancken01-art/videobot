@@ -1,19 +1,35 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-11-30T17:42:14Z",
+ "fetched_at": "2026-12-01T14:42:18Z",
  "videos": [
+  {
+   "video_id": "_lyeUddM2dQ",
+   "title": "India 🇮🇳 has more workers than all G7 countries combined #shorts",
+   "views": 1,
+   "question_posted": false,
+   "question": "Which country could beat India?",
+   "comments": []
+  },
+  {
+   "video_id": "HOCCYpWOmOs",
+   "title": "Brazil 🇧🇷 facts that sound fake but are true #shorts",
+   "views": 49,
+   "question_posted": false,
+   "question": "Would you visit this island?",
+   "comments": []
+  },
   {
    "video_id": "xbwXcsUOV60",
    "title": "Bangladesh 🇧🇩: only 7 countries have more people #shorts",
-   "views": 20,
-   "question_posted": false,
+   "views": 404,
+   "question_posted": true,
    "question": "Can you name all seven?",
    "comments": []
   },
   {
    "video_id": "psyfjo-9CTM",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? 3 rounds, real data #shorts",
-   "views": 1072,
+   "views": 1255,
    "question_posted": true,
    "question": "India or China?",
    "comments": [
@@ -21,15 +37,20 @@
      "id": "UgwJ-yjvskT1ocpPdEh4AaABAg",
      "author": "@kumarim1559",
      "text": "India",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team India! It took 2 of 3 rounds: more people and the bigger army. Which round surprised you most?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "0wo4z7QlFKo",
    "title": "Pakistan 🇵🇰 facts that sound fake but are true (Part 2) #shorts",
-   "views": 34,
+   "views": 173,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -37,7 +58,7 @@
   {
    "video_id": "Nicjkrc4nnU",
    "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 2) #shorts",
-   "views": 1499,
+   "views": 1665,
    "question_posted": true,
    "question": "India or Japan?",
    "comments": [
@@ -101,7 +122,7 @@
   {
    "video_id": "36_q1YSf9Gk",
    "title": "Pakistan 🇵🇰: only 4 countries have more people #shorts",
-   "views": 905,
+   "views": 1008,
    "question_posted": true,
    "question": "Can you name all four?",
    "comments": []
@@ -109,7 +130,7 @@
   {
    "video_id": "ORHAzUlwv2M",
    "title": "Bangladesh 🇧🇩 facts that sound fake but are true #shorts",
-   "views": 405,
+   "views": 482,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -117,7 +138,7 @@
   {
    "video_id": "DPYUfYux6-o",
    "title": "Pakistan 🇵🇰 is bigger than 6 rich nations combined (Part 2) #shorts",
-   "views": 1096,
+   "views": 1111,
    "question_posted": true,
    "question": "Which country would you add next?",
    "comments": []
@@ -125,17 +146,9 @@
   {
    "video_id": "dgPQNwHHrs8",
    "title": "India 🇮🇳 has more people online than these 6 countries #shorts",
-   "views": 1501,
+   "views": 1572,
    "question_posted": true,
    "question": "Only China has more. Where is your country?",
-   "comments": []
-  },
-  {
-   "video_id": "j78yKT4-rSU",
-   "title": "Indonesia 🇮🇩 facts that sound fake but are true #shorts",
-   "views": 1010,
-   "question_posted": true,
-   "question": "Which one did you know?",
    "comments": []
   }
  ]
