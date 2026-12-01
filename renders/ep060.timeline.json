@@ -1,0 +1,324 @@
+{
+ "id": "ep060",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0: only 5 countries get more money from abroad",
+ "topic": "Money sent home",
+ "headline": "Pakistan: *$40B* sent home",
+ "description": "Pakistanis working abroad sent home 40.5 billion dollars in 2025. Only India, Mexico, France, the Philippines and Egypt received more. Not China, not Bangladesh. Real World Bank data. Comment your flag.",
+ "tags": [
+  "pakistan remittances",
+  "pakistan",
+  "overseas pakistanis",
+  "money sent home",
+  "remittances 2025",
+  "pakistan economy",
+  "pakistan vs world",
+  "country comparison"
+ ],
+ "source": "World Bank, personal remittances received (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "overseaspakistanis",
+  "remittances",
+  "countrycomparison"
+ ],
+ "format": "worldsplit",
+ "slot": "17:30",
+ "hook_type": "number",
+ "cover": {
+  "flags": [
+   "pk"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0: \u0635\u0631\u0641 5 \u0645\u0645\u0627\u0644\u06a9 \u06a9\u0648 \u0628\u0627\u06c1\u0631 \u0633\u06d2 \u0632\u06cc\u0627\u062f\u06c1 \u067e\u06cc\u0633\u06c1 \u0645\u0644\u062a\u0627 \u06c1\u06d2",
+   "description": "\u0628\u06cc\u0631\u0648\u0646 \u0645\u0644\u06a9 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646\u06cc\u0648\u06ba \u0646\u06d2 2025 \u0645\u06cc\u06ba 40.5 \u0627\u0631\u0628 \u0688\u0627\u0644\u0631 \u06af\u06be\u0631 \u0628\u06be\u06cc\u062c\u06d2\u06d4 \u0635\u0631\u0641 5 \u0645\u0645\u0627\u0644\u06a9 \u0622\u06af\u06d2 \u06c1\u06cc\u06ba\u06d4 \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 \u0688\u06cc\u0679\u0627\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "worldsplit",
+   "text": "Forty billion dollars sent home by Pakistanis abroad. Only five countries get more. Not China. Not Bangladesh.",
+   "props": {
+    "title": "More money from abroad?",
+    "ref": {
+     "flag": "pk",
+     "label": "Pakistan"
+    },
+    "legend": {
+     "above": "Gets more",
+     "below": "Gets less"
+    },
+    "above": [
+     "eg",
+     "fr",
+     "in",
+     "mx",
+     "ph"
+    ],
+    "below": [
+     "ad",
+     "ag",
+     "al",
+     "am",
+     "ao",
+     "ar",
+     "at",
+     "au",
+     "az",
+     "ba",
+     "bd",
+     "be",
+     "bg",
+     "bi",
+     "bm",
+     "bo",
+     "br",
+     "bw",
+     "by",
+     "bz",
+     "ca",
+     "cd",
+     "ch",
+     "cl",
+     "cn",
+     "co",
+     "cr",
+     "cv",
+     "cy",
+     "cz",
+     "de",
+     "dk",
+     "dm",
+     "do",
+     "dz",
+     "ec",
+     "ee",
+     "es",
+     "fi",
+     "gb",
+     "gd",
+     "ge",
+     "gh",
+     "gm",
+     "gr",
+     "gt",
+     "hk",
+     "hn",
+     "hr",
+     "hu",
+     "id",
+     "ie",
+     "il",
+     "iq",
+     "is",
+     "it",
+     "jm",
+     "jp",
+     "ke",
+     "kh",
+     "ki",
+     "kn",
+     "kr",
+     "kw",
+     "kz",
+     "la",
+     "lc",
+     "lk",
+     "ls",
+     "lt",
+     "lu",
+     "lv",
+     "ma",
+     "md",
+     "me",
+     "mg",
+     "mk",
+     "mn",
+     "mo",
+     "mv",
+     "mw",
+     "my",
+     "mz",
+     "ng",
+     "nl",
+     "no",
+     "np",
+     "om",
+     "pa",
+     "pe",
+     "pl",
+     "ps",
+     "pt",
+     "py",
+     "qa",
+     "ro",
+     "rs",
+     "ru",
+     "sa",
+     "sc",
+     "sd",
+     "se",
+     "si",
+     "sk",
+     "sr",
+     "st",
+     "sv",
+     "sz",
+     "th",
+     "tj",
+     "tl",
+     "tn",
+     "to",
+     "tr",
+     "tt",
+     "ua",
+     "ug",
+     "us",
+     "uy",
+     "uz",
+     "vc",
+     "ve",
+     "ws",
+     "za",
+     "zm"
+    ],
+    "at": "five"
+   },
+   "start": 0.05,
+   "end": 5.434,
+   "words": [
+    {
+     "word": "Forty",
+     "start": 0.05,
+     "end": 0.26
+    },
+    {
+     "word": "billion",
+     "start": 0.26,
+     "end": 0.54
+    },
+    {
+     "word": "dollars",
+     "start": 0.54,
+     "end": 0.54
+    },
+    {
+     "word": "sent",
+     "start": 0.54,
+     "end": 1.02
+    },
+    {
+     "word": "home",
+     "start": 1.02,
+     "end": 1.18
+    },
+    {
+     "word": "by",
+     "start": 1.18,
+     "end": 1.34
+    },
+    {
+     "word": "Pakistanis",
+     "start": 1.34,
+     "end": 1.88
+    },
+    {
+     "word": "abroad.",
+     "start": 1.88,
+     "end": 2.04
+    },
+    {
+     "word": "Only",
+     "start": 2.66,
+     "end": 2.66
+    },
+    {
+     "word": "five",
+     "start": 2.66,
+     "end": 2.88
+    },
+    {
+     "word": "countries",
+     "start": 2.88,
+     "end": 3.22
+    },
+    {
+     "word": "get",
+     "start": 3.22,
+     "end": 3.44
+    },
+    {
+     "word": "more.",
+     "start": 3.44,
+     "end": 3.62
+    },
+    {
+     "word": "Not",
+     "start": 3.96,
+     "end": 4.02
+    },
+    {
+     "word": "China.",
+     "start": 4.02,
+     "end": 4.22
+    },
+    {
+     "word": "Not",
+     "start": 4.58,
+     "end": 4.66
+    },
+    {
+     "word": "Bangladesh.",
+     "start": 4.66,
+     "end": 4.9
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Do you send money home too?",
+   "props": {},
+   "start": 5.494,
+   "end": 6.795,
+   "words": [
+    {
+     "word": "Do",
+     "start": 5.56,
+     "end": 5.6
+    },
+    {
+     "word": "you",
+     "start": 5.6,
+     "end": 5.68
+    },
+    {
+     "word": "send",
+     "start": 5.68,
+     "end": 5.9
+    },
+    {
+     "word": "money",
+     "start": 5.9,
+     "end": 6.08
+    },
+    {
+     "word": "home",
+     "start": 6.08,
+     "end": 6.32
+    },
+    {
+     "word": "too?",
+     "start": 6.32,
+     "end": 6.56
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 224,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
