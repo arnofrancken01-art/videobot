@@ -1,12 +1,20 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-01T14:42:18Z",
+ "fetched_at": "2026-12-01T17:42:05Z",
  "videos": [
+  {
+   "video_id": "yZtksJRc7Ss",
+   "title": "Pakistan 🇵🇰: only 5 countries get more money from abroad #shorts",
+   "views": 0,
+   "question_posted": false,
+   "question": "Do you send money home too?",
+   "comments": []
+  },
   {
    "video_id": "_lyeUddM2dQ",
    "title": "India 🇮🇳 has more workers than all G7 countries combined #shorts",
-   "views": 1,
-   "question_posted": false,
+   "views": 64,
+   "question_posted": true,
    "question": "Which country could beat India?",
    "comments": []
   },
@@ -14,14 +22,14 @@
    "video_id": "HOCCYpWOmOs",
    "title": "Brazil 🇧🇷 facts that sound fake but are true #shorts",
    "views": 49,
-   "question_posted": false,
+   "question_posted": true,
    "question": "Would you visit this island?",
    "comments": []
   },
   {
    "video_id": "xbwXcsUOV60",
    "title": "Bangladesh 🇧🇩: only 7 countries have more people #shorts",
-   "views": 404,
+   "views": 409,
    "question_posted": true,
    "question": "Can you name all seven?",
    "comments": []
@@ -29,10 +37,17 @@
   {
    "video_id": "psyfjo-9CTM",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? 3 rounds, real data #shorts",
-   "views": 1255,
+   "views": 1275,
    "question_posted": true,
    "question": "India or China?",
    "comments": [
+    {
+     "id": "UgysVlD9PJy4UbOIqTd4AaABAg",
+     "author": "@ElizabethRao-l7w",
+     "text": "Chinese💯",
+     "answered": false,
+     "replies": []
+    },
     {
      "id": "UgwJ-yjvskT1ocpPdEh4AaABAg",
      "author": "@kumarim1559",
@@ -50,7 +65,7 @@
   {
    "video_id": "0wo4z7QlFKo",
    "title": "Pakistan 🇵🇰 facts that sound fake but are true (Part 2) #shorts",
-   "views": 173,
+   "views": 182,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -58,7 +73,7 @@
   {
    "video_id": "Nicjkrc4nnU",
    "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 2) #shorts",
-   "views": 1665,
+   "views": 1667,
    "question_posted": true,
    "question": "India or Japan?",
    "comments": [
@@ -122,7 +137,7 @@
   {
    "video_id": "36_q1YSf9Gk",
    "title": "Pakistan 🇵🇰: only 4 countries have more people #shorts",
-   "views": 1008,
+   "views": 1009,
    "question_posted": true,
    "question": "Can you name all four?",
    "comments": []
@@ -130,25 +145,9 @@
   {
    "video_id": "ORHAzUlwv2M",
    "title": "Bangladesh 🇧🇩 facts that sound fake but are true #shorts",
-   "views": 482,
+   "views": 483,
    "question_posted": true,
    "question": "Which one did you know?",
-   "comments": []
-  },
-  {
-   "video_id": "DPYUfYux6-o",
-   "title": "Pakistan 🇵🇰 is bigger than 6 rich nations combined (Part 2) #shorts",
-   "views": 1111,
-   "question_posted": true,
-   "question": "Which country would you add next?",
-   "comments": []
-  },
-  {
-   "video_id": "dgPQNwHHrs8",
-   "title": "India 🇮🇳 has more people online than these 6 countries #shorts",
-   "views": 1572,
-   "question_posted": true,
-   "question": "Only China has more. Where is your country?",
    "comments": []
   }
  ]
