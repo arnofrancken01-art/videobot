@@ -1,0 +1,380 @@
+{
+ "id": "ep059",
+ "title": "India \ud83c\uddee\ud83c\uddf3 has more workers than all G7 countries combined",
+ "topic": "India vs the G7",
+ "headline": "India: more workers than *G7*",
+ "description": "India's workforce against America, Japan, Germany, the UK, France, Italy and Canada put together. Who has more? Real World Bank data (labour force, 2025). Comment your flag.",
+ "tags": [
+  "india workforce",
+  "india vs g7",
+  "india labour force",
+  "india vs usa",
+  "india vs japan",
+  "largest workforce in the world",
+  "india economy",
+  "country comparison"
+ ],
+ "source": "World Bank, labour force total (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "g7",
+  "indiavsusa",
+  "countrycomparison"
+ ],
+ "format": "bubbles",
+ "slot": "14:30",
+ "hook_type": "claim",
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 \u092e\u0947\u0902 \u092a\u0942\u0930\u0947 G7 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0915\u093e\u092e\u0917\u093e\u0930",
+   "description": "\u092d\u093e\u0930\u0924 \u0915\u0940 \u0935\u0930\u094d\u0915\u092b\u093c\u094b\u0930\u094d\u0938 \u092c\u0928\u093e\u092e \u0905\u092e\u0947\u0930\u093f\u0915\u093e, \u091c\u093e\u092a\u093e\u0928, \u091c\u0930\u094d\u092e\u0928\u0940, \u092c\u094d\u0930\u093f\u091f\u0947\u0928, \u092b\u093c\u094d\u0930\u093e\u0902\u0938, \u0907\u091f\u0932\u0940 \u0914\u0930 \u0915\u0928\u093e\u0921\u093e \u092e\u093f\u0932\u093e\u0915\u0930\u0964 \u0905\u0938\u0932\u0940 \u0906\u0902\u0915\u0921\u093c\u0947, 2025\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "bubbles",
+   "text": "India has more workers than the whole G seven. Six hundred eighteen million.",
+   "props": {
+    "title": "Workers, 2025",
+    "format": {
+     "suffix": "M"
+    },
+    "item": {
+     "label": "India",
+     "flag": "in",
+     "value": 618
+    },
+    "at": "India"
+   },
+   "start": 0.05,
+   "end": 3.724,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "has",
+     "start": 0.28,
+     "end": 0.5
+    },
+    {
+     "word": "more",
+     "start": 0.5,
+     "end": 0.7
+    },
+    {
+     "word": "workers",
+     "start": 0.7,
+     "end": 0.98
+    },
+    {
+     "word": "than",
+     "start": 0.98,
+     "end": 1.22
+    },
+    {
+     "word": "the",
+     "start": 1.22,
+     "end": 1.3
+    },
+    {
+     "word": "whole",
+     "start": 1.3,
+     "end": 1.44
+    },
+    {
+     "word": "G",
+     "start": 1.44,
+     "end": 1.74
+    },
+    {
+     "word": "seven.",
+     "start": 1.74,
+     "end": 2.04
+    },
+    {
+     "word": "Six",
+     "start": 2.04,
+     "end": 2.34
+    },
+    {
+     "word": "hundred",
+     "start": 2.34,
+     "end": 2.64
+    },
+    {
+     "word": "eighteen",
+     "start": 2.64,
+     "end": 2.94
+    },
+    {
+     "word": "million.",
+     "start": 2.94,
+     "end": 3.34
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "America. One hundred seventy-five million.",
+   "props": {
+    "item": {
+     "label": "USA",
+     "flag": "us",
+     "value": 175
+    },
+    "at": "America"
+   },
+   "start": 3.784,
+   "end": 5.899,
+   "words": [
+    {
+     "word": "America.",
+     "start": 3.76,
+     "end": 4.04
+    },
+    {
+     "word": "One",
+     "start": 4.04,
+     "end": 4.367
+    },
+    {
+     "word": "hundred",
+     "start": 4.367,
+     "end": 4.693
+    },
+    {
+     "word": "seventy-five",
+     "start": 4.693,
+     "end": 5.02
+    },
+    {
+     "word": "million.",
+     "start": 5.02,
+     "end": 5.64
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "Japan. Sixty-nine million.",
+   "props": {
+    "item": {
+     "label": "Japan",
+     "flag": "jp",
+     "value": 69
+    },
+    "at": "Japan"
+   },
+   "start": 5.959,
+   "end": 7.358,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 5.98,
+     "end": 6.1
+    },
+    {
+     "word": "Sixty-nine",
+     "start": 6.1,
+     "end": 6.74
+    },
+    {
+     "word": "million.",
+     "start": 6.74,
+     "end": 7.08
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "Germany. Forty-four million.",
+   "props": {
+    "item": {
+     "label": "Germany",
+     "flag": "de",
+     "value": 44
+    },
+    "at": "Germany"
+   },
+   "start": 7.418,
+   "end": 9.062,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 7.44,
+     "end": 7.64
+    },
+    {
+     "word": "Forty-four",
+     "start": 7.64,
+     "end": 8.26
+    },
+    {
+     "word": "million.",
+     "start": 8.26,
+     "end": 8.7
+    }
+   ]
+  },
+  {
+   "scene": "bignumber",
+   "text": "Now add the UK. France. Italy. And Canada. India still has two hundred fourteen million more.",
+   "props": {
+    "value": 214,
+    "format": {
+     "prefix": "+",
+     "suffix": "M"
+    },
+    "caption": "more workers in India than all G7 combined",
+    "at": "two",
+    "compare": {
+     "format": {
+      "suffix": "M"
+     },
+     "items": [
+      {
+       "label": "All 7 together",
+       "value": 404
+      },
+      {
+       "label": "India",
+       "value": 618
+      }
+     ]
+    }
+   },
+   "start": 9.122,
+   "end": 14.204,
+   "words": [
+    {
+     "word": "Now",
+     "start": 9.14,
+     "end": 9.26
+    },
+    {
+     "word": "add",
+     "start": 9.26,
+     "end": 9.48
+    },
+    {
+     "word": "the",
+     "start": 9.48,
+     "end": 9.6
+    },
+    {
+     "word": "UK.",
+     "start": 9.6,
+     "end": 9.82
+    },
+    {
+     "word": "France.",
+     "start": 10.32,
+     "end": 10.52
+    },
+    {
+     "word": "Italy.",
+     "start": 10.84,
+     "end": 10.94
+    },
+    {
+     "word": "And",
+     "start": 11.36,
+     "end": 11.42
+    },
+    {
+     "word": "Canada.",
+     "start": 11.42,
+     "end": 11.72
+    },
+    {
+     "word": "India",
+     "start": 12.06,
+     "end": 12.22
+    },
+    {
+     "word": "still",
+     "start": 12.22,
+     "end": 12.5
+    },
+    {
+     "word": "has",
+     "start": 12.5,
+     "end": 12.66
+    },
+    {
+     "word": "two",
+     "start": 12.66,
+     "end": 12.727
+    },
+    {
+     "word": "hundred",
+     "start": 12.727,
+     "end": 12.793
+    },
+    {
+     "word": "fourteen",
+     "start": 12.793,
+     "end": 12.86
+    },
+    {
+     "word": "million",
+     "start": 12.86,
+     "end": 13.6
+    },
+    {
+     "word": "more.",
+     "start": 13.6,
+     "end": 13.96
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which country could beat India?",
+   "props": {},
+   "start": 14.264,
+   "end": 15.667,
+   "words": [
+    {
+     "word": "Which",
+     "start": 14.28,
+     "end": 14.38
+    },
+    {
+     "word": "country",
+     "start": 14.38,
+     "end": 14.66
+    },
+    {
+     "word": "could",
+     "start": 14.66,
+     "end": 14.94
+    },
+    {
+     "word": "beat",
+     "start": 14.94,
+     "end": 15.08
+    },
+    {
+     "word": "India?",
+     "start": 15.08,
+     "end": 15.38
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 490,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
