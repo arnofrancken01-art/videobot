@@ -1,0 +1,24 @@
+{
+ "id": "ep059",
+ "title": "India 🇮🇳 has more workers than all G7 countries combined",
+ "topic": "India vs the G7",
+ "headline": "India: more workers than *G7*",
+ "description": "India's workforce against America, Japan, Germany, the UK, France, Italy and Canada put together. Who has more? Real World Bank data (labour force, 2025). Comment your flag.",
+ "tags": ["india workforce", "india vs g7", "india labour force", "india vs usa", "india vs japan", "largest workforce in the world", "india economy", "country comparison"],
+ "source": "World Bank, labour force total (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "g7", "indiavsusa", "countrycomparison"],
+ "format": "bubbles",
+ "slot": "14:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["in"], "badge": "REAL DATA"},
+ "localizations": {"hi": {"title": "भारत 🇮🇳 में पूरे G7 से ज़्यादा कामगार", "description": "भारत की वर्कफ़ोर्स बनाम अमेरिका, जापान, जर्मनी, ब्रिटेन, फ़्रांस, इटली और कनाडा मिलाकर। असली आंकड़े, 2025। अपना झंडा कमेंट करें।"}},
+ "segments": [
+  {"scene": "bubbles", "text": "India has more workers than the whole G seven. Six hundred eighteen million.", "props": {"title": "Workers, 2025", "format": {"suffix": "M"}, "item": {"label": "India", "flag": "in", "value": 618}, "at": "India"}},
+  {"scene": "bubbles", "text": "America. One hundred seventy-five million.", "props": {"item": {"label": "USA", "flag": "us", "value": 175}, "at": "America"}},
+  {"scene": "bubbles", "text": "Japan. Sixty-nine million.", "props": {"item": {"label": "Japan", "flag": "jp", "value": 69}, "at": "Japan"}},
+  {"scene": "bubbles", "text": "Germany. Forty-four million.", "props": {"item": {"label": "Germany", "flag": "de", "value": 44}, "at": "Germany"}},
+  {"scene": "bignumber", "text": "Now add the UK. France. Italy. And Canada. India still has two hundred fourteen million more.", "props": {"value": 214, "format": {"prefix": "+", "suffix": "M"}, "caption": "more workers in India than all G7 combined", "at": "two", "compare": {"format": {"suffix": "M"}, "items": [{"label": "All 7 together", "value": 404}, {"label": "India", "value": 618}]}}},
+  {"scene": "outro", "text": "Which country could beat India?", "props": {}}
+ ]
+}

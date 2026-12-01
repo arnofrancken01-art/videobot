@@ -1,0 +1,27 @@
+{
+ "id": "ep058",
+ "title": "Brazil 🇧🇷 facts that sound fake but are true",
+ "topic": "Brazil: sounds fake, but true",
+ "headline": "Brazil has a *snake island*",
+ "description": "Three Brazil facts that sound made up but are real, each checked on Wikipedia. Would you visit this island? Comment your answer.",
+ "tags": ["brazil", "brazil facts", "snake island", "ilha da queimada grande", "brazil coffee", "amazon river", "sounds fake but true", "fun facts"],
+ "source": "Wikipedia: Ilha da Queimada Grande, Coffee production in Brazil, Amazon River. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["brazil", "facts", "soundsfakebuttrue", "didyouknow"],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"badge": "ALL TRUE"},
+ "localizations": {
+  "pt": {
+   "title": "Brasil 🇧🇷: parece mentira, mas é verdade",
+   "description": "Três fatos sobre o Brasil que parecem inventados, mas são reais, conferidos na Wikipédia. Você visitaria essa ilha? Comente."
+  }
+ },
+ "segments": [
+  {"scene": "photo", "text": "One deadly snake lives on this island. Nowhere else on Earth.", "props": {"image": {"wiki": "Ilha da Queimada Grande"}, "kicker": "Snake Island, Brazil", "flag": "br", "big": "Lives *nowhere* else", "num": 1, "at": "Nowhere", "source": {"wiki": "Ilha da Queimada Grande", "check": ["only natural home"]}}},
+  {"scene": "photo", "text": "Number two is in your cup. About a third of the world's coffee grows in Brazil.", "props": {"image": {"wiki": "Coffee production in Brazil"}, "kicker": "Coffee, Brazil", "flag": "br", "big": "*A third* of all coffee", "num": 2, "at": "third", "source": {"wiki": "Coffee production in Brazil", "check": ["largest", "coffee"]}}},
+  {"scene": "photo", "text": "And the Amazon carries more water than any river on Earth.", "props": {"image": {"wiki": "Amazon River"}, "kicker": "Amazon River, Brazil", "flag": "br", "big": "*Most water* of any river", "num": 3, "at": "more", "source": {"wiki": "Amazon River", "check": ["largest river in the world by discharge"]}}},
+  {"scene": "outro", "text": "Would you visit this island?", "props": {}}
+ ]
+}
