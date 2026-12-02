@@ -1,0 +1,455 @@
+{
+ "id": "ep061",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs the world: true or false? 3 rounds",
+ "topic": "Indonesia vs the world",
+ "headline": "Indonesia: true or *false*?",
+ "description": "Indonesia against Saudi Arabia, Mexico and three rich countries combined. Three true-or-false rounds with real World Bank data. How many did you get right? Comment your flag.",
+ "tags": [
+  "indonesia vs the world",
+  "indonesia vs saudi arabia",
+  "indonesia vs mexico",
+  "indonesia economy",
+  "indonesia workers",
+  "indonesia size comparison",
+  "true or false quiz",
+  "country comparison",
+  "geography quiz"
+ ],
+ "source": "World Bank: GDP (2025), land area (2024), labour force (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "indonesia",
+  "trueorfalse",
+  "countrycomparison",
+  "geography"
+ ],
+ "format": "truefalse",
+ "slot": "07:30",
+ "hook_type": "challenge",
+ "music": 2,
+ "cover": {
+  "flags": [
+   "id"
+  ],
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs dunia: benar atau salah? 3 ronde",
+   "description": "Indonesia melawan Arab Saudi, Meksiko, dan tiga negara kaya sekaligus. Data asli Bank Dunia. Berapa yang kamu tebak benar? Komen benderamu."
+  }
+ },
+ "segments": [
+  {
+   "scene": "truefalse",
+   "text": "Get all three right? Indonesia's economy is bigger than Saudi Arabia's.",
+   "props": {
+    "statement": "Indonesia's economy is bigger than Saudi Arabia's",
+    "answer": true,
+    "fact": "Indonesia $1.45T \u00b7 Saudi Arabia $1.28T (2025)",
+    "flag": "id",
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.788,
+   "words": [
+    {
+     "word": "Get",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "all",
+     "start": 0.22,
+     "end": 0.36
+    },
+    {
+     "word": "three",
+     "start": 0.36,
+     "end": 0.54
+    },
+    {
+     "word": "right?",
+     "start": 0.54,
+     "end": 0.78
+    },
+    {
+     "word": "Indonesia's",
+     "start": 1.36,
+     "end": 1.6
+    },
+    {
+     "word": "economy",
+     "start": 1.6,
+     "end": 1.96
+    },
+    {
+     "word": "is",
+     "start": 1.96,
+     "end": 2.34
+    },
+    {
+     "word": "bigger",
+     "start": 2.34,
+     "end": 2.56
+    },
+    {
+     "word": "than",
+     "start": 2.56,
+     "end": 2.82
+    },
+    {
+     "word": "Saudi",
+     "start": 2.82,
+     "end": 2.98
+    },
+    {
+     "word": "Arabia's.",
+     "start": 2.98,
+     "end": 3.66
+    }
+   ]
+  },
+  {
+   "scene": "truefalse",
+   "text": "True. By almost one hundred seventy billion dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 5.448,
+   "end": 8.383,
+   "words": [
+    {
+     "word": "True.",
+     "start": 5.1,
+     "end": 5.62
+    },
+    {
+     "word": "By",
+     "start": 5.9,
+     "end": 6.02
+    },
+    {
+     "word": "almost",
+     "start": 6.02,
+     "end": 6.32
+    },
+    {
+     "word": "one",
+     "start": 6.32,
+     "end": 6.587
+    },
+    {
+     "word": "hundred",
+     "start": 6.587,
+     "end": 6.853
+    },
+    {
+     "word": "seventy",
+     "start": 6.853,
+     "end": 7.12
+    },
+    {
+     "word": "billion",
+     "start": 7.12,
+     "end": 7.54
+    },
+    {
+     "word": "dollars.",
+     "start": 7.54,
+     "end": 8.38
+    }
+   ]
+  },
+  {
+   "scene": "truefalse",
+   "text": "Round two flips it. Indonesia is bigger than Mexico.",
+   "props": {
+    "statement": "Indonesia has more land than Mexico",
+    "answer": false,
+    "fact": "Indonesia 1.89M km\u00b2 \u00b7 Mexico 1.94M km\u00b2 (2024)",
+    "flag": "id",
+    "pause": 1.6
+   },
+   "start": 8.443,
+   "end": 11.589,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.38,
+     "end": 8.54
+    },
+    {
+     "word": "two",
+     "start": 8.54,
+     "end": 8.86
+    },
+    {
+     "word": "flips",
+     "start": 8.86,
+     "end": 9.14
+    },
+    {
+     "word": "it.",
+     "start": 9.14,
+     "end": 9.44
+    },
+    {
+     "word": "Indonesia",
+     "start": 9.98,
+     "end": 9.98
+    },
+    {
+     "word": "is",
+     "start": 9.98,
+     "end": 10.5
+    },
+    {
+     "word": "bigger",
+     "start": 10.5,
+     "end": 10.7
+    },
+    {
+     "word": "than",
+     "start": 10.7,
+     "end": 10.92
+    },
+    {
+     "word": "Mexico.",
+     "start": 10.92,
+     "end": 11.16
+    }
+   ]
+  },
+  {
+   "scene": "truefalse",
+   "text": "False. Mexico is bigger by over fifty thousand square kilometres.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.249,
+   "end": 16.95,
+   "words": [
+    {
+     "word": "False.",
+     "start": 12.8,
+     "end": 13.32
+    },
+    {
+     "word": "Mexico",
+     "start": 13.8,
+     "end": 14.06
+    },
+    {
+     "word": "is",
+     "start": 14.06,
+     "end": 14.32
+    },
+    {
+     "word": "bigger",
+     "start": 14.32,
+     "end": 14.54
+    },
+    {
+     "word": "by",
+     "start": 14.54,
+     "end": 14.74
+    },
+    {
+     "word": "over",
+     "start": 14.74,
+     "end": 14.98
+    },
+    {
+     "word": "fifty",
+     "start": 14.98,
+     "end": 15.41
+    },
+    {
+     "word": "thousand",
+     "start": 15.41,
+     "end": 15.84
+    },
+    {
+     "word": "square",
+     "start": 15.84,
+     "end": 16.08
+    },
+    {
+     "word": "kilometres.",
+     "start": 16.08,
+     "end": 17.04
+    }
+   ]
+  },
+  {
+   "scene": "truefalse",
+   "text": "Final round. Indonesia has more workers than Japan, Germany and France combined.",
+   "props": {
+    "statement": "Indonesia has more workers than Japan, Germany and France combined",
+    "answer": true,
+    "fact": "Indonesia 147M \u00b7 Japan+Germany+France 145M (2025)",
+    "flag": "id",
+    "pause": 1.8
+   },
+   "start": 17.01,
+   "end": 21.34,
+   "words": [
+    {
+     "word": "Final",
+     "start": 17.04,
+     "end": 17.18
+    },
+    {
+     "word": "round.",
+     "start": 17.18,
+     "end": 17.44
+    },
+    {
+     "word": "Indonesia",
+     "start": 18.26,
+     "end": 18.26
+    },
+    {
+     "word": "has",
+     "start": 18.26,
+     "end": 18.56
+    },
+    {
+     "word": "more",
+     "start": 18.56,
+     "end": 18.74
+    },
+    {
+     "word": "workers",
+     "start": 18.74,
+     "end": 19.0
+    },
+    {
+     "word": "than",
+     "start": 19.0,
+     "end": 19.22
+    },
+    {
+     "word": "Japan,",
+     "start": 19.22,
+     "end": 19.4
+    },
+    {
+     "word": "Germany",
+     "start": 19.8,
+     "end": 20.04
+    },
+    {
+     "word": "and",
+     "start": 20.24,
+     "end": 20.3
+    },
+    {
+     "word": "France",
+     "start": 20.3,
+     "end": 20.5
+    },
+    {
+     "word": "combined.",
+     "start": 20.5,
+     "end": 20.84
+    }
+   ]
+  },
+  {
+   "scene": "truefalse",
+   "text": "True. By over two million workers.",
+   "props": {
+    "reveal": true
+   },
+   "start": 23.2,
+   "end": 25.139,
+   "words": [
+    {
+     "word": "True.",
+     "start": 22.82,
+     "end": 23.34
+    },
+    {
+     "word": "By",
+     "start": 23.62,
+     "end": 23.86
+    },
+    {
+     "word": "over",
+     "start": 23.86,
+     "end": 24.08
+    },
+    {
+     "word": "two",
+     "start": 24.08,
+     "end": 24.28
+    },
+    {
+     "word": "million",
+     "start": 24.28,
+     "end": 24.44
+    },
+    {
+     "word": "workers.",
+     "start": 24.44,
+     "end": 24.8
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "How many did you get? Comment your flag.",
+   "props": {},
+   "start": 25.199,
+   "end": 27.008,
+   "words": [
+    {
+     "word": "How",
+     "start": 25.2,
+     "end": 25.3
+    },
+    {
+     "word": "many",
+     "start": 25.3,
+     "end": 25.42
+    },
+    {
+     "word": "did",
+     "start": 25.42,
+     "end": 25.62
+    },
+    {
+     "word": "you",
+     "start": 25.62,
+     "end": 25.68
+    },
+    {
+     "word": "get?",
+     "start": 25.68,
+     "end": 25.9
+    },
+    {
+     "word": "Comment",
+     "start": 26.18,
+     "end": 26.28
+    },
+    {
+     "word": "your",
+     "start": 26.28,
+     "end": 26.54
+    },
+    {
+     "word": "flag.",
+     "start": 26.54,
+     "end": 26.72
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 831,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
