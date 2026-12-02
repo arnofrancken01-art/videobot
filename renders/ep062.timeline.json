@@ -1,0 +1,488 @@
+{
+ "id": "ep062",
+ "title": "India \ud83c\uddee\ud83c\uddf3 facts that sound fake but are true",
+ "topic": "India: sounds fake, but true",
+ "headline": "India: *132,000* seats",
+ "description": "Four India facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": [
+  "india",
+  "india facts",
+  "narendra modi stadium",
+  "golden temple langar",
+  "statue of unity",
+  "shani shingnapur",
+  "sounds fake but true",
+  "fun facts",
+  "incredible india"
+ ],
+ "source": "Wikipedia: Narendra Modi Stadium, Golden Temple, Statue of Unity, Shani Shingnapur. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "facts",
+  "soundsfakebuttrue",
+  "didyouknow"
+ ],
+ "format": "facts",
+ "slot": "14:30",
+ "hook_type": "number",
+ "cover": {
+  "badge": "ALL TRUE"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 \u0915\u0947 \u0924\u0925\u094d\u092f \u091c\u094b \u091d\u0942\u0920 \u0932\u0917\u0924\u0947 \u0939\u0948\u0902, \u092a\u0930 \u0938\u091a \u0939\u0948\u0902",
+   "description": "\u092d\u093e\u0930\u0924 \u0915\u0947 \u091a\u093e\u0930 \u0924\u0925\u094d\u092f \u091c\u094b \u0928\u0915\u0932\u0940 \u0932\u0917\u0924\u0947 \u0939\u0948\u0902, \u092a\u0930 \u0938\u091a \u0939\u0948\u0902\u0964 \u0935\u093f\u0915\u093f\u092a\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u091c\u093e\u0902\u091a\u0947 \u0917\u090f\u0964 \u0906\u092a \u0915\u094c\u0928 \u0938\u093e \u091c\u093e\u0928\u0924\u0947 \u0925\u0947? \u0928\u0902\u092c\u0930 \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "This stadium seats one hundred thirty-two thousand people. The biggest cricket stadium on Earth.",
+   "props": {
+    "image": {
+     "wiki": "Narendra Modi Stadium"
+    },
+    "kicker": "Ahmedabad, India",
+    "flag": "in",
+    "big": "*132,000* seats",
+    "num": 1,
+    "at": "hundred",
+    "source": {
+     "wiki": "Narendra Modi Stadium",
+     "check": [
+      "largest",
+      "stadium"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 4.479,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "stadium",
+     "start": 0.22,
+     "end": 0.54
+    },
+    {
+     "word": "seats",
+     "start": 0.54,
+     "end": 0.86
+    },
+    {
+     "word": "one",
+     "start": 0.86,
+     "end": 1.2
+    },
+    {
+     "word": "hundred",
+     "start": 1.2,
+     "end": 1.54
+    },
+    {
+     "word": "thirty-two",
+     "start": 1.54,
+     "end": 1.88
+    },
+    {
+     "word": "thousand",
+     "start": 1.88,
+     "end": 2.22
+    },
+    {
+     "word": "people.",
+     "start": 2.22,
+     "end": 2.56
+    },
+    {
+     "word": "The",
+     "start": 2.96,
+     "end": 3.04
+    },
+    {
+     "word": "biggest",
+     "start": 3.04,
+     "end": 3.24
+    },
+    {
+     "word": "cricket",
+     "start": 3.24,
+     "end": 3.46
+    },
+    {
+     "word": "stadium",
+     "start": 3.46,
+     "end": 3.84
+    },
+    {
+     "word": "on",
+     "start": 3.84,
+     "end": 4.04
+    },
+    {
+     "word": "Earth.",
+     "start": 4.04,
+     "end": 4.26
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Number two feeds a whole city. The Golden Temple serves over one hundred thousand free meals every day.",
+   "props": {
+    "image": {
+     "wiki": "Golden Temple"
+    },
+    "kicker": "Golden Temple, India",
+    "flag": "in",
+    "big": "*100,000* free meals a day",
+    "num": 2,
+    "at": "free",
+    "source": {
+     "wiki": "Golden Temple",
+     "check": [
+      "100,000",
+      "langar"
+     ]
+    }
+   },
+   "start": 4.539,
+   "end": 9.046,
+   "words": [
+    {
+     "word": "Number",
+     "start": 4.6,
+     "end": 4.68
+    },
+    {
+     "word": "two",
+     "start": 4.68,
+     "end": 4.96
+    },
+    {
+     "word": "feeds",
+     "start": 4.96,
+     "end": 5.18
+    },
+    {
+     "word": "a",
+     "start": 5.18,
+     "end": 5.34
+    },
+    {
+     "word": "whole",
+     "start": 5.34,
+     "end": 5.46
+    },
+    {
+     "word": "city.",
+     "start": 5.46,
+     "end": 5.7
+    },
+    {
+     "word": "The",
+     "start": 6.2,
+     "end": 6.2
+    },
+    {
+     "word": "Golden",
+     "start": 6.2,
+     "end": 6.38
+    },
+    {
+     "word": "Temple",
+     "start": 6.38,
+     "end": 6.68
+    },
+    {
+     "word": "serves",
+     "start": 6.68,
+     "end": 6.96
+    },
+    {
+     "word": "over",
+     "start": 6.96,
+     "end": 7.22
+    },
+    {
+     "word": "one",
+     "start": 7.22,
+     "end": 7.46
+    },
+    {
+     "word": "hundred",
+     "start": 7.46,
+     "end": 7.7
+    },
+    {
+     "word": "thousand",
+     "start": 7.7,
+     "end": 7.94
+    },
+    {
+     "word": "free",
+     "start": 7.94,
+     "end": 8.12
+    },
+    {
+     "word": "meals",
+     "start": 8.12,
+     "end": 8.34
+    },
+    {
+     "word": "every",
+     "start": 8.34,
+     "end": 8.58
+    },
+    {
+     "word": "day.",
+     "start": 8.58,
+     "end": 8.86
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "India also built the tallest statue on Earth. One hundred eighty-two metres.",
+   "props": {
+    "image": {
+     "wiki": "Statue of Unity"
+    },
+    "kicker": "Statue of Unity, India",
+    "flag": "in",
+    "big": "*182 m* tall",
+    "num": 3,
+    "at": "tallest",
+    "source": {
+     "wiki": "Statue of Unity",
+     "check": [
+      "world's tallest statue",
+      "182"
+     ]
+    }
+   },
+   "start": 9.106,
+   "end": 13.403,
+   "words": [
+    {
+     "word": "India",
+     "start": 9.34,
+     "end": 9.34
+    },
+    {
+     "word": "also",
+     "start": 9.34,
+     "end": 9.64
+    },
+    {
+     "word": "built",
+     "start": 9.64,
+     "end": 9.98
+    },
+    {
+     "word": "the",
+     "start": 9.98,
+     "end": 10.22
+    },
+    {
+     "word": "tallest",
+     "start": 10.22,
+     "end": 10.48
+    },
+    {
+     "word": "statue",
+     "start": 10.48,
+     "end": 10.84
+    },
+    {
+     "word": "on",
+     "start": 10.84,
+     "end": 11.14
+    },
+    {
+     "word": "Earth.",
+     "start": 11.14,
+     "end": 11.42
+    },
+    {
+     "word": "One",
+     "start": 11.42,
+     "end": 11.945
+    },
+    {
+     "word": "hundred",
+     "start": 11.945,
+     "end": 12.47
+    },
+    {
+     "word": "eighty-two",
+     "start": 12.47,
+     "end": 12.995
+    },
+    {
+     "word": "metres.",
+     "start": 12.995,
+     "end": 13.52
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "And number four is the craziest. In one Indian village, no house has doors.",
+   "props": {
+    "image": {
+     "wiki": "Shani Shingnapur"
+    },
+    "kicker": "Shani Shingnapur, India",
+    "flag": "in",
+    "big": "Houses with *no doors*",
+    "num": 4,
+    "at": "doors",
+    "source": {
+     "wiki": "Shani Shingnapur",
+     "check": [
+      "no house",
+      "doors"
+     ]
+    }
+   },
+   "start": 13.463,
+   "end": 17.39,
+   "words": [
+    {
+     "word": "And",
+     "start": 13.52,
+     "end": 13.54
+    },
+    {
+     "word": "number",
+     "start": 13.54,
+     "end": 13.68
+    },
+    {
+     "word": "four",
+     "start": 13.68,
+     "end": 14.02
+    },
+    {
+     "word": "is",
+     "start": 14.02,
+     "end": 14.22
+    },
+    {
+     "word": "the",
+     "start": 14.22,
+     "end": 14.32
+    },
+    {
+     "word": "craziest.",
+     "start": 14.32,
+     "end": 14.76
+    },
+    {
+     "word": "In",
+     "start": 15.14,
+     "end": 15.16
+    },
+    {
+     "word": "one",
+     "start": 15.16,
+     "end": 15.32
+    },
+    {
+     "word": "Indian",
+     "start": 15.32,
+     "end": 15.58
+    },
+    {
+     "word": "village,",
+     "start": 15.58,
+     "end": 15.94
+    },
+    {
+     "word": "no",
+     "start": 16.18,
+     "end": 16.26
+    },
+    {
+     "word": "house",
+     "start": 16.26,
+     "end": 16.5
+    },
+    {
+     "word": "has",
+     "start": 16.5,
+     "end": 16.78
+    },
+    {
+     "word": "doors.",
+     "start": 16.78,
+     "end": 16.96
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which one did you know? Comment the number.",
+   "props": {},
+   "start": 17.45,
+   "end": 19.249,
+   "words": [
+    {
+     "word": "Which",
+     "start": 17.46,
+     "end": 17.56
+    },
+    {
+     "word": "one",
+     "start": 17.56,
+     "end": 17.72
+    },
+    {
+     "word": "did",
+     "start": 17.72,
+     "end": 17.88
+    },
+    {
+     "word": "you",
+     "start": 17.88,
+     "end": 17.98
+    },
+    {
+     "word": "know?",
+     "start": 17.98,
+     "end": 18.18
+    },
+    {
+     "word": "Comment",
+     "start": 18.5,
+     "end": 18.6
+    },
+    {
+     "word": "the",
+     "start": 18.6,
+     "end": 18.84
+    },
+    {
+     "word": "number.",
+     "start": 18.84,
+     "end": 19.02
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 598,
+ "fps": 30,
+ "aligned": true,
+ "credits": [
+  "Narendra Modi Stadium view from the gallery.jpg by A Cricket Premi (CC BY-SA 4.0), via Wikimedia Commons",
+  "The Golden Temple of Amrithsar 7.jpg by Shagil Kannur (CC BY-SA 4.0), via Wikimedia Commons",
+  "Statue of Unity.jpg by Snehrashmi (CC BY-SA 4.0), via Wikimedia Commons",
+  "Shani Shignapur renowned for its Shani temple.jpg by 25 Cents FC (CC BY 4.0), via Wikimedia Commons"
+ ]
+}
