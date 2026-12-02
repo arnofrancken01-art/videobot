@@ -1,19 +1,35 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-01T17:42:05Z",
+ "fetched_at": "2026-12-02T14:42:36Z",
  "videos": [
+  {
+   "video_id": "HZmbffbVWyI",
+   "title": "India 🇮🇳 facts that sound fake but are true #shorts",
+   "views": 35,
+   "question_posted": false,
+   "question": "Which one did you know?",
+   "comments": []
+  },
+  {
+   "video_id": "OMP784E1_ZI",
+   "title": "Indonesia 🇮🇩 vs the world: true or false? 3 rounds #shorts",
+   "views": 225,
+   "question_posted": false,
+   "question": "How many did you get?",
+   "comments": []
+  },
   {
    "video_id": "yZtksJRc7Ss",
    "title": "Pakistan 🇵🇰: only 5 countries get more money from abroad #shorts",
-   "views": 0,
-   "question_posted": false,
+   "views": 23,
+   "question_posted": true,
    "question": "Do you send money home too?",
    "comments": []
   },
   {
    "video_id": "_lyeUddM2dQ",
    "title": "India 🇮🇳 has more workers than all G7 countries combined #shorts",
-   "views": 64,
+   "views": 939,
    "question_posted": true,
    "question": "Which country could beat India?",
    "comments": []
@@ -21,7 +37,7 @@
   {
    "video_id": "HOCCYpWOmOs",
    "title": "Brazil 🇧🇷 facts that sound fake but are true #shorts",
-   "views": 49,
+   "views": 70,
    "question_posted": true,
    "question": "Would you visit this island?",
    "comments": []
@@ -29,7 +45,7 @@
   {
    "video_id": "xbwXcsUOV60",
    "title": "Bangladesh 🇧🇩: only 7 countries have more people #shorts",
-   "views": 409,
+   "views": 700,
    "question_posted": true,
    "question": "Can you name all seven?",
    "comments": []
@@ -37,7 +53,7 @@
   {
    "video_id": "psyfjo-9CTM",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? 3 rounds, real data #shorts",
-   "views": 1275,
+   "views": 1319,
    "question_posted": true,
    "question": "India or China?",
    "comments": [
@@ -45,8 +61,13 @@
      "id": "UgysVlD9PJy4UbOIqTd4AaABAg",
      "author": "@ElizabethRao-l7w",
      "text": "Chinese💯",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team China! It did win the railway round easily: about 110k km of track vs India's 68k. Which round surprised you most? 🇨🇳"
+      }
+     ]
     },
     {
      "id": "UgwJ-yjvskT1ocpPdEh4AaABAg",
@@ -65,7 +86,7 @@
   {
    "video_id": "0wo4z7QlFKo",
    "title": "Pakistan 🇵🇰 facts that sound fake but are true (Part 2) #shorts",
-   "views": 182,
+   "views": 243,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -73,7 +94,7 @@
   {
    "video_id": "Nicjkrc4nnU",
    "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 2) #shorts",
-   "views": 1667,
+   "views": 1687,
    "question_posted": true,
    "question": "India or Japan?",
    "comments": [
@@ -137,17 +158,9 @@
   {
    "video_id": "36_q1YSf9Gk",
    "title": "Pakistan 🇵🇰: only 4 countries have more people #shorts",
-   "views": 1009,
+   "views": 1014,
    "question_posted": true,
    "question": "Can you name all four?",
-   "comments": []
-  },
-  {
-   "video_id": "ORHAzUlwv2M",
-   "title": "Bangladesh 🇧🇩 facts that sound fake but are true #shorts",
-   "views": 483,
-   "question_posted": true,
-   "question": "Which one did you know?",
    "comments": []
   }
  ]
