@@ -1,27 +1,43 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-02T14:42:36Z",
+ "fetched_at": "2026-12-02T17:42:43Z",
  "videos": [
+  {
+   "video_id": "rB50QcdYgdc",
+   "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who wins? (Part 2) #shorts",
+   "views": 6,
+   "question_posted": false,
+   "question": "Pakistan or Bangladesh?",
+   "comments": []
+  },
   {
    "video_id": "HZmbffbVWyI",
    "title": "India 🇮🇳 facts that sound fake but are true #shorts",
-   "views": 35,
-   "question_posted": false,
+   "views": 706,
+   "question_posted": true,
    "question": "Which one did you know?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgxGzonWMmAspfqtddV4AaABAg",
+     "author": "@Aiyumi_bestie_Ella",
+     "text": "All bruhh",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "OMP784E1_ZI",
    "title": "Indonesia 🇮🇩 vs the world: true or false? 3 rounds #shorts",
-   "views": 225,
-   "question_posted": false,
+   "views": 256,
+   "question_posted": true,
    "question": "How many did you get?",
    "comments": []
   },
   {
    "video_id": "yZtksJRc7Ss",
    "title": "Pakistan 🇵🇰: only 5 countries get more money from abroad #shorts",
-   "views": 23,
+   "views": 26,
    "question_posted": true,
    "question": "Do you send money home too?",
    "comments": []
@@ -37,7 +53,7 @@
   {
    "video_id": "HOCCYpWOmOs",
    "title": "Brazil 🇧🇷 facts that sound fake but are true #shorts",
-   "views": 70,
+   "views": 81,
    "question_posted": true,
    "question": "Would you visit this island?",
    "comments": []
@@ -45,7 +61,7 @@
   {
    "video_id": "xbwXcsUOV60",
    "title": "Bangladesh 🇧🇩: only 7 countries have more people #shorts",
-   "views": 700,
+   "views": 814,
    "question_posted": true,
    "question": "Can you name all seven?",
    "comments": []
@@ -53,7 +69,7 @@
   {
    "video_id": "psyfjo-9CTM",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? 3 rounds, real data #shorts",
-   "views": 1319,
+   "views": 1333,
    "question_posted": true,
    "question": "India or China?",
    "comments": [
@@ -89,78 +105,6 @@
    "views": 243,
    "question_posted": true,
    "question": "Which one did you know?",
-   "comments": []
-  },
-  {
-   "video_id": "Nicjkrc4nnU",
-   "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 2) #shorts",
-   "views": 1687,
-   "question_posted": true,
-   "question": "India or Japan?",
-   "comments": [
-    {
-     "id": "UgzsAqEFHIZpHtwSA014AaABAg",
-     "author": "@ChondanChakraborty",
-     "text": "🇮‌🇳‌🇩‌🇮‌🇦‌",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Team India it is! Did you expect India's economy to grow over six times faster than Japan's? 🇮🇳"
-      }
-     ]
-    },
-    {
-     "id": "Ugwe9VYKtR0vlB2eRO94AaABAg",
-     "author": "@baisythomas2959",
-     "text": "India India India I love it I love it I love it it's the best country in the world Japan's dumb and Trash and India wins all by population",
-     "answered": false,
-     "replies": []
-    },
-    {
-     "id": "UgzBRKwu17htZExnHDp4AaABAg",
-     "author": "@baisythomas2959",
-     "text": "India because that's my home country and that's the largest",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Home team loyalty! Adjusted for prices, India's economy is about 2.5x Japan's. Which city are you from?"
-      }
-     ]
-    },
-    {
-     "id": "UgwwWd8BIQ384-n-D414AaABAg",
-     "author": "@mayankdevolia8490",
-     "text": "India ❤️❤️❤️❤️❤️❤️",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Love the energy! Fun twist though: Japan still exports more, $921B vs $830B. Did that one surprise you?"
-      }
-     ]
-    },
-    {
-     "id": "UgzP81KjESq2Q2i5FpZ4AaABAg",
-     "author": "@avishekkar6220",
-     "text": "India of course",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Growth backs you up: 7.6% for India vs 1.2% for Japan, more than six times faster 🇮🇳 Which round surprised you most?"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "36_q1YSf9Gk",
-   "title": "Pakistan 🇵🇰: only 4 countries have more people #shorts",
-   "views": 1014,
-   "question_posted": true,
-   "question": "Can you name all four?",
    "comments": []
   }
  ]
