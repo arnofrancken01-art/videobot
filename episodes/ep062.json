@@ -1,0 +1,25 @@
+{
+ "id": "ep062",
+ "title": "India 🇮🇳 facts that sound fake but are true",
+ "topic": "India: sounds fake, but true",
+ "headline": "India: *132,000* seats",
+ "description": "Four India facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": ["india", "india facts", "narendra modi stadium", "golden temple langar", "statue of unity", "shani shingnapur", "sounds fake but true", "fun facts", "incredible india"],
+ "source": "Wikipedia: Narendra Modi Stadium, Golden Temple, Statue of Unity, Shani Shingnapur. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["india", "facts", "soundsfakebuttrue", "didyouknow"],
+ "format": "facts",
+ "slot": "14:30",
+ "hook_type": "number",
+ "cover": {"badge": "ALL TRUE"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 के तथ्य जो झूठ लगते हैं, पर सच हैं", "description": "भारत के चार तथ्य जो नकली लगते हैं, पर सच हैं। विकिपीडिया पर जांचे गए। आप कौन सा जानते थे? नंबर कमेंट करें।"}
+ },
+ "segments": [
+  {"scene": "photo", "text": "This stadium seats one hundred thirty-two thousand people. The biggest cricket stadium on Earth.", "props": {"image": {"wiki": "Narendra Modi Stadium"}, "kicker": "Ahmedabad, India", "flag": "in", "big": "*132,000* seats", "num": 1, "at": "hundred", "source": {"wiki": "Narendra Modi Stadium", "check": ["largest", "stadium"]}}},
+  {"scene": "photo", "text": "Number two feeds a whole city. The Golden Temple serves over one hundred thousand free meals every day.", "props": {"image": {"wiki": "Golden Temple"}, "kicker": "Golden Temple, India", "flag": "in", "big": "*100,000* free meals a day", "num": 2, "at": "free", "source": {"wiki": "Golden Temple", "check": ["100,000", "langar"]}}},
+  {"scene": "photo", "text": "India also built the tallest statue on Earth. One hundred eighty-two metres.", "props": {"image": {"wiki": "Statue of Unity"}, "kicker": "Statue of Unity, India", "flag": "in", "big": "*182 m* tall", "num": 3, "at": "tallest", "source": {"wiki": "Statue of Unity", "check": ["world's tallest statue", "182"]}}},
+  {"scene": "photo", "text": "And number four is the craziest. In one Indian village, no house has doors.", "props": {"image": {"wiki": "Shani Shingnapur"}, "kicker": "Shani Shingnapur, India", "flag": "in", "big": "Houses with *no doors*", "num": 4, "at": "doors", "source": {"wiki": "Shani Shingnapur", "check": ["no house", "doors"]}}},
+  {"scene": "outro", "text": "Which one did you know? Comment the number.", "props": {}}
+ ]
+}
