@@ -1,0 +1,439 @@
+{
+ "id": "ep063",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0 vs Bangladesh \ud83c\udde7\ud83c\udde9: who wins? (Part 2)",
+ "topic": "Pakistan vs Bangladesh",
+ "headline": "Pakistan or *Bangladesh*?",
+ "description": "Pakistan against Bangladesh, part two: army, how long people live and how much grain they grow. Real World Bank data. Pakistan or Bangladesh? Comment your flag.",
+ "tags": [
+  "pakistan vs bangladesh",
+  "bangladesh vs pakistan",
+  "pakistan army",
+  "bangladesh life expectancy",
+  "pakistan vs bangladesh comparison",
+  "pakistan",
+  "bangladesh",
+  "country comparison",
+  "geography quiz"
+ ],
+ "source": "World Bank: armed forces personnel (2020), life expectancy (2024), cereal production (2024), land area (2024), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "bangladesh",
+  "pakistanvsbangladesh",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "17:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "pk",
+   "bd"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0628\u0646\u06af\u0644\u06c1 \u062f\u06cc\u0634 \ud83c\udde7\ud83c\udde9: \u06a9\u0648\u0646 \u062c\u06cc\u062a\u06d2 \u06af\u0627\u061f (\u062d\u0635\u06c1 2)",
+   "description": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0628\u0646\u06af\u0644\u06c1 \u062f\u06cc\u0634\u060c \u062d\u0635\u06c1 \u062f\u0648\u0645: \u0641\u0648\u062c\u060c \u0639\u0645\u0631 \u0627\u0648\u0631 \u0627\u0646\u0627\u062c\u06d4 \u0627\u0635\u0644\u06cc \u0627\u0639\u062f\u0627\u062f \u0648 \u0634\u0645\u0627\u0631\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  },
+  "bn": {
+   "title": "\u09aa\u09be\u0995\u09bf\u09b8\u09cd\u09a4\u09be\u09a8 \ud83c\uddf5\ud83c\uddf0 \u09ac\u09a8\u09be\u09ae \u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \ud83c\udde7\ud83c\udde9: \u0995\u09c7 \u099c\u09bf\u09a4\u09ac\u09c7? (\u09aa\u09b0\u09cd\u09ac \u09e8)",
+   "description": "\u09aa\u09be\u0995\u09bf\u09b8\u09cd\u09a4\u09be\u09a8 \u09ac\u09a8\u09be\u09ae \u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6, \u09a6\u09cd\u09ac\u09bf\u09a4\u09c0\u09af\u09bc \u09aa\u09b0\u09cd\u09ac: \u09b8\u09c7\u09a8\u09be\u09ac\u09be\u09b9\u09bf\u09a8\u09c0, \u0986\u09af\u09bc\u09c1 \u0986\u09b0 \u09b6\u09b8\u09cd\u09af\u0964 \u0986\u09b8\u09b2 \u09a4\u09a5\u09cd\u09af\u0964 \u0986\u09aa\u09a8\u09be\u09b0 \u09aa\u09a4\u09be\u0995\u09be \u0995\u09ae\u09c7\u09a8\u09cd\u099f \u0995\u09b0\u09c1\u09a8\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "Pakistan or Bangladesh. Part two. Who has the bigger army?",
+   "props": {
+    "question": "Who has the bigger army?",
+    "format": {
+     "suffix": "k"
+    },
+    "options": [
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 943
+     },
+     {
+      "label": "Bangladesh",
+      "flag": "bd",
+      "value": 227
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.461,
+   "words": [
+    {
+     "word": "Pakistan",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "or",
+     "start": 0.74,
+     "end": 0.8
+    },
+    {
+     "word": "Bangladesh.",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "word": "Part",
+     "start": 1.66,
+     "end": 1.7
+    },
+    {
+     "word": "two.",
+     "start": 1.7,
+     "end": 1.98
+    },
+    {
+     "word": "Who",
+     "start": 2.4,
+     "end": 2.42
+    },
+    {
+     "word": "has",
+     "start": 2.42,
+     "end": 2.58
+    },
+    {
+     "word": "the",
+     "start": 2.58,
+     "end": 2.78
+    },
+    {
+     "word": "bigger",
+     "start": 2.78,
+     "end": 2.94
+    },
+    {
+     "word": "army?",
+     "start": 2.94,
+     "end": 3.24
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Pakistan. Over four times bigger.",
+   "props": {
+    "reveal": true
+   },
+   "start": 5.121,
+   "end": 7.151,
+   "words": [
+    {
+     "word": "Pakistan.",
+     "start": 4.82,
+     "end": 5.34
+    },
+    {
+     "word": "Over",
+     "start": 5.76,
+     "end": 6.08
+    },
+    {
+     "word": "four",
+     "start": 6.08,
+     "end": 6.32
+    },
+    {
+     "word": "times",
+     "start": 6.32,
+     "end": 6.58
+    },
+    {
+     "word": "bigger.",
+     "start": 6.58,
+     "end": 6.82
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "But round two flips it. Who lives longer? Pakistan or Bangladesh?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 67.8
+     },
+     {
+      "label": "Bangladesh",
+      "flag": "bd",
+      "value": 74.9
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 7.211,
+   "end": 10.853,
+   "words": [
+    {
+     "word": "But",
+     "start": 7.22,
+     "end": 7.28
+    },
+    {
+     "word": "round",
+     "start": 7.28,
+     "end": 7.44
+    },
+    {
+     "word": "two",
+     "start": 7.44,
+     "end": 7.7
+    },
+    {
+     "word": "flips",
+     "start": 7.7,
+     "end": 7.9
+    },
+    {
+     "word": "it.",
+     "start": 7.9,
+     "end": 8.14
+    },
+    {
+     "word": "Who",
+     "start": 8.34,
+     "end": 8.54
+    },
+    {
+     "word": "lives",
+     "start": 8.54,
+     "end": 8.64
+    },
+    {
+     "word": "longer?",
+     "start": 8.64,
+     "end": 9.04
+    },
+    {
+     "word": "Pakistan",
+     "start": 9.32,
+     "end": 9.5
+    },
+    {
+     "word": "or",
+     "start": 9.92,
+     "end": 10.0
+    },
+    {
+     "word": "Bangladesh?",
+     "start": 10.0,
+     "end": 10.16
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Bangladesh. By seven years.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.513,
+   "end": 14.111,
+   "words": [
+    {
+     "word": "Bangladesh.",
+     "start": 12.22,
+     "end": 12.74
+    },
+    {
+     "word": "By",
+     "start": 13.22,
+     "end": 13.4
+    },
+    {
+     "word": "seven",
+     "start": 13.4,
+     "end": 13.66
+    },
+    {
+     "word": "years.",
+     "start": 13.66,
+     "end": 13.84
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who grows more grain? Pakistan or Bangladesh?",
+   "props": {
+    "question": "Who grows more grain?",
+    "format": {
+     "suffix": "M t",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 55.9
+     },
+     {
+      "label": "Bangladesh",
+      "flag": "bd",
+      "value": 66.3
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 14.171,
+   "end": 18.003,
+   "words": [
+    {
+     "word": "Final",
+     "start": 14.14,
+     "end": 14.34
+    },
+    {
+     "word": "round.",
+     "start": 14.34,
+     "end": 14.68
+    },
+    {
+     "word": "Who",
+     "start": 15.1,
+     "end": 15.24
+    },
+    {
+     "word": "grows",
+     "start": 15.24,
+     "end": 15.42
+    },
+    {
+     "word": "more",
+     "start": 15.42,
+     "end": 15.72
+    },
+    {
+     "word": "grain?",
+     "start": 15.72,
+     "end": 16.0
+    },
+    {
+     "word": "Pakistan",
+     "start": 16.4,
+     "end": 16.66
+    },
+    {
+     "word": "or",
+     "start": 16.78,
+     "end": 17.14
+    },
+    {
+     "word": "Bangladesh?",
+     "start": 17.14,
+     "end": 17.46
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Bangladesh. With almost six times less land.",
+   "props": {
+    "reveal": true
+   },
+   "start": 19.863,
+   "end": 22.433,
+   "words": [
+    {
+     "word": "Bangladesh.",
+     "start": 19.58,
+     "end": 20.1
+    },
+    {
+     "word": "With",
+     "start": 20.52,
+     "end": 20.84
+    },
+    {
+     "word": "almost",
+     "start": 20.84,
+     "end": 21.08
+    },
+    {
+     "word": "six",
+     "start": 21.08,
+     "end": 21.3
+    },
+    {
+     "word": "times",
+     "start": 21.3,
+     "end": 21.58
+    },
+    {
+     "word": "less",
+     "start": 21.58,
+     "end": 21.86
+    },
+    {
+     "word": "land.",
+     "start": 21.86,
+     "end": 22.04
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Pakistan or Bangladesh? Comment your flag.",
+   "props": {},
+   "start": 22.493,
+   "end": 25.035,
+   "words": [
+    {
+     "word": "Pakistan",
+     "start": 22.5,
+     "end": 22.7
+    },
+    {
+     "word": "or",
+     "start": 23.22,
+     "end": 23.26
+    },
+    {
+     "word": "Bangladesh?",
+     "start": 23.26,
+     "end": 23.54
+    },
+    {
+     "word": "Comment",
+     "start": 24.22,
+     "end": 24.36
+    },
+    {
+     "word": "your",
+     "start": 24.36,
+     "end": 24.56
+    },
+    {
+     "word": "flag.",
+     "start": 24.56,
+     "end": 24.76
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 771,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
