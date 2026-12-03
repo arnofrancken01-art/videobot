@@ -1,0 +1,451 @@
+{
+ "id": "ep065",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs China \ud83c\udde8\ud83c\uddf3: who wins? (Part 2)",
+ "topic": "India vs China",
+ "headline": "India or *China*?",
+ "description": "India against China, part two: economic growth, how long people live and money sent home from abroad. Real World Bank data. India or China? Comment your flag.",
+ "tags": [
+  "india vs china",
+  "china vs india",
+  "india vs china comparison",
+  "india vs china economy",
+  "india economic growth",
+  "india remittances",
+  "india life expectancy",
+  "country comparison",
+  "geography quiz"
+ ],
+ "source": "World Bank: GDP growth (2025), life expectancy (2024), personal remittances received (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "china",
+  "indiavschina",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "cn"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091a\u0940\u0928 \ud83c\udde8\ud83c\uddf3: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092d\u093e\u0917 2)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u091a\u0940\u0928, \u092d\u093e\u0917 2: \u0906\u0930\u094d\u0925\u093f\u0915 \u0935\u093f\u0915\u093e\u0938, \u0909\u092e\u094d\u0930 \u0914\u0930 \u0935\u093f\u0926\u0947\u0936 \u0938\u0947 \u0918\u0930 \u092d\u0947\u091c\u093e \u0917\u092f\u093e \u092a\u0948\u0938\u093e\u0964 \u0905\u0938\u0932\u0940 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or China. Part two. Whose economy grows faster?",
+   "props": {
+    "question": "Whose economy grows faster?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 7.6
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 5.0
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 4.098,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "or",
+     "start": 0.74,
+     "end": 0.9
+    },
+    {
+     "word": "China.",
+     "start": 0.9,
+     "end": 1.16
+    },
+    {
+     "word": "Part",
+     "start": 1.92,
+     "end": 1.92
+    },
+    {
+     "word": "two.",
+     "start": 1.92,
+     "end": 2.2
+    },
+    {
+     "word": "Whose",
+     "start": 2.56,
+     "end": 2.68
+    },
+    {
+     "word": "economy",
+     "start": 2.68,
+     "end": 3.04
+    },
+    {
+     "word": "grows",
+     "start": 3.04,
+     "end": 3.3
+    },
+    {
+     "word": "faster?",
+     "start": 3.3,
+     "end": 3.72
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. About one and a half times faster.",
+   "props": {
+    "reveal": true
+   },
+   "start": 5.758,
+   "end": 7.949,
+   "words": [
+    {
+     "word": "India.",
+     "start": 5.74,
+     "end": 5.94
+    },
+    {
+     "word": "About",
+     "start": 6.28,
+     "end": 6.5
+    },
+    {
+     "word": "one",
+     "start": 6.5,
+     "end": 6.76
+    },
+    {
+     "word": "and",
+     "start": 6.76,
+     "end": 6.88
+    },
+    {
+     "word": "a",
+     "start": 6.88,
+     "end": 6.92
+    },
+    {
+     "word": "half",
+     "start": 6.92,
+     "end": 7.08
+    },
+    {
+     "word": "times",
+     "start": 7.08,
+     "end": 7.3
+    },
+    {
+     "word": "faster.",
+     "start": 7.3,
+     "end": 7.54
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "But round two flips it. Who lives longer? India or China?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 78.0
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.009,
+   "end": 11.417,
+   "words": [
+    {
+     "word": "But",
+     "start": 8.06,
+     "end": 8.08
+    },
+    {
+     "word": "round",
+     "start": 8.08,
+     "end": 8.26
+    },
+    {
+     "word": "two",
+     "start": 8.26,
+     "end": 8.54
+    },
+    {
+     "word": "flips",
+     "start": 8.54,
+     "end": 8.78
+    },
+    {
+     "word": "it.",
+     "start": 8.78,
+     "end": 9.04
+    },
+    {
+     "word": "Who",
+     "start": 9.48,
+     "end": 9.54
+    },
+    {
+     "word": "lives",
+     "start": 9.54,
+     "end": 9.68
+    },
+    {
+     "word": "longer?",
+     "start": 9.68,
+     "end": 10.06
+    },
+    {
+     "word": "India",
+     "start": 10.4,
+     "end": 10.58
+    },
+    {
+     "word": "or",
+     "start": 10.64,
+     "end": 10.86
+    },
+    {
+     "word": "China?",
+     "start": 10.86,
+     "end": 11.08
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "China. By almost six years.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.077,
+   "end": 14.731,
+   "words": [
+    {
+     "word": "China.",
+     "start": 12.74,
+     "end": 13.22
+    },
+    {
+     "word": "By",
+     "start": 13.38,
+     "end": 13.68
+    },
+    {
+     "word": "almost",
+     "start": 13.68,
+     "end": 13.9
+    },
+    {
+     "word": "six",
+     "start": 13.9,
+     "end": 14.18
+    },
+    {
+     "word": "years.",
+     "start": 14.18,
+     "end": 14.42
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who gets more money from family abroad? India or China?",
+   "props": {
+    "question": "Who gets more money from abroad?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 151
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 30
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 14.791,
+   "end": 18.852,
+   "words": [
+    {
+     "word": "Final",
+     "start": 14.8,
+     "end": 14.92
+    },
+    {
+     "word": "round.",
+     "start": 14.92,
+     "end": 15.2
+    },
+    {
+     "word": "Who",
+     "start": 15.82,
+     "end": 15.86
+    },
+    {
+     "word": "gets",
+     "start": 15.86,
+     "end": 16.0
+    },
+    {
+     "word": "more",
+     "start": 16.0,
+     "end": 16.22
+    },
+    {
+     "word": "money",
+     "start": 16.22,
+     "end": 16.44
+    },
+    {
+     "word": "from",
+     "start": 16.44,
+     "end": 16.68
+    },
+    {
+     "word": "family",
+     "start": 16.68,
+     "end": 17.0
+    },
+    {
+     "word": "abroad?",
+     "start": 17.0,
+     "end": 17.24
+    },
+    {
+     "word": "India",
+     "start": 17.76,
+     "end": 17.96
+    },
+    {
+     "word": "or",
+     "start": 18.04,
+     "end": 18.26
+    },
+    {
+     "word": "China?",
+     "start": 18.26,
+     "end": 18.48
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Five times more.",
+   "props": {
+    "reveal": true
+   },
+   "start": 20.712,
+   "end": 22.292,
+   "words": [
+    {
+     "word": "India.",
+     "start": 20.32,
+     "end": 20.8
+    },
+    {
+     "word": "Five",
+     "start": 21.24,
+     "end": 21.48
+    },
+    {
+     "word": "times",
+     "start": 21.48,
+     "end": 21.74
+    },
+    {
+     "word": "more.",
+     "start": 21.74,
+     "end": 22.02
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or China? Comment your flag.",
+   "props": {},
+   "start": 22.352,
+   "end": 24.385,
+   "words": [
+    {
+     "word": "India",
+     "start": 22.42,
+     "end": 22.48
+    },
+    {
+     "word": "or",
+     "start": 22.58,
+     "end": 22.92
+    },
+    {
+     "word": "China?",
+     "start": 22.92,
+     "end": 23.16
+    },
+    {
+     "word": "Comment",
+     "start": 23.6,
+     "end": 23.74
+    },
+    {
+     "word": "your",
+     "start": 23.74,
+     "end": 23.94
+    },
+    {
+     "word": "flag.",
+     "start": 23.94,
+     "end": 24.16
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 752,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
