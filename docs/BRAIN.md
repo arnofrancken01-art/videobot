@@ -41,7 +41,7 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 | `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | **altijd India vs een bekend land als `quiz`** ("India 🇮🇳 vs Japan 🇯🇵: who wins?"): ons betrouwbaarste format (1.000 tot 1.700 views, de meeste blijvers en reacties). Kies telkens een andere rivaal (Japan, China, USA, UK, Germany, Russia, Brazil...). |
 | `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | een deel 2 van de beste video van de week, anders Pakistan of Indonesia met een **maatstaf die iedereen snapt** (mensen, leger, oppervlakte, rijkdom). Geen droge maatstaven zoals geld uit het buitenland (ep060: 26 views) of "workers". |
 
-- De drie afleveringen hebben drie verschillende onderwerpen, drie verschillende landen in de hoofdrol en minstens twee
+- De drie afleveringen hebben drie verschillende onderwerpen, minstens twee verschillende landen in de hoofdrol (India mag om 07:30 én 14:30) en minstens twee
   verschillende formats en twee verschillende `hook_type`s. validate.py kijkt naar de vorige aflevering, dus schrijf ze in volgorde.
 - Elke aflevering haalt zelf de score van 28. Liever twee sterke video's dan drie met één zwakke: lukt de derde echt niet,
   schrijf dan maar twee en zeg dat.
