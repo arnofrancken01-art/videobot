@@ -37,9 +37,9 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 
 | slot | waarom dit uur | wat erin hoort |
 |---|---|---|
-| `"07:30"` | 12:00 in India, 11:30 Pakistan, 13:30 Indonesië: middagpauze in Zuid-Azië | een **`facts`-video** met echte foto's over **één land**, om de beurt Indonesia, Pakistan, India (Bangladesh of Brazil als er 3 ongebruikte weetjes zijn) (titel: "Indonesia 🇮🇩 facts that sound fake but are true") |
-| `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | de **sterkste India-video** van de dag: India-weetjes (`facts`) of India + rivaal (`quiz`, `bubbles`, `truesize`) |
-| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | **Pakistan/Bangladesh in de hoofdrol** of een korte lus (`worldsplit`), of een deel 2 van een recente winnaar |
+| `"07:30"` | 12:00 in India, 11:30 Pakistan, 13:30 Indonesië: middagpauze in Zuid-Azië | een **`facts`-video** met echte foto's over **één land: India of Indonesia** om de beurt (stand 2026-12-03: India 1.018 en Indonesia 1.027 views, Pakistan 667/243, Bangladesh 487, Brazil 91). Headline = het eerste weetje. |
+| `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | **altijd India vs een bekend land als `quiz`** ("India 🇮🇳 vs Japan 🇯🇵: who wins?"): ons betrouwbaarste format (1.000 tot 1.700 views, de meeste blijvers en reacties). Kies telkens een andere rivaal (Japan, China, USA, UK, Germany, Russia, Brazil...). |
+| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | een deel 2 van de beste video van de week, anders Pakistan of Indonesia met een **maatstaf die iedereen snapt** (mensen, leger, oppervlakte, rijkdom). Geen droge maatstaven zoals geld uit het buitenland (ep060: 26 views) of "workers". |
 
 - De drie afleveringen hebben drie verschillende onderwerpen, drie verschillende landen in de hoofdrol en minstens twee
   verschillende formats en twee verschillende `hook_type`s. validate.py kijkt naar de vorige aflevering, dus schrijf ze in volgorde.
