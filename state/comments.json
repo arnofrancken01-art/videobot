@@ -1,19 +1,51 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-02T17:42:43Z",
+ "fetched_at": "2026-12-03T17:42:45Z",
  "videos": [
+  {
+   "video_id": "2MaXNOPQa1Q",
+   "title": "Pakistan 🇵🇰 has more people than these 4 countries combined #shorts",
+   "views": 5,
+   "question_posted": false,
+   "question": "Who should Pakistan face next?",
+   "comments": []
+  },
+  {
+   "video_id": "4P6FnTNm1WQ",
+   "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 2) #shorts",
+   "views": 553,
+   "question_posted": false,
+   "question": "Two all again. India or China?",
+   "comments": []
+  },
+  {
+   "video_id": "Dxsr1CWFDVQ",
+   "title": "Indonesia 🇮🇩: only 3 countries have more workers #shorts",
+   "views": 530,
+   "question_posted": false,
+   "question": "Can you name all three?",
+   "comments": []
+  },
   {
    "video_id": "rB50QcdYgdc",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who wins? (Part 2) #shorts",
-   "views": 6,
-   "question_posted": false,
+   "views": 1021,
+   "question_posted": true,
    "question": "Pakistan or Bangladesh?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgwlT2XMl0XUI7ifGI54AaABAg",
+     "author": "@beautybloggerschannel2884",
+     "text": "😊Bangladesh🇧🇩🇧🇩🇧🇩🇧🇩🇧🇩🇧🇩",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "HZmbffbVWyI",
    "title": "India 🇮🇳 facts that sound fake but are true #shorts",
-   "views": 706,
+   "views": 1173,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": [
@@ -21,15 +53,20 @@
      "id": "UgxGzonWMmAspfqtddV4AaABAg",
      "author": "@Aiyumi_bestie_Ella",
      "text": "All bruhh",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "All of them? Respect, you really know India! Are you watching from India? 🇮🇳"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "OMP784E1_ZI",
    "title": "Indonesia 🇮🇩 vs the world: true or false? 3 rounds #shorts",
-   "views": 256,
+   "views": 703,
    "question_posted": true,
    "question": "How many did you get?",
    "comments": []
@@ -37,7 +74,7 @@
   {
    "video_id": "yZtksJRc7Ss",
    "title": "Pakistan 🇵🇰: only 5 countries get more money from abroad #shorts",
-   "views": 26,
+   "views": 27,
    "question_posted": true,
    "question": "Do you send money home too?",
    "comments": []
@@ -45,7 +82,7 @@
   {
    "video_id": "_lyeUddM2dQ",
    "title": "India 🇮🇳 has more workers than all G7 countries combined #shorts",
-   "views": 939,
+   "views": 1003,
    "question_posted": true,
    "question": "Which country could beat India?",
    "comments": []
@@ -53,58 +90,9 @@
   {
    "video_id": "HOCCYpWOmOs",
    "title": "Brazil 🇧🇷 facts that sound fake but are true #shorts",
-   "views": 81,
+   "views": 101,
    "question_posted": true,
    "question": "Would you visit this island?",
-   "comments": []
-  },
-  {
-   "video_id": "xbwXcsUOV60",
-   "title": "Bangladesh 🇧🇩: only 7 countries have more people #shorts",
-   "views": 814,
-   "question_posted": true,
-   "question": "Can you name all seven?",
-   "comments": []
-  },
-  {
-   "video_id": "psyfjo-9CTM",
-   "title": "India 🇮🇳 vs China 🇨🇳: who wins? 3 rounds, real data #shorts",
-   "views": 1333,
-   "question_posted": true,
-   "question": "India or China?",
-   "comments": [
-    {
-     "id": "UgysVlD9PJy4UbOIqTd4AaABAg",
-     "author": "@ElizabethRao-l7w",
-     "text": "Chinese💯",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Team China! It did win the railway round easily: about 110k km of track vs India's 68k. Which round surprised you most? 🇨🇳"
-      }
-     ]
-    },
-    {
-     "id": "UgwJ-yjvskT1ocpPdEh4AaABAg",
-     "author": "@kumarim1559",
-     "text": "India",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Team India! It took 2 of 3 rounds: more people and the bigger army. Which round surprised you most?"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "0wo4z7QlFKo",
-   "title": "Pakistan 🇵🇰 facts that sound fake but are true (Part 2) #shorts",
-   "views": 243,
-   "question_posted": true,
-   "question": "Which one did you know?",
    "comments": []
   }
  ]
