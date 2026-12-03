@@ -1,0 +1,144 @@
+{
+ "id": "ep065",
+ "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 2)",
+ "topic": "India vs China",
+ "headline": "India or *China*?",
+ "description": "India against China, part two: economic growth, how long people live and money sent home from abroad. Real World Bank data. India or China? Comment your flag.",
+ "tags": [
+  "india vs china",
+  "china vs india",
+  "india vs china comparison",
+  "india vs china economy",
+  "india economic growth",
+  "india remittances",
+  "india life expectancy",
+  "country comparison",
+  "geography quiz"
+ ],
+ "source": "World Bank: GDP growth (2025), life expectancy (2024), personal remittances received (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "china",
+  "indiavschina",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "cn"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs चीन 🇨🇳: कौन जीतेगा? (भाग 2)",
+   "description": "भारत या चीन, भाग 2: आर्थिक विकास, उम्र और विदेश से घर भेजा गया पैसा। असली आंकड़े। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or China. Part two. Whose economy grows faster?",
+   "props": {
+    "question": "Whose economy grows faster?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 7.6
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 5.0
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. About one and a half times faster.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "But round two flips it. Who lives longer? India or China?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 78.0
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "China. By almost six years.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who gets more money from family abroad? India or China?",
+   "props": {
+    "question": "Who gets more money from abroad?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 151
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 30
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Five times more.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or China? Comment your flag.",
+   "props": {}
+  }
+ ]
+}

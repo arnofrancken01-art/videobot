@@ -1,0 +1,130 @@
+{
+ "id": "ep066",
+ "title": "Pakistan 🇵🇰 has more people than these 4 countries combined",
+ "topic": "Pakistan vs 4 countries",
+ "headline": "Pakistan vs *4 countries*",
+ "description": "Pakistan's population against the UK, France, Italy and Spain put together. Who has more people? Real World Bank data for 2025. Comment your flag.",
+ "tags": [
+  "pakistan population",
+  "pakistan vs uk",
+  "pakistan vs france",
+  "pakistan vs europe",
+  "pakistan population 2025",
+  "most populated countries",
+  "pakistan",
+  "country comparison",
+  "geography"
+ ],
+ "source": "World Bank, population (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "population",
+  "pakistanvseurope",
+  "countrycomparison"
+ ],
+ "format": "bubbles",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "music": 1,
+ "cover": {
+  "flags": [
+   "pk"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "ur": {
+   "title": "پاکستان 🇵🇰 کی آبادی ان 4 ممالک سے مل کر بھی زیادہ ہے",
+   "description": "پاکستان کی آبادی بمقابلہ برطانیہ، فرانس، اٹلی اور اسپین ملا کر۔ ورلڈ بینک ڈیٹا 2025۔ اپنا جھنڈا کمنٹ کریں۔"
+  }
+ },
+ "segments": [
+  {
+   "scene": "bubbles",
+   "text": "Pakistan has more people than these four countries combined. Two hundred fifty-five million.",
+   "props": {
+    "title": "People, 2025",
+    "format": {
+     "suffix": "M"
+    },
+    "item": {
+     "label": "Pakistan",
+     "flag": "pk",
+     "value": 255
+    },
+    "at": "Pakistan"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "The UK. Sixty-nine million.",
+   "props": {
+    "item": {
+     "label": "UK",
+     "flag": "gb",
+     "value": 69
+    },
+    "at": "UK"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "France. Sixty-nine million.",
+   "props": {
+    "item": {
+     "label": "France",
+     "flag": "fr",
+     "value": 69
+    },
+    "at": "France"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "Italy. Fifty-nine million.",
+   "props": {
+    "item": {
+     "label": "Italy",
+     "flag": "it",
+     "value": 59
+    },
+    "at": "Italy"
+   }
+  },
+  {
+   "scene": "bignumber",
+   "text": "Now add Spain. All four together. Pakistan still has almost nine million more.",
+   "props": {
+    "value": 8.7,
+    "format": {
+     "prefix": "+",
+     "suffix": "M",
+     "decimals": 1
+    },
+    "caption": "more people in Pakistan than all four combined",
+    "at": "nine",
+    "compare": {
+     "format": {
+      "suffix": "M"
+     },
+     "items": [
+      {
+       "label": "All 4 together",
+       "value": 246
+      },
+      {
+       "label": "Pakistan",
+       "value": 255
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "Which country could beat Pakistan?",
+   "props": {}
+  }
+ ]
+}
