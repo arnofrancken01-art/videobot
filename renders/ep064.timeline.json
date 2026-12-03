@@ -1,0 +1,346 @@
+{
+ "id": "ep064",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9: only 3 countries have more workers",
+ "topic": "More workers than Indonesia?",
+ "headline": "Only *3* have more workers",
+ "description": "Indonesia has 147 million workers. Only China, India and the USA have more. Brazil, Russia and Japan do not. Real World Bank labour force data (2025). Comment your flag.",
+ "tags": [
+  "indonesia workers",
+  "indonesia labour force",
+  "indonesia",
+  "indonesia vs world",
+  "biggest workforce",
+  "countries with most workers",
+  "world map",
+  "geography",
+  "country comparison"
+ ],
+ "source": "World Bank, labour force (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "indonesia",
+  "workers",
+  "geography",
+  "countrycomparison"
+ ],
+ "format": "worldsplit",
+ "slot": "07:30",
+ "hook_type": "number",
+ "music": 2,
+ "cover": {
+  "flags": [
+   "id"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9: hanya 3 negara punya pekerja lebih banyak",
+   "description": "Indonesia punya 147 juta pekerja. Hanya Tiongkok, India dan Amerika yang lebih banyak. Data Bank Dunia 2025. Komentar benderamu."
+  }
+ },
+ "segments": [
+  {
+   "scene": "worldsplit",
+   "text": "Only three countries have more workers than Indonesia. Not Brazil. Not Russia.",
+   "props": {
+    "title": "More workers than Indonesia?",
+    "ref": {
+     "flag": "id",
+     "label": "Indonesia"
+    },
+    "legend": {
+     "above": "More workers",
+     "below": "Fewer workers"
+    },
+    "above": [
+     "cn",
+     "in",
+     "us"
+    ],
+    "below": [
+     "ae",
+     "af",
+     "al",
+     "am",
+     "ao",
+     "ar",
+     "at",
+     "au",
+     "az",
+     "ba",
+     "bb",
+     "bd",
+     "be",
+     "bf",
+     "bg",
+     "bh",
+     "bi",
+     "bj",
+     "bn",
+     "bo",
+     "br",
+     "bs",
+     "bt",
+     "bw",
+     "by",
+     "bz",
+     "ca",
+     "cd",
+     "cf",
+     "cg",
+     "ch",
+     "ci",
+     "cl",
+     "cm",
+     "co",
+     "cr",
+     "cu",
+     "cv",
+     "cy",
+     "cz",
+     "de",
+     "dj",
+     "dk",
+     "do",
+     "dz",
+     "ec",
+     "ee",
+     "eg",
+     "er",
+     "es",
+     "et",
+     "fi",
+     "fj",
+     "fr",
+     "ga",
+     "gb",
+     "ge",
+     "gh",
+     "gm",
+     "gn",
+     "gq",
+     "gr",
+     "gt",
+     "gu",
+     "gw",
+     "gy",
+     "hk",
+     "hn",
+     "hr",
+     "ht",
+     "hu",
+     "ie",
+     "il",
+     "iq",
+     "ir",
+     "is",
+     "it",
+     "jm",
+     "jo",
+     "jp",
+     "ke",
+     "kg",
+     "kh",
+     "km",
+     "kp",
+     "kr",
+     "kw",
+     "kz",
+     "la",
+     "lc",
+     "lk",
+     "lr",
+     "ls",
+     "lt",
+     "lu",
+     "lv",
+     "ly",
+     "ma",
+     "md",
+     "me",
+     "mg",
+     "mk",
+     "ml",
+     "mm",
+     "mn",
+     "mo",
+     "mr",
+     "mt",
+     "mu",
+     "mv",
+     "mw",
+     "mx",
+     "my",
+     "mz",
+     "na",
+     "nc",
+     "ne",
+     "ng",
+     "ni",
+     "nl",
+     "no",
+     "np",
+     "nz",
+     "om",
+     "pa",
+     "pe",
+     "pf",
+     "pg",
+     "ph",
+     "pk",
+     "pl",
+     "pr",
+     "pt",
+     "py",
+     "qa",
+     "ro",
+     "rs",
+     "ru",
+     "rw",
+     "sa",
+     "sb",
+     "se",
+     "sg",
+     "si",
+     "sk",
+     "sl",
+     "sn",
+     "so",
+     "sr",
+     "st",
+     "sv",
+     "sy",
+     "sz",
+     "td",
+     "tg",
+     "th",
+     "tj",
+     "tl",
+     "tm",
+     "tn",
+     "to",
+     "tr",
+     "tt",
+     "tz",
+     "ug",
+     "uy",
+     "uz",
+     "vc",
+     "ve",
+     "vi",
+     "vn",
+     "vu",
+     "ws",
+     "ye",
+     "za",
+     "zm",
+     "zw"
+    ],
+    "at": "three"
+   },
+   "start": 0.05,
+   "end": 3.81,
+   "words": [
+    {
+     "word": "Only",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "three",
+     "start": 0.2,
+     "end": 0.42
+    },
+    {
+     "word": "countries",
+     "start": 0.42,
+     "end": 0.74
+    },
+    {
+     "word": "have",
+     "start": 0.74,
+     "end": 0.96
+    },
+    {
+     "word": "more",
+     "start": 0.96,
+     "end": 1.14
+    },
+    {
+     "word": "workers",
+     "start": 1.14,
+     "end": 1.38
+    },
+    {
+     "word": "than",
+     "start": 1.38,
+     "end": 1.58
+    },
+    {
+     "word": "Indonesia.",
+     "start": 1.58,
+     "end": 1.76
+    },
+    {
+     "word": "Not",
+     "start": 2.34,
+     "end": 2.44
+    },
+    {
+     "word": "Brazil.",
+     "start": 2.44,
+     "end": 2.64
+    },
+    {
+     "word": "Not",
+     "start": 3.1,
+     "end": 3.18
+    },
+    {
+     "word": "Russia.",
+     "start": 3.18,
+     "end": 3.52
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Can you name all three?",
+   "props": {},
+   "start": 3.87,
+   "end": 5.058,
+   "words": [
+    {
+     "word": "Can",
+     "start": 3.88,
+     "end": 3.98
+    },
+    {
+     "word": "you",
+     "start": 3.98,
+     "end": 4.08
+    },
+    {
+     "word": "name",
+     "start": 4.08,
+     "end": 4.26
+    },
+    {
+     "word": "all",
+     "start": 4.26,
+     "end": 4.5
+    },
+    {
+     "word": "three?",
+     "start": 4.5,
+     "end": 4.78
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 172,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
