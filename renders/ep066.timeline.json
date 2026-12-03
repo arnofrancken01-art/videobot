@@ -1,0 +1,363 @@
+{
+ "id": "ep066",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0 has more people than these 4 countries combined",
+ "topic": "Pakistan vs 4 countries",
+ "headline": "Pakistan vs *4 countries*",
+ "description": "Pakistan's population against the UK, France, Italy and Spain put together. Who has more people? Real World Bank data for 2025. Comment your flag.",
+ "tags": [
+  "pakistan population",
+  "pakistan vs uk",
+  "pakistan vs france",
+  "pakistan vs europe",
+  "pakistan population 2025",
+  "most populated countries",
+  "pakistan",
+  "country comparison",
+  "geography"
+ ],
+ "source": "World Bank, population (2025), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "population",
+  "pakistanvseurope",
+  "countrycomparison"
+ ],
+ "format": "bubbles",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "music": 1,
+ "cover": {
+  "flags": [
+   "pk"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0 \u06a9\u06cc \u0622\u0628\u0627\u062f\u06cc \u0627\u0646 4 \u0645\u0645\u0627\u0644\u06a9 \u0633\u06d2 \u0645\u0644 \u06a9\u0631 \u0628\u06be\u06cc \u0632\u06cc\u0627\u062f\u06c1 \u06c1\u06d2",
+   "description": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u06a9\u06cc \u0622\u0628\u0627\u062f\u06cc \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0628\u0631\u0637\u0627\u0646\u06cc\u06c1\u060c \u0641\u0631\u0627\u0646\u0633\u060c \u0627\u0679\u0644\u06cc \u0627\u0648\u0631 \u0627\u0633\u067e\u06cc\u0646 \u0645\u0644\u0627 \u06a9\u0631\u06d4 \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 \u0688\u06cc\u0679\u0627 2025\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "bubbles",
+   "text": "Pakistan has more people than these four countries combined. Two hundred fifty-five million.",
+   "props": {
+    "title": "People, 2025",
+    "format": {
+     "suffix": "M"
+    },
+    "item": {
+     "label": "Pakistan",
+     "flag": "pk",
+     "value": 255
+    },
+    "at": "Pakistan"
+   },
+   "start": 0.05,
+   "end": 4.569,
+   "words": [
+    {
+     "word": "Pakistan",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "has",
+     "start": 0.24,
+     "end": 0.66
+    },
+    {
+     "word": "more",
+     "start": 0.66,
+     "end": 0.9
+    },
+    {
+     "word": "people",
+     "start": 0.9,
+     "end": 1.16
+    },
+    {
+     "word": "than",
+     "start": 1.16,
+     "end": 1.4
+    },
+    {
+     "word": "these",
+     "start": 1.4,
+     "end": 1.54
+    },
+    {
+     "word": "four",
+     "start": 1.54,
+     "end": 1.72
+    },
+    {
+     "word": "countries",
+     "start": 1.72,
+     "end": 2.06
+    },
+    {
+     "word": "combined.",
+     "start": 2.06,
+     "end": 2.3
+    },
+    {
+     "word": "Two",
+     "start": 2.3,
+     "end": 2.753
+    },
+    {
+     "word": "hundred",
+     "start": 2.753,
+     "end": 3.207
+    },
+    {
+     "word": "fifty-five",
+     "start": 3.207,
+     "end": 3.66
+    },
+    {
+     "word": "million.",
+     "start": 3.66,
+     "end": 4.22
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "The UK. Sixty-nine million.",
+   "props": {
+    "item": {
+     "label": "UK",
+     "flag": "gb",
+     "value": 69
+    },
+    "at": "UK"
+   },
+   "start": 4.629,
+   "end": 6.533,
+   "words": [
+    {
+     "word": "The",
+     "start": 4.6,
+     "end": 4.74
+    },
+    {
+     "word": "UK.",
+     "start": 4.74,
+     "end": 4.98
+    },
+    {
+     "word": "Sixty-nine",
+     "start": 4.98,
+     "end": 5.82
+    },
+    {
+     "word": "million.",
+     "start": 5.82,
+     "end": 6.32
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "France. Sixty-nine million.",
+   "props": {
+    "item": {
+     "label": "France",
+     "flag": "fr",
+     "value": 69
+    },
+    "at": "France"
+   },
+   "start": 6.593,
+   "end": 8.356,
+   "words": [
+    {
+     "word": "France.",
+     "start": 6.56,
+     "end": 6.78
+    },
+    {
+     "word": "Sixty-nine",
+     "start": 6.78,
+     "end": 7.6
+    },
+    {
+     "word": "million.",
+     "start": 7.6,
+     "end": 8.08
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "Italy. Fifty-nine million.",
+   "props": {
+    "item": {
+     "label": "Italy",
+     "flag": "it",
+     "value": 59
+    },
+    "at": "Italy"
+   },
+   "start": 8.416,
+   "end": 10.321,
+   "words": [
+    {
+     "word": "Italy.",
+     "start": 8.46,
+     "end": 8.8
+    },
+    {
+     "word": "Fifty-nine",
+     "start": 8.8,
+     "end": 9.58
+    },
+    {
+     "word": "million.",
+     "start": 9.58,
+     "end": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "bignumber",
+   "text": "Now add Spain. All four together. Pakistan still has almost nine million more.",
+   "props": {
+    "value": 8.7,
+    "format": {
+     "prefix": "+",
+     "suffix": "M",
+     "decimals": 1
+    },
+    "caption": "more people in Pakistan than all four combined",
+    "at": "nine",
+    "compare": {
+     "format": {
+      "suffix": "M"
+     },
+     "items": [
+      {
+       "label": "All 4 together",
+       "value": 246
+      },
+      {
+       "label": "Pakistan",
+       "value": 255
+      }
+     ]
+    }
+   },
+   "start": 10.381,
+   "end": 14.868,
+   "words": [
+    {
+     "word": "Now",
+     "start": 10.56,
+     "end": 10.56
+    },
+    {
+     "word": "add",
+     "start": 10.56,
+     "end": 10.84
+    },
+    {
+     "word": "Spain.",
+     "start": 10.84,
+     "end": 11.12
+    },
+    {
+     "word": "All",
+     "start": 11.48,
+     "end": 11.72
+    },
+    {
+     "word": "four",
+     "start": 11.72,
+     "end": 11.88
+    },
+    {
+     "word": "together.",
+     "start": 11.88,
+     "end": 12.2
+    },
+    {
+     "word": "Pakistan",
+     "start": 12.62,
+     "end": 12.76
+    },
+    {
+     "word": "still",
+     "start": 12.76,
+     "end": 13.26
+    },
+    {
+     "word": "has",
+     "start": 13.26,
+     "end": 13.48
+    },
+    {
+     "word": "almost",
+     "start": 13.48,
+     "end": 13.72
+    },
+    {
+     "word": "nine",
+     "start": 13.72,
+     "end": 14.06
+    },
+    {
+     "word": "million",
+     "start": 14.06,
+     "end": 14.26
+    },
+    {
+     "word": "more.",
+     "start": 14.26,
+     "end": 14.6
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which country could beat Pakistan?",
+   "props": {},
+   "start": 14.928,
+   "end": 16.76,
+   "words": [
+    {
+     "word": "Which",
+     "start": 14.9,
+     "end": 15.04
+    },
+    {
+     "word": "country",
+     "start": 15.04,
+     "end": 15.32
+    },
+    {
+     "word": "could",
+     "start": 15.32,
+     "end": 15.66
+    },
+    {
+     "word": "beat",
+     "start": 15.66,
+     "end": 15.82
+    },
+    {
+     "word": "Pakistan?",
+     "start": 15.82,
+     "end": 16.16
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 523,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
