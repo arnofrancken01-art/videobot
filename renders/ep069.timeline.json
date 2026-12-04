@@ -1,0 +1,296 @@
+{
+ "id": "ep069",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0 is bigger than these 6 countries combined",
+ "topic": "True size: Pakistan",
+ "headline": "6 countries fit in *Pakistan*",
+ "description": "Oman, Nepal, Bangladesh, the UAE, Sri Lanka and Kuwait, all inside Pakistan at true size. Real World Bank land area data for 2024. Is your country bigger than Pakistan? Comment your flag.",
+ "tags": [
+  "how big is pakistan",
+  "pakistan true size",
+  "pakistan vs bangladesh",
+  "pakistan vs uae",
+  "pakistan vs nepal",
+  "pakistan land area",
+  "true size map",
+  "country size comparison",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "bangladesh",
+  "truesize",
+  "geography"
+ ],
+ "format": "truesize",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "cover": {
+  "flags": [
+   "pk"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0 \u0627\u0646 6 \u0645\u0645\u0627\u0644\u06a9 \u0633\u06d2 \u0645\u0644 \u06a9\u0631 \u0628\u06be\u06cc \u0628\u0691\u0627 \u06c1\u06d2",
+   "description": "\u0639\u0645\u0627\u0646\u060c \u0646\u06cc\u067e\u0627\u0644\u060c \u0628\u0646\u06af\u0644\u06c1 \u062f\u06cc\u0634\u060c \u0645\u062a\u062d\u062f\u06c1 \u0639\u0631\u0628 \u0627\u0645\u0627\u0631\u0627\u062a\u060c \u0633\u0631\u06cc \u0644\u0646\u06a9\u0627 \u0627\u0648\u0631 \u06a9\u0648\u06cc\u062a\u060c \u0633\u0628 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u06a9\u06d2 \u0627\u0646\u062f\u0631 \u0627\u0635\u0644 \u0633\u0627\u0626\u0632 \u0645\u06cc\u06ba\u06d4 \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 2024\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "Pakistan is bigger than six countries combined. Watch.",
+   "props": {
+    "title": "True size: Pakistan",
+    "base": {
+     "flag": "pk",
+     "label": "Pakistan"
+    }
+   },
+   "start": 0.05,
+   "end": 3.366,
+   "words": [
+    {
+     "word": "Pakistan",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "is",
+     "start": 0.28,
+     "end": 0.82
+    },
+    {
+     "word": "bigger",
+     "start": 0.82,
+     "end": 1.08
+    },
+    {
+     "word": "than",
+     "start": 1.08,
+     "end": 1.34
+    },
+    {
+     "word": "six",
+     "start": 1.34,
+     "end": 1.52
+    },
+    {
+     "word": "countries",
+     "start": 1.52,
+     "end": 1.9
+    },
+    {
+     "word": "combined.",
+     "start": 1.9,
+     "end": 2.32
+    },
+    {
+     "word": "Watch.",
+     "start": 2.94,
+     "end": 3.02
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Oman.",
+   "props": {
+    "item": {
+     "flag": "om",
+     "label": "Oman"
+    },
+    "at": "oman"
+   },
+   "start": 3.426,
+   "end": 3.988,
+   "words": [
+    {
+     "word": "Oman.",
+     "start": 3.02,
+     "end": 3.6
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Nepal.",
+   "props": {
+    "item": {
+     "flag": "np",
+     "label": "Nepal"
+    },
+    "at": "nepal"
+   },
+   "start": 4.048,
+   "end": 4.549,
+   "words": [
+    {
+     "word": "Nepal.",
+     "start": 3.96,
+     "end": 4.22
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Bangladesh.",
+   "props": {
+    "item": {
+     "flag": "bd",
+     "label": "Bangladesh"
+    },
+    "at": "bangladesh"
+   },
+   "start": 4.609,
+   "end": 5.572,
+   "words": [
+    {
+     "word": "Bangladesh.",
+     "start": 4.5,
+     "end": 4.98
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "The UAE.",
+   "props": {
+    "item": {
+     "flag": "ae",
+     "label": "UAE"
+    },
+    "at": "UAE"
+   },
+   "start": 5.632,
+   "end": 6.551,
+   "words": [
+    {
+     "word": "The",
+     "start": 5.6,
+     "end": 5.7
+    },
+    {
+     "word": "UAE.",
+     "start": 5.7,
+     "end": 6.06
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Sri Lanka.",
+   "props": {
+    "item": {
+     "flag": "lk",
+     "label": "Sri Lanka"
+    },
+    "at": "sri"
+   },
+   "start": 6.611,
+   "end": 7.304,
+   "words": [
+    {
+     "word": "Sri",
+     "start": 6.52,
+     "end": 6.72
+    },
+    {
+     "word": "Lanka.",
+     "start": 6.72,
+     "end": 7.0
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And Kuwait. Pakistan is still bigger.",
+   "props": {
+    "item": {
+     "flag": "kw",
+     "label": "Kuwait"
+    },
+    "at": "kuwait"
+   },
+   "start": 7.364,
+   "end": 9.83,
+   "words": [
+    {
+     "word": "And",
+     "start": 7.4,
+     "end": 7.46
+    },
+    {
+     "word": "Kuwait.",
+     "start": 7.46,
+     "end": 7.76
+    },
+    {
+     "word": "Pakistan",
+     "start": 8.26,
+     "end": 8.54
+    },
+    {
+     "word": "is",
+     "start": 8.54,
+     "end": 8.86
+    },
+    {
+     "word": "still",
+     "start": 8.86,
+     "end": 9.14
+    },
+    {
+     "word": "bigger.",
+     "start": 9.14,
+     "end": 9.5
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Is your country bigger than Pakistan?",
+   "props": {},
+   "start": 9.89,
+   "end": 11.681,
+   "words": [
+    {
+     "word": "Is",
+     "start": 9.88,
+     "end": 9.98
+    },
+    {
+     "word": "your",
+     "start": 9.98,
+     "end": 10.16
+    },
+    {
+     "word": "country",
+     "start": 10.16,
+     "end": 10.48
+    },
+    {
+     "word": "bigger",
+     "start": 10.48,
+     "end": 10.76
+    },
+    {
+     "word": "than",
+     "start": 10.76,
+     "end": 10.98
+    },
+    {
+     "word": "Pakistan?",
+     "start": 10.98,
+     "end": 11.24
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 371,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
