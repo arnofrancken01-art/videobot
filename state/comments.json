@@ -1,35 +1,51 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-03T17:42:45Z",
+ "fetched_at": "2026-12-04T14:42:15Z",
  "videos": [
+  {
+   "video_id": "lLvJZb1I48M",
+   "title": "India 🇮🇳 vs USA 🇺🇸: who wins? 3 rounds, real data #shorts",
+   "views": 8,
+   "question_posted": false,
+   "question": "India or the USA?",
+   "comments": []
+  },
+  {
+   "video_id": "D_Ky3y1mW4M",
+   "title": "India 🇮🇳 facts that sound fake but are true (Part 2) #shorts",
+   "views": 64,
+   "question_posted": false,
+   "question": "Which one did you know?",
+   "comments": []
+  },
   {
    "video_id": "2MaXNOPQa1Q",
    "title": "Pakistan 🇵🇰 has more people than these 4 countries combined #shorts",
-   "views": 5,
-   "question_posted": false,
+   "views": 130,
+   "question_posted": true,
    "question": "Who should Pakistan face next?",
    "comments": []
   },
   {
    "video_id": "4P6FnTNm1WQ",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 2) #shorts",
-   "views": 553,
-   "question_posted": false,
+   "views": 1063,
+   "question_posted": true,
    "question": "Two all again. India or China?",
    "comments": []
   },
   {
    "video_id": "Dxsr1CWFDVQ",
    "title": "Indonesia 🇮🇩: only 3 countries have more workers #shorts",
-   "views": 530,
-   "question_posted": false,
+   "views": 892,
+   "question_posted": true,
    "question": "Can you name all three?",
    "comments": []
   },
   {
    "video_id": "rB50QcdYgdc",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who wins? (Part 2) #shorts",
-   "views": 1021,
+   "views": 1118,
    "question_posted": true,
    "question": "Pakistan or Bangladesh?",
    "comments": [
@@ -37,15 +53,20 @@
      "id": "UgwlT2XMl0XUI7ifGI54AaABAg",
      "author": "@beautybloggerschannel2884",
      "text": "😊Bangladesh🇧🇩🇧🇩🇧🇩🇧🇩🇧🇩🇧🇩",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team Bangladesh! It did take two rounds here: people live 7 years longer and it grows more grain on almost 6x less land. Where are you watching from? 😊"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "HZmbffbVWyI",
    "title": "India 🇮🇳 facts that sound fake but are true #shorts",
-   "views": 1173,
+   "views": 1363,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": [
@@ -66,7 +87,7 @@
   {
    "video_id": "OMP784E1_ZI",
    "title": "Indonesia 🇮🇩 vs the world: true or false? 3 rounds #shorts",
-   "views": 703,
+   "views": 856,
    "question_posted": true,
    "question": "How many did you get?",
    "comments": []
@@ -74,25 +95,9 @@
   {
    "video_id": "yZtksJRc7Ss",
    "title": "Pakistan 🇵🇰: only 5 countries get more money from abroad #shorts",
-   "views": 27,
+   "views": 33,
    "question_posted": true,
    "question": "Do you send money home too?",
-   "comments": []
-  },
-  {
-   "video_id": "_lyeUddM2dQ",
-   "title": "India 🇮🇳 has more workers than all G7 countries combined #shorts",
-   "views": 1003,
-   "question_posted": true,
-   "question": "Which country could beat India?",
-   "comments": []
-  },
-  {
-   "video_id": "HOCCYpWOmOs",
-   "title": "Brazil 🇧🇷 facts that sound fake but are true #shorts",
-   "views": 101,
-   "question_posted": true,
-   "question": "Would you visit this island?",
    "comments": []
   }
  ]
