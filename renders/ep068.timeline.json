@@ -1,0 +1,454 @@
+{
+ "id": "ep068",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs USA \ud83c\uddfa\ud83c\uddf8: who wins? 3 rounds, real data",
+ "topic": "India vs USA",
+ "headline": "India or the *USA*?",
+ "description": "India against the USA in three rounds: people living in cities, soldiers and grain harvest. Real World Bank data. India or the USA? Comment your flag.",
+ "tags": [
+  "india vs usa",
+  "usa vs india",
+  "india vs america",
+  "india vs usa comparison",
+  "india vs usa army",
+  "india urban population",
+  "country comparison",
+  "geography quiz",
+  "india"
+ ],
+ "source": "World Bank: urban population (2025), armed forces personnel (2020), cereal production (2024), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "usa",
+  "indiavsusa",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "us"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u0905\u092e\u0947\u0930\u093f\u0915\u093e \ud83c\uddfa\ud83c\uddf8: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u0905\u092e\u0947\u0930\u093f\u0915\u093e: \u0936\u0939\u0930\u094b\u0902 \u092e\u0947\u0902 \u0932\u094b\u0917, \u0938\u0948\u0928\u093f\u0915 \u0914\u0930 \u0905\u0928\u093e\u091c\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or the USA. Who has more people living in cities?",
+   "props": {
+    "question": "More people in cities?",
+    "format": {
+     "suffix": "M"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 522
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 274
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.526,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "or",
+     "start": 0.3,
+     "end": 0.72
+    },
+    {
+     "word": "the",
+     "start": 0.72,
+     "end": 0.86
+    },
+    {
+     "word": "USA.",
+     "start": 0.86,
+     "end": 1.08
+    },
+    {
+     "word": "Who",
+     "start": 1.92,
+     "end": 1.96
+    },
+    {
+     "word": "has",
+     "start": 1.96,
+     "end": 2.1
+    },
+    {
+     "word": "more",
+     "start": 2.1,
+     "end": 2.28
+    },
+    {
+     "word": "people",
+     "start": 2.28,
+     "end": 2.52
+    },
+    {
+     "word": "living",
+     "start": 2.52,
+     "end": 2.76
+    },
+    {
+     "word": "in",
+     "start": 2.76,
+     "end": 2.92
+    },
+    {
+     "word": "cities?",
+     "start": 2.92,
+     "end": 3.12
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Almost double. But round three flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 5.186,
+   "end": 7.756,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.9,
+     "end": 5.38
+    },
+    {
+     "word": "Almost",
+     "start": 5.76,
+     "end": 6.0
+    },
+    {
+     "word": "double.",
+     "start": 6.0,
+     "end": 6.26
+    },
+    {
+     "word": "But",
+     "start": 6.8,
+     "end": 6.8
+    },
+    {
+     "word": "round",
+     "start": 6.8,
+     "end": 6.94
+    },
+    {
+     "word": "three",
+     "start": 6.94,
+     "end": 7.14
+    },
+    {
+     "word": "flips",
+     "start": 7.14,
+     "end": 7.38
+    },
+    {
+     "word": "it.",
+     "start": 7.38,
+     "end": 7.56
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Who has more soldiers? India or the USA?",
+   "props": {
+    "question": "Who has more soldiers?",
+    "format": {
+     "suffix": "M",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.1
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 1.4
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 7.816,
+   "end": 11.482,
+   "words": [
+    {
+     "word": "Round",
+     "start": 7.94,
+     "end": 7.94
+    },
+    {
+     "word": "two.",
+     "start": 7.94,
+     "end": 8.8
+    },
+    {
+     "word": "Who",
+     "start": 8.8,
+     "end": 8.86
+    },
+    {
+     "word": "has",
+     "start": 8.86,
+     "end": 9.04
+    },
+    {
+     "word": "more",
+     "start": 9.04,
+     "end": 9.24
+    },
+    {
+     "word": "soldiers?",
+     "start": 9.24,
+     "end": 9.58
+    },
+    {
+     "word": "India",
+     "start": 10.1,
+     "end": 10.24
+    },
+    {
+     "word": "or",
+     "start": 10.24,
+     "end": 10.6
+    },
+    {
+     "word": "the",
+     "start": 10.6,
+     "end": 10.72
+    },
+    {
+     "word": "USA?",
+     "start": 10.72,
+     "end": 10.98
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than double.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.142,
+   "end": 14.38,
+   "words": [
+    {
+     "word": "India.",
+     "start": 12.76,
+     "end": 13.24
+    },
+    {
+     "word": "More",
+     "start": 13.76,
+     "end": 13.84
+    },
+    {
+     "word": "than",
+     "start": 13.84,
+     "end": 13.98
+    },
+    {
+     "word": "double.",
+     "start": 13.98,
+     "end": 14.12
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who grows more grain? India or the USA?",
+   "props": {
+    "question": "Who grows more grain?",
+    "format": {
+     "suffix": "M tons"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 391
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 455
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 14.44,
+   "end": 17.41,
+   "words": [
+    {
+     "word": "Final",
+     "start": 14.52,
+     "end": 14.54
+    },
+    {
+     "word": "round.",
+     "start": 14.54,
+     "end": 14.82
+    },
+    {
+     "word": "Who",
+     "start": 15.26,
+     "end": 15.28
+    },
+    {
+     "word": "grows",
+     "start": 15.28,
+     "end": 15.44
+    },
+    {
+     "word": "more",
+     "start": 15.44,
+     "end": 15.66
+    },
+    {
+     "word": "grain?",
+     "start": 15.66,
+     "end": 16.44
+    },
+    {
+     "word": "India",
+     "start": 16.44,
+     "end": 16.44
+    },
+    {
+     "word": "or",
+     "start": 16.44,
+     "end": 16.66
+    },
+    {
+     "word": "the",
+     "start": 16.66,
+     "end": 16.76
+    },
+    {
+     "word": "USA?",
+     "start": 16.76,
+     "end": 16.96
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "The USA. By sixty-four million tons.",
+   "props": {
+    "reveal": true
+   },
+   "start": 19.27,
+   "end": 21.781,
+   "words": [
+    {
+     "word": "The",
+     "start": 18.72,
+     "end": 19.34
+    },
+    {
+     "word": "USA.",
+     "start": 19.34,
+     "end": 19.58
+    },
+    {
+     "word": "By",
+     "start": 19.58,
+     "end": 20.24
+    },
+    {
+     "word": "sixty-four",
+     "start": 20.24,
+     "end": 20.62
+    },
+    {
+     "word": "million",
+     "start": 20.62,
+     "end": 21.04
+    },
+    {
+     "word": "tons.",
+     "start": 21.04,
+     "end": 21.4
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or the USA? Comment your flag.",
+   "props": {},
+   "start": 21.841,
+   "end": 23.997,
+   "words": [
+    {
+     "word": "India",
+     "start": 21.86,
+     "end": 22.06
+    },
+    {
+     "word": "or",
+     "start": 22.06,
+     "end": 22.32
+    },
+    {
+     "word": "the",
+     "start": 22.32,
+     "end": 22.44
+    },
+    {
+     "word": "USA?",
+     "start": 22.44,
+     "end": 22.68
+    },
+    {
+     "word": "Comment",
+     "start": 23.16,
+     "end": 23.32
+    },
+    {
+     "word": "your",
+     "start": 23.32,
+     "end": 23.5
+    },
+    {
+     "word": "flag.",
+     "start": 23.5,
+     "end": 23.72
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 740,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
