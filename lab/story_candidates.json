@@ -1,0 +1,273 @@
+[
+ {
+  "id": "nr1",
+  "country": "x",
+  "fact": "",
+  "wiki": "Nauru",
+  "check": [
+   "per capita",
+   "highest"
+  ]
+ },
+ {
+  "id": "nr2",
+  "country": "x",
+  "fact": "",
+  "wiki": "Economy of Nauru",
+  "check": [
+   "per capita",
+   "highest"
+  ]
+ },
+ {
+  "id": "nr3",
+  "country": "x",
+  "fact": "",
+  "wiki": "Nauru",
+  "check": [
+   "richest"
+  ]
+ },
+ {
+  "id": "nr4",
+  "country": "x",
+  "fact": "",
+  "wiki": "Economy of Nauru",
+  "check": [
+   "richest"
+  ]
+ },
+ {
+  "id": "nr5",
+  "country": "x",
+  "fact": "",
+  "wiki": "Nauru",
+  "check": [
+   "phosphate",
+   "80"
+  ]
+ },
+ {
+  "id": "nr6",
+  "country": "x",
+  "fact": "",
+  "wiki": "Nauru",
+  "check": [
+   "uninhabitable"
+  ]
+ },
+ {
+  "id": "nr7",
+  "country": "x",
+  "fact": "",
+  "wiki": "Economy of Nauru",
+  "check": [
+   "phosphate",
+   "depleted"
+  ]
+ },
+ {
+  "id": "nr8",
+  "country": "x",
+  "fact": "",
+  "wiki": "Nauru",
+  "check": [
+   "phosphate",
+   "exhausted"
+  ]
+ },
+ {
+  "id": "nr9",
+  "country": "x",
+  "fact": "",
+  "wiki": "Nauru",
+  "check": [
+   "obes"
+  ]
+ },
+ {
+  "id": "nr10",
+  "country": "x",
+  "fact": "",
+  "wiki": "Economy of Nauru",
+  "check": [
+   "trust"
+  ]
+ },
+ {
+  "id": "nr11",
+  "country": "x",
+  "fact": "",
+  "wiki": "Nauru",
+  "check": [
+   "smallest",
+   "republic"
+  ]
+ },
+ {
+  "id": "nr12",
+  "country": "x",
+  "fact": "",
+  "wiki": "Phosphate mining in Nauru",
+  "check": [
+   "80"
+  ]
+ },
+ {
+  "id": "db1",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "200,000"
+  ]
+ },
+ {
+  "id": "db2",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "million"
+  ]
+ },
+ {
+  "id": "db3",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "error"
+  ]
+ },
+ {
+  "id": "db4",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "mistake"
+  ]
+ },
+ {
+  "id": "db5",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "1890"
+  ]
+ },
+ {
+  "id": "db6",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "5,000"
+  ]
+ },
+ {
+  "id": "db7",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "Six Sigma"
+  ]
+ },
+ {
+  "id": "db8",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "illiterate"
+  ]
+ },
+ {
+  "id": "db9",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "colour"
+  ]
+ },
+ {
+  "id": "db10",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dabbawala",
+  "check": [
+   "color"
+  ]
+ },
+ {
+  "id": "du1",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dubai",
+  "check": [
+   "1966",
+   "oil"
+  ]
+ },
+ {
+  "id": "du2",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dubai",
+  "check": [
+   "pearl"
+  ]
+ },
+ {
+  "id": "du3",
+  "country": "x",
+  "fact": "",
+  "wiki": "History of Dubai",
+  "check": [
+   "fishing village"
+  ]
+ },
+ {
+  "id": "du4",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dubai",
+  "check": [
+   "fishing"
+  ]
+ },
+ {
+  "id": "du5",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dubai",
+  "check": [
+   "oil",
+   "less than"
+  ]
+ },
+ {
+  "id": "du6",
+  "country": "x",
+  "fact": "",
+  "wiki": "Economy of Dubai",
+  "check": [
+   "oil",
+   "less than"
+  ]
+ },
+ {
+  "id": "du7",
+  "country": "x",
+  "fact": "",
+  "wiki": "Dubai",
+  "check": [
+   "population",
+   "1950"
+  ]
+ }
+]
