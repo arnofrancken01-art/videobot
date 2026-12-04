@@ -1,0 +1,1057 @@
+{
+ "id": "lv004",
+ "long": true,
+ "title": "India 🇮🇳 was richer than China 🇨🇳 in 1990. What happened?",
+ "headline": "1990: India was *richer*",
+ "topic": "India vs China",
+ "cover": {
+  "flags": [
+   "in",
+   "cn"
+  ],
+  "vs": true,
+  "badge": "14 ROUNDS"
+ },
+ "description": "In 1990, the average Indian earned more than the average person in China. Today China is five times richer, but India still wins rounds you would not guess. Fourteen rounds, a quiz and an economy race, all with real World Bank data. India or China? Comment your flag.",
+ "tags": [
+  "india vs china",
+  "india vs china economy",
+  "india vs china comparison",
+  "china vs india 2025",
+  "india economy",
+  "china economy",
+  "india gdp",
+  "richest countries",
+  "country comparison",
+  "india china 1990"
+ ],
+ "hashtags": [
+  "india",
+  "china",
+  "indiavschina",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators (latest year with data for both countries per round, 2020-2025; income per person 1990 and 2025), data.worldbank.org",
+ "voice": "af_heart",
+ "format": "battle",
+ "music": 4,
+ "localizations": {
+  "hi": {
+   "title": "1990 में भारत 🇮🇳 चीन 🇨🇳 से अमीर था। फिर क्या हुआ?",
+   "description": "1990 में औसत भारतीय चीन से ज़्यादा कमाता था। आज चीन पाँच गुना अमीर है। 14 राउंड, असली विश्व बैंक आंकड़े। भारत या चीन? अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "In 1990, India was richer than China.",
+   "props": {
+    "kicker": "Income per person, 1990",
+    "big": 371,
+    "format": {
+     "prefix": "$"
+    },
+    "sub": "China: $319",
+    "flag": "in"
+   }
+  },
+  {
+   "scene": "hook",
+   "text": "Today, China is five times richer. So what happened? And where does India still win?",
+   "props": {
+    "kicker": "Income per person, 2025",
+    "big": 13862,
+    "format": {
+     "prefix": "$"
+    },
+    "sub": "India: $2,702",
+    "flag": "cn"
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "Start with one number. In 1990, the average Indian made three hundred seventy-one dollars a year.",
+   "props": {
+    "label": "Income per person, India",
+    "flag": "in",
+    "then": {
+     "year": 1990,
+     "value": 371
+    },
+    "now": {
+     "year": 2025,
+     "value": 2702
+    },
+    "format": {
+     "prefix": "$"
+    },
+    "good": true,
+    "chapter": "1990: India was *richer*"
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "Today, two thousand seven hundred. More than seven times more.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "In China, the average person made three hundred nineteen.",
+   "props": {
+    "label": "Income per person, China",
+    "flag": "cn",
+    "then": {
+     "year": 1990,
+     "value": 319
+    },
+    "now": {
+     "year": 2025,
+     "value": 13862
+    },
+    "format": {
+     "prefix": "$"
+    },
+    "good": true
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "Today, almost fourteen thousand. More than forty-three times more.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "race",
+   "text": "Now watch it happen. The biggest economies on earth since 1990.",
+   "props": {
+    "title": "Biggest economies",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "years": [
+     1990,
+     1991,
+     1992,
+     1993,
+     1994,
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "focus": "India",
+    "show": 6,
+    "to": 1990,
+    "items": [
+     {
+      "label": "USA",
+      "flag": "us",
+      "values": [
+       5.96,
+       6.16,
+       6.52,
+       6.86,
+       7.29,
+       7.64,
+       8.07,
+       8.58,
+       9.06,
+       9.63,
+       10.25,
+       10.58,
+       10.93,
+       11.46,
+       12.22,
+       13.04,
+       13.82,
+       14.47,
+       14.77,
+       14.48,
+       15.05,
+       15.6,
+       16.25,
+       16.88,
+       17.61,
+       18.3,
+       18.8,
+       19.61,
+       20.66,
+       21.54,
+       21.38,
+       23.73,
+       26.05,
+       27.81,
+       29.3,
+       30.77
+      ]
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "values": [
+       3.25,
+       3.72,
+       4.06,
+       4.63,
+       5.1,
+       5.64,
+       5.02,
+       4.58,
+       4.15,
+       4.69,
+       5.04,
+       4.44,
+       4.25,
+       4.57,
+       4.94,
+       4.88,
+       4.65,
+       4.62,
+       5.16,
+       5.34,
+       5.81,
+       6.28,
+       6.33,
+       5.27,
+       4.99,
+       4.53,
+       5.11,
+       5.04,
+       5.15,
+       5.25,
+       5.19,
+       5.23,
+       4.45,
+       4.38,
+       4.19,
+       4.44
+      ]
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "values": [
+       1.78,
+       1.88,
+       2.14,
+       2.08,
+       2.22,
+       2.59,
+       2.51,
+       2.22,
+       2.25,
+       2.21,
+       1.97,
+       1.97,
+       2.1,
+       2.53,
+       2.85,
+       2.89,
+       3.05,
+       3.48,
+       3.81,
+       3.48,
+       3.47,
+       3.82,
+       3.6,
+       3.81,
+       3.96,
+       3.43,
+       3.54,
+       3.77,
+       4.06,
+       3.96,
+       3.94,
+       4.36,
+       4.2,
+       4.56,
+       4.69,
+       5.05
+      ]
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "values": [
+       1.09,
+       1.14,
+       1.18,
+       1.06,
+       1.14,
+       1.35,
+       1.43,
+       1.57,
+       1.66,
+       1.69,
+       1.67,
+       1.66,
+       1.79,
+       2.06,
+       2.43,
+       2.55,
+       2.72,
+       3.1,
+       2.95,
+       2.43,
+       2.5,
+       2.68,
+       2.72,
+       2.8,
+       3.09,
+       2.95,
+       2.71,
+       2.7,
+       2.9,
+       2.88,
+       2.72,
+       3.19,
+       3.18,
+       3.42,
+       3.7,
+       4.0
+      ]
+     },
+     {
+      "label": "France",
+      "flag": "fr",
+      "values": [
+       1.26,
+       1.26,
+       1.39,
+       1.31,
+       1.39,
+       1.6,
+       1.6,
+       1.45,
+       1.5,
+       1.49,
+       1.36,
+       1.37,
+       1.49,
+       1.84,
+       2.11,
+       2.19,
+       2.32,
+       2.66,
+       2.93,
+       2.7,
+       2.65,
+       2.87,
+       2.68,
+       2.82,
+       2.86,
+       2.44,
+       2.47,
+       2.59,
+       2.78,
+       2.72,
+       2.65,
+       2.97,
+       2.79,
+       3.06,
+       3.16,
+       3.37
+      ]
+     },
+     {
+      "label": "Italy",
+      "flag": "it",
+      "values": [
+       1.18,
+       1.25,
+       1.32,
+       1.07,
+       1.1,
+       1.18,
+       1.31,
+       1.24,
+       1.27,
+       1.26,
+       1.15,
+       1.17,
+       1.28,
+       1.58,
+       1.81,
+       1.86,
+       1.96,
+       2.22,
+       2.42,
+       2.21,
+       2.14,
+       2.31,
+       2.1,
+       2.15,
+       2.17,
+       1.85,
+       1.89,
+       1.97,
+       2.1,
+       2.02,
+       1.91,
+       2.18,
+       2.1,
+       2.32,
+       2.38,
+       2.55
+      ]
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "values": [
+       0.36,
+       0.38,
+       0.43,
+       0.45,
+       0.57,
+       0.74,
+       0.87,
+       0.97,
+       1.04,
+       1.1,
+       1.22,
+       1.36,
+       1.49,
+       1.68,
+       1.98,
+       2.32,
+       2.79,
+       3.6,
+       4.67,
+       5.19,
+       6.19,
+       7.67,
+       8.67,
+       9.74,
+       10.67,
+       11.28,
+       11.46,
+       12.54,
+       14.15,
+       14.56,
+       15.0,
+       18.2,
+       18.32,
+       18.27,
+       18.73,
+       19.5
+      ]
+     },
+     {
+      "label": "India",
+      "flag": "in",
+      "values": [
+       0.32,
+       0.27,
+       0.29,
+       0.28,
+       0.33,
+       0.36,
+       0.39,
+       0.42,
+       0.42,
+       0.46,
+       0.47,
+       0.49,
+       0.51,
+       0.61,
+       0.71,
+       0.82,
+       0.94,
+       1.22,
+       1.2,
+       1.34,
+       1.68,
+       1.82,
+       1.83,
+       1.86,
+       2.04,
+       2.1,
+       2.29,
+       2.65,
+       2.7,
+       2.84,
+       2.67,
+       3.17,
+       3.25,
+       3.5,
+       3.76,
+       3.96
+      ]
+     },
+     {
+      "label": "Brazil",
+      "flag": "br",
+      "values": [
+       0.38,
+       0.34,
+       0.33,
+       0.37,
+       0.53,
+       0.77,
+       0.85,
+       0.88,
+       0.86,
+       0.6,
+       0.66,
+       0.56,
+       0.51,
+       0.56,
+       0.67,
+       0.89,
+       1.11,
+       1.4,
+       1.7,
+       1.67,
+       2.21,
+       2.62,
+       2.47,
+       2.47,
+       2.46,
+       1.8,
+       1.8,
+       2.06,
+       1.92,
+       1.87,
+       1.48,
+       1.67,
+       1.95,
+       2.19,
+       2.19,
+       2.28
+      ]
+     },
+     {
+      "label": "Canada",
+      "flag": "ca",
+      "values": [
+       0.6,
+       0.61,
+       0.59,
+       0.58,
+       0.58,
+       0.61,
+       0.63,
+       0.65,
+       0.63,
+       0.68,
+       0.74,
+       0.74,
+       0.76,
+       0.9,
+       1.03,
+       1.17,
+       1.32,
+       1.47,
+       1.55,
+       1.37,
+       1.62,
+       1.79,
+       1.83,
+       1.85,
+       1.81,
+       1.56,
+       1.53,
+       1.65,
+       1.73,
+       1.74,
+       1.66,
+       2.02,
+       2.2,
+       2.2,
+       2.27,
+       2.32
+      ]
+     }
+    ],
+    "chapter": "The *economy* race"
+   }
+  },
+  {
+   "scene": "race",
+   "text": "In 1990, neither India nor China makes the top ten.",
+   "props": {
+    "to": 1993
+   }
+  },
+  {
+   "scene": "race",
+   "text": "China breaks in first. By 2000, it is number six.",
+   "props": {
+    "to": 2000
+   }
+  },
+  {
+   "scene": "race",
+   "text": "From 2003 to 2007, it grew more than ten percent every single year.",
+   "props": {
+    "to": 2007
+   }
+  },
+  {
+   "scene": "race",
+   "text": "In 2010, China passes Japan. Number two in the world.",
+   "props": {
+    "to": 2010
+   }
+  },
+  {
+   "scene": "race",
+   "text": "India climbs slower. In 2022, it passes Britain.",
+   "props": {
+    "to": 2022
+   }
+  },
+  {
+   "scene": "race",
+   "text": "But in 2025, Britain is back ahead. By less than fifty billion dollars.",
+   "props": {
+    "to": 2025
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Now the battle. Fourteen rounds. Keep score. First up, people.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "China",
+     "flag": "cn"
+    },
+    "chapter": "India vs China: *People*"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Population. India wins. By about fifty-seven million people.",
+   "props": {
+    "stat": {
+     "label": "Population (2025)",
+     "a": 1464,
+     "b": 1407,
+     "format": {
+      "suffix": "M"
+     }
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Life expectancy. People in China live almost six years longer.",
+   "props": {
+    "stat": {
+     "label": "Life expectancy (2024)",
+     "a": 72.2,
+     "b": 78.0,
+     "format": {
+      "suffix": " yrs",
+      "decimals": 1
+     }
+    },
+    "at": "China"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Age. Only seven percent of Indians are over sixty-five. In China, fifteen. India is the younger country.",
+   "props": {
+    "stat": {
+     "label": "Aged 65+ (2025)",
+     "a": 7.4,
+     "b": 14.9,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     },
+     "pick": "lower"
+    },
+    "at": "younger"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "India takes people. Two to one.",
+   "props": {}
+  },
+  {
+   "scene": "battle",
+   "text": "Next up. Money. India leads two to one.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "China",
+     "flag": "cn"
+    },
+    "chapter": "India vs China: *Money*"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Size of the economy. China is almost five times bigger.",
+   "props": {
+    "stat": {
+     "label": "Size of the economy (2025)",
+     "a": 3.96,
+     "b": 19.5,
+     "format": {
+      "prefix": "$",
+      "suffix": "T",
+      "decimals": 2
+     }
+    },
+    "at": "China"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Income per person. China again. Five times richer.",
+   "props": {
+    "stat": {
+     "label": "Income per person (2025)",
+     "a": 2702,
+     "b": 13862,
+     "format": {
+      "prefix": "$"
+     }
+    },
+    "at": "China"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Economic growth. India grows seven and a half percent a year. China, five.",
+   "props": {
+    "stat": {
+     "label": "Economic growth (2025)",
+     "a": 7.6,
+     "b": 5.0,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     }
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Exports. China sells more than four and a half times as much to the world.",
+   "props": {
+    "stat": {
+     "label": "Exports (2025)",
+     "a": 881,
+     "b": 4108,
+     "format": {
+      "prefix": "$",
+      "suffix": "B"
+     }
+    },
+    "at": "China"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Three to one for China. Overall, China leads four to three.",
+   "props": {}
+  },
+  {
+   "scene": "quiz",
+   "text": "Your turn. Three rounds. These count too. Who has more soldiers?",
+   "props": {
+    "question": "More soldiers? (2020)",
+    "format": {
+     "suffix": "M",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.07
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 2.54
+     }
+    ],
+    "pause": 2.0,
+    "chapter": "Quiz: *your* turn"
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Three point one million. China, two point five.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Workers abroad send money home. Who gets more?",
+   "props": {
+    "question": "Money sent home (2025)",
+    "format": {
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 150.7
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 30.0
+     }
+    ],
+    "pause": 2.0
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. A hundred fifty-one billion dollars. Five times more than China.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Last one. Where do more women work?",
+   "props": {
+    "question": "Women in the workforce (2025)",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 32.4
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 59.1
+     }
+    ],
+    "pause": 2.2
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "China. Almost six in ten women. In India, about one in three.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "How many did you get? India wins the quiz two to one. Overall, five all.",
+   "props": {}
+  },
+  {
+   "scene": "bubbles",
+   "text": "No points here. Just your wallet. Spend one hundred dollars in India. It feels like four hundred thirty-five.",
+   "props": {
+    "title": "What $100 feels like (2025)",
+    "format": {
+     "prefix": "$"
+    },
+    "item": {
+     "label": "India",
+     "flag": "in",
+     "value": 435
+    },
+    "at": "India",
+    "chapter": "Your *$100* there"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "In China, it feels like two hundred twelve.",
+   "props": {
+    "item": {
+     "label": "China",
+     "flag": "cn",
+     "value": 212
+    },
+    "at": "China"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "In America, just one hundred.",
+   "props": {
+    "item": {
+     "label": "USA",
+     "flag": "us",
+     "value": 100
+    },
+    "at": "America"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "Your money goes about twice as far in India as in China. Most things there simply cost less.",
+   "props": {}
+  },
+  {
+   "scene": "battle",
+   "text": "Last chapter. Daily life. Five all. Four rounds decide everything.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "China",
+     "flag": "cn"
+    },
+    "chapter": "The *decider*"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "People online. Nine in ten in China. Seven in ten in India.",
+   "props": {
+    "stat": {
+     "label": "People online (2025)",
+     "a": 70.0,
+     "b": 91.6,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     }
+    },
+    "at": "China"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Unemployment. Fewer people are out of work in India. Four point two percent against four point six.",
+   "props": {
+    "stat": {
+     "label": "Unemployment (2025)",
+     "a": 4.2,
+     "b": 4.6,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     },
+     "pick": "lower"
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Electricity per person. China uses almost six times more.",
+   "props": {
+    "stat": {
+     "label": "Electricity per person (2024)",
+     "a": 1223,
+     "b": 7038,
+     "format": {
+      "suffix": " kWh"
+     }
+    },
+    "at": "China"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Air travel. Chinese airlines carry more than three times as many passengers.",
+   "props": {
+    "stat": {
+     "label": "Air passengers (2023)",
+     "a": 180,
+     "b": 619,
+     "format": {
+      "suffix": "M"
+     }
+    },
+    "at": "Chinese"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Three to one for China.",
+   "props": {}
+  },
+  {
+   "scene": "bignumber",
+   "text": "Final score. China eight. India six.",
+   "props": {
+    "value": 8,
+    "format": {
+     "suffix": " – 6"
+    },
+    "caption": "China vs India, 14 rounds",
+    "at": "eight",
+    "chapter": "The *final* score"
+   }
+  },
+  {
+   "scene": "bignumber",
+   "text": "China wins on money today. But India is younger. And it grows faster.",
+   "props": {
+    "value": 7.6,
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "caption": "India's economic growth, 2025",
+    "at": "faster"
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or China? Comment your flag.",
+   "props": {}
+  }
+ ]
+}
