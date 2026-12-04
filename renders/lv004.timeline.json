@@ -1,0 +1,3592 @@
+{
+ "id": "lv004",
+ "long": true,
+ "title": "India \ud83c\uddee\ud83c\uddf3 was richer than China \ud83c\udde8\ud83c\uddf3 in 1990. What happened?",
+ "headline": "1990: India was *richer*",
+ "topic": "India vs China",
+ "cover": {
+  "flags": [
+   "in",
+   "cn"
+  ],
+  "vs": true,
+  "badge": "14 ROUNDS"
+ },
+ "description": "In 1990, the average Indian earned more than the average person in China. Today China is five times richer, but India still wins rounds you would not guess. Fourteen rounds, a quiz and an economy race, all with real World Bank data. India or China? Comment your flag.",
+ "tags": [
+  "india vs china",
+  "india vs china economy",
+  "india vs china comparison",
+  "china vs india 2025",
+  "india economy",
+  "china economy",
+  "india gdp",
+  "richest countries",
+  "country comparison",
+  "india china 1990"
+ ],
+ "hashtags": [
+  "india",
+  "china",
+  "indiavschina",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators (latest year with data for both countries per round, 2020-2025; income per person 1990 and 2025), data.worldbank.org",
+ "voice": "af_heart",
+ "format": "battle",
+ "music": 4,
+ "localizations": {
+  "hi": {
+   "title": "1990 \u092e\u0947\u0902 \u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 \u091a\u0940\u0928 \ud83c\udde8\ud83c\uddf3 \u0938\u0947 \u0905\u092e\u0940\u0930 \u0925\u093e\u0964 \u092b\u093f\u0930 \u0915\u094d\u092f\u093e \u0939\u0941\u0906?",
+   "description": "1990 \u092e\u0947\u0902 \u0914\u0938\u0924 \u092d\u093e\u0930\u0924\u0940\u092f \u091a\u0940\u0928 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0915\u092e\u093e\u0924\u093e \u0925\u093e\u0964 \u0906\u091c \u091a\u0940\u0928 \u092a\u093e\u0901\u091a \u0917\u0941\u0928\u093e \u0905\u092e\u0940\u0930 \u0939\u0948\u0964 14 \u0930\u093e\u0909\u0902\u0921, \u0905\u0938\u0932\u0940 \u0935\u093f\u0936\u094d\u0935 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u092d\u093e\u0930\u0924 \u092f\u093e \u091a\u0940\u0928? \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "In 1990, India was richer than China.",
+   "props": {
+    "kicker": "Income per person, 1990",
+    "big": 371,
+    "format": {
+     "prefix": "$"
+    },
+    "sub": "China: $319",
+    "flag": "in"
+   },
+   "start": 0.05,
+   "end": 2.285,
+   "words": [
+    {
+     "word": "In",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "1990,",
+     "start": 0.14,
+     "end": 0.42
+    },
+    {
+     "word": "India",
+     "start": 0.92,
+     "end": 1.18
+    },
+    {
+     "word": "was",
+     "start": 1.18,
+     "end": 1.38
+    },
+    {
+     "word": "richer",
+     "start": 1.38,
+     "end": 1.5
+    },
+    {
+     "word": "than",
+     "start": 1.5,
+     "end": 1.78
+    },
+    {
+     "word": "China.",
+     "start": 1.78,
+     "end": 1.94
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "text": "Today, China is five times richer. So what happened? And where does India still win?",
+   "props": {
+    "kicker": "Income per person, 2025",
+    "big": 13862,
+    "format": {
+     "prefix": "$"
+    },
+    "sub": "India: $2,702",
+    "flag": "cn"
+   },
+   "start": 2.345,
+   "end": 6.871,
+   "words": [
+    {
+     "word": "Today,",
+     "start": 2.36,
+     "end": 2.56
+    },
+    {
+     "word": "China",
+     "start": 2.8,
+     "end": 3.1
+    },
+    {
+     "word": "is",
+     "start": 3.1,
+     "end": 3.24
+    },
+    {
+     "word": "five",
+     "start": 3.24,
+     "end": 3.5
+    },
+    {
+     "word": "times",
+     "start": 3.5,
+     "end": 3.82
+    },
+    {
+     "word": "richer.",
+     "start": 3.82,
+     "end": 4.08
+    },
+    {
+     "word": "So",
+     "start": 4.62,
+     "end": 4.66
+    },
+    {
+     "word": "what",
+     "start": 4.66,
+     "end": 4.8
+    },
+    {
+     "word": "happened?",
+     "start": 4.8,
+     "end": 5.1
+    },
+    {
+     "word": "And",
+     "start": 5.36,
+     "end": 5.4
+    },
+    {
+     "word": "where",
+     "start": 5.4,
+     "end": 5.58
+    },
+    {
+     "word": "does",
+     "start": 5.58,
+     "end": 5.74
+    },
+    {
+     "word": "India",
+     "start": 5.74,
+     "end": 5.98
+    },
+    {
+     "word": "still",
+     "start": 5.98,
+     "end": 6.34
+    },
+    {
+     "word": "win?",
+     "start": 6.34,
+     "end": 6.62
+    }
+   ]
+  },
+  {
+   "scene": "thennow",
+   "text": "Start with one number. In 1990, the average Indian made three hundred seventy-one dollars a year.",
+   "props": {
+    "label": "Income per person, India",
+    "flag": "in",
+    "then": {
+     "year": 1990,
+     "value": 371
+    },
+    "now": {
+     "year": 2025,
+     "value": 2702
+    },
+    "format": {
+     "prefix": "$"
+    },
+    "good": true,
+    "chapter": "1990: India was *richer*"
+   },
+   "start": 6.931,
+   "end": 11.577,
+   "words": [
+    {
+     "word": "Start",
+     "start": 6.92,
+     "end": 7.12
+    },
+    {
+     "word": "with",
+     "start": 7.12,
+     "end": 7.32
+    },
+    {
+     "word": "one",
+     "start": 7.32,
+     "end": 7.48
+    },
+    {
+     "word": "number.",
+     "start": 7.48,
+     "end": 7.74
+    },
+    {
+     "word": "In",
+     "start": 8.3,
+     "end": 8.34
+    },
+    {
+     "word": "1990,",
+     "start": 8.34,
+     "end": 8.82
+    },
+    {
+     "word": "the",
+     "start": 9.16,
+     "end": 9.22
+    },
+    {
+     "word": "average",
+     "start": 9.22,
+     "end": 9.4
+    },
+    {
+     "word": "Indian",
+     "start": 9.4,
+     "end": 9.68
+    },
+    {
+     "word": "made",
+     "start": 9.68,
+     "end": 9.98
+    },
+    {
+     "word": "three",
+     "start": 9.98,
+     "end": 10.15
+    },
+    {
+     "word": "hundred",
+     "start": 10.15,
+     "end": 10.32
+    },
+    {
+     "word": "seventy-one",
+     "start": 10.32,
+     "end": 10.49
+    },
+    {
+     "word": "dollars",
+     "start": 10.49,
+     "end": 10.66
+    },
+    {
+     "word": "a",
+     "start": 10.66,
+     "end": 11.18
+    },
+    {
+     "word": "year.",
+     "start": 11.18,
+     "end": 11.36
+    }
+   ]
+  },
+  {
+   "scene": "thennow",
+   "text": "Today, two thousand seven hundred. More than seven times more.",
+   "props": {
+    "reveal": true
+   },
+   "start": 11.637,
+   "end": 14.363,
+   "words": [
+    {
+     "word": "Today,",
+     "start": 11.66,
+     "end": 11.78
+    },
+    {
+     "word": "two",
+     "start": 11.78,
+     "end": 12.09
+    },
+    {
+     "word": "thousand",
+     "start": 12.09,
+     "end": 12.4
+    },
+    {
+     "word": "seven",
+     "start": 12.4,
+     "end": 12.71
+    },
+    {
+     "word": "hundred.",
+     "start": 12.71,
+     "end": 13.02
+    },
+    {
+     "word": "More",
+     "start": 13.02,
+     "end": 13.2
+    },
+    {
+     "word": "than",
+     "start": 13.2,
+     "end": 13.34
+    },
+    {
+     "word": "seven",
+     "start": 13.34,
+     "end": 13.62
+    },
+    {
+     "word": "times",
+     "start": 13.62,
+     "end": 13.84
+    },
+    {
+     "word": "more.",
+     "start": 13.84,
+     "end": 14.12
+    }
+   ]
+  },
+  {
+   "scene": "thennow",
+   "text": "In China, the average person made three hundred nineteen.",
+   "props": {
+    "label": "Income per person, China",
+    "flag": "cn",
+    "then": {
+     "year": 1990,
+     "value": 319
+    },
+    "now": {
+     "year": 2025,
+     "value": 13862
+    },
+    "format": {
+     "prefix": "$"
+    },
+    "good": true
+   },
+   "start": 14.423,
+   "end": 17.577,
+   "words": [
+    {
+     "word": "In",
+     "start": 14.46,
+     "end": 14.5
+    },
+    {
+     "word": "China,",
+     "start": 14.5,
+     "end": 14.66
+    },
+    {
+     "word": "the",
+     "start": 15.04,
+     "end": 15.14
+    },
+    {
+     "word": "average",
+     "start": 15.14,
+     "end": 15.3
+    },
+    {
+     "word": "person",
+     "start": 15.3,
+     "end": 15.68
+    },
+    {
+     "word": "made",
+     "start": 15.68,
+     "end": 15.94
+    },
+    {
+     "word": "three",
+     "start": 15.94,
+     "end": 16.493
+    },
+    {
+     "word": "hundred",
+     "start": 16.493,
+     "end": 17.047
+    },
+    {
+     "word": "nineteen.",
+     "start": 17.047,
+     "end": 17.6
+    }
+   ]
+  },
+  {
+   "scene": "thennow",
+   "text": "Today, almost fourteen thousand. More than forty-three times more.",
+   "props": {
+    "reveal": true
+   },
+   "start": 17.637,
+   "end": 21.407,
+   "words": [
+    {
+     "word": "Today,",
+     "start": 17.6,
+     "end": 17.82
+    },
+    {
+     "word": "almost",
+     "start": 17.92,
+     "end": 18.34
+    },
+    {
+     "word": "fourteen",
+     "start": 18.34,
+     "end": 19.06
+    },
+    {
+     "word": "thousand.",
+     "start": 19.06,
+     "end": 19.78
+    },
+    {
+     "word": "More",
+     "start": 19.78,
+     "end": 19.94
+    },
+    {
+     "word": "than",
+     "start": 19.94,
+     "end": 20.12
+    },
+    {
+     "word": "forty-three",
+     "start": 20.12,
+     "end": 20.4
+    },
+    {
+     "word": "times",
+     "start": 20.4,
+     "end": 20.82
+    },
+    {
+     "word": "more.",
+     "start": 20.82,
+     "end": 21.12
+    }
+   ]
+  },
+  {
+   "scene": "race",
+   "text": "Now watch it happen. The biggest economies on earth since 1990.",
+   "props": {
+    "title": "Biggest economies",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "years": [
+     1990,
+     1991,
+     1992,
+     1993,
+     1994,
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "focus": "India",
+    "show": 6,
+    "to": 1990,
+    "items": [
+     {
+      "label": "USA",
+      "flag": "us",
+      "values": [
+       5.96,
+       6.16,
+       6.52,
+       6.86,
+       7.29,
+       7.64,
+       8.07,
+       8.58,
+       9.06,
+       9.63,
+       10.25,
+       10.58,
+       10.93,
+       11.46,
+       12.22,
+       13.04,
+       13.82,
+       14.47,
+       14.77,
+       14.48,
+       15.05,
+       15.6,
+       16.25,
+       16.88,
+       17.61,
+       18.3,
+       18.8,
+       19.61,
+       20.66,
+       21.54,
+       21.38,
+       23.73,
+       26.05,
+       27.81,
+       29.3,
+       30.77
+      ]
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "values": [
+       3.25,
+       3.72,
+       4.06,
+       4.63,
+       5.1,
+       5.64,
+       5.02,
+       4.58,
+       4.15,
+       4.69,
+       5.04,
+       4.44,
+       4.25,
+       4.57,
+       4.94,
+       4.88,
+       4.65,
+       4.62,
+       5.16,
+       5.34,
+       5.81,
+       6.28,
+       6.33,
+       5.27,
+       4.99,
+       4.53,
+       5.11,
+       5.04,
+       5.15,
+       5.25,
+       5.19,
+       5.23,
+       4.45,
+       4.38,
+       4.19,
+       4.44
+      ]
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "values": [
+       1.78,
+       1.88,
+       2.14,
+       2.08,
+       2.22,
+       2.59,
+       2.51,
+       2.22,
+       2.25,
+       2.21,
+       1.97,
+       1.97,
+       2.1,
+       2.53,
+       2.85,
+       2.89,
+       3.05,
+       3.48,
+       3.81,
+       3.48,
+       3.47,
+       3.82,
+       3.6,
+       3.81,
+       3.96,
+       3.43,
+       3.54,
+       3.77,
+       4.06,
+       3.96,
+       3.94,
+       4.36,
+       4.2,
+       4.56,
+       4.69,
+       5.05
+      ]
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "values": [
+       1.09,
+       1.14,
+       1.18,
+       1.06,
+       1.14,
+       1.35,
+       1.43,
+       1.57,
+       1.66,
+       1.69,
+       1.67,
+       1.66,
+       1.79,
+       2.06,
+       2.43,
+       2.55,
+       2.72,
+       3.1,
+       2.95,
+       2.43,
+       2.5,
+       2.68,
+       2.72,
+       2.8,
+       3.09,
+       2.95,
+       2.71,
+       2.7,
+       2.9,
+       2.88,
+       2.72,
+       3.19,
+       3.18,
+       3.42,
+       3.7,
+       4.0
+      ]
+     },
+     {
+      "label": "France",
+      "flag": "fr",
+      "values": [
+       1.26,
+       1.26,
+       1.39,
+       1.31,
+       1.39,
+       1.6,
+       1.6,
+       1.45,
+       1.5,
+       1.49,
+       1.36,
+       1.37,
+       1.49,
+       1.84,
+       2.11,
+       2.19,
+       2.32,
+       2.66,
+       2.93,
+       2.7,
+       2.65,
+       2.87,
+       2.68,
+       2.82,
+       2.86,
+       2.44,
+       2.47,
+       2.59,
+       2.78,
+       2.72,
+       2.65,
+       2.97,
+       2.79,
+       3.06,
+       3.16,
+       3.37
+      ]
+     },
+     {
+      "label": "Italy",
+      "flag": "it",
+      "values": [
+       1.18,
+       1.25,
+       1.32,
+       1.07,
+       1.1,
+       1.18,
+       1.31,
+       1.24,
+       1.27,
+       1.26,
+       1.15,
+       1.17,
+       1.28,
+       1.58,
+       1.81,
+       1.86,
+       1.96,
+       2.22,
+       2.42,
+       2.21,
+       2.14,
+       2.31,
+       2.1,
+       2.15,
+       2.17,
+       1.85,
+       1.89,
+       1.97,
+       2.1,
+       2.02,
+       1.91,
+       2.18,
+       2.1,
+       2.32,
+       2.38,
+       2.55
+      ]
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "values": [
+       0.36,
+       0.38,
+       0.43,
+       0.45,
+       0.57,
+       0.74,
+       0.87,
+       0.97,
+       1.04,
+       1.1,
+       1.22,
+       1.36,
+       1.49,
+       1.68,
+       1.98,
+       2.32,
+       2.79,
+       3.6,
+       4.67,
+       5.19,
+       6.19,
+       7.67,
+       8.67,
+       9.74,
+       10.67,
+       11.28,
+       11.46,
+       12.54,
+       14.15,
+       14.56,
+       15.0,
+       18.2,
+       18.32,
+       18.27,
+       18.73,
+       19.5
+      ]
+     },
+     {
+      "label": "India",
+      "flag": "in",
+      "values": [
+       0.32,
+       0.27,
+       0.29,
+       0.28,
+       0.33,
+       0.36,
+       0.39,
+       0.42,
+       0.42,
+       0.46,
+       0.47,
+       0.49,
+       0.51,
+       0.61,
+       0.71,
+       0.82,
+       0.94,
+       1.22,
+       1.2,
+       1.34,
+       1.68,
+       1.82,
+       1.83,
+       1.86,
+       2.04,
+       2.1,
+       2.29,
+       2.65,
+       2.7,
+       2.84,
+       2.67,
+       3.17,
+       3.25,
+       3.5,
+       3.76,
+       3.96
+      ]
+     },
+     {
+      "label": "Brazil",
+      "flag": "br",
+      "values": [
+       0.38,
+       0.34,
+       0.33,
+       0.37,
+       0.53,
+       0.77,
+       0.85,
+       0.88,
+       0.86,
+       0.6,
+       0.66,
+       0.56,
+       0.51,
+       0.56,
+       0.67,
+       0.89,
+       1.11,
+       1.4,
+       1.7,
+       1.67,
+       2.21,
+       2.62,
+       2.47,
+       2.47,
+       2.46,
+       1.8,
+       1.8,
+       2.06,
+       1.92,
+       1.87,
+       1.48,
+       1.67,
+       1.95,
+       2.19,
+       2.19,
+       2.28
+      ]
+     },
+     {
+      "label": "Canada",
+      "flag": "ca",
+      "values": [
+       0.6,
+       0.61,
+       0.59,
+       0.58,
+       0.58,
+       0.61,
+       0.63,
+       0.65,
+       0.63,
+       0.68,
+       0.74,
+       0.74,
+       0.76,
+       0.9,
+       1.03,
+       1.17,
+       1.32,
+       1.47,
+       1.55,
+       1.37,
+       1.62,
+       1.79,
+       1.83,
+       1.85,
+       1.81,
+       1.56,
+       1.53,
+       1.65,
+       1.73,
+       1.74,
+       1.66,
+       2.02,
+       2.2,
+       2.2,
+       2.27,
+       2.32
+      ]
+     }
+    ],
+    "chapter": "The *economy* race"
+   },
+   "start": 21.467,
+   "end": 24.964,
+   "words": [
+    {
+     "word": "Now",
+     "start": 21.52,
+     "end": 21.62
+    },
+    {
+     "word": "watch",
+     "start": 21.62,
+     "end": 21.88
+    },
+    {
+     "word": "it",
+     "start": 21.88,
+     "end": 22.02
+    },
+    {
+     "word": "happen.",
+     "start": 22.02,
+     "end": 22.22
+    },
+    {
+     "word": "The",
+     "start": 22.62,
+     "end": 22.64
+    },
+    {
+     "word": "biggest",
+     "start": 22.64,
+     "end": 22.84
+    },
+    {
+     "word": "economies",
+     "start": 22.84,
+     "end": 23.14
+    },
+    {
+     "word": "on",
+     "start": 23.14,
+     "end": 23.46
+    },
+    {
+     "word": "earth",
+     "start": 23.46,
+     "end": 23.66
+    },
+    {
+     "word": "since",
+     "start": 23.66,
+     "end": 23.94
+    },
+    {
+     "word": "1990.",
+     "start": 23.94,
+     "end": 24.48
+    }
+   ]
+  },
+  {
+   "scene": "race",
+   "text": "In 1990, neither India nor China makes the top ten.",
+   "props": {
+    "to": 1993
+   },
+   "start": 25.024,
+   "end": 28.209,
+   "words": [
+    {
+     "word": "In",
+     "start": 25.02,
+     "end": 25.12
+    },
+    {
+     "word": "1990,",
+     "start": 25.12,
+     "end": 25.46
+    },
+    {
+     "word": "neither",
+     "start": 25.94,
+     "end": 26.18
+    },
+    {
+     "word": "India",
+     "start": 26.18,
+     "end": 26.5
+    },
+    {
+     "word": "nor",
+     "start": 26.5,
+     "end": 26.86
+    },
+    {
+     "word": "China",
+     "start": 26.86,
+     "end": 27.14
+    },
+    {
+     "word": "makes",
+     "start": 27.14,
+     "end": 27.38
+    },
+    {
+     "word": "the",
+     "start": 27.38,
+     "end": 27.54
+    },
+    {
+     "word": "top",
+     "start": 27.54,
+     "end": 27.68
+    },
+    {
+     "word": "ten.",
+     "start": 27.68,
+     "end": 27.96
+    }
+   ]
+  },
+  {
+   "scene": "race",
+   "text": "China breaks in first. By 2000, it is number six.",
+   "props": {
+    "to": 2000
+   },
+   "start": 28.269,
+   "end": 31.27,
+   "words": [
+    {
+     "word": "China",
+     "start": 27.96,
+     "end": 28.38
+    },
+    {
+     "word": "breaks",
+     "start": 28.38,
+     "end": 28.72
+    },
+    {
+     "word": "in",
+     "start": 28.72,
+     "end": 28.9
+    },
+    {
+     "word": "first.",
+     "start": 28.9,
+     "end": 29.12
+    },
+    {
+     "word": "By",
+     "start": 29.5,
+     "end": 29.58
+    },
+    {
+     "word": "2000,",
+     "start": 29.58,
+     "end": 29.76
+    },
+    {
+     "word": "it",
+     "start": 30.26,
+     "end": 30.32
+    },
+    {
+     "word": "is",
+     "start": 30.32,
+     "end": 30.4
+    },
+    {
+     "word": "number",
+     "start": 30.4,
+     "end": 30.56
+    },
+    {
+     "word": "six.",
+     "start": 30.56,
+     "end": 31.02
+    }
+   ]
+  },
+  {
+   "scene": "race",
+   "text": "From 2003 to 2007, it grew more than ten percent every single year.",
+   "props": {
+    "to": 2007
+   },
+   "start": 31.33,
+   "end": 35.431,
+   "words": [
+    {
+     "word": "From",
+     "start": 31.38,
+     "end": 31.42
+    },
+    {
+     "word": "2003",
+     "start": 31.42,
+     "end": 31.76
+    },
+    {
+     "word": "to",
+     "start": 31.76,
+     "end": 32.26
+    },
+    {
+     "word": "2007,",
+     "start": 32.26,
+     "end": 32.92
+    },
+    {
+     "word": "it",
+     "start": 33.12,
+     "end": 33.18
+    },
+    {
+     "word": "grew",
+     "start": 33.18,
+     "end": 33.34
+    },
+    {
+     "word": "more",
+     "start": 33.34,
+     "end": 33.56
+    },
+    {
+     "word": "than",
+     "start": 33.56,
+     "end": 33.68
+    },
+    {
+     "word": "ten",
+     "start": 33.68,
+     "end": 33.93
+    },
+    {
+     "word": "percent",
+     "start": 33.93,
+     "end": 34.18
+    },
+    {
+     "word": "every",
+     "start": 34.18,
+     "end": 34.64
+    },
+    {
+     "word": "single",
+     "start": 34.64,
+     "end": 34.88
+    },
+    {
+     "word": "year.",
+     "start": 34.88,
+     "end": 35.24
+    }
+   ]
+  },
+  {
+   "scene": "race",
+   "text": "In 2010, China passes Japan. Number two in the world.",
+   "props": {
+    "to": 2010
+   },
+   "start": 35.491,
+   "end": 39.071,
+   "words": [
+    {
+     "word": "In",
+     "start": 35.52,
+     "end": 35.56
+    },
+    {
+     "word": "2010,",
+     "start": 35.56,
+     "end": 35.9
+    },
+    {
+     "word": "China",
+     "start": 36.46,
+     "end": 36.74
+    },
+    {
+     "word": "passes",
+     "start": 36.74,
+     "end": 36.98
+    },
+    {
+     "word": "Japan.",
+     "start": 36.98,
+     "end": 37.24
+    },
+    {
+     "word": "Number",
+     "start": 37.86,
+     "end": 38.0
+    },
+    {
+     "word": "two",
+     "start": 38.0,
+     "end": 38.26
+    },
+    {
+     "word": "in",
+     "start": 38.26,
+     "end": 38.46
+    },
+    {
+     "word": "the",
+     "start": 38.46,
+     "end": 38.56
+    },
+    {
+     "word": "world.",
+     "start": 38.56,
+     "end": 38.82
+    }
+   ]
+  },
+  {
+   "scene": "race",
+   "text": "India climbs slower. In 2022, it passes Britain.",
+   "props": {
+    "to": 2022
+   },
+   "start": 39.131,
+   "end": 42.165,
+   "words": [
+    {
+     "word": "India",
+     "start": 39.14,
+     "end": 39.36
+    },
+    {
+     "word": "climbs",
+     "start": 39.36,
+     "end": 39.6
+    },
+    {
+     "word": "slower.",
+     "start": 39.6,
+     "end": 40.0
+    },
+    {
+     "word": "In",
+     "start": 40.44,
+     "end": 40.48
+    },
+    {
+     "word": "2022,",
+     "start": 40.48,
+     "end": 40.8
+    },
+    {
+     "word": "it",
+     "start": 40.8,
+     "end": 41.36
+    },
+    {
+     "word": "passes",
+     "start": 41.36,
+     "end": 41.6
+    },
+    {
+     "word": "Britain.",
+     "start": 41.6,
+     "end": 41.88
+    }
+   ]
+  },
+  {
+   "scene": "race",
+   "text": "But in 2025, Britain is back ahead. By less than fifty billion dollars.",
+   "props": {
+    "to": 2025
+   },
+   "start": 42.225,
+   "end": 46.379,
+   "words": [
+    {
+     "word": "But",
+     "start": 42.26,
+     "end": 42.28
+    },
+    {
+     "word": "in",
+     "start": 42.28,
+     "end": 42.38
+    },
+    {
+     "word": "2025,",
+     "start": 42.38,
+     "end": 42.84
+    },
+    {
+     "word": "Britain",
+     "start": 42.84,
+     "end": 43.62
+    },
+    {
+     "word": "is",
+     "start": 43.62,
+     "end": 43.82
+    },
+    {
+     "word": "back",
+     "start": 43.82,
+     "end": 44.02
+    },
+    {
+     "word": "ahead.",
+     "start": 44.02,
+     "end": 44.28
+    },
+    {
+     "word": "By",
+     "start": 44.66,
+     "end": 44.72
+    },
+    {
+     "word": "less",
+     "start": 44.72,
+     "end": 44.9
+    },
+    {
+     "word": "than",
+     "start": 44.9,
+     "end": 45.1
+    },
+    {
+     "word": "fifty",
+     "start": 45.1,
+     "end": 45.46
+    },
+    {
+     "word": "billion",
+     "start": 45.46,
+     "end": 45.62
+    },
+    {
+     "word": "dollars.",
+     "start": 45.62,
+     "end": 46.36
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Now the battle. Fourteen rounds. Keep score. First up, people.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "China",
+     "flag": "cn"
+    },
+    "chapter": "India vs China: *People*"
+   },
+   "start": 46.439,
+   "end": 49.988,
+   "words": [
+    {
+     "word": "Now",
+     "start": 46.36,
+     "end": 46.58
+    },
+    {
+     "word": "the",
+     "start": 46.58,
+     "end": 46.74
+    },
+    {
+     "word": "battle.",
+     "start": 46.74,
+     "end": 46.88
+    },
+    {
+     "word": "Fourteen",
+     "start": 46.88,
+     "end": 47.6
+    },
+    {
+     "word": "rounds.",
+     "start": 47.6,
+     "end": 48.04
+    },
+    {
+     "word": "Keep",
+     "start": 48.38,
+     "end": 48.44
+    },
+    {
+     "word": "score.",
+     "start": 48.44,
+     "end": 48.78
+    },
+    {
+     "word": "First",
+     "start": 49.22,
+     "end": 49.22
+    },
+    {
+     "word": "up,",
+     "start": 49.22,
+     "end": 49.44
+    },
+    {
+     "word": "people.",
+     "start": 49.44,
+     "end": 49.68
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Population. India wins. By about fifty-seven million people.",
+   "props": {
+    "stat": {
+     "label": "Population (2025)",
+     "a": 1464,
+     "b": 1407,
+     "format": {
+      "suffix": "M"
+     }
+    },
+    "at": "India"
+   },
+   "start": 50.048,
+   "end": 53.984,
+   "words": [
+    {
+     "word": "Population.",
+     "start": 50.048,
+     "end": 51.46
+    },
+    {
+     "word": "India",
+     "start": 51.46,
+     "end": 51.46
+    },
+    {
+     "word": "wins.",
+     "start": 51.46,
+     "end": 51.7
+    },
+    {
+     "word": "By",
+     "start": 52.3,
+     "end": 52.32
+    },
+    {
+     "word": "about",
+     "start": 52.32,
+     "end": 52.48
+    },
+    {
+     "word": "fifty-seven",
+     "start": 52.48,
+     "end": 52.94
+    },
+    {
+     "word": "million",
+     "start": 52.94,
+     "end": 53.28
+    },
+    {
+     "word": "people.",
+     "start": 53.28,
+     "end": 53.68
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Life expectancy. People in China live almost six years longer.",
+   "props": {
+    "stat": {
+     "label": "Life expectancy (2024)",
+     "a": 72.2,
+     "b": 78.0,
+     "format": {
+      "suffix": " yrs",
+      "decimals": 1
+     }
+    },
+    "at": "China"
+   },
+   "start": 54.044,
+   "end": 57.116,
+   "words": [
+    {
+     "word": "Life",
+     "start": 54.12,
+     "end": 54.2
+    },
+    {
+     "word": "expectancy.",
+     "start": 54.2,
+     "end": 54.46
+    },
+    {
+     "word": "People",
+     "start": 55.04,
+     "end": 55.1
+    },
+    {
+     "word": "in",
+     "start": 55.1,
+     "end": 55.32
+    },
+    {
+     "word": "China",
+     "start": 55.32,
+     "end": 55.48
+    },
+    {
+     "word": "live",
+     "start": 55.48,
+     "end": 55.76
+    },
+    {
+     "word": "almost",
+     "start": 55.76,
+     "end": 56.02
+    },
+    {
+     "word": "six",
+     "start": 56.02,
+     "end": 56.28
+    },
+    {
+     "word": "years",
+     "start": 56.28,
+     "end": 56.48
+    },
+    {
+     "word": "longer.",
+     "start": 56.48,
+     "end": 56.8
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Age. Only seven percent of Indians are over sixty-five. In China, fifteen. India is the younger country.",
+   "props": {
+    "stat": {
+     "label": "Aged 65+ (2025)",
+     "a": 7.4,
+     "b": 14.9,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     },
+     "pick": "lower"
+    },
+    "at": "younger"
+   },
+   "start": 57.176,
+   "end": 63.213,
+   "words": [
+    {
+     "word": "Age.",
+     "start": 57.22,
+     "end": 57.28
+    },
+    {
+     "word": "Only",
+     "start": 57.28,
+     "end": 57.92
+    },
+    {
+     "word": "seven",
+     "start": 57.92,
+     "end": 58.23
+    },
+    {
+     "word": "percent",
+     "start": 58.23,
+     "end": 58.54
+    },
+    {
+     "word": "of",
+     "start": 58.54,
+     "end": 58.68
+    },
+    {
+     "word": "Indians",
+     "start": 58.68,
+     "end": 58.82
+    },
+    {
+     "word": "are",
+     "start": 58.82,
+     "end": 59.1
+    },
+    {
+     "word": "over",
+     "start": 59.1,
+     "end": 59.3
+    },
+    {
+     "word": "sixty-five.",
+     "start": 59.3,
+     "end": 60.24
+    },
+    {
+     "word": "In",
+     "start": 60.24,
+     "end": 60.34
+    },
+    {
+     "word": "China,",
+     "start": 60.34,
+     "end": 60.5
+    },
+    {
+     "word": "fifteen.",
+     "start": 60.5,
+     "end": 61.66
+    },
+    {
+     "word": "India",
+     "start": 61.66,
+     "end": 62.0
+    },
+    {
+     "word": "is",
+     "start": 62.0,
+     "end": 62.22
+    },
+    {
+     "word": "the",
+     "start": 62.22,
+     "end": 62.32
+    },
+    {
+     "word": "younger",
+     "start": 62.32,
+     "end": 62.48
+    },
+    {
+     "word": "country.",
+     "start": 62.48,
+     "end": 62.88
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "India takes people. Two to one.",
+   "props": {},
+   "start": 63.273,
+   "end": 65.168,
+   "words": [
+    {
+     "word": "India",
+     "start": 63.44,
+     "end": 63.58
+    },
+    {
+     "word": "takes",
+     "start": 63.58,
+     "end": 63.96
+    },
+    {
+     "word": "people.",
+     "start": 63.96,
+     "end": 64.28
+    },
+    {
+     "word": "Two",
+     "start": 64.28,
+     "end": 64.64
+    },
+    {
+     "word": "to",
+     "start": 64.64,
+     "end": 64.76
+    },
+    {
+     "word": "one.",
+     "start": 64.76,
+     "end": 64.94
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Next up. Money. India leads two to one.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "China",
+     "flag": "cn"
+    },
+    "chapter": "India vs China: *Money*"
+   },
+   "start": 65.228,
+   "end": 67.826,
+   "words": [
+    {
+     "word": "Next",
+     "start": 65.24,
+     "end": 65.36
+    },
+    {
+     "word": "up.",
+     "start": 65.36,
+     "end": 65.62
+    },
+    {
+     "word": "Money.",
+     "start": 65.84,
+     "end": 66.06
+    },
+    {
+     "word": "India",
+     "start": 66.76,
+     "end": 66.76
+    },
+    {
+     "word": "leads",
+     "start": 66.76,
+     "end": 66.98
+    },
+    {
+     "word": "two",
+     "start": 66.98,
+     "end": 67.26
+    },
+    {
+     "word": "to",
+     "start": 67.26,
+     "end": 67.38
+    },
+    {
+     "word": "one.",
+     "start": 67.38,
+     "end": 67.58
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Size of the economy. China is almost five times bigger.",
+   "props": {
+    "stat": {
+     "label": "Size of the economy (2025)",
+     "a": 3.96,
+     "b": 19.5,
+     "format": {
+      "prefix": "$",
+      "suffix": "T",
+      "decimals": 2
+     }
+    },
+    "at": "China"
+   },
+   "start": 67.886,
+   "end": 70.774,
+   "words": [
+    {
+     "word": "Size",
+     "start": 67.9,
+     "end": 68.02
+    },
+    {
+     "word": "of",
+     "start": 68.02,
+     "end": 68.28
+    },
+    {
+     "word": "the",
+     "start": 68.28,
+     "end": 68.34
+    },
+    {
+     "word": "economy.",
+     "start": 68.34,
+     "end": 68.58
+    },
+    {
+     "word": "China",
+     "start": 69.04,
+     "end": 69.14
+    },
+    {
+     "word": "is",
+     "start": 69.14,
+     "end": 69.42
+    },
+    {
+     "word": "almost",
+     "start": 69.42,
+     "end": 69.6
+    },
+    {
+     "word": "five",
+     "start": 69.6,
+     "end": 69.94
+    },
+    {
+     "word": "times",
+     "start": 69.94,
+     "end": 70.22
+    },
+    {
+     "word": "bigger.",
+     "start": 70.22,
+     "end": 70.46
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Income per person. China again. Five times richer.",
+   "props": {
+    "stat": {
+     "label": "Income per person (2025)",
+     "a": 2702,
+     "b": 13862,
+     "format": {
+      "prefix": "$"
+     }
+    },
+    "at": "China"
+   },
+   "start": 70.834,
+   "end": 73.922,
+   "words": [
+    {
+     "word": "Income",
+     "start": 70.86,
+     "end": 70.98
+    },
+    {
+     "word": "per",
+     "start": 70.98,
+     "end": 71.3
+    },
+    {
+     "word": "person.",
+     "start": 71.3,
+     "end": 71.54
+    },
+    {
+     "word": "China",
+     "start": 72.1,
+     "end": 72.1
+    },
+    {
+     "word": "again.",
+     "start": 72.1,
+     "end": 72.42
+    },
+    {
+     "word": "Five",
+     "start": 72.86,
+     "end": 72.96
+    },
+    {
+     "word": "times",
+     "start": 72.96,
+     "end": 73.36
+    },
+    {
+     "word": "richer.",
+     "start": 73.36,
+     "end": 73.56
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Economic growth. India grows seven and a half percent a year. China, five.",
+   "props": {
+    "stat": {
+     "label": "Economic growth (2025)",
+     "a": 7.6,
+     "b": 5.0,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     }
+    },
+    "at": "India"
+   },
+   "start": 73.982,
+   "end": 78.625,
+   "words": [
+    {
+     "word": "Economic",
+     "start": 74.22,
+     "end": 74.22
+    },
+    {
+     "word": "growth.",
+     "start": 74.22,
+     "end": 74.68
+    },
+    {
+     "word": "India",
+     "start": 75.26,
+     "end": 75.44
+    },
+    {
+     "word": "grows",
+     "start": 75.44,
+     "end": 75.7
+    },
+    {
+     "word": "seven",
+     "start": 75.7,
+     "end": 75.904
+    },
+    {
+     "word": "and",
+     "start": 75.904,
+     "end": 76.108
+    },
+    {
+     "word": "a",
+     "start": 76.108,
+     "end": 76.312
+    },
+    {
+     "word": "half",
+     "start": 76.312,
+     "end": 76.516
+    },
+    {
+     "word": "percent",
+     "start": 76.516,
+     "end": 76.72
+    },
+    {
+     "word": "a",
+     "start": 76.72,
+     "end": 76.88
+    },
+    {
+     "word": "year.",
+     "start": 76.88,
+     "end": 77.06
+    },
+    {
+     "word": "China,",
+     "start": 77.06,
+     "end": 78.16
+    },
+    {
+     "word": "five.",
+     "start": 78.16,
+     "end": 78.32
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Exports. China sells more than four and a half times as much to the world.",
+   "props": {
+    "stat": {
+     "label": "Exports (2025)",
+     "a": 881,
+     "b": 4108,
+     "format": {
+      "prefix": "$",
+      "suffix": "B"
+     }
+    },
+    "at": "China"
+   },
+   "start": 78.685,
+   "end": 82.2,
+   "words": [
+    {
+     "word": "Exports.",
+     "start": 78.8,
+     "end": 78.92
+    },
+    {
+     "word": "China",
+     "start": 79.56,
+     "end": 79.66
+    },
+    {
+     "word": "sells",
+     "start": 79.66,
+     "end": 79.9
+    },
+    {
+     "word": "more",
+     "start": 79.9,
+     "end": 80.16
+    },
+    {
+     "word": "than",
+     "start": 80.16,
+     "end": 80.3
+    },
+    {
+     "word": "four",
+     "start": 80.3,
+     "end": 80.445
+    },
+    {
+     "word": "and",
+     "start": 80.445,
+     "end": 80.59
+    },
+    {
+     "word": "a",
+     "start": 80.59,
+     "end": 80.735
+    },
+    {
+     "word": "half",
+     "start": 80.735,
+     "end": 80.88
+    },
+    {
+     "word": "times",
+     "start": 80.88,
+     "end": 81.12
+    },
+    {
+     "word": "as",
+     "start": 81.12,
+     "end": 81.28
+    },
+    {
+     "word": "much",
+     "start": 81.28,
+     "end": 81.44
+    },
+    {
+     "word": "to",
+     "start": 81.44,
+     "end": 81.64
+    },
+    {
+     "word": "the",
+     "start": 81.64,
+     "end": 81.72
+    },
+    {
+     "word": "world.",
+     "start": 81.72,
+     "end": 81.94
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Three to one for China. Overall, China leads four to three.",
+   "props": {},
+   "start": 82.259,
+   "end": 85.384,
+   "words": [
+    {
+     "word": "Three",
+     "start": 82.3,
+     "end": 82.36
+    },
+    {
+     "word": "to",
+     "start": 82.36,
+     "end": 82.54
+    },
+    {
+     "word": "one",
+     "start": 82.54,
+     "end": 82.7
+    },
+    {
+     "word": "for",
+     "start": 82.7,
+     "end": 82.86
+    },
+    {
+     "word": "China.",
+     "start": 82.86,
+     "end": 83.08
+    },
+    {
+     "word": "Overall,",
+     "start": 83.52,
+     "end": 83.62
+    },
+    {
+     "word": "China",
+     "start": 84.06,
+     "end": 84.2
+    },
+    {
+     "word": "leads",
+     "start": 84.2,
+     "end": 84.5
+    },
+    {
+     "word": "four",
+     "start": 84.5,
+     "end": 84.76
+    },
+    {
+     "word": "to",
+     "start": 84.76,
+     "end": 84.92
+    },
+    {
+     "word": "three.",
+     "start": 84.92,
+     "end": 85.12
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Your turn. Three rounds. These count too. Who has more soldiers?",
+   "props": {
+    "question": "More soldiers? (2020)",
+    "format": {
+     "suffix": "M",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.07
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 2.54
+     }
+    ],
+    "pause": 2.0,
+    "chapter": "Quiz: *your* turn"
+   },
+   "start": 85.444,
+   "end": 89.054,
+   "words": [
+    {
+     "word": "Your",
+     "start": 85.52,
+     "end": 85.58
+    },
+    {
+     "word": "turn.",
+     "start": 85.58,
+     "end": 85.84
+    },
+    {
+     "word": "Three",
+     "start": 86.16,
+     "end": 86.24
+    },
+    {
+     "word": "rounds.",
+     "start": 86.24,
+     "end": 86.44
+    },
+    {
+     "word": "These",
+     "start": 86.44,
+     "end": 87.14
+    },
+    {
+     "word": "count",
+     "start": 87.14,
+     "end": 87.4
+    },
+    {
+     "word": "too.",
+     "start": 87.4,
+     "end": 87.62
+    },
+    {
+     "word": "Who",
+     "start": 87.98,
+     "end": 88.04
+    },
+    {
+     "word": "has",
+     "start": 88.04,
+     "end": 88.18
+    },
+    {
+     "word": "more",
+     "start": 88.18,
+     "end": 88.32
+    },
+    {
+     "word": "soldiers?",
+     "start": 88.32,
+     "end": 88.66
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Three point one million. China, two point five.",
+   "props": {
+    "reveal": true
+   },
+   "start": 91.114,
+   "end": 94.302,
+   "words": [
+    {
+     "word": "India.",
+     "start": 90.86,
+     "end": 91.36
+    },
+    {
+     "word": "Three",
+     "start": 91.36,
+     "end": 91.68
+    },
+    {
+     "word": "point",
+     "start": 91.68,
+     "end": 92.0
+    },
+    {
+     "word": "one",
+     "start": 92.0,
+     "end": 92.32
+    },
+    {
+     "word": "million.",
+     "start": 92.32,
+     "end": 92.5
+    },
+    {
+     "word": "China,",
+     "start": 93.12,
+     "end": 93.18
+    },
+    {
+     "word": "two",
+     "start": 93.18,
+     "end": 93.567
+    },
+    {
+     "word": "point",
+     "start": 93.567,
+     "end": 93.953
+    },
+    {
+     "word": "five.",
+     "start": 93.953,
+     "end": 94.34
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Workers abroad send money home. Who gets more?",
+   "props": {
+    "question": "Money sent home (2025)",
+    "format": {
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 150.7
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 30.0
+     }
+    ],
+    "pause": 2.0
+   },
+   "start": 94.362,
+   "end": 97.633,
+   "words": [
+    {
+     "word": "Round",
+     "start": 94.34,
+     "end": 94.48
+    },
+    {
+     "word": "two.",
+     "start": 94.48,
+     "end": 94.76
+    },
+    {
+     "word": "Workers",
+     "start": 95.36,
+     "end": 95.36
+    },
+    {
+     "word": "abroad",
+     "start": 95.36,
+     "end": 95.66
+    },
+    {
+     "word": "send",
+     "start": 95.66,
+     "end": 96.0
+    },
+    {
+     "word": "money",
+     "start": 96.0,
+     "end": 96.2
+    },
+    {
+     "word": "home.",
+     "start": 96.2,
+     "end": 96.46
+    },
+    {
+     "word": "Who",
+     "start": 96.88,
+     "end": 96.9
+    },
+    {
+     "word": "gets",
+     "start": 96.9,
+     "end": 97.02
+    },
+    {
+     "word": "more?",
+     "start": 97.02,
+     "end": 97.34
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. A hundred fifty-one billion dollars. Five times more than China.",
+   "props": {
+    "reveal": true
+   },
+   "start": 99.693,
+   "end": 103.201,
+   "words": [
+    {
+     "word": "India.",
+     "start": 99.44,
+     "end": 99.94
+    },
+    {
+     "word": "A",
+     "start": 99.94,
+     "end": 100.26
+    },
+    {
+     "word": "hundred",
+     "start": 100.26,
+     "end": 100.58
+    },
+    {
+     "word": "fifty-one",
+     "start": 100.58,
+     "end": 100.9
+    },
+    {
+     "word": "billion",
+     "start": 100.9,
+     "end": 101.3
+    },
+    {
+     "word": "dollars.",
+     "start": 101.3,
+     "end": 101.7
+    },
+    {
+     "word": "Five",
+     "start": 102.0,
+     "end": 102.14
+    },
+    {
+     "word": "times",
+     "start": 102.14,
+     "end": 102.3
+    },
+    {
+     "word": "more",
+     "start": 102.3,
+     "end": 102.54
+    },
+    {
+     "word": "than",
+     "start": 102.54,
+     "end": 102.68
+    },
+    {
+     "word": "China.",
+     "start": 102.68,
+     "end": 102.84
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Last one. Where do more women work?",
+   "props": {
+    "question": "Women in the workforce (2025)",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 32.4
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 59.1
+     }
+    ],
+    "pause": 2.2
+   },
+   "start": 103.261,
+   "end": 105.074,
+   "words": [
+    {
+     "word": "Last",
+     "start": 103.3,
+     "end": 103.36
+    },
+    {
+     "word": "one.",
+     "start": 103.36,
+     "end": 103.62
+    },
+    {
+     "word": "Where",
+     "start": 104.06,
+     "end": 104.14
+    },
+    {
+     "word": "do",
+     "start": 104.14,
+     "end": 104.24
+    },
+    {
+     "word": "more",
+     "start": 104.24,
+     "end": 104.38
+    },
+    {
+     "word": "women",
+     "start": 104.38,
+     "end": 104.64
+    },
+    {
+     "word": "work?",
+     "start": 104.64,
+     "end": 104.84
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "China. Almost six in ten women. In India, about one in three.",
+   "props": {
+    "reveal": true
+   },
+   "start": 107.334,
+   "end": 110.681,
+   "words": [
+    {
+     "word": "China.",
+     "start": 106.94,
+     "end": 107.44
+    },
+    {
+     "word": "Almost",
+     "start": 107.86,
+     "end": 108.04
+    },
+    {
+     "word": "six",
+     "start": 108.04,
+     "end": 108.3
+    },
+    {
+     "word": "in",
+     "start": 108.3,
+     "end": 108.5
+    },
+    {
+     "word": "ten",
+     "start": 108.5,
+     "end": 108.66
+    },
+    {
+     "word": "women.",
+     "start": 108.66,
+     "end": 108.9
+    },
+    {
+     "word": "In",
+     "start": 109.22,
+     "end": 109.22
+    },
+    {
+     "word": "India,",
+     "start": 109.22,
+     "end": 109.52
+    },
+    {
+     "word": "about",
+     "start": 109.66,
+     "end": 109.86
+    },
+    {
+     "word": "one",
+     "start": 109.86,
+     "end": 110.12
+    },
+    {
+     "word": "in",
+     "start": 110.12,
+     "end": 110.24
+    },
+    {
+     "word": "three.",
+     "start": 110.24,
+     "end": 110.44
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "How many did you get? India wins the quiz two to one. Overall, five all.",
+   "props": {},
+   "start": 110.741,
+   "end": 115.073,
+   "words": [
+    {
+     "word": "How",
+     "start": 110.76,
+     "end": 110.88
+    },
+    {
+     "word": "many",
+     "start": 110.88,
+     "end": 111.02
+    },
+    {
+     "word": "did",
+     "start": 111.02,
+     "end": 111.22
+    },
+    {
+     "word": "you",
+     "start": 111.22,
+     "end": 111.32
+    },
+    {
+     "word": "get?",
+     "start": 111.32,
+     "end": 111.52
+    },
+    {
+     "word": "India",
+     "start": 111.88,
+     "end": 112.26
+    },
+    {
+     "word": "wins",
+     "start": 112.26,
+     "end": 112.5
+    },
+    {
+     "word": "the",
+     "start": 112.5,
+     "end": 112.7
+    },
+    {
+     "word": "quiz",
+     "start": 112.7,
+     "end": 112.82
+    },
+    {
+     "word": "two",
+     "start": 112.82,
+     "end": 113.14
+    },
+    {
+     "word": "to",
+     "start": 113.14,
+     "end": 113.24
+    },
+    {
+     "word": "one.",
+     "start": 113.24,
+     "end": 113.46
+    },
+    {
+     "word": "Overall,",
+     "start": 113.86,
+     "end": 114.02
+    },
+    {
+     "word": "five",
+     "start": 114.44,
+     "end": 114.68
+    },
+    {
+     "word": "all.",
+     "start": 114.68,
+     "end": 114.86
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "No points here. Just your wallet. Spend one hundred dollars in India. It feels like four hundred thirty-five.",
+   "props": {
+    "title": "What $100 feels like (2025)",
+    "format": {
+     "prefix": "$"
+    },
+    "item": {
+     "label": "India",
+     "flag": "in",
+     "value": 435
+    },
+    "at": "India",
+    "chapter": "Your *$100* there"
+   },
+   "start": 115.133,
+   "end": 120.298,
+   "words": [
+    {
+     "word": "No",
+     "start": 115.14,
+     "end": 115.24
+    },
+    {
+     "word": "points",
+     "start": 115.24,
+     "end": 115.52
+    },
+    {
+     "word": "here.",
+     "start": 115.52,
+     "end": 115.78
+    },
+    {
+     "word": "Just",
+     "start": 115.78,
+     "end": 116.26
+    },
+    {
+     "word": "your",
+     "start": 116.26,
+     "end": 116.42
+    },
+    {
+     "word": "wallet.",
+     "start": 116.42,
+     "end": 116.68
+    },
+    {
+     "word": "Spend",
+     "start": 117.0,
+     "end": 117.1
+    },
+    {
+     "word": "one",
+     "start": 117.1,
+     "end": 117.26
+    },
+    {
+     "word": "hundred",
+     "start": 117.26,
+     "end": 117.42
+    },
+    {
+     "word": "dollars",
+     "start": 117.42,
+     "end": 117.58
+    },
+    {
+     "word": "in",
+     "start": 117.58,
+     "end": 117.96
+    },
+    {
+     "word": "India.",
+     "start": 117.96,
+     "end": 118.2
+    },
+    {
+     "word": "It",
+     "start": 118.64,
+     "end": 118.68
+    },
+    {
+     "word": "feels",
+     "start": 118.68,
+     "end": 118.86
+    },
+    {
+     "word": "like",
+     "start": 118.86,
+     "end": 119.06
+    },
+    {
+     "word": "four",
+     "start": 119.06,
+     "end": 119.487
+    },
+    {
+     "word": "hundred",
+     "start": 119.487,
+     "end": 119.913
+    },
+    {
+     "word": "thirty-five.",
+     "start": 119.913,
+     "end": 120.34
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "In China, it feels like two hundred twelve.",
+   "props": {
+    "item": {
+     "label": "China",
+     "flag": "cn",
+     "value": 212
+    },
+    "at": "China"
+   },
+   "start": 120.358,
+   "end": 122.205,
+   "words": [
+    {
+     "word": "In",
+     "start": 120.34,
+     "end": 120.42
+    },
+    {
+     "word": "China,",
+     "start": 120.42,
+     "end": 120.6
+    },
+    {
+     "word": "it",
+     "start": 120.9,
+     "end": 120.94
+    },
+    {
+     "word": "feels",
+     "start": 120.94,
+     "end": 121.1
+    },
+    {
+     "word": "like",
+     "start": 121.1,
+     "end": 121.28
+    },
+    {
+     "word": "two",
+     "start": 121.28,
+     "end": 121.593
+    },
+    {
+     "word": "hundred",
+     "start": 121.593,
+     "end": 121.907
+    },
+    {
+     "word": "twelve.",
+     "start": 121.907,
+     "end": 122.22
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "In America, just one hundred.",
+   "props": {
+    "item": {
+     "label": "USA",
+     "flag": "us",
+     "value": 100
+    },
+    "at": "America"
+   },
+   "start": 122.265,
+   "end": 123.889,
+   "words": [
+    {
+     "word": "In",
+     "start": 122.22,
+     "end": 122.34
+    },
+    {
+     "word": "America,",
+     "start": 122.34,
+     "end": 122.56
+    },
+    {
+     "word": "just",
+     "start": 122.9,
+     "end": 123.14
+    },
+    {
+     "word": "one",
+     "start": 123.14,
+     "end": 123.53
+    },
+    {
+     "word": "hundred.",
+     "start": 123.53,
+     "end": 123.92
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "Your money goes about twice as far in India as in China. Most things there simply cost less.",
+   "props": {},
+   "start": 123.949,
+   "end": 128.34,
+   "words": [
+    {
+     "word": "Your",
+     "start": 123.92,
+     "end": 124.02
+    },
+    {
+     "word": "money",
+     "start": 124.02,
+     "end": 124.24
+    },
+    {
+     "word": "goes",
+     "start": 124.24,
+     "end": 124.38
+    },
+    {
+     "word": "about",
+     "start": 124.38,
+     "end": 124.58
+    },
+    {
+     "word": "twice",
+     "start": 124.58,
+     "end": 124.78
+    },
+    {
+     "word": "as",
+     "start": 124.78,
+     "end": 125.0
+    },
+    {
+     "word": "far",
+     "start": 125.0,
+     "end": 125.14
+    },
+    {
+     "word": "in",
+     "start": 125.14,
+     "end": 125.28
+    },
+    {
+     "word": "India",
+     "start": 125.28,
+     "end": 125.54
+    },
+    {
+     "word": "as",
+     "start": 125.54,
+     "end": 125.76
+    },
+    {
+     "word": "in",
+     "start": 125.76,
+     "end": 125.84
+    },
+    {
+     "word": "China.",
+     "start": 125.84,
+     "end": 126.06
+    },
+    {
+     "word": "Most",
+     "start": 126.52,
+     "end": 126.74
+    },
+    {
+     "word": "things",
+     "start": 126.74,
+     "end": 126.96
+    },
+    {
+     "word": "there",
+     "start": 126.96,
+     "end": 127.2
+    },
+    {
+     "word": "simply",
+     "start": 127.2,
+     "end": 127.46
+    },
+    {
+     "word": "cost",
+     "start": 127.46,
+     "end": 127.72
+    },
+    {
+     "word": "less.",
+     "start": 127.72,
+     "end": 127.98
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Last chapter. Daily life. Five all. Four rounds decide everything.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "China",
+     "flag": "cn"
+    },
+    "chapter": "The *decider*"
+   },
+   "start": 128.4,
+   "end": 132.014,
+   "words": [
+    {
+     "word": "Last",
+     "start": 128.52,
+     "end": 128.52
+    },
+    {
+     "word": "chapter.",
+     "start": 128.52,
+     "end": 128.74
+    },
+    {
+     "word": "Daily",
+     "start": 129.26,
+     "end": 129.26
+    },
+    {
+     "word": "life.",
+     "start": 129.26,
+     "end": 129.48
+    },
+    {
+     "word": "Five",
+     "start": 130.16,
+     "end": 130.16
+    },
+    {
+     "word": "all.",
+     "start": 130.16,
+     "end": 130.4
+    },
+    {
+     "word": "Four",
+     "start": 130.76,
+     "end": 130.76
+    },
+    {
+     "word": "rounds",
+     "start": 130.76,
+     "end": 130.98
+    },
+    {
+     "word": "decide",
+     "start": 130.98,
+     "end": 131.22
+    },
+    {
+     "word": "everything.",
+     "start": 131.22,
+     "end": 131.64
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "People online. Nine in ten in China. Seven in ten in India.",
+   "props": {
+    "stat": {
+     "label": "People online (2025)",
+     "a": 70.0,
+     "b": 91.6,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     }
+    },
+    "at": "China"
+   },
+   "start": 132.074,
+   "end": 135.812,
+   "words": [
+    {
+     "word": "People",
+     "start": 132.22,
+     "end": 132.24
+    },
+    {
+     "word": "online.",
+     "start": 132.24,
+     "end": 132.44
+    },
+    {
+     "word": "Nine",
+     "start": 133.24,
+     "end": 133.3
+    },
+    {
+     "word": "in",
+     "start": 133.3,
+     "end": 133.48
+    },
+    {
+     "word": "ten",
+     "start": 133.48,
+     "end": 133.64
+    },
+    {
+     "word": "in",
+     "start": 133.64,
+     "end": 133.8
+    },
+    {
+     "word": "China.",
+     "start": 133.8,
+     "end": 133.94
+    },
+    {
+     "word": "Seven",
+     "start": 134.46,
+     "end": 134.64
+    },
+    {
+     "word": "in",
+     "start": 134.64,
+     "end": 134.8
+    },
+    {
+     "word": "ten",
+     "start": 134.8,
+     "end": 134.98
+    },
+    {
+     "word": "in",
+     "start": 134.98,
+     "end": 135.18
+    },
+    {
+     "word": "India.",
+     "start": 135.18,
+     "end": 135.48
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Unemployment. Fewer people are out of work in India. Four point two percent against four point six.",
+   "props": {
+    "stat": {
+     "label": "Unemployment (2025)",
+     "a": 4.2,
+     "b": 4.6,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     },
+     "pick": "lower"
+    },
+    "at": "India"
+   },
+   "start": 135.872,
+   "end": 140.575,
+   "words": [
+    {
+     "word": "Unemployment.",
+     "start": 135.94,
+     "end": 136.0
+    },
+    {
+     "word": "Fewer",
+     "start": 136.86,
+     "end": 136.98
+    },
+    {
+     "word": "people",
+     "start": 136.98,
+     "end": 137.2
+    },
+    {
+     "word": "are",
+     "start": 137.2,
+     "end": 137.4
+    },
+    {
+     "word": "out",
+     "start": 137.4,
+     "end": 137.52
+    },
+    {
+     "word": "of",
+     "start": 137.52,
+     "end": 137.64
+    },
+    {
+     "word": "work",
+     "start": 137.64,
+     "end": 137.74
+    },
+    {
+     "word": "in",
+     "start": 137.74,
+     "end": 137.9
+    },
+    {
+     "word": "India.",
+     "start": 137.9,
+     "end": 138.08
+    },
+    {
+     "word": "Four",
+     "start": 138.08,
+     "end": 138.365
+    },
+    {
+     "word": "point",
+     "start": 138.365,
+     "end": 138.65
+    },
+    {
+     "word": "two",
+     "start": 138.65,
+     "end": 138.935
+    },
+    {
+     "word": "percent",
+     "start": 138.935,
+     "end": 139.22
+    },
+    {
+     "word": "against",
+     "start": 139.22,
+     "end": 139.46
+    },
+    {
+     "word": "four",
+     "start": 139.46,
+     "end": 139.94
+    },
+    {
+     "word": "point",
+     "start": 139.94,
+     "end": 140.42
+    },
+    {
+     "word": "six.",
+     "start": 140.42,
+     "end": 140.9
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Electricity per person. China uses almost six times more.",
+   "props": {
+    "stat": {
+     "label": "Electricity per person (2024)",
+     "a": 1223,
+     "b": 7038,
+     "format": {
+      "suffix": " kWh"
+     }
+    },
+    "at": "China"
+   },
+   "start": 140.635,
+   "end": 143.739,
+   "words": [
+    {
+     "word": "Electricity",
+     "start": 140.9,
+     "end": 140.9
+    },
+    {
+     "word": "per",
+     "start": 140.9,
+     "end": 141.24
+    },
+    {
+     "word": "person.",
+     "start": 141.24,
+     "end": 141.54
+    },
+    {
+     "word": "China",
+     "start": 141.82,
+     "end": 141.94
+    },
+    {
+     "word": "uses",
+     "start": 141.94,
+     "end": 142.3
+    },
+    {
+     "word": "almost",
+     "start": 142.3,
+     "end": 142.6
+    },
+    {
+     "word": "six",
+     "start": 142.6,
+     "end": 142.94
+    },
+    {
+     "word": "times",
+     "start": 142.94,
+     "end": 143.18
+    },
+    {
+     "word": "more.",
+     "start": 143.18,
+     "end": 143.5
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Air travel. Chinese airlines carry more than three times as many passengers.",
+   "props": {
+    "stat": {
+     "label": "Air passengers (2023)",
+     "a": 180,
+     "b": 619,
+     "format": {
+      "suffix": "M"
+     }
+    },
+    "at": "Chinese"
+   },
+   "start": 143.799,
+   "end": 147.662,
+   "words": [
+    {
+     "word": "Air",
+     "start": 143.8,
+     "end": 143.9
+    },
+    {
+     "word": "travel.",
+     "start": 143.9,
+     "end": 144.18
+    },
+    {
+     "word": "Chinese",
+     "start": 144.18,
+     "end": 144.76
+    },
+    {
+     "word": "airlines",
+     "start": 144.76,
+     "end": 145.18
+    },
+    {
+     "word": "carry",
+     "start": 145.18,
+     "end": 145.56
+    },
+    {
+     "word": "more",
+     "start": 145.56,
+     "end": 145.8
+    },
+    {
+     "word": "than",
+     "start": 145.8,
+     "end": 145.96
+    },
+    {
+     "word": "three",
+     "start": 145.96,
+     "end": 146.18
+    },
+    {
+     "word": "times",
+     "start": 146.18,
+     "end": 146.5
+    },
+    {
+     "word": "as",
+     "start": 146.5,
+     "end": 146.7
+    },
+    {
+     "word": "many",
+     "start": 146.7,
+     "end": 146.86
+    },
+    {
+     "word": "passengers.",
+     "start": 146.86,
+     "end": 147.18
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Three to one for China.",
+   "props": {},
+   "start": 147.722,
+   "end": 148.906,
+   "words": [
+    {
+     "word": "Three",
+     "start": 147.84,
+     "end": 147.88
+    },
+    {
+     "word": "to",
+     "start": 147.88,
+     "end": 148.04
+    },
+    {
+     "word": "one",
+     "start": 148.04,
+     "end": 148.22
+    },
+    {
+     "word": "for",
+     "start": 148.22,
+     "end": 148.38
+    },
+    {
+     "word": "China.",
+     "start": 148.38,
+     "end": 148.6
+    }
+   ]
+  },
+  {
+   "scene": "bignumber",
+   "text": "Final score. China eight. India six.",
+   "props": {
+    "value": 8,
+    "format": {
+     "suffix": " \u2013 6"
+    },
+    "caption": "China vs India, 14 rounds",
+    "at": "eight",
+    "chapter": "The *final* score"
+   },
+   "start": 148.966,
+   "end": 151.618,
+   "words": [
+    {
+     "word": "Final",
+     "start": 149.14,
+     "end": 149.14
+    },
+    {
+     "word": "score.",
+     "start": 149.14,
+     "end": 149.4
+    },
+    {
+     "word": "China",
+     "start": 150.06,
+     "end": 150.06
+    },
+    {
+     "word": "eight.",
+     "start": 150.06,
+     "end": 150.4
+    },
+    {
+     "word": "India",
+     "start": 150.94,
+     "end": 150.94
+    },
+    {
+     "word": "six.",
+     "start": 150.94,
+     "end": 151.24
+    }
+   ]
+  },
+  {
+   "scene": "bignumber",
+   "text": "China wins on money today. But India is younger. And it grows faster.",
+   "props": {
+    "value": 7.6,
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "caption": "India's economic growth, 2025",
+    "at": "faster"
+   },
+   "start": 151.678,
+   "end": 156.262,
+   "words": [
+    {
+     "word": "China",
+     "start": 151.88,
+     "end": 151.88
+    },
+    {
+     "word": "wins",
+     "start": 151.88,
+     "end": 152.12
+    },
+    {
+     "word": "on",
+     "start": 152.12,
+     "end": 152.32
+    },
+    {
+     "word": "money",
+     "start": 152.32,
+     "end": 152.48
+    },
+    {
+     "word": "today.",
+     "start": 152.48,
+     "end": 152.84
+    },
+    {
+     "word": "But",
+     "start": 153.42,
+     "end": 153.42
+    },
+    {
+     "word": "India",
+     "start": 153.42,
+     "end": 153.72
+    },
+    {
+     "word": "is",
+     "start": 153.72,
+     "end": 154.12
+    },
+    {
+     "word": "younger.",
+     "start": 154.12,
+     "end": 154.46
+    },
+    {
+     "word": "And",
+     "start": 154.96,
+     "end": 155.04
+    },
+    {
+     "word": "it",
+     "start": 155.04,
+     "end": 155.24
+    },
+    {
+     "word": "grows",
+     "start": 155.24,
+     "end": 155.4
+    },
+    {
+     "word": "faster.",
+     "start": 155.4,
+     "end": 155.78
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or China? Comment your flag.",
+   "props": {},
+   "start": 156.322,
+   "end": 158.374,
+   "words": [
+    {
+     "word": "India",
+     "start": 156.52,
+     "end": 156.54
+    },
+    {
+     "word": "or",
+     "start": 156.54,
+     "end": 156.82
+    },
+    {
+     "word": "China?",
+     "start": 156.82,
+     "end": 157.04
+    },
+    {
+     "word": "Comment",
+     "start": 157.52,
+     "end": 157.6
+    },
+    {
+     "word": "your",
+     "start": 157.6,
+     "end": 157.84
+    },
+    {
+     "word": "flag.",
+     "start": 157.84,
+     "end": 158.06
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 4772,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
