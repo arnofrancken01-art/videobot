@@ -80,7 +80,10 @@ timeline.segments.forEach((s, i) => {
   const p: any = s.props;
   if (s.scene !== "photo") return;
   if (i > 0 && timeline.segments[i - 1].scene === "photo") fx.push({ at: s.start - 0.1, src: "whoosh", vol: 0.35 });
-  if (p.big) fx.push({ at: Math.min(wordAt(s, p.at) ?? s.start, s.start + 0.9), src: p.num === 1 ? "boom" : "pop", vol: 0.5 });
+  const hit = Math.min(wordAt(s, p.at) ?? s.start, s.start + 0.9);
+  // Verhaal: de wending krijgt een aanzwellend geluid ervoor en een klap erop.
+  if (p.twist) { fx.push({ at: Math.max(0, hit - 1.0), src: "rise", vol: 0.45 }); fx.push({ at: hit, src: "boom", vol: 0.6 }); }
+  else if (p.big) fx.push({ at: hit, src: p.num === 1 || i === 0 ? "boom" : "pop", vol: 0.5 });
 });
 // Denktijd: tik per seconde zolang de timer loopt, ding + klap bij de onthulling.
 timeline.segments.forEach((s, i) => {
@@ -201,7 +204,12 @@ const MUSIC: string = (() => {
   const m = (timeline as any).music;
   if (typeof m === "string" && TRACKS.some((t) => t.file === m)) return m;
   const n = parseInt(String((timeline as any).id ?? "").replace(/\D/g, ""), 10) || 0;
-  return TRACKS[n % TRACKS.length].file;
+  // Verhalen (`mood: "tense"`) krijgen spannende muziek, de rest de vrolijke nummers.
+  const tense = (timeline as any).mood === "tense";
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const pool = TRACKS.filter((t: any) => (t.mood === "tense") === tense);
+  const list = pool.length ? pool : TRACKS;
+  return list[n % list.length].file;
 })();
 const OVERLAP = 6; // frames waarin twee scenes in elkaar overvloeien
 

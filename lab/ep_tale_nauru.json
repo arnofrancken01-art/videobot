@@ -1,0 +1,149 @@
+{
+ "id": "ep989",
+ "title": "Nauru 🇳🇷: the richest island that ate itself",
+ "topic": "Nauru rise and fall",
+ "headline": "Once the *richest* on Earth",
+ "description": "How a tiny island in the Pacific got rich from phosphate, dug up 80% of its own land, and ran out. Every fact checked on Wikipedia.",
+ "tags": [
+  "nauru",
+  "nauru history",
+  "richest country",
+  "phosphate",
+  "resource curse",
+  "country stories",
+  "geography"
+ ],
+ "source": "Wikipedia: Nauru, Economy of Nauru. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "nauru",
+  "history",
+  "geography",
+  "story"
+ ],
+ "format": "tale",
+ "mood": "tense",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "cover": {
+  "badge": "TRUE STORY",
+  "flags": [
+   "nr"
+  ]
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "This tiny island was once among the richest on Earth.",
+   "props": {
+    "image": {
+     "wiki": "Nauru"
+    },
+    "big": "Once the *RICHEST*",
+    "at": "richest",
+    "source": {
+     "wiki": "Nauru",
+     "check": [
+      "richest"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "Its secret was right under their feet. Phosphate.",
+   "props": {
+    "image": {
+     "wiki": "Phosphate mining in Nauru"
+    },
+    "big": "*PHOSPHATE*",
+    "at": "phosphate",
+    "source": {
+     "wiki": "Economy of Nauru",
+     "check": [
+      "highest",
+      "per capita",
+      "phosphate"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "So they dug it up and sold it to the world.",
+   "props": {
+    "image": {
+     "wiki": "Aiwo District"
+    },
+    "big": "Dig. Sell. *Repeat.*",
+    "at": "sold"
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "Until eighty percent of the island was gone.",
+   "props": {
+    "image": {
+     "wiki": "Topside (Nauru)"
+    },
+    "big": "*80%* of the land",
+    "at": "eighty",
+    "source": {
+     "wiki": "Nauru",
+     "check": [
+      "80 per cent",
+      "uninhabitable"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "Then, in the nineties, the phosphate ran out.",
+   "props": {
+    "image": {
+     "wiki": "Nauru Phosphate Royalties Trust"
+    },
+    "big": "It *RAN OUT*",
+    "at": "ran",
+    "source": {
+     "wiki": "Nauru",
+     "check": [
+      "phosphate",
+      "exhausted",
+      "1990s"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "And the strangest part? Today Nauru has the most overweight people in the world.",
+   "props": {
+    "image": {
+     "wiki": "Yaren District"
+    },
+    "big": "Most *overweight* on Earth",
+    "at": "overweight",
+    "twist": true,
+    "source": {
+     "wiki": "Nauru",
+     "check": [
+      "most overweight"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "All because this tiny island",
+   "props": {
+    "image": {
+     "wiki": "Nauru"
+    },
+    "big": "Would *you* have saved it?",
+    "at": "because"
+   }
+  }
+ ]
+}

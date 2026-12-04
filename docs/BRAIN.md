@@ -39,7 +39,7 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 |---|---|---|
 | `"07:30"` | 12:00 in India, 11:30 Pakistan, 13:30 Indonesië: middagpauze in Zuid-Azië | een **`facts`-video** met echte foto's over **één land: India of Indonesia** om de beurt (stand 2026-12-03: India 1.018 en Indonesia 1.027 views, Pakistan 667/243, Bangladesh 487, Brazil 91). Headline = het eerste weetje. |
 | `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | **altijd India vs een bekend land als `quiz`** ("India 🇮🇳 vs Japan 🇯🇵: who wins?"): ons betrouwbaarste format (1.000 tot 1.700 views, de meeste blijvers en reacties). Kies telkens een andere rivaal (Japan, China, USA, UK, Germany, Russia, Brazil...). |
-| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | een deel 2 van de beste video van de week, anders Pakistan of Indonesia met een **maatstaf die iedereen snapt** (mensen, leger, oppervlakte, rijkdom). Geen droge maatstaven zoals geld uit het buitenland (ep060: 26 views) of "workers". |
+| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | **een `tale`-verhaal** (zie "Verhalen met echte foto's"); is er een deel 2 van de beste video van de week nodig, dan dat. Anders Pakistan of Indonesia met een **maatstaf die iedereen snapt** (mensen, leger, oppervlakte, rijkdom). Geen droge maatstaven zoals geld uit het buitenland (ep060: 26 views) of "workers". |
 
 - De drie afleveringen hebben drie verschillende onderwerpen, minstens twee verschillende landen in de hoofdrol (India mag om 07:30 én 14:30) en minstens twee
   verschillende formats en twee verschillende `hook_type`s. validate.py kijkt naar de vorige aflevering, dus schrijf ze in volgorde.
@@ -171,6 +171,35 @@ omdat maar een derde blijft kijken, gaat de video daarna niet verder. **Daarom i
 - Thema's die werken: "Things that are only normal in Japan", "Sounds fake but it's true: money edition", "Countries that broke
   the rules", "Pakistan 🇵🇰 facts that sound fake", "India 🇮🇳 records the world doesn't know". Altijd een land of geld erin.
 - Slot: een vraag die mensen laat reageren ("Which one did you know? Comment the number.").
+
+## Verhalen met echte foto's: format `tale` (sinds 2026-12-04, Arno: "een goed verhaal en vooral een heel goed begin")
+
+Alles blijft rond 1.000 views hangen. Lijstjes en duels zijn snel uitgekeken; een **verhaal** houdt mensen vast tot het einde,
+en een verhaal met een wending wordt gedeeld. De virale geografie-Shorts van nu zijn verhalen over een vreemd land of een
+raar feit: "Why is Norway so rich?", "Why does Bangladesh have land inside India?", vervlogen grenzen (FYPNow, Vexub, 2026),
+vaak van kanalen met minder dan 25.000 abonnees.
+
+**Opbouw (20 tot 40 s, 5 tot 9 foto's, elke 3 tot 5 s een nieuw beeld):**
+1. **Koude opening (0 tot 2 s):** het straffste moment van het verhaal, niet het begin. "This tiny island was once among the
+   richest on Earth." Headline = dezelfde clou ("Once the *richest* on Earth"), `cover.badge: "TRUE STORY"`.
+2. **De vraag (2 tot 6 s):** waarom of hoe? Eén zin. "Its secret was right under their feet."
+3. **Twee tot vier stappen**, elk één korte zin met één beeld en een `big` van 1 tot 4 woorden ("Dig. Sell. *Repeat.*").
+4. **De wending** op ongeveer twee derde (`props.twist: true`: aanzwellend geluid en een klap): iets dat niemand verwacht.
+   "And the strangest part? Today Nauru has the most overweight people in the world."
+5. **Slot dat terugloopt:** de laatste zin loopt over in de eerste ("All because this tiny island…" → "This tiny island was once…"),
+   met als `big` een vraag die een kant laat kiezen ("Would *you* have saved it?").
+
+**Regels:**
+- `format: "tale"`, `mood: "tense"` (spannende muziek), alle scenes `photo` (eventueel een `outro` op het einde).
+- **Elk getal en elke straffe bewering heeft `source`** (minstens 2): de render zoekt de zin op Wikipedia en stopt als hij er niet
+  staat. Verzin niets, ook geen kleine details. Zoek eerst in het artikel welke zinnen er echt staan.
+- Foto per stap: een Wikipedia-artikel met een sprekende hoofdfoto (plek, gebouw, ding). Dezelfde foto twee keer mag op het einde
+  (dat maakt de lus af).
+- Geen politiek, religie, oorlog of rampen met doden.
+- **Onderwerpen die werken:** opkomst en val (Nauru, Venezuela, Detroit), "hoe kan dit bestaan" (Dubai uit de woestijn, de
+  dabbawala's van Mumbai: 200.000 lunches per dag door mensen die vaak niet kunnen lezen), rare grenzen en enclaves, een land dat
+  iets kleins slim deed (Singapore, Iceland zonder leger). India- en Indonesië-verhalen eerst: dat is ons publiek.
+- Titel: land + vlag + de belofte van het verhaal: "Nauru 🇳🇷: the richest island that ate itself".
 
 ## Nagebootst van de allerbeste Shorts (ontleding 2026-11-23)
 
