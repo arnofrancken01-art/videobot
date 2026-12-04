@@ -1,5 +1,5 @@
 {
- "_offset": 607496436,
+ "_offset": 607496439,
  "ep006": {
   "status": "approved",
   "posts": {
@@ -705,6 +705,36 @@
   }
  },
  "ep067": {
-  "status": "approved"
+  "status": "approved",
+  "posts": {
+   "youtube": {
+    "id": "D_Ky3y1mW4M",
+    "url": "https://youtube.com/shorts/D_Ky3y1mW4M",
+    "privacy": "private",
+    "at": "2026-12-04T06:20:42Z"
+   }
+  }
+ },
+ "ep068": {
+  "status": "approved",
+  "posts": {
+   "youtube": {
+    "id": "lLvJZb1I48M",
+    "url": "https://youtube.com/shorts/lLvJZb1I48M",
+    "privacy": "private",
+    "at": "2026-12-04T06:20:48Z"
+   }
+  }
+ },
+ "ep069": {
+  "status": "approved",
+  "posts": {
+   "youtube": {
+    "id": "echbosV-l0M",
+    "url": "https://youtube.com/shorts/echbosV-l0M",
+    "privacy": "private",
+    "at": "2026-12-04T06:20:52Z"
+   }
+  }
  }
 }
