@@ -1,0 +1,25 @@
+name: Muziek ophalen
+
+on:
+  workflow_dispatch:
+    inputs:
+      titles:
+        description: "Titels van Kevin MacLeod (leeg = standaardlijst spannende nummers)"
+        default: ""
+
+jobs:
+  music:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null && pip install requests
+      - run: python scripts/fetch_music.py ${{ inputs.titles }}
+      - run: |
+          git config user.name "videobot"; git config user.email "videobot@users.noreply.github.com"
+          git add public/music src/music.json && git commit -qm "Spannende muziek voor verhalen" || exit 0
+          for i in 1 2 3; do git push -q && break || { sleep 5; git pull -q --rebase; }; done
