@@ -1,0 +1,31 @@
+{
+ "id": "ep069",
+ "title": "Pakistan 🇵🇰 is bigger than these 6 countries combined",
+ "topic": "True size: Pakistan",
+ "headline": "6 countries fit in *Pakistan*",
+ "description": "Oman, Nepal, Bangladesh, the UAE, Sri Lanka and Kuwait, all inside Pakistan at true size. Real World Bank land area data for 2024. Is your country bigger than Pakistan? Comment your flag.",
+ "tags": ["how big is pakistan", "pakistan true size", "pakistan vs bangladesh", "pakistan vs uae", "pakistan vs nepal", "pakistan land area", "true size map", "country size comparison", "geography"],
+ "source": "World Bank, land area in square kilometers (2024), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["pakistan", "bangladesh", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["pk"], "badge": "TRUE SIZE"},
+ "localizations": {
+  "ur": {
+   "title": "پاکستان 🇵🇰 ان 6 ممالک سے مل کر بھی بڑا ہے",
+   "description": "عمان، نیپال، بنگلہ دیش، متحدہ عرب امارات، سری لنکا اور کویت، سب پاکستان کے اندر اصل سائز میں۔ ورلڈ بینک 2024۔ اپنا جھنڈا کمنٹ کریں۔"
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Pakistan is bigger than six countries combined. Watch.", "props": {"title": "True size: Pakistan", "base": {"flag": "pk", "label": "Pakistan"}}},
+  {"scene": "truesize", "text": "Oman.", "props": {"item": {"flag": "om", "label": "Oman"}, "at": "oman"}},
+  {"scene": "truesize", "text": "Nepal.", "props": {"item": {"flag": "np", "label": "Nepal"}, "at": "nepal"}},
+  {"scene": "truesize", "text": "Bangladesh.", "props": {"item": {"flag": "bd", "label": "Bangladesh"}, "at": "bangladesh"}},
+  {"scene": "truesize", "text": "The UAE.", "props": {"item": {"flag": "ae", "label": "UAE"}, "at": "UAE"}},
+  {"scene": "truesize", "text": "Sri Lanka.", "props": {"item": {"flag": "lk", "label": "Sri Lanka"}, "at": "sri"}},
+  {"scene": "truesize", "text": "And Kuwait. Pakistan is still bigger.", "props": {"item": {"flag": "kw", "label": "Kuwait"}, "at": "kuwait"}},
+  {"scene": "outro", "text": "Is your country bigger than Pakistan?", "props": {}}
+ ]
+}

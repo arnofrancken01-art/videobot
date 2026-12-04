@@ -1,0 +1,28 @@
+{
+ "id": "ep068",
+ "title": "India 🇮🇳 vs USA 🇺🇸: who wins? 3 rounds, real data",
+ "topic": "India vs USA",
+ "headline": "India or the *USA*?",
+ "description": "India against the USA in three rounds: people living in cities, soldiers and grain harvest. Real World Bank data. India or the USA? Comment your flag.",
+ "tags": ["india vs usa", "usa vs india", "india vs america", "india vs usa comparison", "india vs usa army", "india urban population", "country comparison", "geography quiz", "india"],
+ "source": "World Bank: urban population (2025), armed forces personnel (2020), cereal production (2024), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "usa", "indiavsusa", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "us"], "vs": true, "badge": "3 ROUNDS"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 vs अमेरिका 🇺🇸: कौन जीतेगा? 3 राउंड", "description": "भारत या अमेरिका: शहरों में लोग, सैनिक और अनाज। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"}
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or the USA. Who has more people living in cities?", "props": {"question": "More people in cities?", "format": {"suffix": "M"}, "options": [{"label": "India", "flag": "in", "value": 522}, {"label": "USA", "flag": "us", "value": 274}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. Almost double. But round three flips it.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. Who has more soldiers? India or the USA?", "props": {"question": "Who has more soldiers?", "format": {"suffix": "M", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 3.1}, {"label": "USA", "flag": "us", "value": 1.4}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. More than double.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. Who grows more grain? India or the USA?", "props": {"question": "Who grows more grain?", "format": {"suffix": "M tons"}, "options": [{"label": "India", "flag": "in", "value": 391}, {"label": "USA", "flag": "us", "value": 455}], "pause": 1.8}},
+  {"scene": "quiz", "text": "The USA. By sixty-four million tons.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or the USA? Comment your flag.", "props": {}}
+ ]
+}

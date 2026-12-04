@@ -1,0 +1,25 @@
+{
+ "id": "ep067",
+ "title": "India 🇮🇳 facts that sound fake but are true (Part 2)",
+ "topic": "India: sounds fake, but true",
+ "headline": "*660 million* in one place",
+ "description": "Four more India facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": ["india", "india facts", "maha kumbh mela", "mawsynram", "chenab bridge", "living root bridge", "meghalaya", "sounds fake but true", "fun facts", "incredible india"],
+ "source": "Wikipedia: 2025 Prayag Maha Kumbh Mela, Mawsynram, Chenab Rail Bridge, Living root bridge. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["india", "facts", "soundsfakebuttrue", "didyouknow"],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "number",
+ "cover": {"badge": "ALL TRUE"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 के तथ्य जो झूठ लगते हैं, पर सच हैं (भाग 2)", "description": "भारत के चार और तथ्य जो नकली लगते हैं, पर सच हैं। विकिपीडिया पर जांचे गए। आप कौन सा जानते थे? नंबर कमेंट करें।"}
+ },
+ "segments": [
+  {"scene": "photo", "text": "Six hundred sixty million people. One festival in India.", "props": {"image": {"wiki": "2025 Prayag Maha Kumbh Mela"}, "kicker": "Maha Kumbh Mela 2025, India", "flag": "in", "big": "*660 million* people", "num": 1, "at": "sixty", "source": {"wiki": "2025 Prayag Maha Kumbh Mela", "check": ["660 million", "largest gathering"]}}},
+  {"scene": "photo", "text": "Number two is even wetter. This town gets almost twelve metres of rain a year.", "props": {"image": {"wiki": "Mawsynram"}, "kicker": "Mawsynram, India", "flag": "in", "big": "*11.9 m* of rain a year", "num": 2, "at": "twelve", "source": {"wiki": "Mawsynram", "check": ["wettest place on Earth", "11,872"]}}},
+  {"scene": "photo", "text": "India built the highest rail bridge on Earth. Three hundred fifty-nine metres up.", "props": {"image": {"wiki": "Chenab Rail Bridge"}, "kicker": "Chenab Bridge, India", "flag": "in", "big": "*359 m* high railway", "num": 3, "at": "highest", "source": {"wiki": "Chenab Rail Bridge", "check": ["highest rail bridge", "359"]}}},
+  {"scene": "photo", "text": "And number four is the craziest. Here, people grow bridges from living tree roots.", "props": {"image": {"wiki": "Living root bridge"}, "kicker": "Meghalaya, India", "flag": "in", "big": "Bridges made of *living roots*", "num": 4, "at": "bridges", "source": {"wiki": "Living root bridge", "check": ["Meghalaya"]}}},
+  {"scene": "outro", "text": "Which one did you know? Comment the number.", "props": {}}
+ ]
+}
