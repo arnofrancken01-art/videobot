@@ -1,27 +1,35 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-04T14:42:15Z",
+ "fetched_at": "2026-12-04T17:42:19Z",
  "videos": [
+  {
+   "video_id": "echbosV-l0M",
+   "title": "Pakistan 🇵🇰 is bigger than these 6 countries combined #shorts",
+   "views": 1,
+   "question_posted": false,
+   "question": "Is your country bigger than Pakistan?",
+   "comments": []
+  },
   {
    "video_id": "lLvJZb1I48M",
    "title": "India 🇮🇳 vs USA 🇺🇸: who wins? 3 rounds, real data #shorts",
-   "views": 8,
-   "question_posted": false,
+   "views": 150,
+   "question_posted": true,
    "question": "India or the USA?",
    "comments": []
   },
   {
    "video_id": "D_Ky3y1mW4M",
    "title": "India 🇮🇳 facts that sound fake but are true (Part 2) #shorts",
-   "views": 64,
-   "question_posted": false,
+   "views": 110,
+   "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
   },
   {
    "video_id": "2MaXNOPQa1Q",
    "title": "Pakistan 🇵🇰 has more people than these 4 countries combined #shorts",
-   "views": 130,
+   "views": 164,
    "question_posted": true,
    "question": "Who should Pakistan face next?",
    "comments": []
@@ -29,7 +37,7 @@
   {
    "video_id": "4P6FnTNm1WQ",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 2) #shorts",
-   "views": 1063,
+   "views": 1097,
    "question_posted": true,
    "question": "Two all again. India or China?",
    "comments": []
@@ -37,7 +45,7 @@
   {
    "video_id": "Dxsr1CWFDVQ",
    "title": "Indonesia 🇮🇩: only 3 countries have more workers #shorts",
-   "views": 892,
+   "views": 905,
    "question_posted": true,
    "question": "Can you name all three?",
    "comments": []
@@ -90,14 +98,6 @@
    "views": 856,
    "question_posted": true,
    "question": "How many did you get?",
-   "comments": []
-  },
-  {
-   "video_id": "yZtksJRc7Ss",
-   "title": "Pakistan 🇵🇰: only 5 countries get more money from abroad #shorts",
-   "views": 33,
-   "question_posted": true,
-   "question": "Do you send money home too?",
    "comments": []
   }
  ]
