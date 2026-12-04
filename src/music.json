@@ -46,5 +46,65 @@
  {
   "file": "galactic-rap",
   "title": "Galactic Rap"
+ },
+ {
+  "file": "hitman",
+  "title": "Hitman",
+  "mood": "tense"
+ },
+ {
+  "file": "interloper",
+  "title": "Interloper",
+  "mood": "tense"
+ },
+ {
+  "file": "crypto",
+  "title": "Crypto",
+  "mood": "tense"
+ },
+ {
+  "file": "volatile-reaction",
+  "title": "Volatile Reaction",
+  "mood": "tense"
+ },
+ {
+  "file": "darkling",
+  "title": "Darkling",
+  "mood": "tense"
+ },
+ {
+  "file": "impact-prelude",
+  "title": "Impact Prelude",
+  "mood": "tense"
+ },
+ {
+  "file": "clash-defiant",
+  "title": "Clash Defiant",
+  "mood": "tense"
+ },
+ {
+  "file": "mistake-the-getaway",
+  "title": "Mistake the Getaway",
+  "mood": "tense"
+ },
+ {
+  "file": "unanswered-questions",
+  "title": "Unanswered Questions",
+  "mood": "tense"
+ },
+ {
+  "file": "lightless-dawn",
+  "title": "Lightless Dawn",
+  "mood": "tense"
+ },
+ {
+  "file": "dark-walk",
+  "title": "Dark Walk",
+  "mood": "tense"
+ },
+ {
+  "file": "long-note-four",
+  "title": "Long Note Four",
+  "mood": "tense"
  }
 ]
