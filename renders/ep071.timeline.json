@@ -1,0 +1,510 @@
+{
+ "id": "ep071",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs UK \ud83c\uddec\ud83c\udde7: who wins? (Part 2)",
+ "topic": "India vs UK",
+ "headline": "India or the *UK*?",
+ "description": "India against the UK again, three new rounds: railway track, exports and air passengers. Real World Bank data. India or the UK? Comment your flag.",
+ "tags": [
+  "india vs uk",
+  "uk vs india",
+  "india vs britain",
+  "india vs uk comparison",
+  "india vs uk economy",
+  "india railways",
+  "country comparison",
+  "geography quiz",
+  "india"
+ ],
+ "source": "World Bank: rail lines (2021), exports of goods and services (2025), air passengers carried (2023), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "uk",
+  "indiavsuk",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "gb"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092c\u094d\u0930\u093f\u091f\u0947\u0928 \ud83c\uddec\ud83c\udde7: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092d\u093e\u0917 2)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u092c\u094d\u0930\u093f\u091f\u0947\u0928: \u0930\u0947\u0932\u0935\u0947, \u0928\u093f\u0930\u094d\u092f\u093e\u0924 \u0914\u0930 \u0939\u0935\u093e\u0908 \u092f\u093e\u0924\u094d\u0930\u0940\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or the UK. Part two. Who has more railway track?",
+   "props": {
+    "question": "More railway track?",
+    "format": {
+     "suffix": "K km",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 68.1
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "value": 16.2
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.407,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "or",
+     "start": 0.3,
+     "end": 0.58
+    },
+    {
+     "word": "the",
+     "start": 0.58,
+     "end": 0.7
+    },
+    {
+     "word": "UK.",
+     "start": 0.7,
+     "end": 0.94
+    },
+    {
+     "word": "Part",
+     "start": 1.52,
+     "end": 1.58
+    },
+    {
+     "word": "two.",
+     "start": 1.58,
+     "end": 1.86
+    },
+    {
+     "word": "Who",
+     "start": 2.24,
+     "end": 2.24
+    },
+    {
+     "word": "has",
+     "start": 2.24,
+     "end": 2.38
+    },
+    {
+     "word": "more",
+     "start": 2.38,
+     "end": 2.58
+    },
+    {
+     "word": "railway",
+     "start": 2.58,
+     "end": 2.76
+    },
+    {
+     "word": "track?",
+     "start": 2.76,
+     "end": 3.18
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than four times as much.",
+   "props": {
+    "reveal": true
+   },
+   "start": 5.067,
+   "end": 7.215,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.78,
+     "end": 5.26
+    },
+    {
+     "word": "More",
+     "start": 5.66,
+     "end": 5.9
+    },
+    {
+     "word": "than",
+     "start": 5.9,
+     "end": 6.02
+    },
+    {
+     "word": "four",
+     "start": 6.02,
+     "end": 6.22
+    },
+    {
+     "word": "times",
+     "start": 6.22,
+     "end": 6.52
+    },
+    {
+     "word": "as",
+     "start": 6.52,
+     "end": 6.72
+    },
+    {
+     "word": "much.",
+     "start": 6.72,
+     "end": 6.9
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "But round two flips it. Who sells more to the world? India or the UK?",
+   "props": {
+    "question": "Who exports more?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 881
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "value": 1225
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 7.275,
+   "end": 10.853,
+   "words": [
+    {
+     "word": "But",
+     "start": 7.28,
+     "end": 7.4
+    },
+    {
+     "word": "round",
+     "start": 7.4,
+     "end": 7.62
+    },
+    {
+     "word": "two",
+     "start": 7.62,
+     "end": 7.9
+    },
+    {
+     "word": "flips",
+     "start": 7.9,
+     "end": 8.18
+    },
+    {
+     "word": "it.",
+     "start": 8.18,
+     "end": 8.4
+    },
+    {
+     "word": "Who",
+     "start": 8.62,
+     "end": 8.78
+    },
+    {
+     "word": "sells",
+     "start": 8.78,
+     "end": 8.9
+    },
+    {
+     "word": "more",
+     "start": 8.9,
+     "end": 9.14
+    },
+    {
+     "word": "to",
+     "start": 9.14,
+     "end": 9.24
+    },
+    {
+     "word": "the",
+     "start": 9.24,
+     "end": 9.32
+    },
+    {
+     "word": "world?",
+     "start": 9.32,
+     "end": 9.46
+    },
+    {
+     "word": "India",
+     "start": 9.78,
+     "end": 9.94
+    },
+    {
+     "word": "or",
+     "start": 9.94,
+     "end": 10.24
+    },
+    {
+     "word": "the",
+     "start": 10.24,
+     "end": 10.36
+    },
+    {
+     "word": "UK?",
+     "start": 10.36,
+     "end": 10.6
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "The UK. By over three hundred forty billion dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.513,
+   "end": 15.129,
+   "words": [
+    {
+     "word": "The",
+     "start": 12.12,
+     "end": 12.6
+    },
+    {
+     "word": "UK.",
+     "start": 12.6,
+     "end": 12.84
+    },
+    {
+     "word": "By",
+     "start": 13.16,
+     "end": 13.34
+    },
+    {
+     "word": "over",
+     "start": 13.34,
+     "end": 13.58
+    },
+    {
+     "word": "three",
+     "start": 13.58,
+     "end": 13.667
+    },
+    {
+     "word": "hundred",
+     "start": 13.667,
+     "end": 13.753
+    },
+    {
+     "word": "forty",
+     "start": 13.753,
+     "end": 13.84
+    },
+    {
+     "word": "billion",
+     "start": 13.84,
+     "end": 14.46
+    },
+    {
+     "word": "dollars.",
+     "start": 14.46,
+     "end": 15.1
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who flies more air passengers? India or the UK?",
+   "props": {
+    "question": "More air passengers?",
+    "format": {
+     "suffix": "M"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 180
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "value": 119
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 15.189,
+   "end": 18.521,
+   "words": [
+    {
+     "word": "Final",
+     "start": 15.1,
+     "end": 15.3
+    },
+    {
+     "word": "round.",
+     "start": 15.3,
+     "end": 15.6
+    },
+    {
+     "word": "Who",
+     "start": 15.98,
+     "end": 16.04
+    },
+    {
+     "word": "flies",
+     "start": 16.04,
+     "end": 16.24
+    },
+    {
+     "word": "more",
+     "start": 16.24,
+     "end": 16.5
+    },
+    {
+     "word": "air",
+     "start": 16.5,
+     "end": 16.64
+    },
+    {
+     "word": "passengers?",
+     "start": 16.64,
+     "end": 16.98
+    },
+    {
+     "word": "India",
+     "start": 17.46,
+     "end": 17.64
+    },
+    {
+     "word": "or",
+     "start": 17.64,
+     "end": 17.86
+    },
+    {
+     "word": "the",
+     "start": 17.86,
+     "end": 17.98
+    },
+    {
+     "word": "UK?",
+     "start": 17.98,
+     "end": 18.24
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By over sixty million a year.",
+   "props": {
+    "reveal": true
+   },
+   "start": 20.381,
+   "end": 22.842,
+   "words": [
+    {
+     "word": "India.",
+     "start": 20.12,
+     "end": 20.6
+    },
+    {
+     "word": "By",
+     "start": 20.94,
+     "end": 21.14
+    },
+    {
+     "word": "over",
+     "start": 21.14,
+     "end": 21.38
+    },
+    {
+     "word": "sixty",
+     "start": 21.38,
+     "end": 21.7
+    },
+    {
+     "word": "million",
+     "start": 21.7,
+     "end": 22.0
+    },
+    {
+     "word": "a",
+     "start": 22.0,
+     "end": 22.38
+    },
+    {
+     "word": "year.",
+     "start": 22.38,
+     "end": 22.58
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or the UK? Comment your flag.",
+   "props": {},
+   "start": 22.902,
+   "end": 25.353,
+   "words": [
+    {
+     "word": "India",
+     "start": 23.04,
+     "end": 23.12
+    },
+    {
+     "word": "or",
+     "start": 23.12,
+     "end": 23.54
+    },
+    {
+     "word": "the",
+     "start": 23.54,
+     "end": 23.8
+    },
+    {
+     "word": "UK?",
+     "start": 23.8,
+     "end": 24.02
+    },
+    {
+     "word": "Comment",
+     "start": 24.52,
+     "end": 24.68
+    },
+    {
+     "word": "your",
+     "start": 24.68,
+     "end": 24.86
+    },
+    {
+     "word": "flag.",
+     "start": 24.86,
+     "end": 25.08
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 781,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
