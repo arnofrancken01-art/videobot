@@ -1,0 +1,25 @@
+{
+ "id": "ep070",
+ "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 2)",
+ "topic": "Indonesia: sounds fake, but true",
+ "headline": "Jakarta is *sinking*",
+ "description": "Four Indonesia facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": ["indonesia", "indonesia facts", "jakarta sinking", "nusantara new capital", "lake toba", "borobudur", "mount tambora", "sounds fake but true", "fun facts", "wonderful indonesia"],
+ "source": "Wikipedia: Nusantara (city), Lake Toba, Borobudur, Volcanoes of Indonesia. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["indonesia", "facts", "soundsfakebuttrue", "didyouknow"],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"badge": "ALL TRUE"},
+ "localizations": {
+  "id": {"title": "Fakta Indonesia 🇮🇩 yang terdengar palsu tapi nyata (Bagian 2)", "description": "Empat fakta Indonesia yang terdengar palsu, tapi nyata. Dicek di Wikipedia. Mana yang sudah kamu tahu? Komen nomornya."}
+ },
+ "segments": [
+  {"scene": "photo", "text": "Jakarta is sinking. So Indonesia is building a new capital.", "props": {"image": {"wiki": "Jakarta"}, "kicker": "Jakarta, Indonesia", "flag": "id", "big": "A capital that *sinks*", "num": 1, "at": "sinking", "source": {"wiki": "Nusantara (city)", "check": ["Jakarta", "land sinking"]}}},
+  {"scene": "photo", "text": "Number two is even bigger. The largest volcanic lake on Earth.", "props": {"image": {"wiki": "Lake Toba"}, "kicker": "Lake Toba, Indonesia", "flag": "id", "big": "Biggest *volcano lake*", "num": 2, "at": "largest", "source": {"wiki": "Lake Toba", "check": ["largest volcanic lake"]}}},
+  {"scene": "photo", "text": "Indonesia has the largest Buddhist temple in the world.", "props": {"image": {"wiki": "Borobudur"}, "kicker": "Borobudur, Indonesia", "flag": "id", "big": "World's *biggest* temple", "num": 3, "at": "largest", "source": {"wiki": "Borobudur", "check": ["largest Buddhist temple"]}}},
+  {"scene": "photo", "text": "And number four is the craziest. In eighteen fifteen, this volcano had the most violent eruption ever recorded.", "props": {"image": {"wiki": "Mount Tambora"}, "kicker": "Mount Tambora, Indonesia", "flag": "id", "big": "Most *violent* eruption", "num": 4, "at": "violent", "source": {"wiki": "Volcanoes of Indonesia", "check": ["most violent eruption"]}}},
+  {"scene": "outro", "text": "Which one did you know? Comment the number.", "props": {}}
+ ]
+}

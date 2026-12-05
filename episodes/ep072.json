@@ -1,0 +1,29 @@
+{
+ "id": "ep072",
+ "title": "India 🇮🇳: 200,000 lunches a day, delivered by hand",
+ "topic": "Mumbai's lunchbox men",
+ "headline": "*200,000* lunches a day",
+ "description": "The true story of Mumbai's dabbawalas: up to 200,000 home-cooked lunches a day, by bike and train, since 1890. Every fact checked on Wikipedia. Could you do this job?",
+ "tags": ["dabbawala", "mumbai dabbawala", "mumbai", "india", "mumbai lunch delivery", "tiffin", "incredible india", "true story", "india facts"],
+ "source": "Wikipedia: Dabbawala. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["india", "mumbai", "dabbawala", "story"],
+ "format": "tale",
+ "mood": "tense",
+ "slot": "17:30",
+ "hook_type": "number",
+ "cover": {"badge": "TRUE STORY", "flags": ["in"]},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳: रोज़ 2 लाख टिफ़िन, हाथों से पहुंचाए जाते हैं", "description": "मुंबई के डब्बावालों की सच्ची कहानी: 1890 से साइकिल और ट्रेन से। क्या आप यह काम कर सकते हैं?"}
+ },
+ "segments": [
+  {"scene": "photo", "text": "Up to two hundred thousand lunches cross Mumbai every day.", "props": {"image": {"wiki": "Dabbawala"}, "kicker": "Mumbai, India", "flag": "in", "big": "*200,000* lunches", "at": "two", "source": {"wiki": "Dabbawala", "check": ["200,000", "lunch boxes", "each day"]}}},
+  {"scene": "photo", "text": "Cooked at home. Delivered by hand. How?", "props": {"image": {"wiki": "Mumbai"}, "big": "By *hand*. How?", "at": "hand"}},
+  {"scene": "photo", "text": "Around five thousand dabbawalas carry them.", "props": {"image": {"wiki": "Tiffin carrier"}, "big": "*5,000* dabbawalas", "at": "five", "source": {"wiki": "Dabbawala", "check": ["4,500 to 5,000"]}}},
+  {"scene": "photo", "text": "By bicycle and by train.", "props": {"image": {"wiki": "Mumbai Suburban Railway"}, "big": "Bike. Train. *Desk.*", "at": "bicycle", "source": {"wiki": "Dabbawala", "check": ["bicycles", "railway trains"]}}},
+  {"scene": "photo", "text": "Each box is marked with colours and symbols.", "props": {"image": {"wiki": "Chhatrapati Shivaji Terminus"}, "big": "*Colour* codes", "at": "colours", "source": {"wiki": "Dabbawala", "check": ["colour-coding"]}}},
+  {"scene": "photo", "text": "They have done this since eighteen ninety.", "props": {"image": {"wiki": "Churchgate railway station"}, "big": "Since *1890*", "at": "since", "source": {"wiki": "Dabbawala", "check": ["1890", "lunch delivery"]}}},
+  {"scene": "photo", "text": "And the strangest part? Prince Charles invited them to his royal wedding.", "props": {"image": {"wiki": "Charles III"}, "big": "A *ROYAL* wedding", "at": "invited", "twist": true, "source": {"wiki": "Dabbawala", "check": ["wedding", "Prince Charles"]}}},
+  {"scene": "photo", "text": "And tomorrow, once again", "props": {"image": {"wiki": "Dabbawala"}, "big": "Could *you* do this job?", "at": "tomorrow"}}
+ ]
+}

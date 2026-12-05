@@ -1,0 +1,28 @@
+{
+ "id": "ep071",
+ "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 2)",
+ "topic": "India vs UK",
+ "headline": "India or the *UK*?",
+ "description": "India against the UK again, three new rounds: railway track, exports and air passengers. Real World Bank data. India or the UK? Comment your flag.",
+ "tags": ["india vs uk", "uk vs india", "india vs britain", "india vs uk comparison", "india vs uk economy", "india railways", "country comparison", "geography quiz", "india"],
+ "source": "World Bank: rail lines (2021), exports of goods and services (2025), air passengers carried (2023), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "uk", "indiavsuk", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "gb"], "vs": true, "badge": "PART 2"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 vs ब्रिटेन 🇬🇧: कौन जीतेगा? (भाग 2)", "description": "भारत या ब्रिटेन: रेलवे, निर्यात और हवाई यात्री। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"}
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or the UK. Part two. Who has more railway track?", "props": {"question": "More railway track?", "format": {"suffix": "K km", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 68.1}, {"label": "UK", "flag": "gb", "value": 16.2}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. More than four times as much.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "But round two flips it. Who sells more to the world? India or the UK?", "props": {"question": "Who exports more?", "format": {"prefix": "$", "suffix": "B"}, "options": [{"label": "India", "flag": "in", "value": 881}, {"label": "UK", "flag": "gb", "value": 1225}], "pause": 1.6}},
+  {"scene": "quiz", "text": "The UK. By over three hundred forty billion dollars.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. Who flies more air passengers? India or the UK?", "props": {"question": "More air passengers?", "format": {"suffix": "M"}, "options": [{"label": "India", "flag": "in", "value": 180}, {"label": "UK", "flag": "gb", "value": 119}], "pause": 1.8}},
+  {"scene": "quiz", "text": "India. By over sixty million a year.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or the UK? Comment your flag.", "props": {}}
+ ]
+}
