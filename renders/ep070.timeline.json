@@ -1,0 +1,436 @@
+{
+ "id": "ep070",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 facts that sound fake but are true (Part 2)",
+ "topic": "Indonesia: sounds fake, but true",
+ "headline": "Jakarta is *sinking*",
+ "description": "Four Indonesia facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": [
+  "indonesia",
+  "indonesia facts",
+  "jakarta sinking",
+  "nusantara new capital",
+  "lake toba",
+  "borobudur",
+  "mount tambora",
+  "sounds fake but true",
+  "fun facts",
+  "wonderful indonesia"
+ ],
+ "source": "Wikipedia: Nusantara (city), Lake Toba, Borobudur, Volcanoes of Indonesia. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "indonesia",
+  "facts",
+  "soundsfakebuttrue",
+  "didyouknow"
+ ],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "badge": "ALL TRUE"
+ },
+ "localizations": {
+  "id": {
+   "title": "Fakta Indonesia \ud83c\uddee\ud83c\udde9 yang terdengar palsu tapi nyata (Bagian 2)",
+   "description": "Empat fakta Indonesia yang terdengar palsu, tapi nyata. Dicek di Wikipedia. Mana yang sudah kamu tahu? Komen nomornya."
+  }
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "Jakarta is sinking. So Indonesia is building a new capital.",
+   "props": {
+    "image": {
+     "wiki": "Jakarta"
+    },
+    "kicker": "Jakarta, Indonesia",
+    "flag": "id",
+    "big": "A capital that *sinks*",
+    "num": 1,
+    "at": "sinking",
+    "source": {
+     "wiki": "Nusantara (city)",
+     "check": [
+      "Jakarta",
+      "land sinking"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 3.125,
+   "words": [
+    {
+     "word": "Jakarta",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "is",
+     "start": 0.24,
+     "end": 0.6
+    },
+    {
+     "word": "sinking.",
+     "start": 0.6,
+     "end": 0.78
+    },
+    {
+     "word": "So",
+     "start": 1.36,
+     "end": 1.52
+    },
+    {
+     "word": "Indonesia",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "word": "is",
+     "start": 1.76,
+     "end": 2.1
+    },
+    {
+     "word": "building",
+     "start": 2.1,
+     "end": 2.3
+    },
+    {
+     "word": "a",
+     "start": 2.3,
+     "end": 2.44
+    },
+    {
+     "word": "new",
+     "start": 2.44,
+     "end": 2.54
+    },
+    {
+     "word": "capital.",
+     "start": 2.54,
+     "end": 2.78
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Number two is even bigger. The largest volcanic lake on Earth.",
+   "props": {
+    "image": {
+     "wiki": "Lake Toba"
+    },
+    "kicker": "Lake Toba, Indonesia",
+    "flag": "id",
+    "big": "Biggest *volcano lake*",
+    "num": 2,
+    "at": "largest",
+    "source": {
+     "wiki": "Lake Toba",
+     "check": [
+      "largest volcanic lake"
+     ]
+    }
+   },
+   "start": 3.185,
+   "end": 6.358,
+   "words": [
+    {
+     "word": "Number",
+     "start": 3.3,
+     "end": 3.3
+    },
+    {
+     "word": "two",
+     "start": 3.3,
+     "end": 3.6
+    },
+    {
+     "word": "is",
+     "start": 3.6,
+     "end": 3.8
+    },
+    {
+     "word": "even",
+     "start": 3.8,
+     "end": 4.04
+    },
+    {
+     "word": "bigger.",
+     "start": 4.04,
+     "end": 4.26
+    },
+    {
+     "word": "The",
+     "start": 4.74,
+     "end": 4.74
+    },
+    {
+     "word": "largest",
+     "start": 4.74,
+     "end": 5.04
+    },
+    {
+     "word": "volcanic",
+     "start": 5.04,
+     "end": 5.26
+    },
+    {
+     "word": "lake",
+     "start": 5.26,
+     "end": 5.72
+    },
+    {
+     "word": "on",
+     "start": 5.72,
+     "end": 5.94
+    },
+    {
+     "word": "Earth.",
+     "start": 5.94,
+     "end": 6.22
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Indonesia has the largest Buddhist temple in the world.",
+   "props": {
+    "image": {
+     "wiki": "Borobudur"
+    },
+    "kicker": "Borobudur, Indonesia",
+    "flag": "id",
+    "big": "World's *biggest* temple",
+    "num": 3,
+    "at": "largest",
+    "source": {
+     "wiki": "Borobudur",
+     "check": [
+      "largest Buddhist temple"
+     ]
+    }
+   },
+   "start": 6.418,
+   "end": 8.937,
+   "words": [
+    {
+     "word": "Indonesia",
+     "start": 6.44,
+     "end": 6.64
+    },
+    {
+     "word": "has",
+     "start": 6.64,
+     "end": 7.08
+    },
+    {
+     "word": "the",
+     "start": 7.08,
+     "end": 7.24
+    },
+    {
+     "word": "largest",
+     "start": 7.24,
+     "end": 7.52
+    },
+    {
+     "word": "Buddhist",
+     "start": 7.52,
+     "end": 7.74
+    },
+    {
+     "word": "temple",
+     "start": 7.74,
+     "end": 8.08
+    },
+    {
+     "word": "in",
+     "start": 8.08,
+     "end": 8.34
+    },
+    {
+     "word": "the",
+     "start": 8.34,
+     "end": 8.42
+    },
+    {
+     "word": "world.",
+     "start": 8.42,
+     "end": 8.7
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "And number four is the craziest. In eighteen fifteen, this volcano had the most violent eruption ever recorded.",
+   "props": {
+    "image": {
+     "wiki": "Mount Tambora"
+    },
+    "kicker": "Mount Tambora, Indonesia",
+    "flag": "id",
+    "big": "Most *violent* eruption",
+    "num": 4,
+    "at": "violent",
+    "source": {
+     "wiki": "Volcanoes of Indonesia",
+     "check": [
+      "most violent eruption"
+     ]
+    }
+   },
+   "start": 8.997,
+   "end": 14.858,
+   "words": [
+    {
+     "word": "And",
+     "start": 8.96,
+     "end": 9.08
+    },
+    {
+     "word": "number",
+     "start": 9.08,
+     "end": 9.24
+    },
+    {
+     "word": "four",
+     "start": 9.24,
+     "end": 9.56
+    },
+    {
+     "word": "is",
+     "start": 9.56,
+     "end": 9.82
+    },
+    {
+     "word": "the",
+     "start": 9.82,
+     "end": 10.16
+    },
+    {
+     "word": "craziest.",
+     "start": 10.16,
+     "end": 10.68
+    },
+    {
+     "word": "In",
+     "start": 11.02,
+     "end": 11.08
+    },
+    {
+     "word": "eighteen",
+     "start": 11.08,
+     "end": 11.54
+    },
+    {
+     "word": "fifteen,",
+     "start": 11.54,
+     "end": 12.0
+    },
+    {
+     "word": "this",
+     "start": 12.0,
+     "end": 12.14
+    },
+    {
+     "word": "volcano",
+     "start": 12.14,
+     "end": 12.36
+    },
+    {
+     "word": "had",
+     "start": 12.36,
+     "end": 12.8
+    },
+    {
+     "word": "the",
+     "start": 12.8,
+     "end": 12.92
+    },
+    {
+     "word": "most",
+     "start": 12.92,
+     "end": 13.08
+    },
+    {
+     "word": "violent",
+     "start": 13.08,
+     "end": 13.36
+    },
+    {
+     "word": "eruption",
+     "start": 13.36,
+     "end": 13.8
+    },
+    {
+     "word": "ever",
+     "start": 13.8,
+     "end": 14.18
+    },
+    {
+     "word": "recorded.",
+     "start": 14.18,
+     "end": 14.52
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which one did you know? Comment the number.",
+   "props": {},
+   "start": 14.918,
+   "end": 16.789,
+   "words": [
+    {
+     "word": "Which",
+     "start": 14.94,
+     "end": 15.02
+    },
+    {
+     "word": "one",
+     "start": 15.02,
+     "end": 15.16
+    },
+    {
+     "word": "did",
+     "start": 15.16,
+     "end": 15.3
+    },
+    {
+     "word": "you",
+     "start": 15.3,
+     "end": 15.4
+    },
+    {
+     "word": "know?",
+     "start": 15.4,
+     "end": 15.6
+    },
+    {
+     "word": "Comment",
+     "start": 15.98,
+     "end": 16.12
+    },
+    {
+     "word": "the",
+     "start": 16.12,
+     "end": 16.38
+    },
+    {
+     "word": "number.",
+     "start": 16.38,
+     "end": 16.58
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 524,
+ "fps": 30,
+ "aligned": true,
+ "credits": [
+  "Bundaran Hotel Indonesia (2025) (cropped).jpg by Medelam (CC BY 4.0), via Wikimedia Commons",
+  "Lake Toba and the surrounding hills.jpg by Bisajunisa (CC BY-SA 4.0), via Wikimedia Commons",
+  "Pradaksina.jpg by Heri nugroho (CC BY-SA 4.0), via Wikimedia Commons",
+  "Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg by This image was taken by the NASA Expedition 20 crew. (Public domain), via Wikimedia Commons"
+ ]
+}
