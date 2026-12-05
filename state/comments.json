@@ -1,19 +1,64 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-04T17:42:19Z",
+ "fetched_at": "2026-12-05T14:42:02Z",
  "videos": [
+  {
+   "video_id": "ia6X-R5vmRM",
+   "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 2) #shorts",
+   "views": 8,
+   "question_posted": false,
+   "question": "India or the UK?",
+   "comments": []
+  },
+  {
+   "video_id": "UIdbCiQD8WQ",
+   "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 2) #shorts",
+   "views": 838,
+   "question_posted": false,
+   "question": "Which one did you know?",
+   "comments": []
+  },
   {
    "video_id": "echbosV-l0M",
    "title": "Pakistan 🇵🇰 is bigger than these 6 countries combined #shorts",
-   "views": 1,
-   "question_posted": false,
+   "views": 1158,
+   "question_posted": true,
    "question": "Is your country bigger than Pakistan?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgyAZtfpAHkZya9c1_l4AaABAg",
+     "author": "@haasankhan8072",
+     "text": "My country is Pakistan and USA",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgxJWu55Z-dq1xn-t9F4AaABAg",
+     "author": "@AbdulQadeerUlHaq",
+     "text": "My. Country. Is.  India🥳🤩",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgxbCPNsqhne1-XY_rF4AaABAg",
+     "author": "@pawankaur4876",
+     "text": "My country is Canada",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "Ugwht2pC8ZhCnwfSOOF4AaABAg",
+     "author": "@AmberMano-b4z",
+     "text": "My country is Pakistan 😎☠️",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "lLvJZb1I48M",
    "title": "India 🇮🇳 vs USA 🇺🇸: who wins? 3 rounds, real data #shorts",
-   "views": 150,
+   "views": 891,
    "question_posted": true,
    "question": "India or the USA?",
    "comments": []
@@ -21,7 +66,7 @@
   {
    "video_id": "D_Ky3y1mW4M",
    "title": "India 🇮🇳 facts that sound fake but are true (Part 2) #shorts",
-   "views": 110,
+   "views": 342,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -29,15 +74,30 @@
   {
    "video_id": "2MaXNOPQa1Q",
    "title": "Pakistan 🇵🇰 has more people than these 4 countries combined #shorts",
-   "views": 164,
+   "views": 478,
    "question_posted": true,
    "question": "Who should Pakistan face next?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgxXLn6zCz1YzQUSUqx4AaABAg",
+     "author": "@maheshlate7099",
+     "text": "Have you try comparing India it has more population than combining of Russia and America",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "Ugz27kWJxmnmH_nm4lR4AaABAg",
+     "author": "@pritammondal-l3c",
+     "text": "india",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "4P6FnTNm1WQ",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 2) #shorts",
-   "views": 1097,
+   "views": 1197,
    "question_posted": true,
    "question": "Two all again. India or China?",
    "comments": []
@@ -45,7 +105,7 @@
   {
    "video_id": "Dxsr1CWFDVQ",
    "title": "Indonesia 🇮🇩: only 3 countries have more workers #shorts",
-   "views": 905,
+   "views": 956,
    "question_posted": true,
    "question": "Can you name all three?",
    "comments": []
@@ -53,7 +113,7 @@
   {
    "video_id": "rB50QcdYgdc",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who wins? (Part 2) #shorts",
-   "views": 1118,
+   "views": 1041,
    "question_posted": true,
    "question": "Pakistan or Bangladesh?",
    "comments": [
@@ -70,35 +130,6 @@
      ]
     }
    ]
-  },
-  {
-   "video_id": "HZmbffbVWyI",
-   "title": "India 🇮🇳 facts that sound fake but are true #shorts",
-   "views": 1363,
-   "question_posted": true,
-   "question": "Which one did you know?",
-   "comments": [
-    {
-     "id": "UgxGzonWMmAspfqtddV4AaABAg",
-     "author": "@Aiyumi_bestie_Ella",
-     "text": "All bruhh",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "All of them? Respect, you really know India! Are you watching from India? 🇮🇳"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "OMP784E1_ZI",
-   "title": "Indonesia 🇮🇩 vs the world: true or false? 3 rounds #shorts",
-   "views": 856,
-   "question_posted": true,
-   "question": "How many did you get?",
-   "comments": []
   }
  ]
 }
