@@ -1,5 +1,5 @@
 {
- "_offset": 607496442,
+ "_offset": 607496444,
  "ep006": {
   "status": "approved",
   "posts": {
@@ -756,6 +756,28 @@
     "url": "https://youtube.com/shorts/UIdbCiQD8WQ",
     "privacy": "private",
     "at": "2026-12-05T07:14:06Z"
+   }
+  }
+ },
+ "ep071": {
+  "status": "approved",
+  "posts": {
+   "youtube": {
+    "id": "ia6X-R5vmRM",
+    "url": "https://youtube.com/shorts/ia6X-R5vmRM",
+    "privacy": "private",
+    "at": "2026-12-05T07:14:20Z"
+   }
+  }
+ },
+ "ep072": {
+  "status": "approved",
+  "posts": {
+   "youtube": {
+    "id": "gUpggMnlzDc",
+    "url": "https://youtube.com/shorts/gUpggMnlzDc",
+    "privacy": "private",
+    "at": "2026-12-05T07:14:23Z"
    }
   }
  }
