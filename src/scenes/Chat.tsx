@@ -85,7 +85,7 @@ const MapBackdrop: React.FC<{ cast: Cast[] }> = ({ cast }) => {
   const shapes = useMemo(() => {
     const ids = cast.map((c) => String(countries.alpha2ToNumeric(c.flag.toUpperCase()) ?? ""));
     const mine = GEO.features.filter((g) => ids.includes(String(g.id).padStart(3, "0")));
-    const proj = geoMercator().fitExtent([[90, 820], [990, 1640]], { type: "FeatureCollection", features: mine.length ? mine : GEO.features } as GeoJSON.FeatureCollection);
+    const proj = geoMercator().fitExtent([[90, 900], [990, 1780]], { type: "FeatureCollection", features: mine.length ? mine : GEO.features } as GeoJSON.FeatureCollection);
     const path = geoPath(proj);
     return GEO.features.filter((g) => g.id !== "010").map((g, i) => {
       const id = String(g.id).padStart(3, "0");
@@ -375,14 +375,18 @@ const Bubble: React.FC<{ seg: Seg; t: number; f: number; fps: number; x: number;
   const W = 700;
   const left = Math.max(40, Math.min(1080 - 40 - W, x - W / 2 + face * 60));
   const tailX = Math.max(left + 50, Math.min(left + W - 50, x));
-  const words = seg.words.map((w) => w.word);
+  // `bubble` toont een kortere schrijfwijze dan wat gezegd wordt ("132,000" in plaats van "one hundred thirty-two thousand").
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const alt: string | undefined = (P(seg) as any).bubble;
+  const words = alt ? alt.split(" ") : seg.words.map((w) => w.word);
+  const cut = alt ? Math.ceil((shown.length / Math.max(1, seg.words.length)) * words.length) : shown.length;
   const size = words.join(" ").length > 48 ? 54 : 64;
   return (
     <div style={{ position: "absolute", left, bottom: 1920 - 880, width: W, transform: `scale(${interpolate(p, [0, 1], [0.6, 1])})`, transformOrigin: `${tailX - left}px 100%`, opacity: Math.min(1, p * 2) }}>
       <div style={{ position: "relative", background: "#FFFFFF", border: "6px solid #141414", borderRadius: 44, padding: "18px 28px", boxShadow: "0 14px 30px rgba(0,0,0,0.3)",
         fontSize: size, fontWeight: 900, lineHeight: 1.08, color: "#141414", textAlign: "center", textTransform: "uppercase", letterSpacing: -0.5 }}>
         {words.map((w, i) => (
-          <span key={i} style={{ color: i === shown.length - 1 && t < seg.end ? "#E0281F" : "#141414" }}>{w}{i < words.length - 1 ? " " : ""}</span>
+          <span key={i} style={{ color: i === cut - 1 && t < seg.end ? "#E0281F" : "#141414" }}>{w}{i < words.length - 1 ? " " : ""}</span>
         ))}
         <svg width="70" height="60" style={{ position: "absolute", left: tailX - left - 35 - 6, bottom: -56 }} viewBox="0 0 70 60">
           <polygon points={face > 0 ? "6,0 60,0 10,56" : "10,0 64,0 60,56"} fill="#FFFFFF" stroke="#141414" strokeWidth="6" strokeLinejoin="round" />

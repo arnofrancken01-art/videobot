@@ -172,6 +172,16 @@ omdat maar een derde blijft kijken, gaat de video daarna niet verder. **Daarom i
   the rules", "Pakistan 🇵🇰 facts that sound fake", "India 🇮🇳 records the world doesn't know". Altijd een land of geld erin.
 - Slot: een vraag die mensen laat reageren ("Which one did you know? Comment the number.").
 
+## Landen als personages: format `chat` (test sinds 2026-12-06, nog niet in het dagschema)
+
+Countryballs: landen als ballen met hun vlag die ruziën en elkaar aftroeven, op een kaart van hun streek (grote kanalen halen
+10 tot 70 mln views met 13 tot 35 s). Velden: `cast` = [{id, flag, name, voice (Kokoro, bv. bm_george, am_puck), speed ~1.27}],
+`gap: 0.02`, elk segment `scene: "chat"` met `who`, `mood` (spreker) en `react` (de ander): neutral/happy/angry/smug/shocked/sad.
+Max. 12 woorden per beurt (één tekstballon). `big` = het cijfer dat bovenaan inslaat op `at`; `prop` (football, lunch, stadium,
+trophy, cricket, coin) vliegt rond bij de clou; één `twist`. Schrijf getallen in `text` uit zoals ze gezegd worden en zet de korte
+schrijfwijze in `bubble` ("Cute. My cricket stadium seats 132,000."). Elk cijfer met `source`. Hook = een plagerige uitdaging van
+de rivaal ("India, that football you kick? Probably made by me."), slot = "Comment who won." Voorbeeld: `lab/ep_chat_inpk.json`.
+
 ## Verhalen met echte foto's: format `tale` (sinds 2026-12-04, Arno: "een goed verhaal en vooral een heel goed begin")
 
 Alles blijft rond 1.000 views hangen. Lijstjes en duels zijn snel uitgekeken; een **verhaal** houdt mensen vast tot het einde,
