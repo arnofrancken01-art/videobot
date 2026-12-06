@@ -1,0 +1,470 @@
+{
+ "id": "ep074",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Pakistan \ud83c\uddf5\ud83c\uddf0: who wins? 3 new rounds",
+ "topic": "India vs Pakistan",
+ "headline": "India or *Pakistan*?",
+ "description": "India against Pakistan, three new rounds: money in the bank, young people without a job and what people spend. Real World Bank data, 2025. India or Pakistan? Comment your flag.",
+ "tags": [
+  "india vs pakistan",
+  "pakistan vs india",
+  "india vs pakistan comparison",
+  "india vs pakistan economy",
+  "india pakistan quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "pakistan"
+ ],
+ "source": "World Bank: total reserves incl. gold, youth unemployment (ILO estimate), household spending per person (constant 2015 US$), all 2025, data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "pakistan",
+  "indiavspakistan",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "pk"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \ud83c\uddf5\ud83c\uddf0: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0928\u090f \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928: \u0916\u091c\u093c\u093e\u0928\u093e, \u092f\u0941\u0935\u093e\u0913\u0902 \u0915\u0940 \u092c\u0947\u0930\u094b\u091c\u093c\u0917\u093e\u0930\u0940 \u0914\u0930 \u0916\u0930\u094d\u091a\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "ur": {
+   "title": "\u0628\u06be\u0627\u0631\u062a \ud83c\uddee\ud83c\uddf3 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0: \u06a9\u0648\u0646 \u062c\u06cc\u062a\u06d2 \u06af\u0627\u061f 3 \u0646\u0626\u06d2 \u0631\u0627\u0624\u0646\u0688",
+   "description": "\u0628\u06be\u0627\u0631\u062a \u06cc\u0627 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646: \u062e\u0632\u0627\u0646\u06c1\u060c \u0646\u0648\u062c\u0648\u0627\u0646\u0648\u06ba \u06a9\u06cc \u0628\u06d2 \u0631\u0648\u0632\u06af\u0627\u0631\u06cc \u0627\u0648\u0631 \u062e\u0631\u0686\u06d4 \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 \u06a9\u06d2 \u0627\u0635\u0644 \u0627\u0639\u062f\u0627\u062f\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Pakistan. Who has the bigger money reserve?",
+   "props": {
+    "question": "More money in reserve?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 700
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 26.5
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.125,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.54
+    },
+    {
+     "word": "or",
+     "start": 0.54,
+     "end": 0.86
+    },
+    {
+     "word": "Pakistan.",
+     "start": 0.86,
+     "end": 1.08
+    },
+    {
+     "word": "Who",
+     "start": 1.62,
+     "end": 1.82
+    },
+    {
+     "word": "has",
+     "start": 1.82,
+     "end": 1.98
+    },
+    {
+     "word": "the",
+     "start": 1.98,
+     "end": 2.14
+    },
+    {
+     "word": "bigger",
+     "start": 2.14,
+     "end": 2.32
+    },
+    {
+     "word": "money",
+     "start": 2.32,
+     "end": 2.56
+    },
+    {
+     "word": "reserve?",
+     "start": 2.56,
+     "end": 2.82
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than twenty-six times as much.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.785,
+   "end": 7.434,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.46,
+     "end": 5.02
+    },
+    {
+     "word": "More",
+     "start": 5.4,
+     "end": 5.62
+    },
+    {
+     "word": "than",
+     "start": 5.62,
+     "end": 5.78
+    },
+    {
+     "word": "twenty-six",
+     "start": 5.78,
+     "end": 6.14
+    },
+    {
+     "word": "times",
+     "start": 6.14,
+     "end": 6.56
+    },
+    {
+     "word": "as",
+     "start": 6.56,
+     "end": 6.84
+    },
+    {
+     "word": "much.",
+     "start": 6.84,
+     "end": 7.04
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "But round two flips it. Fewer young people without a job? India or Pakistan?",
+   "props": {
+    "question": "Fewer young jobless?",
+    "pick": "lower",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 16.0
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 9.6
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 7.494,
+   "end": 11.712,
+   "words": [
+    {
+     "word": "But",
+     "start": 7.48,
+     "end": 7.56
+    },
+    {
+     "word": "round",
+     "start": 7.56,
+     "end": 7.72
+    },
+    {
+     "word": "two",
+     "start": 7.72,
+     "end": 7.98
+    },
+    {
+     "word": "flips",
+     "start": 7.98,
+     "end": 8.26
+    },
+    {
+     "word": "it.",
+     "start": 8.26,
+     "end": 8.56
+    },
+    {
+     "word": "Fewer",
+     "start": 8.88,
+     "end": 9.12
+    },
+    {
+     "word": "young",
+     "start": 9.12,
+     "end": 9.24
+    },
+    {
+     "word": "people",
+     "start": 9.24,
+     "end": 9.5
+    },
+    {
+     "word": "without",
+     "start": 9.5,
+     "end": 9.74
+    },
+    {
+     "word": "a",
+     "start": 9.74,
+     "end": 9.9
+    },
+    {
+     "word": "job?",
+     "start": 9.9,
+     "end": 10.12
+    },
+    {
+     "word": "India",
+     "start": 10.46,
+     "end": 10.68
+    },
+    {
+     "word": "or",
+     "start": 10.68,
+     "end": 10.98
+    },
+    {
+     "word": "Pakistan?",
+     "start": 10.98,
+     "end": 11.26
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Pakistan. Nine point six percent. India sixteen.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.372,
+   "end": 16.559,
+   "words": [
+    {
+     "word": "Pakistan.",
+     "start": 13.28,
+     "end": 13.84
+    },
+    {
+     "word": "Nine",
+     "start": 13.84,
+     "end": 14.185
+    },
+    {
+     "word": "point",
+     "start": 14.185,
+     "end": 14.53
+    },
+    {
+     "word": "six",
+     "start": 14.53,
+     "end": 14.875
+    },
+    {
+     "word": "percent.",
+     "start": 14.875,
+     "end": 15.22
+    },
+    {
+     "word": "India",
+     "start": 15.22,
+     "end": 15.82
+    },
+    {
+     "word": "sixteen.",
+     "start": 15.82,
+     "end": 16.9
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who spends more per person? India or Pakistan?",
+   "props": {
+    "question": "Who spends more per person?",
+    "format": {
+     "prefix": "$"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 1503
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 1564
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 16.619,
+   "end": 20.314,
+   "words": [
+    {
+     "word": "Final",
+     "start": 16.9,
+     "end": 16.9
+    },
+    {
+     "word": "round.",
+     "start": 16.9,
+     "end": 17.1
+    },
+    {
+     "word": "Who",
+     "start": 17.64,
+     "end": 17.66
+    },
+    {
+     "word": "spends",
+     "start": 17.66,
+     "end": 17.92
+    },
+    {
+     "word": "more",
+     "start": 17.92,
+     "end": 18.22
+    },
+    {
+     "word": "per",
+     "start": 18.22,
+     "end": 18.4
+    },
+    {
+     "word": "person?",
+     "start": 18.4,
+     "end": 18.72
+    },
+    {
+     "word": "India",
+     "start": 19.0,
+     "end": 19.2
+    },
+    {
+     "word": "or",
+     "start": 19.2,
+     "end": 19.54
+    },
+    {
+     "word": "Pakistan?",
+     "start": 19.54,
+     "end": 19.84
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Pakistan. By just sixty-one dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 22.174,
+   "end": 24.187,
+   "words": [
+    {
+     "word": "Pakistan.",
+     "start": 19.84,
+     "end": 20.12
+    },
+    {
+     "word": "By",
+     "start": 22.86,
+     "end": 22.98
+    },
+    {
+     "word": "just",
+     "start": 22.98,
+     "end": 23.16
+    },
+    {
+     "word": "sixty-one",
+     "start": 23.16,
+     "end": 23.67
+    },
+    {
+     "word": "dollars.",
+     "start": 23.67,
+     "end": 24.18
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Pakistan? Comment your flag.",
+   "props": {},
+   "start": 24.247,
+   "end": 26.351,
+   "words": [
+    {
+     "word": "India",
+     "start": 24.18,
+     "end": 24.44
+    },
+    {
+     "word": "or",
+     "start": 24.44,
+     "end": 24.72
+    },
+    {
+     "word": "Pakistan?",
+     "start": 24.72,
+     "end": 25.06
+    },
+    {
+     "word": "Comment",
+     "start": 25.56,
+     "end": 25.76
+    },
+    {
+     "word": "your",
+     "start": 25.76,
+     "end": 25.9
+    },
+    {
+     "word": "flag.",
+     "start": 25.9,
+     "end": 26.1
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 811,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
