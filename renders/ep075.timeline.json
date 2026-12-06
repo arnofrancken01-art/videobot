@@ -1,0 +1,567 @@
+{
+ "id": "ep075",
+ "title": "India \ud83c\uddee\ud83c\uddf3 inside Bangladesh \ud83c\udde7\ud83c\udde9 inside India: a true story",
+ "topic": "The craziest border",
+ "headline": "India inside *Bangladesh*",
+ "description": "The true story of the India-Bangladesh enclaves: a field that was India, inside Bangladesh, inside India, inside Bangladesh. Every fact checked on Wikipedia. Who got the field? Comment your guess.",
+ "tags": [
+  "india bangladesh enclaves",
+  "dahala khagrabari",
+  "enclaves",
+  "cooch behar",
+  "india bangladesh border",
+  "land boundary agreement",
+  "weird borders",
+  "geography",
+  "true story",
+  "india",
+  "bangladesh"
+ ],
+ "source": "Wikipedia: India\u2013Bangladesh enclaves. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "bangladesh",
+  "geography",
+  "story"
+ ],
+ "format": "tale",
+ "mood": "tense",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "cover": {
+  "badge": "TRUE STORY",
+  "flags": [
+   "in",
+   "bd"
+  ]
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092c\u093e\u0902\u0917\u094d\u0932\u093e\u0926\u0947\u0936 \ud83c\udde7\ud83c\udde9 \u0915\u0947 \u0905\u0902\u0926\u0930 \u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3, \u0909\u0938\u0915\u0947 \u0905\u0902\u0926\u0930 \u092b\u093f\u0930 \u092d\u093e\u0930\u0924: \u0938\u091a\u094d\u091a\u0940 \u0915\u0939\u093e\u0928\u0940",
+   "description": "\u092d\u093e\u0930\u0924-\u092c\u093e\u0902\u0917\u094d\u0932\u093e\u0926\u0947\u0936 \u090f\u0928\u094d\u0915\u094d\u0932\u0947\u0935 \u0915\u0940 \u0938\u091a\u094d\u091a\u0940 \u0915\u0939\u093e\u0928\u0940\u0964 \u0935\u093f\u0915\u093f\u092a\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u091c\u093e\u0902\u091a\u0940 \u0917\u0908\u0964 \u092f\u0939 \u0916\u0947\u0924 \u0915\u093f\u0938\u0947 \u092e\u093f\u0932\u093e? \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "bn": {
+   "title": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6\u09c7\u09b0 \ud83c\udde7\ud83c\udde9 \u09ad\u09c7\u09a4\u09b0\u09c7 \u09ad\u09be\u09b0\u09a4 \ud83c\uddee\ud83c\uddf3, \u09a4\u09be\u09b0 \u09ad\u09c7\u09a4\u09b0\u09c7 \u0986\u09ac\u09be\u09b0 \u09ad\u09be\u09b0\u09a4: \u09b8\u09a4\u09cd\u09af \u0997\u09b2\u09cd\u09aa",
+   "description": "\u09ad\u09be\u09b0\u09a4-\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \u099b\u09bf\u099f\u09ae\u09b9\u09b2\u09c7\u09b0 \u09b8\u09a4\u09cd\u09af \u0997\u09b2\u09cd\u09aa\u0964 \u0989\u0987\u0995\u09bf\u09aa\u09bf\u09a1\u09bf\u09af\u09bc\u09be\u09af\u09bc \u09af\u09be\u099a\u09be\u0987 \u0995\u09b0\u09be\u0964 \u098f\u0987 \u099c\u09ae\u09bf \u0995\u09c7 \u09aa\u09c7\u09b2? \u0995\u09ae\u09c7\u09a8\u09cd\u099f \u0995\u09b0\u09c1\u09a8\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "This field was India. Inside Bangladesh. Inside India. Inside Bangladesh.",
+   "props": {
+    "image": {
+     "wiki": "Dahala Khagrabari"
+    },
+    "kicker": "Dahala Khagrabari",
+    "flag": "in",
+    "big": "India inside *Bangladesh*",
+    "at": "india",
+    "source": {
+     "wiki": "India\u2013Bangladesh enclaves",
+     "check": [
+      "third-order enclave"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 5.443,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "field",
+     "start": 0.22,
+     "end": 0.56
+    },
+    {
+     "word": "was",
+     "start": 0.56,
+     "end": 0.82
+    },
+    {
+     "word": "India.",
+     "start": 0.82,
+     "end": 1.16
+    },
+    {
+     "word": "Inside",
+     "start": 1.62,
+     "end": 1.82
+    },
+    {
+     "word": "Bangladesh.",
+     "start": 1.82,
+     "end": 2.3
+    },
+    {
+     "word": "Inside",
+     "start": 2.94,
+     "end": 3.08
+    },
+    {
+     "word": "India.",
+     "start": 3.08,
+     "end": 3.72
+    },
+    {
+     "word": "Inside",
+     "start": 4.1,
+     "end": 4.28
+    },
+    {
+     "word": "Bangladesh.",
+     "start": 4.28,
+     "end": 4.94
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "The only border like it on Earth. How?",
+   "props": {
+    "image": {
+     "wiki": "Cooch Behar Palace"
+    },
+    "big": "Only one on *Earth*. How?",
+    "at": "only"
+   },
+   "start": 5.503,
+   "end": 7.439,
+   "words": [
+    {
+     "word": "The",
+     "start": 5.46,
+     "end": 5.56
+    },
+    {
+     "word": "only",
+     "start": 5.56,
+     "end": 5.72
+    },
+    {
+     "word": "border",
+     "start": 5.72,
+     "end": 6.0
+    },
+    {
+     "word": "like",
+     "start": 6.0,
+     "end": 6.2
+    },
+    {
+     "word": "it",
+     "start": 6.2,
+     "end": 6.34
+    },
+    {
+     "word": "on",
+     "start": 6.34,
+     "end": 6.42
+    },
+    {
+     "word": "Earth.",
+     "start": 6.42,
+     "end": 6.62
+    },
+    {
+     "word": "How?",
+     "start": 7.04,
+     "end": 7.12
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Bangladesh held one hundred two little pieces of India.",
+   "props": {
+    "image": {
+     "wiki": "Rangpur Division"
+    },
+    "kicker": "Bangladesh",
+    "flag": "bd",
+    "big": "*102* pieces of India",
+    "at": "hundred",
+    "source": {
+     "wiki": "India\u2013Bangladesh enclaves",
+     "check": [
+      "102 Indian enclaves"
+     ]
+    }
+   },
+   "start": 7.499,
+   "end": 10.078,
+   "words": [
+    {
+     "word": "Bangladesh",
+     "start": 7.78,
+     "end": 7.78
+    },
+    {
+     "word": "held",
+     "start": 7.78,
+     "end": 8.22
+    },
+    {
+     "word": "one",
+     "start": 8.22,
+     "end": 8.32
+    },
+    {
+     "word": "hundred",
+     "start": 8.32,
+     "end": 8.42
+    },
+    {
+     "word": "two",
+     "start": 8.42,
+     "end": 8.52
+    },
+    {
+     "word": "little",
+     "start": 8.52,
+     "end": 8.98
+    },
+    {
+     "word": "pieces",
+     "start": 8.98,
+     "end": 9.2
+    },
+    {
+     "word": "of",
+     "start": 9.2,
+     "end": 9.44
+    },
+    {
+     "word": "India.",
+     "start": 9.44,
+     "end": 9.66
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "India held seventy-one pieces of Bangladesh.",
+   "props": {
+    "image": {
+     "wiki": "Cooch Behar district"
+    },
+    "kicker": "India",
+    "flag": "in",
+    "big": "*71* pieces back",
+    "at": "seventy",
+    "source": {
+     "wiki": "India\u2013Bangladesh enclaves",
+     "check": [
+      "71 Bangladeshi enclaves"
+     ]
+    }
+   },
+   "start": 10.138,
+   "end": 12.311,
+   "words": [
+    {
+     "word": "India",
+     "start": 10.18,
+     "end": 10.34
+    },
+    {
+     "word": "held",
+     "start": 10.34,
+     "end": 10.56
+    },
+    {
+     "word": "seventy-one",
+     "start": 10.56,
+     "end": 10.88
+    },
+    {
+     "word": "pieces",
+     "start": 10.88,
+     "end": 11.36
+    },
+    {
+     "word": "of",
+     "start": 11.36,
+     "end": 11.52
+    },
+    {
+     "word": "Bangladesh.",
+     "start": 11.52,
+     "end": 11.78
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Over fifty-one thousand people lived inside them.",
+   "props": {
+    "image": {
+     "wiki": "Tin Bigha Corridor"
+    },
+    "big": "*51,549* people",
+    "at": "fifty",
+    "source": {
+     "wiki": "India\u2013Bangladesh enclaves",
+     "check": [
+      "51,549"
+     ]
+    }
+   },
+   "start": 12.371,
+   "end": 14.678,
+   "words": [
+    {
+     "word": "Over",
+     "start": 12.46,
+     "end": 12.46
+    },
+    {
+     "word": "fifty-one",
+     "start": 12.46,
+     "end": 12.93
+    },
+    {
+     "word": "thousand",
+     "start": 12.93,
+     "end": 13.4
+    },
+    {
+     "word": "people",
+     "start": 13.4,
+     "end": 13.72
+    },
+    {
+     "word": "lived",
+     "start": 13.72,
+     "end": 13.9
+    },
+    {
+     "word": "inside",
+     "start": 13.9,
+     "end": 14.22
+    },
+    {
+     "word": "them.",
+     "start": 14.22,
+     "end": 14.46
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Then at midnight in twenty fifteen, they were swapped.",
+   "props": {
+    "image": {
+     "wiki": "Dahagram\u2013Angarpota"
+    },
+    "big": "Swapped at *MIDNIGHT*",
+    "at": "midnight",
+    "source": {
+     "wiki": "India\u2013Bangladesh enclaves",
+     "check": [
+      "exchanged at midnight",
+      "2015"
+     ]
+    }
+   },
+   "start": 14.738,
+   "end": 17.68,
+   "words": [
+    {
+     "word": "Then",
+     "start": 14.8,
+     "end": 14.88
+    },
+    {
+     "word": "at",
+     "start": 14.88,
+     "end": 15.02
+    },
+    {
+     "word": "midnight",
+     "start": 15.02,
+     "end": 15.14
+    },
+    {
+     "word": "in",
+     "start": 15.14,
+     "end": 15.6
+    },
+    {
+     "word": "twenty",
+     "start": 15.6,
+     "end": 15.74
+    },
+    {
+     "word": "fifteen,",
+     "start": 15.74,
+     "end": 15.88
+    },
+    {
+     "word": "they",
+     "start": 15.88,
+     "end": 16.88
+    },
+    {
+     "word": "were",
+     "start": 16.88,
+     "end": 17.04
+    },
+    {
+     "word": "swapped.",
+     "start": 17.04,
+     "end": 17.26
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "And the strangest part? India gave away forty square kilometres. On purpose.",
+   "props": {
+    "image": {
+     "wiki": "Cooch Behar Palace"
+    },
+    "big": "India gave land *AWAY*",
+    "at": "gave",
+    "twist": true,
+    "source": {
+     "wiki": "India\u2013Bangladesh enclaves",
+     "check": [
+      "India lost around 40",
+      "Bangladesh"
+     ]
+    }
+   },
+   "start": 17.74,
+   "end": 22.117,
+   "words": [
+    {
+     "word": "And",
+     "start": 17.8,
+     "end": 17.82
+    },
+    {
+     "word": "the",
+     "start": 17.82,
+     "end": 17.94
+    },
+    {
+     "word": "strangest",
+     "start": 17.94,
+     "end": 18.3
+    },
+    {
+     "word": "part?",
+     "start": 18.3,
+     "end": 18.54
+    },
+    {
+     "word": "India",
+     "start": 19.08,
+     "end": 19.32
+    },
+    {
+     "word": "gave",
+     "start": 19.32,
+     "end": 19.46
+    },
+    {
+     "word": "away",
+     "start": 19.46,
+     "end": 19.68
+    },
+    {
+     "word": "forty",
+     "start": 19.68,
+     "end": 20.04
+    },
+    {
+     "word": "square",
+     "start": 20.04,
+     "end": 20.32
+    },
+    {
+     "word": "kilometres.",
+     "start": 20.32,
+     "end": 20.76
+    },
+    {
+     "word": "On",
+     "start": 20.76,
+     "end": 21.34
+    },
+    {
+     "word": "purpose.",
+     "start": 21.34,
+     "end": 21.68
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "So guess who got this one field.",
+   "props": {
+    "image": {
+     "wiki": "Dahala Khagrabari"
+    },
+    "big": "India or *Bangladesh*?",
+    "at": "guess"
+   },
+   "start": 22.177,
+   "end": 23.662,
+   "words": [
+    {
+     "word": "So",
+     "start": 22.26,
+     "end": 22.34
+    },
+    {
+     "word": "guess",
+     "start": 22.34,
+     "end": 22.5
+    },
+    {
+     "word": "who",
+     "start": 22.5,
+     "end": 22.66
+    },
+    {
+     "word": "got",
+     "start": 22.66,
+     "end": 22.76
+    },
+    {
+     "word": "this",
+     "start": 22.76,
+     "end": 22.94
+    },
+    {
+     "word": "one",
+     "start": 22.94,
+     "end": 23.14
+    },
+    {
+     "word": "field.",
+     "start": 23.14,
+     "end": 23.46
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 730,
+ "fps": 30,
+ "aligned": true,
+ "credits": [
+  "Dahala Khagrabari English.png by Open Street Map, nittyG (CC BY-SA 4.0), via Wikimedia Commons",
+  "The Cooch Behar Palace or the Cooch Behar Rajbari, Cooch Behar District, West Bengal, India 01.jpg by Kingshuk Mondal (CC BY 4.0), via Wikimedia Commons",
+  "Teesta Barrage Bangladesh.jpg by Shafiul Islam Shaikot (CC BY 4.0), via Wikimedia Commons",
+  "The Cooch Behar Palace or the Cooch Behar Rajbari, Cooch Behar District, West Bengal, India 01.jpg by Kingshuk Mondal (CC BY 4.0), via Wikimedia Commons",
+  "Entrance of Tin Bigha Corridor (01.03.2019) .jpg by Salim_Khandoker (CC BY-SA 4.0), via Wikimedia Commons",
+  "Ten-bed Dahagram Hospital, Patgram.jpg by Nahid Sultan (CC BY-SA 4.0), via Wikimedia Commons"
+ ]
+}
