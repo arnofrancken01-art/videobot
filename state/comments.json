@@ -1,11 +1,27 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-05T17:42:19Z",
+ "fetched_at": "2026-12-06T14:41:55Z",
  "videos": [
+  {
+   "video_id": "aUabzwmFQqk",
+   "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 new rounds #shorts",
+   "views": 1,
+   "question_posted": false,
+   "question": "India or Pakistan?",
+   "comments": []
+  },
+  {
+   "video_id": "BWi3QPm1z5I",
+   "title": "India 🇮🇳 facts that sound fake but are true (Part 3) #shorts",
+   "views": 836,
+   "question_posted": false,
+   "question": "Which one did you know?",
+   "comments": []
+  },
   {
    "video_id": "gUpggMnlzDc",
    "title": "India 🇮🇳: 200,000 lunches a day, delivered by hand #shorts",
-   "views": 9,
+   "views": 349,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -13,15 +29,15 @@
   {
    "video_id": "fPmk5yneMys",
    "title": "India 🇮🇳 was richer than China 🇨🇳 in 1990. What happened?",
-   "views": 0,
-   "question_posted": false,
+   "views": 3,
+   "question_posted": true,
    "question": "India or China?",
    "comments": []
   },
   {
    "video_id": "ia6X-R5vmRM",
    "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 2) #shorts",
-   "views": 439,
+   "views": 990,
    "question_posted": true,
    "question": "India or the UK?",
    "comments": []
@@ -29,7 +45,7 @@
   {
    "video_id": "UIdbCiQD8WQ",
    "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 2) #shorts",
-   "views": 956,
+   "views": 961,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -37,7 +53,7 @@
   {
    "video_id": "echbosV-l0M",
    "title": "Pakistan 🇵🇰 is bigger than these 6 countries combined #shorts",
-   "views": 1369,
+   "views": 1972,
    "question_posted": true,
    "question": "Is your country bigger than Pakistan?",
    "comments": [
@@ -94,7 +110,7 @@
   {
    "video_id": "lLvJZb1I48M",
    "title": "India 🇮🇳 vs USA 🇺🇸: who wins? 3 rounds, real data #shorts",
-   "views": 929,
+   "views": 982,
    "question_posted": true,
    "question": "India or the USA?",
    "comments": []
@@ -102,7 +118,7 @@
   {
    "video_id": "D_Ky3y1mW4M",
    "title": "India 🇮🇳 facts that sound fake but are true (Part 2) #shorts",
-   "views": 394,
+   "views": 649,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -110,7 +126,7 @@
   {
    "video_id": "2MaXNOPQa1Q",
    "title": "Pakistan 🇵🇰 has more people than these 4 countries combined #shorts",
-   "views": 594,
+   "views": 697,
    "question_posted": true,
    "question": "Who should Pakistan face next?",
    "comments": [
@@ -139,22 +155,6 @@
      ]
     }
    ]
-  },
-  {
-   "video_id": "4P6FnTNm1WQ",
-   "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 2) #shorts",
-   "views": 1200,
-   "question_posted": true,
-   "question": "Two all again. India or China?",
-   "comments": []
-  },
-  {
-   "video_id": "Dxsr1CWFDVQ",
-   "title": "Indonesia 🇮🇩: only 3 countries have more workers #shorts",
-   "views": 959,
-   "question_posted": true,
-   "question": "Can you name all three?",
-   "comments": []
   }
  ]
 }
