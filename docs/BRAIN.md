@@ -39,7 +39,7 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 |---|---|---|
 | `"07:30"` | 12:00 in India, 11:30 Pakistan, 13:30 Indonesië: middagpauze in Zuid-Azië | een **`facts`-video** met echte foto's over **één land: India of Indonesia** om de beurt (stand 2026-12-03: India 1.018 en Indonesia 1.027 views, Pakistan 667/243, Bangladesh 487, Brazil 91). Headline = het eerste weetje. |
 | `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | **altijd India vs een bekend land als `quiz`** ("India 🇮🇳 vs Japan 🇯🇵: who wins?"): ons betrouwbaarste format (1.000 tot 1.700 views, de meeste blijvers en reacties). Kies telkens een andere rivaal (Japan, China, USA, UK, Germany, Russia, Brazil...). |
-| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | **een `tale`-verhaal** (zie "Verhalen met echte foto's"); is er een deel 2 van de beste video van de week nodig, dan dat. Anders Pakistan of Indonesia met een **maatstaf die iedereen snapt** (mensen, leger, oppervlakte, rijkdom). Geen droge maatstaven zoals geld uit het buitenland (ep060: 26 views) of "workers". |
+| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | **altijd een `chat`-video** (landen als personages, zie "Landen als personages"; Arno 2026-12-06: "elke dag om 17u30"). India tegen een rivaal of twee andere trotse landen; wissel de duo's af. |
 
 - De drie afleveringen hebben drie verschillende onderwerpen, minstens twee verschillende landen in de hoofdrol (India mag om 07:30 én 14:30) en minstens twee
   verschillende formats en twee verschillende `hook_type`s. validate.py kijkt naar de vorige aflevering, dus schrijf ze in volgorde.
@@ -66,7 +66,7 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 
 ## India eerst (geldt tot de cijfers iets anders zeggen)
 
-- **De video van 14:30 heeft India in de hoofdrol**, die van 17:30 Pakistan of Bangladesh (of een deel 2), die van 07:30 test een
+- **De video van 14:30 heeft India in de hoofdrol**, die van 17:30 is een `chat` met landen als personages, die van 07:30 test een
   ander trots land met een groot publiek (Philippines, Indonesia, Nigeria, Brazil, Mexico, Turkey, Egypt) of de reeks "Your money there".
 - Tegenstanders voor India, wissel ze af: Pakistan, China, Bangladesh, USA, UK (de oude kolonisator), Japan, Russia, Germany,
   "all of Europe", "these 5 countries combined". Nooit twee dagen na elkaar dezelfde tegenstander met dezelfde maatstaf.
@@ -79,7 +79,7 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
   dan binnen twee dagen een deel 2 met dezelfde landen en nieuwe maatstaven. Titel eindigt op "(Part 2)", en het slot van elk duel
   mag een volgend deel beloven ("Round five tomorrow.").
 - **Herhaal de beste van de week** (sinds 2026-11-26: alles blijft rond 1.000 hangen, dus de 3×-regel slaat nooit aan). Is er een
-  video van de laatste 7 dagen met minstens 1,3 keer de mediaan en nog geen vervolg, maak dan in slot 17:30 een nieuwe met
+  video van de laatste 7 dagen met minstens 1,3 keer de mediaan en nog geen vervolg, maak dan in slot 07:30 een nieuwe met
   **hetzelfde format, hetzelfde land en dezelfde soort titel**, maar een nieuwe maatstaf (bv. ep040 "Indonesia 🇮🇩: only 3 countries
   have more people", worldsplit, 1.410 views → "Indonesia 🇮🇩: only X countries are bigger", worldsplit). Zo leert het kanaal wat werkt.
 - **Titel**: begint met de landen en bevat hun vlag-emoji: "India 🇮🇳 vs Pakistan 🇵🇰: who is richer?". Max. 60 tekens.
@@ -172,7 +172,7 @@ omdat maar een derde blijft kijken, gaat de video daarna niet verder. **Daarom i
   the rules", "Pakistan 🇵🇰 facts that sound fake", "India 🇮🇳 records the world doesn't know". Altijd een land of geld erin.
 - Slot: een vraag die mensen laat reageren ("Which one did you know? Comment the number.").
 
-## Landen als personages: format `chat` (test sinds 2026-12-06, nog niet in het dagschema)
+## Landen als personages: format `chat` (elke dag om 17:30 sinds 2026-12-07)
 
 Countryballs: landen als ballen met hun vlag die ruziën en elkaar aftroeven, op een kaart van hun streek (grote kanalen halen
 10 tot 70 mln views met 13 tot 35 s). Velden: `cast` = [{id, flag, name, voice (Kokoro, bv. bm_george, am_puck), speed ~1.27}],
@@ -182,7 +182,20 @@ trophy, cricket, coin) vliegt rond bij de clou; één `twist`. Schrijf getallen 
 schrijfwijze in `bubble` ("Cute. My cricket stadium seats 132,000."). Elk cijfer met `source`. Hook = een plagerige uitdaging van
 de rivaal ("India, that football you kick? Probably made by me."), slot = "Comment who won." Voorbeeld: `lab/ep_chat_inpk.json`.
 
-## Verhalen met echte foto's: format `tale` (sinds 2026-12-04, Arno: "een goed verhaal en vooral een heel goed begin")
+Zo schrijf je hem elke dag (slot 17:30):
+- **Duo's** die elkaar plagen, afwisselen: India-Pakistan, India-China, India-Bangladesh, Pakistan-Bangladesh, Indonesia-Malaysia,
+  Indonesia-Philippines, Brazil-Argentina, Japan-Korea, USA-Canada, UK-France. Max. één keer per week hetzelfde duo. India speelt
+  minstens drie keer per week mee. Liggen de landen ver uit elkaar (India-Japan), zet dan `"backdrop": "sky"`, anders wordt de kaart te klein.
+- **Opbouw** van 6 tot 8 beurten, 18 tot 25 s: (1) plagerige aanval met een verrassend feit, (2) verbaasde reactie, (3) bevestiging
+  met detail, (4) tegenaanval met een groter feit, (5) korte grap of toegeven, (6) `twist`: het grootste feit, (7) laatste woord +
+  "Comment who won." Drie echte feiten, elk met `source` en een `check` die je met WebFetch op Wikipedia nakijkt.
+- **Humor** zit in de toon (opscheppen, beledigd zijn, "Cute.", "Okay. That one hurts."), nooit in spot met religie, politiek, oorlog,
+  armoede of mensen. Grappig = trots en kinderachtig, niet gemeen.
+- **Stemmen** (Kokoro, Engels): mannelijk `am_puck`, `am_michael`, `am_adam`, `am_eric`, `am_liam`, `bm_george`, `bm_lewis`, `bm_daniel`,
+  `bm_fable`; vrouwelijk `af_bella`, `af_nicole`, `bf_emma`, `bf_isabella`. Twee personages nooit dezelfde stem; speed 1.25 tot 1.3.
+- Titel: "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle" (wissel: "...: who flexes harder?", "...: the roast"). `hook_type`: `challenge`.
+
+## Verhalen met echte foto's: format `tale` (sinds 2026-12-07 niet meer in het vaste schema; mag om 07:30 als er geen sterk weetje is) (sinds 2026-12-04, Arno: "een goed verhaal en vooral een heel goed begin")
 
 Alles blijft rond 1.000 views hangen. Lijstjes en duels zijn snel uitgekeken; een **verhaal** houdt mensen vast tot het einde,
 en een verhaal met een wending wordt gedeeld. De virale geografie-Shorts van nu zijn verhalen over een vreemd land of een
@@ -219,7 +232,7 @@ We haalden de 400 best bekeken Shorts van het laatste jaar op, in onze niche en 
 1. **Eén beeld, één feit, heel kort.** "Bangladesh has more people than Russia" (7 s, 3,1 mln views, kanaal van 24k), "Countries
    richer and poorer than India" (7 s, 3,5 mln), "Most World Cups" (11 s, 13 mln bij 7k abonnees), "Cost per tank shot" (10 s,
    3,7 mln bij 2k). Het antwoord staat er bijna meteen; mensen kijken twee keer om alles te lezen, dus meer dan 100% kijktijd.
-   **Maak daarom elke dag minstens één korte lus** (`worldsplit` of een `truesize` van 8 tot 15 s), het liefst in slot 17:30.
+   **Maak daarom geregeld een korte lus** (`worldsplit` of een `truesize` van 8 tot 15 s) in slot 07:30, in plaats van de facts-video.
 2. **Kaarten gevuld met vlaggen, op ware grootte.** "How big is Brazil" (Europese landen op Brazilië), "Moon vs countries",
    "Russia compared to Bangladesh": format `truesize`. Kies een groot land met een trots publiek (India, Brazil, Indonesia, Pakistan,
    Nigeria, USA, Australia) en leg er bekende kleinere landen op, van groot naar klein. Controleer met `AG.LND.TOTL.K2` dat wat je
