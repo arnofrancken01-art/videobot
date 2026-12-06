@@ -1,27 +1,50 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-06T14:41:55Z",
+ "fetched_at": "2026-12-06T17:42:12Z",
  "videos": [
+  {
+   "video_id": "pgCUgUoHpSg",
+   "title": "India 🇮🇳 inside Bangladesh 🇧🇩 inside India: a true story #shorts",
+   "views": 24,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "aUabzwmFQqk",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 new rounds #shorts",
-   "views": 1,
-   "question_posted": false,
+   "views": 511,
+   "question_posted": true,
    "question": "India or Pakistan?",
-   "comments": []
+   "comments": [
+    {
+     "id": "Ugzc_ogA6vnU_FMwAPh4AaABAg",
+     "author": "@AloojaniMustafaahmed",
+     "text": "Pakistan",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgxEh2kpooNENtXbgYt4AaABAg",
+     "author": "@Muhammedali-h3q",
+     "text": "Pakistan",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "BWi3QPm1z5I",
    "title": "India 🇮🇳 facts that sound fake but are true (Part 3) #shorts",
-   "views": 836,
-   "question_posted": false,
+   "views": 842,
+   "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
   },
   {
    "video_id": "gUpggMnlzDc",
    "title": "India 🇮🇳: 200,000 lunches a day, delivered by hand #shorts",
-   "views": 349,
+   "views": 414,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -29,7 +52,7 @@
   {
    "video_id": "fPmk5yneMys",
    "title": "India 🇮🇳 was richer than China 🇨🇳 in 1990. What happened?",
-   "views": 3,
+   "views": 9,
    "question_posted": true,
    "question": "India or China?",
    "comments": []
@@ -37,7 +60,7 @@
   {
    "video_id": "ia6X-R5vmRM",
    "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 2) #shorts",
-   "views": 990,
+   "views": 1010,
    "question_posted": true,
    "question": "India or the UK?",
    "comments": []
@@ -45,7 +68,7 @@
   {
    "video_id": "UIdbCiQD8WQ",
    "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 2) #shorts",
-   "views": 961,
+   "views": 959,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -53,7 +76,7 @@
   {
    "video_id": "echbosV-l0M",
    "title": "Pakistan 🇵🇰 is bigger than these 6 countries combined #shorts",
-   "views": 1972,
+   "views": 1999,
    "question_posted": true,
    "question": "Is your country bigger than Pakistan?",
    "comments": [
@@ -110,7 +133,7 @@
   {
    "video_id": "lLvJZb1I48M",
    "title": "India 🇮🇳 vs USA 🇺🇸: who wins? 3 rounds, real data #shorts",
-   "views": 982,
+   "views": 984,
    "question_posted": true,
    "question": "India or the USA?",
    "comments": []
@@ -118,43 +141,10 @@
   {
    "video_id": "D_Ky3y1mW4M",
    "title": "India 🇮🇳 facts that sound fake but are true (Part 2) #shorts",
-   "views": 649,
+   "views": 650,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
-  },
-  {
-   "video_id": "2MaXNOPQa1Q",
-   "title": "Pakistan 🇵🇰 has more people than these 4 countries combined #shorts",
-   "views": 697,
-   "question_posted": true,
-   "question": "Who should Pakistan face next?",
-   "comments": [
-    {
-     "id": "UgxXLn6zCz1YzQUSUqx4AaABAg",
-     "author": "@maheshlate7099",
-     "text": "Have you try comparing India it has more population than combining of Russia and America",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Great idea, and you're right: India has about 1.46 billion people, roughly 3x the USA and Russia combined (485M). Noted for a video!"
-      }
-     ]
-    },
-    {
-     "id": "Ugz27kWJxmnmH_nm4lR4AaABAg",
-     "author": "@pritammondal-l3c",
-     "text": "india",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Pakistan vs India it is! India has about 1.46 billion people, almost 6x Pakistan's 255 million. What should we compare next?"
-      }
-     ]
-    }
-   ]
   }
  ]
 }
