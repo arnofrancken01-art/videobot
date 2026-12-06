@@ -1,0 +1,25 @@
+{
+ "id": "ep073",
+ "title": "India 🇮🇳 facts that sound fake but are true (Part 3)",
+ "topic": "India: sounds fake, but true",
+ "headline": "*1.2 million* workers",
+ "description": "Four India facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": ["india", "india facts", "indian railways", "biggest employer", "dal lake floating post office", "umling la", "dairy in india", "sounds fake but true", "fun facts", "incredible india"],
+ "source": "Wikipedia: Indian Railways, Dairy in India, Umling La, Dal Lake. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["india", "facts", "soundsfakebuttrue", "didyouknow"],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "number",
+ "cover": {"badge": "ALL TRUE"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 के तथ्य जो झूठे लगते हैं पर सच हैं (भाग 3)", "description": "भारत के चार तथ्य जो झूठे लगते हैं, पर सच हैं। विकिपीडिया पर जांचे गए। आप कौन सा जानते थे? नंबर कमेंट करें।"}
+ },
+ "segments": [
+  {"scene": "photo", "text": "Indian Railways has over one point two million workers.", "props": {"image": {"wiki": "Indian Railways"}, "kicker": "Indian Railways", "flag": "in", "big": "*1.2 MILLION* workers", "num": 1, "at": "one", "source": {"wiki": "Indian Railways", "check": ["1.2 million", "employer"]}}},
+  {"scene": "photo", "text": "Number two is even bigger. The largest dairy herd on Earth.", "props": {"image": {"wiki": "Dairy in India"}, "kicker": "India", "flag": "in", "big": "*Biggest* dairy herd", "num": 2, "at": "largest", "source": {"wiki": "Dairy in India", "check": ["largest dairy herd"]}}},
+  {"scene": "photo", "text": "Until twenty twenty-five, India had the highest road you could drive on.", "props": {"image": {"wiki": "Umling La"}, "kicker": "Umling La, India", "flag": "in", "big": "*Highest* road on Earth", "num": 3, "at": "highest", "source": {"wiki": "Umling La", "check": ["highest motorable"]}}},
+  {"scene": "photo", "text": "And number four is the craziest. India has a post office that floats.", "props": {"image": {"wiki": "Dal Lake"}, "kicker": "Dal Lake, India", "flag": "in", "big": "A *floating* post office", "num": 4, "at": "floats", "source": {"wiki": "Dal Lake", "check": ["Floating Post Office"]}}},
+  {"scene": "outro", "text": "Which one did you know? Comment the number.", "props": {}}
+ ]
+}

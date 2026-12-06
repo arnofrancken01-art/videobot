@@ -1,0 +1,30 @@
+{
+ "id": "ep075",
+ "title": "India 🇮🇳 inside Bangladesh 🇧🇩 inside India: a true story",
+ "topic": "The craziest border",
+ "headline": "India inside *Bangladesh*",
+ "description": "The true story of the India-Bangladesh enclaves: a field that was India, inside Bangladesh, inside India, inside Bangladesh. Every fact checked on Wikipedia. Who got the field? Comment your guess.",
+ "tags": ["india bangladesh enclaves", "dahala khagrabari", "enclaves", "cooch behar", "india bangladesh border", "land boundary agreement", "weird borders", "geography", "true story", "india", "bangladesh"],
+ "source": "Wikipedia: India–Bangladesh enclaves. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": ["india", "bangladesh", "geography", "story"],
+ "format": "tale",
+ "mood": "tense",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "cover": {"badge": "TRUE STORY", "flags": ["in", "bd"]},
+ "localizations": {
+  "hi": {"title": "बांग्लादेश 🇧🇩 के अंदर भारत 🇮🇳, उसके अंदर फिर भारत: सच्ची कहानी", "description": "भारत-बांग्लादेश एन्क्लेव की सच्ची कहानी। विकिपीडिया पर जांची गई। यह खेत किसे मिला? कमेंट करें।"},
+  "bn": {"title": "বাংলাদেশের 🇧🇩 ভেতরে ভারত 🇮🇳, তার ভেতরে আবার ভারত: সত্য গল্প", "description": "ভারত-বাংলাদেশ ছিটমহলের সত্য গল্প। উইকিপিডিয়ায় যাচাই করা। এই জমি কে পেল? কমেন্ট করুন।"}
+ },
+ "segments": [
+  {"scene": "photo", "text": "This field was India. Inside Bangladesh. Inside India. Inside Bangladesh.", "props": {"image": {"wiki": "Dahala Khagrabari"}, "kicker": "Dahala Khagrabari", "flag": "in", "big": "India inside *Bangladesh*", "at": "india", "source": {"wiki": "India–Bangladesh enclaves", "check": ["third-order enclave"]}}},
+  {"scene": "photo", "text": "The only border like it on Earth. How?", "props": {"image": {"wiki": "Cooch Behar Palace"}, "big": "Only one on *Earth*. How?", "at": "only"}},
+  {"scene": "photo", "text": "Bangladesh held one hundred two little pieces of India.", "props": {"image": {"wiki": "Rangpur Division"}, "kicker": "Bangladesh", "flag": "bd", "big": "*102* pieces of India", "at": "hundred", "source": {"wiki": "India–Bangladesh enclaves", "check": ["102 Indian enclaves"]}}},
+  {"scene": "photo", "text": "India held seventy-one pieces of Bangladesh.", "props": {"image": {"wiki": "Cooch Behar district"}, "kicker": "India", "flag": "in", "big": "*71* pieces back", "at": "seventy", "source": {"wiki": "India–Bangladesh enclaves", "check": ["71 Bangladeshi enclaves"]}}},
+  {"scene": "photo", "text": "Over fifty-one thousand people lived inside them.", "props": {"image": {"wiki": "Tin Bigha Corridor"}, "big": "*51,549* people", "at": "fifty", "source": {"wiki": "India–Bangladesh enclaves", "check": ["51,549"]}}},
+  {"scene": "photo", "text": "Then at midnight in twenty fifteen, they were swapped.", "props": {"image": {"wiki": "Dahagram–Angarpota"}, "big": "Swapped at *MIDNIGHT*", "at": "midnight", "source": {"wiki": "India–Bangladesh enclaves", "check": ["exchanged at midnight", "2015"]}}},
+  {"scene": "photo", "text": "And the strangest part? India gave away forty square kilometres. On purpose.", "props": {"image": {"wiki": "Cooch Behar Palace"}, "big": "India gave land *AWAY*", "at": "gave", "twist": true, "source": {"wiki": "India–Bangladesh enclaves", "check": ["India lost around 40", "Bangladesh"]}}},
+  {"scene": "photo", "text": "So guess who got this one field.", "props": {"image": {"wiki": "Dahala Khagrabari"}, "big": "India or *Bangladesh*?", "at": "guess"}}
+ ]
+}

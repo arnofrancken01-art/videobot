@@ -1,0 +1,29 @@
+{
+ "id": "ep074",
+ "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 new rounds",
+ "topic": "India vs Pakistan",
+ "headline": "India or *Pakistan*?",
+ "description": "India against Pakistan, three new rounds: money in the bank, young people without a job and what people spend. Real World Bank data, 2025. India or Pakistan? Comment your flag.",
+ "tags": ["india vs pakistan", "pakistan vs india", "india vs pakistan comparison", "india vs pakistan economy", "india pakistan quiz", "country comparison", "geography quiz", "india", "pakistan"],
+ "source": "World Bank: total reserves incl. gold, youth unemployment (ILO estimate), household spending per person (constant 2015 US$), all 2025, data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "pakistan", "indiavspakistan", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "pk"], "vs": true, "badge": "3 ROUNDS"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 vs पाकिस्तान 🇵🇰: कौन जीतेगा? 3 नए राउंड", "description": "भारत या पाकिस्तान: खज़ाना, युवाओं की बेरोज़गारी और खर्च। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"},
+  "ur": {"title": "بھارت 🇮🇳 بمقابلہ پاکستان 🇵🇰: کون جیتے گا؟ 3 نئے راؤنڈ", "description": "بھارت یا پاکستان: خزانہ، نوجوانوں کی بے روزگاری اور خرچ۔ ورلڈ بینک کے اصل اعداد۔ اپنا جھنڈا کمنٹ کریں۔"}
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or Pakistan. Who has the bigger money reserve?", "props": {"question": "More money in reserve?", "format": {"prefix": "$", "suffix": "B"}, "options": [{"label": "India", "flag": "in", "value": 700}, {"label": "Pakistan", "flag": "pk", "value": 26.5}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. More than twenty-six times as much.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "But round two flips it. Fewer young people without a job? India or Pakistan?", "props": {"question": "Fewer young jobless?", "pick": "lower", "format": {"suffix": "%", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 16.0}, {"label": "Pakistan", "flag": "pk", "value": 9.6}], "pause": 1.6}},
+  {"scene": "quiz", "text": "Pakistan. Nine point six percent. India sixteen.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. Who spends more per person? India or Pakistan?", "props": {"question": "Who spends more per person?", "format": {"prefix": "$"}, "options": [{"label": "India", "flag": "in", "value": 1503}, {"label": "Pakistan", "flag": "pk", "value": 1564}], "pause": 1.8}},
+  {"scene": "quiz", "text": "Pakistan. By just sixty-one dollars.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or Pakistan? Comment your flag.", "props": {}}
+ ]
+}
