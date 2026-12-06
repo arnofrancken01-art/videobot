@@ -170,8 +170,8 @@ if fmt == "chat":
         for k in ("mood", "react"):
             if pr.get(k) and pr[k] not in ("neutral", "happy", "angry", "smug", "shocked", "sad"):
                 errors.append(f"chat segment {i + 1}: {k} is neutral, happy, angry, smug, shocked of sad")
-        if len(q.get("text", "").split()) > 16:
-            errors.append(f"chat segment {i + 1}: max. 16 woorden per beurt; kort en snel heen en weer")
+        if len(q.get("text", "").split()) > 12:
+            errors.append(f"chat segment {i + 1}: max. 12 woorden per beurt (past in de tekstballon); kort en snel heen en weer")
     if len({q.get("props", {}).get("who") for q in segs}) < 2:
         errors.append("chat: minstens twee personages praten")
     if sum(1 for q in segs if q.get("props", {}).get("source")) < 2:

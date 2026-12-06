@@ -23,7 +23,7 @@ const Words: React.FC<{ text: string }> = ({ text }) => (
 export const outline = (w: number, c = "#000") =>
   [...Array(16)].map((_, i) => `${(Math.cos((i * Math.PI) / 8) * w).toFixed(1)}px ${(Math.sin((i * Math.PI) / 8) * w).toFixed(1)}px 0 ${c}`).join(", ");
 
-export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wide?: boolean; badge?: string; photo?: boolean }> = ({ text, flags, vs, wide, badge, photo }) => {
+export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wide?: boolean; badge?: string; photo?: boolean; chat?: boolean }> = ({ text, flags, vs, wide, badge, photo, chat }) => {
   const f = useCurrentFrame();
   const { durationInFrames, fps } = useVideoConfig();
   const dock = interpolate(f, [HOLD, HOLD + DOCK], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (t) => 1 - Math.pow(1 - t, 3) });
@@ -31,7 +31,7 @@ export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wi
   const progress = Math.min(1, f / (durationInFrames - 1));
   const long = text.replace(/\*/g, "").length > 20;
   const size = long ? 112 : 132;
-  const posterY = wide ? (flags.length ? 560 : 620) : flags.length ? 800 : 1010;
+  const posterY = chat ? 330 : wide ? (flags.length ? 560 : 620) : flags.length ? 800 : 1010;
   const y = interpolate(dock, [0, 1], [posterY, wide ? 34 : 84]);
   const scale = interpolate(dock, [0, 1], [0.92 + 0.08 * punch, wide ? 0.44 : long ? 0.5 : 0.52]);
   const posterO = 1 - dock;
@@ -42,8 +42,8 @@ export const Headline: React.FC<{ text: string; flags: string[]; vs: boolean; wi
           De foto ligt er al onder (PhotoLayer); hier alleen wat schaduw voor de tekst en een kleine vlag. */}
       {posterO > 0.01 && photo && (
         <AbsoluteFill style={{ opacity: posterO }}>
-          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.18) 40%, rgba(0,0,0,0.5) 100%)" }} />
-          {flags.length > 0 && (
+          {!chat && <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.18) 40%, rgba(0,0,0,0.5) 100%)" }} />}
+          {flags.length > 0 && !chat && (
             <div style={{ position: "absolute", top: 560, width: "100%", display: "flex", justifyContent: "center", gap: 24, transform: `scale(${0.9 + 0.1 * punch})` }}>
               {flags.slice(0, 2).map((c) => (
                 <Img key={c} src={staticFile(`flags/${c}.svg`)} style={{ height: 150, width: 225, objectFit: "cover", borderRadius: 20, border: "6px solid #FFFFFF", boxShadow: "0 20px 60px rgba(0,0,0,0.7)", transform: "rotate(-4deg)" }} />

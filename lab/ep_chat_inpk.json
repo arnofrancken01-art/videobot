@@ -2,7 +2,7 @@
  "id": "ep988",
  "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle",
  "topic": "India vs Pakistan bragging",
- "headline": "*70%* of all footballs?",
+ "headline": "Your football is *Pakistani*?",
  "description": "Pakistan and India try to out-brag each other, with real facts. Every number checked on Wikipedia. Who won? Comment 🇮🇳 or 🇵🇰.",
  "tags": [
   "india vs pakistan",
@@ -39,26 +39,27 @@
    "flag": "pk",
    "name": "Pakistan",
    "voice": "bm_george",
-   "speed": 1.12
+   "speed": 1.27
   },
   {
    "id": "in",
    "flag": "in",
    "name": "India",
    "voice": "am_puck",
-   "speed": 1.15
+   "speed": 1.3
   }
  ],
  "segments": [
   {
    "scene": "chat",
-   "text": "India, admit it. I make most of the world's footballs.",
+   "text": "India, that football you kick? Probably made by me.",
    "props": {
     "who": "pk",
     "mood": "smug",
     "react": "shocked",
     "big": "*70%* of all footballs",
-    "at": "footballs",
+    "at": "made",
+    "prop": "football",
     "source": {
      "wiki": "Sialkot",
      "check": [
@@ -70,7 +71,7 @@
   },
   {
    "scene": "chat",
-   "text": "Wait. Seventy percent?",
+   "text": "Wait. Seventy percent?!",
    "props": {
     "who": "in",
     "mood": "shocked",
@@ -90,13 +91,14 @@
   },
   {
    "scene": "chat",
-   "text": "Cute. I built the biggest cricket stadium on Earth.",
+   "text": "Cute. My cricket stadium seats one hundred thirty-two thousand.",
    "props": {
     "who": "in",
     "mood": "smug",
     "react": "angry",
     "big": "*132,000* seats",
-    "at": "biggest",
+    "at": "one",
+    "prop": "stadium",
     "source": {
      "wiki": "Narendra Modi Stadium",
      "check": [
@@ -117,13 +119,14 @@
   },
   {
    "scene": "chat",
-   "text": "And in Mumbai, we deliver two hundred thousand lunches. Every single day.",
+   "text": "And Mumbai delivers two hundred thousand lunches. Every day.",
    "props": {
     "who": "in",
     "mood": "happy",
     "react": "shocked",
     "big": "*200,000* lunches a day",
     "at": "two",
+    "prop": "lunch",
     "twist": true,
     "source": {
      "wiki": "Dabbawala",
@@ -135,7 +138,7 @@
   },
   {
    "scene": "chat",
-   "text": "Fine. Deliver one to Lahore. Then comment who won.",
+   "text": "Fine! Deliver one to Lahore. Comment who won.",
    "props": {
     "who": "pk",
     "mood": "angry",
@@ -144,5 +147,6 @@
     "at": "comment"
    }
   }
- ]
+ ],
+ "gap": 0.02
 }

@@ -85,6 +85,7 @@ timeline.segments.forEach((s, i) => {
     if (p.twist) { fx.push({ at: Math.max(0, hit - 1.0), src: "rise", vol: 0.45 }); fx.push({ at: hit, src: "boom", vol: 0.6 }); }
     else if (p.big) fx.push({ at: hit, src: "pop", vol: 0.5 });
     if (p.mood === "shocked" || p.react === "shocked") fx.push({ at: s.start, src: "whoosh", vol: 0.3 });
+    else fx.push({ at: s.start, src: "tick", vol: 0.25 }); // ballon verschijnt
     return;
   }
   if (s.scene !== "photo") return;
@@ -248,7 +249,7 @@ const Head: React.FC = () => {
   const f = useCurrentFrame();
   const ch = [...chapters].reverse().find((c) => c.at <= f && c.at > HOLD);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  return <Headline text={ch ? ch.text : headline} flags={coverFlags} vs={coverVs} wide={LONG} badge={ch ? undefined : (cover as any).badge} photo={!LONG && !!timeline.segments[0] && (!!imageOf(timeline.segments[0]) || timeline.segments[0].scene === "chat")} />;
+  return <Headline text={ch ? ch.text : headline} flags={coverFlags} vs={coverVs} wide={LONG} badge={ch ? undefined : (cover as any).badge} photo={!LONG && !!timeline.segments[0] && (!!imageOf(timeline.segments[0]) || timeline.segments[0].scene === "chat")} chat={timeline.segments[0]?.scene === "chat"} />;
 };
 
 export const Video: React.FC = () => (
@@ -285,7 +286,7 @@ export const Video: React.FC = () => (
       <Sequence key={`burst${h.at}`} from={h.at} durationInFrames={42}><Burst /></Sequence>
     ))}
     <Head />
-    <Captions segments={timeline.segments} fps={fps} wide={LONG} />
+    {timeline.segments[0]?.scene !== "chat" && <Captions segments={timeline.segments} fps={fps} wide={LONG} />}
     <div style={{ position: "absolute", bottom: LONG ? 14 : 44, width: "100%", textAlign: "center", color: "rgba(255,255,255,0.6)", fontSize: 24, fontWeight: 700, textShadow: "0 2px 8px #000" }}>
       Money, Mapped · Source: {timeline.source.startsWith("Wikipedia") ? "Wikipedia" : timeline.source.split(",")[0]}
     </div>
