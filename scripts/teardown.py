@@ -92,7 +92,20 @@ def frames(v):
     src.unlink()
 
 
+def thumbs(v):
+    """yt-dlp is op GitHub geblokkeerd: haal dan de automatische beelden (25/50/75%) en de omslag van i.ytimg.com."""
+    d = OUT / v["id"]; d.mkdir(parents=True, exist_ok=True)
+    for name in ("oar2", "hq1", "hq2", "hq3"):
+        r = requests.get(f"https://i.ytimg.com/vi/{v['id']}/{name}.jpg", timeout=20)
+        if r.status_code == 200 and len(r.content) > 2000:
+            (d / f"{name}.jpg").write_bytes(r.content)
+
+
 def main():
+    import os
+    global NICHE, OUTSIDE
+    if os.environ.get("QUERIES"):  # eigen zoekopdrachten, gescheiden door ;
+        NICHE, OUTSIDE = [q.strip() for q in os.environ["QUERIES"].split(";") if q.strip()], []
     from datetime import datetime, timedelta, timezone
     token = youtube_token()
     after = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -113,6 +126,10 @@ def main():
             frames(v)
         except Exception as e:  # noqa: BLE001
             v["download_error"] = str(e)[:200]
+        try:
+            thumbs(v)
+        except Exception:  # noqa: BLE001
+            pass
         print(v["group"], v["views"], v["subs"], v["duration"], "ok" if "download_error" not in v else "X", v["title"][:70])
     (OUT / "videos.json").write_text(json.dumps({"picked": pick, "all": uniq[:200]}, indent=1, ensure_ascii=False))
 

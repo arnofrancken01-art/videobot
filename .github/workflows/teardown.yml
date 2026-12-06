@@ -6,6 +6,9 @@ on:
       ids:
         description: "Video-id's (spatie ertussen) voor beelden en tekst"
         default: ""
+      queries:
+        description: "Eigen zoekopdrachten, gescheiden door ;"
+        default: ""
 
 jobs:
   teardown:
@@ -26,6 +29,8 @@ jobs:
       - run: pip install requests yt-dlp youtube-transcript-api && sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: python scripts/teardown.py
         if: inputs.ids == ''
+        env:
+          QUERIES: ${{ inputs.queries }}
       - run: python scripts/teardown_ids.py
         if: inputs.ids != ''
         env:
