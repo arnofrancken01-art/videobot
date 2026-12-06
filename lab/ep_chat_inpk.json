@@ -1,0 +1,148 @@
+{
+ "id": "ep988",
+ "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle",
+ "topic": "India vs Pakistan bragging",
+ "headline": "*70%* of all footballs?",
+ "description": "Pakistan and India try to out-brag each other, with real facts. Every number checked on Wikipedia. Who won? Comment 🇮🇳 or 🇵🇰.",
+ "tags": [
+  "india vs pakistan",
+  "countryballs",
+  "india",
+  "pakistan",
+  "funny facts",
+  "sialkot footballs",
+  "narendra modi stadium",
+  "dabbawala"
+ ],
+ "source": "Wikipedia: Sialkot, Narendra Modi Stadium, Dabbawala",
+ "voice": "am_puck",
+ "hashtags": [
+  "indiavspakistan",
+  "countryballs",
+  "india",
+  "pakistan"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "pk",
+   "in"
+  ],
+  "vs": true
+ },
+ "cast": [
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.12
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.15
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "India, admit it. I make most of the world's footballs.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*70%* of all footballs",
+    "at": "footballs",
+    "source": {
+     "wiki": "Sialkot",
+     "check": [
+      "70%",
+      "footballs"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Seventy percent?",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Seven out of ten. Made in Sialkot.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "sad",
+    "big": "Made in *SIALKOT*",
+    "at": "sialkot"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. I built the biggest cricket stadium on Earth.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "angry",
+    "big": "*132,000* seats",
+    "at": "biggest",
+    "source": {
+     "wiki": "Narendra Modi Stadium",
+     "check": [
+      "132,000",
+      "largest cricket stadium"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That one hurts.",
+   "props": {
+    "who": "pk",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "And in Mumbai, we deliver two hundred thousand lunches. Every single day.",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "shocked",
+    "big": "*200,000* lunches a day",
+    "at": "two",
+    "twist": true,
+    "source": {
+     "wiki": "Dabbawala",
+     "check": [
+      "200,000"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Fine. Deliver one to Lahore. Then comment who won.",
+   "props": {
+    "who": "pk",
+    "mood": "angry",
+    "react": "smug",
+    "big": "Who *won*?",
+    "at": "comment"
+   }
+  }
+ ]
+}

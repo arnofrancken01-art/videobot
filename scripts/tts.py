@@ -75,9 +75,9 @@ def engine_torch(voice):
     from kokoro import KPipeline
     pipe = KPipeline(lang_code="a")
 
-    def say(text):
+    def say(text, v=None, speed=None):
         audio, toks, off = [], [], 0.0
-        for r in pipe(text, voice=voice, speed=SPEED):
+        for r in pipe(text, voice=v or voice, speed=speed or SPEED):
             a = r.audio.numpy().astype(np.float32)
             for t in r.tokens or []:
                 if t.start_ts is not None and t.end_ts is not None and norm(t.text):
@@ -92,8 +92,8 @@ def engine_onnx(voice):
     from kokoro_onnx import Kokoro
     k = Kokoro(str(ROOT / "models/kokoro-v1.0.onnx"), str(ROOT / "models/voices-v1.0.bin"))
 
-    def say(text):
-        samples, _ = k.create(text, voice=voice, speed=SPEED, lang="en-us")
+    def say(text, v=None, speed=None):
+        samples, _ = k.create(text, voice=v or voice, speed=speed or SPEED, lang="en-us")
         words = text.split()
         weights = [len(norm(w)) + 2 for w in words]
         dur, acc, toks = len(samples) / SR - 0.08, 0.03, []
@@ -112,7 +112,7 @@ def engine_chatterbox():
     m = ChatterboxTTS.from_pretrained(device="cpu")
     ex = float(__import__("os").environ.get("VOICE_EXAGGERATION", "0.65"))
 
-    def say(text):
+    def say(text, v=None, speed=None):
         wav = m.generate(text, exaggeration=ex, cfg_weight=0.4)
         if m.sr != SR:
             wav = torchaudio.functional.resample(wav, m.sr, SR)
@@ -162,6 +162,10 @@ def main():
     voice = ep.get("voice", "af_heart")
     import os
     engine = os.environ.get("VOICE_ENGINE") or ep.get("voice_engine", "kokoro")
+    # Personages (format chat) hebben elk een eigen stem: dat kan alleen Kokoro.
+    cast = {c["id"]: c for c in ep.get("cast", [])}
+    if cast:
+        engine = "kokoro"
     if engine == "chatterbox":
       try:
         say, aligned = engine_chatterbox()
@@ -187,7 +191,8 @@ def main():
     audio = [np.zeros(int(SR * t), dtype=np.float32)]
     segs = []
     for s in ep["segments"]:
-        samples, toks = say(speak(s["text"]))
+        who = cast.get((s.get("props") or {}).get("who"), {})
+        samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"))
         dur = len(samples) / SR
         words = s["text"].split()
         times = fill_gaps(map_words(words, toks), 0.0, dur)

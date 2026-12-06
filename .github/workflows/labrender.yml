@@ -40,6 +40,8 @@ jobs:
             pip install -r requirements.txt kokoro==0.9.4 "misaki[en]>=0.9.4" faster-whisper==1.1.1 requests
             python -c "import en_core_web_sm" 2>/dev/null || pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
           fi
+      - name: Kokoro-model (voor personages met eigen stem)
+        run: test -f models/kokoro-v1.0.onnx || npm run models
       - name: Video maken
         env:
           NO_SEND: "1"

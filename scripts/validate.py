@@ -6,8 +6,8 @@ import json, re, sys
 from pathlib import Path
 
 NEW = ["truefalse", "choice", "clues", "thennow", "dots", "podium", "battle", "ticker", "receipt", "bubbles", "truesize", "worldsplit"]
-SCENES = {"hook", "rank", "versus", "bars", "bignumber", "line", "outro", "quiz", "race", "grid", "photo", *NEW}
-FORMATS = {"countdown", "quiz", "race", "story", "facts", "tale", *NEW}
+SCENES = {"hook", "rank", "versus", "bars", "bignumber", "line", "outro", "quiz", "race", "grid", "photo", "chat", *NEW}
+FORMATS = {"countdown", "quiz", "race", "story", "facts", "tale", "chat", *NEW}
 FLAGS = {f.stem for f in (Path(__file__).resolve().parent.parent / "public/flags").glob("*.svg")}
 ICONS = {None, "burger", "globe", "house", "clock", "coin"}
 errors, warnings = [], []
@@ -67,15 +67,15 @@ pauses = sum(float(s.get("props", {}).get("pause", 0)) for s in segs)
 secs = words / 2.8 + pauses  # ruwe schatting van de duur
 if SHORTFMT and not 8 <= words <= 35:
     errors.append(f"{words} woorden; worldsplit is kort: 8 tot 35 woorden (5 tot 12 seconden)")
-elif fmt == "tale":
-    if not 50 <= words <= 110:
+elif fmt in ("tale", "chat"):
+    if not 40 <= words <= 110:
         errors.append(f"tale: {words} woorden; een verhaal heeft er 50 tot 110 (20 tot 40 seconden)")
 elif not SHORTFMT and (words < (14 if fmt == "truesize" else 25) or secs > 30):
     errors.append(f"{words} woorden + {pauses:.1f} s denktijd = ca. {secs:.0f} s; mik op 10 tot 25 seconden (max. 30)")
 scenes = [s.get("scene") for s in segs]
 if segs and scenes[0] in ("outro", "rank", "bignumber", "line", "bars", "race"):
     errors.append("eerste segment moet meteen iets sterks tonen: 'hook' of de hoofdscene van het format")
-if segs and scenes[-1] != "outro" and not (fmt == "tale" and scenes[-1] == "photo"):
+if segs and scenes[-1] != "outro" and not (fmt == "tale" and scenes[-1] == "photo") and not (fmt == "chat" and scenes[-1] == "chat"):
     errors.append("laatste segment moet scene 'outro' zijn")
 if segs and len(segs[-1].get("text", "").split()) > 12:
     errors.append("outro: maximaal 12 woorden (één korte vraag die terugloopt naar de eerste zin, zonder 'Follow for more')")
@@ -156,6 +156,28 @@ if (m2 := re.fullmatch(r"ep(\d+)", path.stem)) and int(m2.group(1)) >= 58 and se
         errors.append(f"hook: de eerste zin heeft {len(zin.split())} woorden; max. 10, liefst 8")
     if fmt == "facts" and "sounds fake" in ep.get("headline", "").lower():
         errors.append("facts: de headline is het eerste weetje zelf ('Indonesia has *real dragons*'), niet 'sounds fake'")
+if fmt == "chat":
+    # Landen als personages die met elkaar praten (zie BRAIN, "Landen als personages").
+    cast = {c.get("id"): c for c in ep.get("cast", [])}
+    if not 2 <= len(cast) <= 3 or any(not c.get("voice") or c.get("flag", c.get("id")) not in FLAGS for c in cast.values()):
+        errors.append("chat: cast met 2 of 3 personages, elk {id, flag, name, voice}; de vlag moet in public/flags staan")
+    if any(sc != "chat" for sc in scenes):
+        errors.append("chat: alle segmenten hebben scene 'chat'")
+    for i, q in enumerate(segs):
+        pr = q.get("props", {})
+        if pr.get("who") not in cast:
+            errors.append(f"chat segment {i + 1}: props.who moet een id uit cast zijn")
+        for k in ("mood", "react"):
+            if pr.get(k) and pr[k] not in ("neutral", "happy", "angry", "smug", "shocked", "sad"):
+                errors.append(f"chat segment {i + 1}: {k} is neutral, happy, angry, smug, shocked of sad")
+        if len(q.get("text", "").split()) > 16:
+            errors.append(f"chat segment {i + 1}: max. 16 woorden per beurt; kort en snel heen en weer")
+    if len({q.get("props", {}).get("who") for q in segs}) < 2:
+        errors.append("chat: minstens twee personages praten")
+    if sum(1 for q in segs if q.get("props", {}).get("source")) < 2:
+        errors.append("chat: minstens 2 segmenten met source {wiki, check}: elk cijfer wordt op Wikipedia gecontroleerd")
+    if sum(1 for q in segs if q.get("props", {}).get("twist")) > 1:
+        errors.append("chat: hoogstens één twist")
 if fmt == "tale":
     # Verhaal met echte foto's: koude opening op het straffste moment, vraag, 3-5 stappen, één wending, slot dat terugloopt.
     if any(sc not in ("photo", "outro") for sc in scenes) or scenes[0] != "photo":

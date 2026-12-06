@@ -19,6 +19,7 @@ import { Choice, Clues, TrueFalse } from "./scenes/Games";
 import { Battle, Bubbles, Dots, Podium, Receipt, ThenNow, Ticker } from "./scenes/Charts";
 import { TrueSize, WorldSplit } from "./scenes/Maps";
 import { PhotoFact, PhotoLayer, imageOf } from "./Photo";
+import { ChatLayer, ChatScene } from "./scenes/Chat";
 import TRACKS from "./music.json";
 import type { SceneProps } from "./scenes/common";
 
@@ -29,7 +30,7 @@ export type Seg = (typeof timeline.segments)[number];
 const SCENES: Record<string, React.FC<SceneProps>> = {
   hook: Hook, versus: Versus, bars: Bars, bignumber: BigNumber, line: LineScene, outro: Outro, rank: Rank, quiz: Quiz, race: Race, grid: Grid,
   truefalse: TrueFalse, choice: Choice, clues: Clues, thennow: ThenNow, dots: Dots, podium: Podium, battle: Battle, ticker: Ticker, receipt: Receipt, bubbles: Bubbles,
-  truesize: TrueSize, worldsplit: WorldSplit, photo: PhotoFact,
+  truesize: TrueSize, worldsplit: WorldSplit, photo: PhotoFact, chat: ChatScene,
 };
 
 // Opeenvolgende segmenten met dezelfde scene worden 1 doorlopende scene.
@@ -41,7 +42,7 @@ for (const s of timeline.segments) {
   const last = groups[groups.length - 1];
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const fresh = (s.scene === "battle" && (s.props as any).a) || (s.scene === "rank" && (s.props as any).title) || (s.props as any).chapter; // nieuw duel, nieuwe lijst of nieuw hoofdstuk = nieuwe scene
-  if (last && !fresh && last.scene === s.scene && ["bars", "versus", "line", "rank", "quiz", "race", "grid", "truefalse", "choice", "clues", "thennow", "dots", "podium", "battle", "ticker", "receipt", "bubbles", "truesize", "photo"].includes(s.scene)) last.segs.push(s);
+  if (last && !fresh && last.scene === s.scene && ["bars", "versus", "line", "rank", "quiz", "race", "grid", "truefalse", "choice", "clues", "thennow", "dots", "podium", "battle", "ticker", "receipt", "bubbles", "truesize", "photo", "chat"].includes(s.scene)) last.segs.push(s);
   else groups.push({ scene: s.scene, segs: [s] });
 }
 
@@ -78,6 +79,14 @@ timeline.segments.forEach((s, i) => {
 timeline.segments.forEach((s, i) => {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const p: any = s.props;
+  if (s.scene === "chat") {
+    // Personages: plop op de clou, aanzwellen + klap bij de wending.
+    const hit = Math.min(wordAt(s, p.at) ?? s.start, s.start + 0.9);
+    if (p.twist) { fx.push({ at: Math.max(0, hit - 1.0), src: "rise", vol: 0.45 }); fx.push({ at: hit, src: "boom", vol: 0.6 }); }
+    else if (p.big) fx.push({ at: hit, src: "pop", vol: 0.5 });
+    if (p.mood === "shocked" || p.react === "shocked") fx.push({ at: s.start, src: "whoosh", vol: 0.3 });
+    return;
+  }
   if (s.scene !== "photo") return;
   if (i > 0 && timeline.segments[i - 1].scene === "photo") fx.push({ at: s.start - 0.1, src: "whoosh", vol: 0.35 });
   const hit = Math.min(wordAt(s, p.at) ?? s.start, s.start + 0.9);
@@ -239,7 +248,7 @@ const Head: React.FC = () => {
   const f = useCurrentFrame();
   const ch = [...chapters].reverse().find((c) => c.at <= f && c.at > HOLD);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  return <Headline text={ch ? ch.text : headline} flags={coverFlags} vs={coverVs} wide={LONG} badge={ch ? undefined : (cover as any).badge} photo={!LONG && !!timeline.segments[0] && !!imageOf(timeline.segments[0])} />;
+  return <Headline text={ch ? ch.text : headline} flags={coverFlags} vs={coverVs} wide={LONG} badge={ch ? undefined : (cover as any).badge} photo={!LONG && !!timeline.segments[0] && (!!imageOf(timeline.segments[0]) || timeline.segments[0].scene === "chat")} />;
 };
 
 export const Video: React.FC = () => (
@@ -253,6 +262,7 @@ export const Video: React.FC = () => (
     <Globe keys={flags.map((g) => ({ from: Math.max(g.from, HOLD), code: g.code }))} {...(LONG ? { cx: 1475, cy: 500, r: 335, tilt: 8, w: 1920, h: 1080 } : {})} />
     {!LONG && <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 62%, rgba(5,11,28,0.55) 100%)" }} />}
     <PhotoLayer segments={timeline.segments} fps={fps} total={timeline.durationInFrames} />
+    <ChatLayer segments={timeline.segments} fps={fps} tl={timeline} />
     <Punch>
     <div style={LONG ? { position: "absolute", left: 24, top: 150, width: 1080, height: 1000, transform: "scale(0.9)", transformOrigin: "top left" } : { position: "absolute", inset: 0 }}>
     {groups.map((g, i) => {
