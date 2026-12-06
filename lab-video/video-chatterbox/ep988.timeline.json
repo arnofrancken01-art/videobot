@@ -1,0 +1,431 @@
+{
+ "id": "ep988",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Pakistan \ud83c\uddf5\ud83c\uddf0: the bragging battle",
+ "topic": "India vs Pakistan bragging",
+ "headline": "Your football is *Pakistani*?",
+ "description": "Pakistan and India try to out-brag each other, with real facts. Every number checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\uddf3 or \ud83c\uddf5\ud83c\uddf0.",
+ "tags": [
+  "india vs pakistan",
+  "countryballs",
+  "india",
+  "pakistan",
+  "funny facts",
+  "sialkot footballs",
+  "narendra modi stadium",
+  "dabbawala"
+ ],
+ "source": "Wikipedia: Sialkot, Narendra Modi Stadium, Dabbawala",
+ "voice": "am_puck",
+ "hashtags": [
+  "indiavspakistan",
+  "countryballs",
+  "india",
+  "pakistan"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "claim",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "pk",
+   "in"
+  ],
+  "vs": true
+ },
+ "cast": [
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.3
+  }
+ ],
+ "gap": 0.02,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "India, that football you kick? Probably made by me.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*70%* of all footballs",
+    "at": "made",
+    "prop": "football",
+    "source": {
+     "wiki": "Sialkot",
+     "check": [
+      "70%",
+      "footballs"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 2.93,
+   "words": [
+    {
+     "word": "India,",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "that",
+     "start": 0.38,
+     "end": 0.52
+    },
+    {
+     "word": "football",
+     "start": 0.52,
+     "end": 0.72
+    },
+    {
+     "word": "you",
+     "start": 0.72,
+     "end": 1.06
+    },
+    {
+     "word": "kick?",
+     "start": 1.06,
+     "end": 1.28
+    },
+    {
+     "word": "Probably",
+     "start": 1.62,
+     "end": 1.9
+    },
+    {
+     "word": "made",
+     "start": 1.9,
+     "end": 2.24
+    },
+    {
+     "word": "by",
+     "start": 2.24,
+     "end": 2.54
+    },
+    {
+     "word": "me.",
+     "start": 2.54,
+     "end": 2.7
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Seventy percent?!",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 2.95,
+   "end": 4.081,
+   "words": [
+    {
+     "word": "Wait.",
+     "start": 2.9,
+     "end": 3.04
+    },
+    {
+     "word": "Seventy",
+     "start": 3.04,
+     "end": 3.467
+    },
+    {
+     "word": "percent?!",
+     "start": 3.467,
+     "end": 3.893
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Seven out of ten. Made in Sialkot.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "sad",
+    "big": "Made in *SIALKOT*",
+    "at": "sialkot"
+   },
+   "start": 4.101,
+   "end": 6.426,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 3.893,
+     "end": 4.32
+    },
+    {
+     "word": "out",
+     "start": 4.32,
+     "end": 4.54
+    },
+    {
+     "word": "of",
+     "start": 4.54,
+     "end": 4.62
+    },
+    {
+     "word": "ten.",
+     "start": 4.62,
+     "end": 5.14
+    },
+    {
+     "word": "Made",
+     "start": 5.14,
+     "end": 5.34
+    },
+    {
+     "word": "in",
+     "start": 5.34,
+     "end": 5.54
+    },
+    {
+     "word": "Sialkot.",
+     "start": 5.54,
+     "end": 6.1
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. My cricket stadium seats one hundred thirty-two thousand.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "angry",
+    "big": "*132,000* seats",
+    "at": "one",
+    "prop": "stadium",
+    "source": {
+     "wiki": "Narendra Modi Stadium",
+     "check": [
+      "132,000",
+      "largest cricket stadium"
+     ]
+    },
+    "bubble": "Cute. My cricket stadium seats 132,000."
+   },
+   "start": 6.446,
+   "end": 9.39,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 6.1,
+     "end": 6.66
+    },
+    {
+     "word": "My",
+     "start": 6.66,
+     "end": 6.86
+    },
+    {
+     "word": "cricket",
+     "start": 6.86,
+     "end": 7.04
+    },
+    {
+     "word": "stadium",
+     "start": 7.04,
+     "end": 7.38
+    },
+    {
+     "word": "seats",
+     "start": 7.38,
+     "end": 7.78
+    },
+    {
+     "word": "one",
+     "start": 7.78,
+     "end": 8.196
+    },
+    {
+     "word": "hundred",
+     "start": 8.196,
+     "end": 8.612
+    },
+    {
+     "word": "thirty-two",
+     "start": 8.612,
+     "end": 9.028
+    },
+    {
+     "word": "thousand.",
+     "start": 9.028,
+     "end": 9.444
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That one hurts.",
+   "props": {
+    "who": "pk",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 9.41,
+   "end": 10.775,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 9.444,
+     "end": 9.86
+    },
+    {
+     "word": "That",
+     "start": 9.86,
+     "end": 10.02
+    },
+    {
+     "word": "one",
+     "start": 10.02,
+     "end": 10.22
+    },
+    {
+     "word": "hurts.",
+     "start": 10.22,
+     "end": 10.44
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "And Mumbai delivers two hundred thousand lunches. Every day.",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "shocked",
+    "big": "*200,000* lunches a day",
+    "at": "two",
+    "prop": "lunch",
+    "twist": true,
+    "source": {
+     "wiki": "Dabbawala",
+     "check": [
+      "200,000"
+     ]
+    },
+    "bubble": "And Mumbai delivers 200,000 lunches. Every day."
+   },
+   "start": 10.795,
+   "end": 13.761,
+   "words": [
+    {
+     "word": "And",
+     "start": 10.795,
+     "end": 10.92
+    },
+    {
+     "word": "Mumbai",
+     "start": 10.92,
+     "end": 10.96
+    },
+    {
+     "word": "delivers",
+     "start": 10.96,
+     "end": 11.48
+    },
+    {
+     "word": "two",
+     "start": 11.48,
+     "end": 11.76
+    },
+    {
+     "word": "hundred",
+     "start": 11.76,
+     "end": 12.04
+    },
+    {
+     "word": "thousand",
+     "start": 12.04,
+     "end": 12.32
+    },
+    {
+     "word": "lunches.",
+     "start": 12.32,
+     "end": 12.68
+    },
+    {
+     "word": "Every",
+     "start": 12.68,
+     "end": 13.1
+    },
+    {
+     "word": "day.",
+     "start": 13.1,
+     "end": 13.38
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Fine! Deliver one to Lahore. Comment who won.",
+   "props": {
+    "who": "pk",
+    "mood": "angry",
+    "react": "smug",
+    "big": "Who *won*?",
+    "at": "comment"
+   },
+   "start": 13.781,
+   "end": 16.49,
+   "words": [
+    {
+     "word": "Fine!",
+     "start": 13.96,
+     "end": 14.04
+    },
+    {
+     "word": "Deliver",
+     "start": 14.22,
+     "end": 14.32
+    },
+    {
+     "word": "one",
+     "start": 14.32,
+     "end": 14.64
+    },
+    {
+     "word": "to",
+     "start": 14.64,
+     "end": 14.84
+    },
+    {
+     "word": "Lahore.",
+     "start": 14.84,
+     "end": 15.18
+    },
+    {
+     "word": "Comment",
+     "start": 15.74,
+     "end": 15.74
+    },
+    {
+     "word": "who",
+     "start": 15.74,
+     "end": 16.0
+    },
+    {
+     "word": "won.",
+     "start": 16.0,
+     "end": 16.22
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 514,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
