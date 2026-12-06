@@ -372,7 +372,6 @@ export const ChatLayer: React.FC<{ segments: Seg[]; fps: number; tl: unknown }> 
 const Bubble: React.FC<{ seg: Seg; t: number; f: number; fps: number; x: number; face: number }> = ({ seg, t, f, fps, x, face }) => {
   const p = spring({ frame: f - Math.round(seg.start * fps), fps, config: { damping: 12, stiffness: 220, mass: 0.5 } });
   const shown = seg.words.filter((w) => w.start <= t + 0.04);
-  if (!shown.length) return null;
   const W = 700;
   const left = Math.max(40, Math.min(1080 - 40 - W, x - W / 2 + face * 60));
   const tailX = Math.max(left + 50, Math.min(left + W - 50, x));

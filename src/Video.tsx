@@ -282,7 +282,7 @@ export const Video: React.FC = () => (
     })}
     </div>
     </Punch>
-    {hits.filter((h) => h.big).map((h) => (
+    {timeline.segments[0]?.scene !== "chat" && hits.filter((h) => h.big).map((h) => (
       <Sequence key={`burst${h.at}`} from={h.at} durationInFrames={42}><Burst /></Sequence>
     ))}
     <Head />

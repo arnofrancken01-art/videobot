@@ -14,7 +14,7 @@ else
   npx remotion render src/index.ts Short out/video.mp4 --concurrency=2
 fi
 cp out/video.mp4 "/tmp/$name.mp4" && cp src/timeline.json "/tmp/$name.timeline.json"
-if [ -n "${NO_SEND:-}" ]; then cp "/tmp/$name.mp4" "out/$name.mp4"; echo "::endgroup::"; exit 0; fi  # lab: niet bewaren of versturen
+if [ -n "${NO_SEND:-}" ]; then cp "/tmp/$name.mp4" "out/$name.mp4"; cp "/tmp/$name.timeline.json" "out/$name.timeline.json"; echo "::endgroup::"; exit 0; fi  # lab: niet bewaren of versturen
 here=$(git rev-parse HEAD)
 git fetch -q origin renders:refs/remotes/origin/renders || true
 git checkout -q -f -B renders origin/renders || git checkout -q -f --orphan renders
