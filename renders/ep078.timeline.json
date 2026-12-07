@@ -1,0 +1,476 @@
+{
+ "id": "ep078",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs China \ud83c\udde8\ud83c\uddf3: who flexes harder?",
+ "topic": "India vs China bragging",
+ "headline": "Biggest *power plant* on Earth",
+ "description": "China and India try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\uddf3 or \ud83c\udde8\ud83c\uddf3.",
+ "tags": [
+  "india vs china",
+  "china vs india",
+  "countryballs",
+  "india",
+  "china",
+  "three gorges dam",
+  "chenab bridge",
+  "most populous country",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Three Gorges Dam, India, Chenab Rail Bridge. World Bank population (2025): India 1,463,865,525; China 1,406,585,000",
+ "voice": "am_puck",
+ "hashtags": [
+  "indiavschina",
+  "countryballs",
+  "india",
+  "china"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "cn",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091a\u0940\u0928 \ud83c\udde8\ud83c\uddf3: \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u093e \u0939\u0948?",
+   "description": "\u091a\u0940\u0928 \u0914\u0930 \u092d\u093e\u0930\u0924 \u090f\u0915-\u0926\u0942\u0938\u0930\u0947 \u0938\u0947 \u092c\u0922\u093c\u0915\u0930 \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u0947 \u0939\u0948\u0902, \u0905\u0938\u0932\u0940 \u0924\u0925\u094d\u092f\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925\u0964 \u0915\u094c\u0928 \u091c\u0940\u0924\u093e? \ud83c\uddee\ud83c\uddf3 \u092f\u093e \ud83c\udde8\ud83c\uddf3 \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "cast": [
+  {
+   "id": "cn",
+   "flag": "cn",
+   "name": "China",
+   "voice": "am_eric",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.3
+  }
+ ],
+ "gap": 0.02,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "India, my dam is the biggest power plant on Earth.",
+   "props": {
+    "who": "cn",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Biggest* power plant",
+    "at": "biggest",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Three Gorges Dam",
+     "check": [
+      "largest power station"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 2.354,
+   "words": [
+    {
+     "word": "India,",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "my",
+     "start": 0.24,
+     "end": 0.48
+    },
+    {
+     "word": "dam",
+     "start": 0.48,
+     "end": 0.66
+    },
+    {
+     "word": "is",
+     "start": 0.66,
+     "end": 0.88
+    },
+    {
+     "word": "the",
+     "start": 0.88,
+     "end": 0.98
+    },
+    {
+     "word": "biggest",
+     "start": 0.98,
+     "end": 1.18
+    },
+    {
+     "word": "power",
+     "start": 1.18,
+     "end": 1.44
+    },
+    {
+     "word": "plant",
+     "start": 1.44,
+     "end": 1.7
+    },
+    {
+     "word": "on",
+     "start": 1.7,
+     "end": 1.9
+    },
+    {
+     "word": "Earth.",
+     "start": 1.9,
+     "end": 2.12
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. The biggest? On the whole planet?!",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 2.374,
+   "end": 3.974,
+   "words": [
+    {
+     "word": "Wait.",
+     "start": 2.36,
+     "end": 2.48
+    },
+    {
+     "word": "The",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "word": "biggest?",
+     "start": 2.64,
+     "end": 2.86
+    },
+    {
+     "word": "On",
+     "start": 2.86,
+     "end": 3.12
+    },
+    {
+     "word": "the",
+     "start": 3.12,
+     "end": 3.24
+    },
+    {
+     "word": "whole",
+     "start": 3.24,
+     "end": 3.34
+    },
+    {
+     "word": "planet?!",
+     "start": 3.34,
+     "end": 3.68
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Twenty-two thousand five hundred megawatts. Three Gorges.",
+   "props": {
+    "who": "cn",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*22,500* MW",
+    "at": "twenty",
+    "bubble": "22,500 megawatts. Three Gorges.",
+    "source": {
+     "wiki": "Three Gorges Dam",
+     "check": [
+      "largest power station",
+      "22,500"
+     ]
+    }
+   },
+   "start": 3.994,
+   "end": 6.746,
+   "words": [
+    {
+     "word": "Twenty-two",
+     "start": 3.994,
+     "end": 4.266
+    },
+    {
+     "word": "thousand",
+     "start": 4.266,
+     "end": 4.537
+    },
+    {
+     "word": "five",
+     "start": 4.537,
+     "end": 4.808
+    },
+    {
+     "word": "hundred",
+     "start": 4.808,
+     "end": 5.08
+    },
+    {
+     "word": "megawatts.",
+     "start": 5.08,
+     "end": 5.48
+    },
+    {
+     "word": "Three",
+     "start": 5.8,
+     "end": 5.92
+    },
+    {
+     "word": "Gorges.",
+     "start": 5.92,
+     "end": 6.44
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. I have more people than you now. Most on Earth.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "angry",
+    "big": "*1.46 billion* people",
+    "at": "more",
+    "source": {
+     "wiki": "India",
+     "check": [
+      "most populous"
+     ]
+    }
+   },
+   "start": 6.766,
+   "end": 8.985,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 6.766,
+     "end": 6.76
+    },
+    {
+     "word": "I",
+     "start": 6.76,
+     "end": 6.86
+    },
+    {
+     "word": "have",
+     "start": 6.86,
+     "end": 7.16
+    },
+    {
+     "word": "more",
+     "start": 7.16,
+     "end": 7.32
+    },
+    {
+     "word": "people",
+     "start": 7.32,
+     "end": 7.52
+    },
+    {
+     "word": "than",
+     "start": 7.52,
+     "end": 7.74
+    },
+    {
+     "word": "you",
+     "start": 7.74,
+     "end": 7.82
+    },
+    {
+     "word": "now.",
+     "start": 7.82,
+     "end": 7.98
+    },
+    {
+     "word": "Most",
+     "start": 8.06,
+     "end": 8.24
+    },
+    {
+     "word": "on",
+     "start": 8.24,
+     "end": 8.42
+    },
+    {
+     "word": "Earth.",
+     "start": 8.42,
+     "end": 8.64
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Hmm. Recount, please.",
+   "props": {
+    "who": "cn",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 9.005,
+   "end": 10.327,
+   "words": [
+    {
+     "word": "Hmm.",
+     "start": 9.005,
+     "end": 9.202
+    },
+    {
+     "word": "Recount,",
+     "start": 9.202,
+     "end": 9.4
+    },
+    {
+     "word": "please.",
+     "start": 9.4,
+     "end": 9.82
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "And my rail bridge is the highest on Earth.",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "shocked",
+    "big": "*359 m* above the river",
+    "at": "highest",
+    "twist": true,
+    "source": {
+     "wiki": "Chenab Rail Bridge",
+     "check": [
+      "highest rail bridge",
+      "359"
+     ]
+    }
+   },
+   "start": 10.347,
+   "end": 12.161,
+   "words": [
+    {
+     "word": "And",
+     "start": 10.347,
+     "end": 10.36
+    },
+    {
+     "word": "my",
+     "start": 10.36,
+     "end": 10.5
+    },
+    {
+     "word": "rail",
+     "start": 10.5,
+     "end": 10.66
+    },
+    {
+     "word": "bridge",
+     "start": 10.66,
+     "end": 10.92
+    },
+    {
+     "word": "is",
+     "start": 10.92,
+     "end": 11.08
+    },
+    {
+     "word": "the",
+     "start": 11.08,
+     "end": 11.18
+    },
+    {
+     "word": "highest",
+     "start": 11.18,
+     "end": 11.36
+    },
+    {
+     "word": "on",
+     "start": 11.36,
+     "end": 11.64
+    },
+    {
+     "word": "Earth.",
+     "start": 11.64,
+     "end": 11.9
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Fine. I'll build a higher one. Comment who won.",
+   "props": {
+    "who": "cn",
+    "mood": "angry",
+    "react": "smug",
+    "big": "Who *won*?",
+    "at": "comment"
+   },
+   "start": 12.181,
+   "end": 14.314,
+   "words": [
+    {
+     "word": "Fine.",
+     "start": 12.18,
+     "end": 12.34
+    },
+    {
+     "word": "I'll",
+     "start": 12.54,
+     "end": 12.56
+    },
+    {
+     "word": "build",
+     "start": 12.56,
+     "end": 12.74
+    },
+    {
+     "word": "a",
+     "start": 12.74,
+     "end": 12.84
+    },
+    {
+     "word": "higher",
+     "start": 12.84,
+     "end": 13.02
+    },
+    {
+     "word": "one.",
+     "start": 13.02,
+     "end": 13.26
+    },
+    {
+     "word": "Comment",
+     "start": 13.26,
+     "end": 13.611
+    },
+    {
+     "word": "who",
+     "start": 13.611,
+     "end": 13.963
+    },
+    {
+     "word": "won.",
+     "start": 13.963,
+     "end": 14.314
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 449,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
