@@ -188,7 +188,7 @@ Zo schrijf je hem elke dag (slot 17:30):
   minstens drie keer per week mee. Liggen de landen ver uit elkaar (India-Japan), zet dan `"backdrop": "sky"`, anders wordt de kaart te klein.
 - **Opbouw** van 6 tot 8 beurten, 18 tot 25 s: (1) plagerige aanval met een verrassend feit, (2) verbaasde reactie, (3) bevestiging
   met detail, (4) tegenaanval met een groter feit, (5) korte grap of toegeven, (6) `twist`: het grootste feit, (7) laatste woord +
-  "Comment who won." Drie echte feiten, elk met `source` en een `check` die je met WebFetch op Wikipedia nakijkt.
+  "Comment who won." Drie echte feiten, elk met `source` en een `check` die je met WebFetch op Wikipedia nakijkt. Zet in `check` alleen korte stukjes (1 of 2 woorden) die letterlijk in één zin van het artikel staan ("most populous", niet "most populous country"): vindt de render ze niet, dan wordt de video niet gemaakt (ep078, 2026-12-07).
 - **Humor** zit in de toon (opscheppen, beledigd zijn, "Cute.", "Okay. That one hurts."), nooit in spot met religie, politiek, oorlog,
   armoede of mensen. Grappig = trots en kinderachtig, niet gemeen.
 - **Stemmen** (Kokoro, Engels): mannelijk `am_puck`, `am_michael`, `am_adam`, `am_eric`, `am_liam`, `bm_george`, `bm_lewis`, `bm_daniel`,
