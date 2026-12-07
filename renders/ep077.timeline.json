@@ -1,0 +1,443 @@
+{
+ "id": "ep077",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Russia \ud83c\uddf7\ud83c\uddfa: who wins? 3 rounds, real data",
+ "topic": "India vs Russia",
+ "headline": "India or *Russia*?",
+ "description": "India against Russia in three rounds: size of the economy, army spending and money in reserve. Real World Bank data. India or Russia? Comment your flag.",
+ "tags": [
+  "india vs russia",
+  "russia vs india",
+  "india vs russia comparison",
+  "india vs russia economy",
+  "india russia quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "russia"
+ ],
+ "source": "World Bank: GDP in current US$ (2025), military expenditure in current US$ (2025), total reserves incl. gold (2024), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "russia",
+  "indiavsrussia",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 2,
+ "cover": {
+  "flags": [
+   "in",
+   "ru"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u0930\u0942\u0938 \ud83c\uddf7\ud83c\uddfa: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u0930\u0942\u0938: \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e, \u0938\u0947\u0928\u093e \u092a\u0930 \u0916\u0930\u094d\u091a \u0914\u0930 \u0916\u091c\u093c\u093e\u0928\u093e\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "ru": {
+   "title": "\u0418\u043d\u0434\u0438\u044f \ud83c\uddee\ud83c\uddf3 vs \u0420\u043e\u0441\u0441\u0438\u044f \ud83c\uddf7\ud83c\uddfa: \u043a\u0442\u043e \u043f\u043e\u0431\u0435\u0434\u0438\u0442? 3 \u0440\u0430\u0443\u043d\u0434\u0430",
+   "description": "\u0418\u043d\u0434\u0438\u044f \u0438\u043b\u0438 \u0420\u043e\u0441\u0441\u0438\u044f: \u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430, \u0440\u0430\u0441\u0445\u043e\u0434\u044b \u043d\u0430 \u0430\u0440\u043c\u0438\u044e \u0438 \u0440\u0435\u0437\u0435\u0440\u0432\u044b. \u0414\u0430\u043d\u043d\u044b\u0435 \u0412\u0441\u0435\u043c\u0438\u0440\u043d\u043e\u0433\u043e \u0431\u0430\u043d\u043a\u0430. \u041f\u0438\u0448\u0438\u0442\u0435 \u0441\u0432\u043e\u0439 \u0444\u043b\u0430\u0433 \u0432 \u043a\u043e\u043c\u043c\u0435\u043d\u0442\u0430\u0440\u0438\u044f\u0445."
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Russia. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "Russia",
+      "flag": "ru",
+      "value": 2.56
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.841,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "or",
+     "start": 0.3,
+     "end": 0.64
+    },
+    {
+     "word": "Russia.",
+     "start": 0.64,
+     "end": 0.88
+    },
+    {
+     "word": "Whose",
+     "start": 1.34,
+     "end": 1.64
+    },
+    {
+     "word": "economy",
+     "start": 1.64,
+     "end": 1.98
+    },
+    {
+     "word": "is",
+     "start": 1.98,
+     "end": 2.36
+    },
+    {
+     "word": "bigger?",
+     "start": 2.36,
+     "end": 2.6
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By about one point four trillion dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.501,
+   "end": 7.385,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.5,
+     "end": 4.7
+    },
+    {
+     "word": "By",
+     "start": 5.06,
+     "end": 5.24
+    },
+    {
+     "word": "about",
+     "start": 5.24,
+     "end": 5.44
+    },
+    {
+     "word": "one",
+     "start": 5.44,
+     "end": 5.68
+    },
+    {
+     "word": "point",
+     "start": 5.68,
+     "end": 5.92
+    },
+    {
+     "word": "four",
+     "start": 5.92,
+     "end": 6.16
+    },
+    {
+     "word": "trillion",
+     "start": 6.16,
+     "end": 6.6
+    },
+    {
+     "word": "dollars.",
+     "start": 6.6,
+     "end": 7.42
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "But round two flips it. More army spending? India or Russia?",
+   "props": {
+    "question": "Who spends more on the army?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 92.1
+     },
+     {
+      "label": "Russia",
+      "flag": "ru",
+      "value": 190.4
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 7.445,
+   "end": 10.442,
+   "words": [
+    {
+     "word": "But",
+     "start": 7.42,
+     "end": 7.5
+    },
+    {
+     "word": "round",
+     "start": 7.5,
+     "end": 7.66
+    },
+    {
+     "word": "two",
+     "start": 7.66,
+     "end": 7.86
+    },
+    {
+     "word": "flips",
+     "start": 7.86,
+     "end": 8.06
+    },
+    {
+     "word": "it.",
+     "start": 8.06,
+     "end": 8.26
+    },
+    {
+     "word": "More",
+     "start": 8.48,
+     "end": 8.56
+    },
+    {
+     "word": "army",
+     "start": 8.56,
+     "end": 8.82
+    },
+    {
+     "word": "spending?",
+     "start": 8.82,
+     "end": 9.08
+    },
+    {
+     "word": "India",
+     "start": 9.5,
+     "end": 9.68
+    },
+    {
+     "word": "or",
+     "start": 9.68,
+     "end": 9.94
+    },
+    {
+     "word": "Russia?",
+     "start": 9.94,
+     "end": 10.2
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Russia. More than double India.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.102,
+   "end": 13.829,
+   "words": [
+    {
+     "word": "Russia.",
+     "start": 11.74,
+     "end": 12.26
+    },
+    {
+     "word": "More",
+     "start": 12.64,
+     "end": 12.82
+    },
+    {
+     "word": "than",
+     "start": 12.82,
+     "end": 12.98
+    },
+    {
+     "word": "double",
+     "start": 12.98,
+     "end": 13.18
+    },
+    {
+     "word": "India.",
+     "start": 13.18,
+     "end": 13.54
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. More money in reserve? India or Russia?",
+   "props": {
+    "question": "More money in reserve?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 643.0
+     },
+     {
+      "label": "Russia",
+      "flag": "ru",
+      "value": 608.4
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 13.889,
+   "end": 16.581,
+   "words": [
+    {
+     "word": "Final",
+     "start": 13.92,
+     "end": 14.0
+    },
+    {
+     "word": "round.",
+     "start": 14.0,
+     "end": 14.26
+    },
+    {
+     "word": "More",
+     "start": 14.26,
+     "end": 14.48
+    },
+    {
+     "word": "money",
+     "start": 14.48,
+     "end": 14.7
+    },
+    {
+     "word": "in",
+     "start": 14.7,
+     "end": 14.92
+    },
+    {
+     "word": "reserve?",
+     "start": 14.92,
+     "end": 15.08
+    },
+    {
+     "word": "India",
+     "start": 15.6,
+     "end": 15.76
+    },
+    {
+     "word": "or",
+     "start": 15.76,
+     "end": 16.08
+    },
+    {
+     "word": "Russia?",
+     "start": 16.08,
+     "end": 16.28
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By about thirty-five billion dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 18.441,
+   "end": 21.057,
+   "words": [
+    {
+     "word": "India.",
+     "start": 18.06,
+     "end": 18.58
+    },
+    {
+     "word": "By",
+     "start": 18.86,
+     "end": 19.06
+    },
+    {
+     "word": "about",
+     "start": 19.06,
+     "end": 19.26
+    },
+    {
+     "word": "thirty-five",
+     "start": 19.26,
+     "end": 19.62
+    },
+    {
+     "word": "billion",
+     "start": 19.62,
+     "end": 20.16
+    },
+    {
+     "word": "dollars.",
+     "start": 20.16,
+     "end": 21.04
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Russia? Comment your flag.",
+   "props": {},
+   "start": 21.117,
+   "end": 23.451,
+   "words": [
+    {
+     "word": "India",
+     "start": 21.04,
+     "end": 21.38
+    },
+    {
+     "word": "or",
+     "start": 21.38,
+     "end": 21.8
+    },
+    {
+     "word": "Russia?",
+     "start": 21.8,
+     "end": 22.06
+    },
+    {
+     "word": "Comment",
+     "start": 22.48,
+     "end": 22.74
+    },
+    {
+     "word": "your",
+     "start": 22.74,
+     "end": 22.92
+    },
+    {
+     "word": "flag.",
+     "start": 22.92,
+     "end": 23.14
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 724,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
