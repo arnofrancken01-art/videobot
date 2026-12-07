@@ -1,27 +1,27 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-07T14:42:06Z",
+ "fetched_at": "2026-12-07T17:42:09Z",
  "videos": [
   {
    "video_id": "cVMNKrVVsS8",
    "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? 3 rounds, real data #shorts",
-   "views": 0,
-   "question_posted": false,
+   "views": 132,
+   "question_posted": true,
    "question": "India or Russia?",
    "comments": []
   },
   {
    "video_id": "WhQCsOc8Xno",
    "title": "Pakistan 🇵🇰 is bigger than these 4 countries (Part 2) #shorts",
-   "views": 74,
-   "question_posted": false,
+   "views": 81,
+   "question_posted": true,
    "question": "Does your country fit inside Pakistan?",
    "comments": []
   },
   {
    "video_id": "pgCUgUoHpSg",
    "title": "India 🇮🇳 inside Bangladesh 🇧🇩 inside India: a true story #shorts",
-   "views": 205,
+   "views": 257,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -37,8 +37,13 @@
      "id": "UgxnT_N0tl1jt7Kl0At4AaABAg",
      "author": "@SanjayYadav-z9e2l",
      "text": "India ❤❤",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "India crushed the money round: about $700B in reserves vs $26.5B for Pakistan ❤️ Where in India are you watching from?"
+      }
+     ]
     },
     {
      "id": "Ugzc_ogA6vnU_FMwAPh4AaABAg",
@@ -77,7 +82,7 @@
   {
    "video_id": "gUpggMnlzDc",
    "title": "India 🇮🇳: 200,000 lunches a day, delivered by hand #shorts",
-   "views": 579,
+   "views": 608,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -93,7 +98,7 @@
   {
    "video_id": "ia6X-R5vmRM",
    "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 2) #shorts",
-   "views": 1108,
+   "views": 1122,
    "question_posted": true,
    "question": "India or the UK?",
    "comments": []
@@ -105,63 +110,6 @@
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
-  },
-  {
-   "video_id": "echbosV-l0M",
-   "title": "Pakistan 🇵🇰 is bigger than these 6 countries combined #shorts",
-   "views": 2041,
-   "question_posted": true,
-   "question": "Is your country bigger than Pakistan?",
-   "comments": [
-    {
-     "id": "UgyAZtfpAHkZya9c1_l4AaABAg",
-     "author": "@haasankhan8072",
-     "text": "My country is Pakistan and USA",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Two homes, nice! The USA has almost 12x Pakistan's land area (9.1M vs 0.77M km²). Which one do you live in now?"
-      }
-     ]
-    },
-    {
-     "id": "UgxJWu55Z-dq1xn-t9F4AaABAg",
-     "author": "@AbdulQadeerUlHaq",
-     "text": "My. Country. Is.  India🥳🤩",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "India wins this one easily: about 2.97M km² of land, almost 4x Pakistan. Which part of India are you from? 🥳"
-      }
-     ]
-    },
-    {
-     "id": "UgxbCPNsqhne1-XY_rF4AaABAg",
-     "author": "@pawankaur4876",
-     "text": "My country is Canada",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Canada is way bigger: 8.79M km² of land vs 0.77M for Pakistan, over 11x. Which province are you in?"
-      }
-     ]
-    },
-    {
-     "id": "Ugwht2pC8ZhCnwfSOOF4AaABAg",
-     "author": "@AmberMano-b4z",
-     "text": "My country is Pakistan 😎☠️",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Then you live in a country bigger than Oman, Nepal, Bangladesh, the UAE, Sri Lanka and Kuwait combined 😎 Which city?"
-      }
-     ]
-    }
-   ]
   }
  ]
 }
