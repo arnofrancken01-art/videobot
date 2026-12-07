@@ -140,15 +140,24 @@
   },
   {
    "scene": "chat",
-   "text": "Fine! Deliver one to Lahore. Comment who won.",
+   "text": "Fine! Deliver one to Lahore.",
    "props": {
     "who": "pk",
     "mood": "angry",
-    "react": "smug",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or Pakistan? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
     "big": "Who *won*?",
-    "at": "comment"
+    "at": "who"
    }
   }
  ],
- "gap": 0.02
+ "gap": 0.1
 }

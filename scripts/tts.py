@@ -105,15 +105,32 @@ def engine_onnx(voice):
     return say, False
 
 
-def engine_chatterbox():
-    """Expressieve stem (Chatterbox, MIT-licentie). Geen woordtiming uit het model: align.py zet die daarna met Whisper."""
-    import torch, torchaudio
+def engine_chatterbox(cast=None):
+    """Expressieve stem (Chatterbox, MIT-licentie). Geen woordtiming uit het model: align.py zet die daarna met Whisper.
+    Personages (cast): Chatterbox neemt de klankkleur over van een korte voorbeeldzin die Kokoro met de stem van dat
+    personage uitspreekt. Zo heeft elk land een eigen stem, maar met de natuurlijke intonatie van Chatterbox."""
+    import os, torch, torchaudio
     from chatterbox.tts import ChatterboxTTS
     m = ChatterboxTTS.from_pretrained(device="cpu")
-    ex = float(__import__("os").environ.get("VOICE_EXAGGERATION", "0.65"))
+    ex = float(os.environ.get("VOICE_EXAGGERATION", "0.65"))
+    refs = {}
+    if cast:
+        from kokoro_onnx import Kokoro
+        k = Kokoro(str(ROOT / "models/kokoro-v1.0.onnx"), str(ROOT / "models/voices-v1.0.bin"))
+        line = ("Oh, you think you are better than me? Ha! Listen to this. I have got something "
+                "that will blow your mind, and honestly, you are not going to like it.")
+        for c in cast.values():
+            v = c.get("voice")
+            if v and v not in refs:
+                a, _ = k.create(line, voice=v, speed=1.0, lang="en-us")
+                path = f"/tmp/ref_{v}.wav"
+                sf.write(path, a.astype(np.float32), SR)
+                refs[v] = path
 
-    def say(text, v=None, speed=None):
-        wav = m.generate(text, exaggeration=ex, cfg_weight=0.4)
+    def say(text, v=None, speed=None, mood=None):
+        e = MOOD_EX.get(mood, ex) if mood else ex
+        kw = {"audio_prompt_path": refs[v]} if v in refs else {}
+        wav = m.generate(text, exaggeration=e, cfg_weight=0.35 if mood else 0.4, **kw)
         if m.sr != SR:
             wav = torchaudio.functional.resample(wav, m.sr, SR)
         a = wav.squeeze().numpy().astype(np.float32)
@@ -128,6 +145,10 @@ def engine_chatterbox():
             toks.append((w, acc, acc + d)); acc += d
         return a, toks
     return say, False
+
+
+# Hoe uitgesproken de emotie klinkt per stemming (Chatterbox exaggeration).
+MOOD_EX = {"neutral": 0.5, "happy": 0.7, "smug": 0.6, "angry": 0.85, "shocked": 0.9, "sad": 0.45}
 
 
 def loud(x, target=0.2, ceiling=0.72):
@@ -164,11 +185,9 @@ def main():
     engine = os.environ.get("VOICE_ENGINE") or ep.get("voice_engine", "kokoro")
     # Personages (format chat) hebben elk een eigen stem: dat kan alleen Kokoro.
     cast = {c["id"]: c for c in ep.get("cast", [])}
-    if cast:
-        engine = "kokoro"
     if engine == "chatterbox":
       try:
-        say, aligned = engine_chatterbox()
+        say, aligned = engine_chatterbox(cast)
         print("motor: chatterbox (expressief; timing via Whisper)")
       except Exception:  # noqa: BLE001  liever een video met de oude stem dan geen video
         import traceback
@@ -192,13 +211,19 @@ def main():
     segs = []
     for s in ep["segments"]:
         who = cast.get((s.get("props") or {}).get("who"), {})
-        samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"))
+        mood = (s.get("props") or {}).get("mood") if cast else None
+        try:
+            samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"), mood)
+        except TypeError:  # Kokoro kent geen stemming
+            samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"))
         dur = len(samples) / SR
         words = s["text"].split()
         times = fill_gaps(map_words(words, toks), 0.0, dur)
         wt = [{"word": w, "start": round(t + a, 3), "end": round(t + b, 3)} for w, (a, b) in zip(words, times)]
         segs.append({**s, "start": round(t, 3), "end": round(t + dur, 3), "words": wt})
-        gap = float(ep.get("gap", GAP)) + float(s.get("props", {}).get("pause", 0))  # pause = denktijd (stilte) na dit segment
+        gap = float(ep.get("gap", GAP)) + float(s.get("props", {}).get("pause", 0))
+        if cast and s is ep["segments"][-2]:
+            gap += 0.3  # even stilte voor de slotvraag, zodat die apart binnenkomt  # pause = denktijd (stilte) na dit segment
         audio += [samples, np.zeros(int(SR * gap), dtype=np.float32)]
         t += dur + gap
 

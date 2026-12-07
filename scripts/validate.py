@@ -178,6 +178,10 @@ if fmt == "chat":
         errors.append("chat: minstens 2 segmenten met source {wiki, check}: elk cijfer wordt op Wikipedia gecontroleerd")
     if sum(1 for q in segs if q.get("props", {}).get("twist")) > 1:
         errors.append("chat: hoogstens één twist")
+    if segs and ep.get("id", "ep000") >= "ep079":
+        last = segs[-1].get("text", "")
+        if "?" not in last or "comment" not in last.lower() or len(last.split()) > 10:
+            errors.append("chat: de laatste beurt is alleen de slotvraag aan de kijker, max. 10 woorden, met '?' en 'comment' (bv. 'So who won? India or China? Comment below!')")
 if fmt == "tale":
     # Verhaal met echte foto's: koude opening op het straffste moment, vraag, 3-5 stappen, één wending, slot dat terugloopt.
     if any(sc not in ("photo", "outro") for sc in scenes) or scenes[0] != "photo":

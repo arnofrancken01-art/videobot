@@ -85,7 +85,6 @@ timeline.segments.forEach((s, i) => {
     if (p.twist) { fx.push({ at: Math.max(0, hit - 1.0), src: "rise", vol: 0.45 }); fx.push({ at: hit, src: "boom", vol: 0.6 }); }
     else if (p.big) fx.push({ at: hit, src: "pop", vol: 0.5 });
     if (p.mood === "shocked" || p.react === "shocked") fx.push({ at: s.start, src: "whoosh", vol: 0.3 });
-    else fx.push({ at: s.start, src: "tick", vol: 0.25 }); // ballon verschijnt
     return;
   }
   if (s.scene !== "photo") return;
@@ -291,7 +290,7 @@ export const Video: React.FC = () => (
       Money, Mapped · Source: {timeline.source.startsWith("Wikipedia") ? "Wikipedia" : timeline.source.split(",")[0]}
     </div>
     <Audio src={staticFile("voice.wav")} />
-    <Audio src={staticFile(`music/${MUSIC}.mp3`)} volume={(fr) => 0.2 * Math.min(1, fr / 6, (timeline.durationInFrames - fr) / 12)} loop />
+    <Audio src={staticFile(`music/${MUSIC}.mp3`)} volume={(fr) => (timeline.segments[0]?.scene === "chat" ? 0.1 : 0.2) * Math.min(1, fr / 6, (timeline.durationInFrames - fr) / 12)} loop />
     <Sequence from={0} durationInFrames={fps * 2}><Audio src={staticFile("sfx/boom.wav")} volume={0.45} /></Sequence>
     <Sequence from={HOLD} durationInFrames={fps * 2}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.4} /></Sequence>
     {fx.map((e, i) => (

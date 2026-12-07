@@ -180,7 +180,7 @@ Countryballs: landen als ballen met hun vlag die ruziën en elkaar aftroeven, op
 Max. 12 woorden per beurt (één tekstballon). `big` = het cijfer dat bovenaan inslaat op `at`; `prop` (football, lunch, stadium,
 trophy, cricket, coin) vliegt rond bij de clou; één `twist`. Schrijf getallen in `text` uit zoals ze gezegd worden en zet de korte
 schrijfwijze in `bubble` ("Cute. My cricket stadium seats 132,000."). Elk cijfer met `source`. Hook = een plagerige uitdaging van
-de rivaal ("India, that football you kick? Probably made by me."), slot = "Comment who won." Voorbeeld: `lab/ep_chat_inpk.json`.
+de rivaal ("India, that football you kick? Probably made by me."), slot = "Comment who won." Voorbeelden: `episodes/ep078.json` (India vs China) en `lab/ep_chat_inpk.json`.
 
 Zo schrijf je hem elke dag (slot 17:30):
 - **Duo's** die elkaar plagen, afwisselen: India-Pakistan, India-China, India-Bangladesh, Pakistan-Bangladesh, Indonesia-Malaysia,
@@ -189,6 +189,13 @@ Zo schrijf je hem elke dag (slot 17:30):
 - **Opbouw** van 6 tot 8 beurten, 18 tot 25 s: (1) plagerige aanval met een verrassend feit, (2) verbaasde reactie, (3) bevestiging
   met detail, (4) tegenaanval met een groter feit, (5) korte grap of toegeven, (6) `twist`: het grootste feit, (7) laatste woord +
   "Comment who won." Drie echte feiten, elk met `source` en een `check` die je met WebFetch op Wikipedia nakijkt. Zet in `check` alleen korte stukjes (1 of 2 woorden) die letterlijk in één zin van het artikel staan ("most populous", niet "most populous country"): vindt de render ze niet, dan wordt de video niet gemaakt (ep078, 2026-12-07).
+- **Een echt gesprek** (Arno 2026-12-07: "geen echt deftig gesprek"): elke beurt reageert op de vorige, zoals mensen praten.
+  Begin beurten met een reactie ("Wait, what?", "Okay. But...", "Ugh.", "Oh, and..."), gebruik samentrekkingen (I'm, don't, it's),
+  spreek de ander aan ("Hey India."), en vergelijk met iets dat iedereen kent ("taller than the Eiffel Tower"). Geen opsommingen.
+- **De slotvraag is een eigen beurt** (laatste segment, max. 10 woorden, met `?` en `comment`): "So who won? India or China? Comment
+  below!", met `big: "Who *won*?"`. De beurt ervoor is de laatste grap of het toegeven van de verliezer. validate.py controleert dit.
+- Stem: Chatterbox neemt de klankkleur van de Kokoro-stem in `voice` over en speelt de emotie uit `mood`; `speed` doet dan niets.
+  Zet `gap` op 0.1 (natuurlijke beurtwissel).
 - **Humor** zit in de toon (opscheppen, beledigd zijn, "Cute.", "Okay. That one hurts."), nooit in spot met religie, politiek, oorlog,
   armoede of mensen. Grappig = trots en kinderachtig, niet gemeen.
 - **Stemmen** (Kokoro, Engels): mannelijk `am_puck`, `am_michael`, `am_adam`, `am_eric`, `am_liam`, `bm_george`, `bm_lewis`, `bm_daniel`,
