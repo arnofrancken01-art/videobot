@@ -1,11 +1,27 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-06T17:42:12Z",
+ "fetched_at": "2026-12-07T14:42:06Z",
  "videos": [
+  {
+   "video_id": "cVMNKrVVsS8",
+   "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? 3 rounds, real data #shorts",
+   "views": 0,
+   "question_posted": false,
+   "question": "India or Russia?",
+   "comments": []
+  },
+  {
+   "video_id": "WhQCsOc8Xno",
+   "title": "Pakistan 🇵🇰 is bigger than these 4 countries (Part 2) #shorts",
+   "views": 74,
+   "question_posted": false,
+   "question": "Does your country fit inside Pakistan?",
+   "comments": []
+  },
   {
    "video_id": "pgCUgUoHpSg",
    "title": "India 🇮🇳 inside Bangladesh 🇧🇩 inside India: a true story #shorts",
-   "views": 24,
+   "views": 205,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -13,30 +29,47 @@
   {
    "video_id": "aUabzwmFQqk",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 new rounds #shorts",
-   "views": 511,
+   "views": 942,
    "question_posted": true,
    "question": "India or Pakistan?",
    "comments": [
     {
+     "id": "UgxnT_N0tl1jt7Kl0At4AaABAg",
+     "author": "@SanjayYadav-z9e2l",
+     "text": "India ❤❤",
+     "answered": false,
+     "replies": []
+    },
+    {
      "id": "Ugzc_ogA6vnU_FMwAPh4AaABAg",
      "author": "@AloojaniMustafaahmed",
      "text": "Pakistan",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Pakistan took 2 of the 3 rounds here! Youth jobless rate 9.6% vs India's 16%. Where are you watching from? 🇵🇰"
+      }
+     ]
     },
     {
      "id": "UgxEh2kpooNENtXbgYt4AaABAg",
      "author": "@Muhammedali-h3q",
      "text": "Pakistan",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Close one: Pakistanis spend $1,564 per person vs $1,503 in India. Which round surprised you most?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "BWi3QPm1z5I",
    "title": "India 🇮🇳 facts that sound fake but are true (Part 3) #shorts",
-   "views": 842,
+   "views": 846,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -44,7 +77,7 @@
   {
    "video_id": "gUpggMnlzDc",
    "title": "India 🇮🇳: 200,000 lunches a day, delivered by hand #shorts",
-   "views": 414,
+   "views": 579,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -52,7 +85,7 @@
   {
    "video_id": "fPmk5yneMys",
    "title": "India 🇮🇳 was richer than China 🇨🇳 in 1990. What happened?",
-   "views": 9,
+   "views": 71,
    "question_posted": true,
    "question": "India or China?",
    "comments": []
@@ -60,7 +93,7 @@
   {
    "video_id": "ia6X-R5vmRM",
    "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 2) #shorts",
-   "views": 1010,
+   "views": 1108,
    "question_posted": true,
    "question": "India or the UK?",
    "comments": []
@@ -68,7 +101,7 @@
   {
    "video_id": "UIdbCiQD8WQ",
    "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 2) #shorts",
-   "views": 959,
+   "views": 1012,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -76,7 +109,7 @@
   {
    "video_id": "echbosV-l0M",
    "title": "Pakistan 🇵🇰 is bigger than these 6 countries combined #shorts",
-   "views": 1999,
+   "views": 2041,
    "question_posted": true,
    "question": "Is your country bigger than Pakistan?",
    "comments": [
@@ -129,22 +162,6 @@
      ]
     }
    ]
-  },
-  {
-   "video_id": "lLvJZb1I48M",
-   "title": "India 🇮🇳 vs USA 🇺🇸: who wins? 3 rounds, real data #shorts",
-   "views": 984,
-   "question_posted": true,
-   "question": "India or the USA?",
-   "comments": []
-  },
-  {
-   "video_id": "D_Ky3y1mW4M",
-   "title": "India 🇮🇳 facts that sound fake but are true (Part 2) #shorts",
-   "views": 650,
-   "question_posted": true,
-   "question": "Which one did you know?",
-   "comments": []
   }
  ]
 }
