@@ -1,0 +1,29 @@
+{
+ "id": "ep077",
+ "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? 3 rounds, real data",
+ "topic": "India vs Russia",
+ "headline": "India or *Russia*?",
+ "description": "India against Russia in three rounds: size of the economy, army spending and money in reserve. Real World Bank data. India or Russia? Comment your flag.",
+ "tags": ["india vs russia", "russia vs india", "india vs russia comparison", "india vs russia economy", "india russia quiz", "country comparison", "geography quiz", "india", "russia"],
+ "source": "World Bank: GDP in current US$ (2025), military expenditure in current US$ (2025), total reserves incl. gold (2024), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "russia", "indiavsrussia", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 2,
+ "cover": {"flags": ["in", "ru"], "vs": true, "badge": "3 ROUNDS"},
+ "localizations": {
+  "hi": {"title": "भारत 🇮🇳 vs रूस 🇷🇺: कौन जीतेगा? 3 राउंड", "description": "भारत या रूस: अर्थव्यवस्था, सेना पर खर्च और खज़ाना। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"},
+  "ru": {"title": "Индия 🇮🇳 vs Россия 🇷🇺: кто победит? 3 раунда", "description": "Индия или Россия: экономика, расходы на армию и резервы. Данные Всемирного банка. Пишите свой флаг в комментариях."}
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or Russia. Whose economy is bigger?", "props": {"question": "Whose economy is bigger?", "format": {"prefix": "$", "suffix": "T", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 3.96}, {"label": "Russia", "flag": "ru", "value": 2.56}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. By about one point four trillion dollars.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "But round two flips it. More army spending? India or Russia?", "props": {"question": "Who spends more on the army?", "format": {"prefix": "$", "suffix": "B", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 92.1}, {"label": "Russia", "flag": "ru", "value": 190.4}], "pause": 1.6}},
+  {"scene": "quiz", "text": "Russia. More than double India.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. More money in reserve? India or Russia?", "props": {"question": "More money in reserve?", "format": {"prefix": "$", "suffix": "B", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 643.0}, {"label": "Russia", "flag": "ru", "value": 608.4}], "pause": 1.8}},
+  {"scene": "quiz", "text": "India. By about thirty-five billion dollars.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or Russia? Comment your flag.", "props": {}}
+ ]
+}

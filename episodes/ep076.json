@@ -1,0 +1,29 @@
+{
+ "id": "ep076",
+ "title": "Pakistan 🇵🇰 is bigger than these 4 countries (Part 2)",
+ "topic": "True size: Pakistan",
+ "headline": "Germany + UK fit in *Pakistan*",
+ "description": "Germany, the UK, Greece and the Netherlands, all inside Pakistan at true size, and there is still room left. Real World Bank land area data for 2024. Does your country fit inside Pakistan? Comment your flag.",
+ "tags": ["how big is pakistan", "pakistan true size", "pakistan vs germany", "pakistan vs uk", "pakistan vs europe", "pakistan land area", "true size map", "country size comparison", "geography"],
+ "source": "World Bank, land area in square kilometers (2024): Pakistan 770,880; Germany 349,430; UK 241,930; Greece 128,900; Netherlands 33,670 (together 753,930), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["pakistan", "pakistanvseurope", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["pk"], "badge": "PART 2"},
+ "localizations": {
+  "ur": {
+   "title": "پاکستان 🇵🇰 ان 4 ممالک سے بڑا ہے (حصہ 2)",
+   "description": "جرمنی، برطانیہ، یونان اور نیدرلینڈز، سب پاکستان کے اندر اصل سائز میں، اور پھر بھی جگہ باقی ہے۔ ورلڈ بینک 2024۔ اپنا جھنڈا کمنٹ کریں۔"
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Germany and the UK fit inside Pakistan. Watch.", "props": {"title": "True size: Pakistan", "base": {"flag": "pk", "label": "Pakistan"}}},
+  {"scene": "truesize", "text": "Germany.", "props": {"item": {"flag": "de", "label": "Germany"}, "at": "germany"}},
+  {"scene": "truesize", "text": "The UK.", "props": {"item": {"flag": "gb", "label": "UK"}, "at": "UK"}},
+  {"scene": "truesize", "text": "Greece.", "props": {"item": {"flag": "gr", "label": "Greece"}, "at": "greece"}},
+  {"scene": "truesize", "text": "And the Netherlands. Still room left.", "props": {"item": {"flag": "nl", "label": "Netherlands"}, "at": "netherlands"}},
+  {"scene": "outro", "text": "Does your country fit inside Pakistan?", "props": {}}
+ ]
+}
