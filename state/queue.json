@@ -1,5 +1,5 @@
 {
- "_offset": 607496448,
+ "_offset": 607496449,
  "ep006": {
   "status": "approved",
   "posts": {
@@ -811,6 +811,17 @@
     "url": "https://youtube.com/shorts/pgCUgUoHpSg",
     "privacy": "private",
     "at": "2026-12-06T06:36:01Z"
+   }
+  }
+ },
+ "ep076": {
+  "status": "approved",
+  "posts": {
+   "youtube": {
+    "id": "WhQCsOc8Xno",
+    "url": "https://youtube.com/shorts/WhQCsOc8Xno",
+    "privacy": "private",
+    "at": "2026-12-07T06:39:27Z"
    }
   }
  }
