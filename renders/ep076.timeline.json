@@ -1,0 +1,251 @@
+{
+ "id": "ep076",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0 is bigger than these 4 countries (Part 2)",
+ "topic": "True size: Pakistan",
+ "headline": "Germany + UK fit in *Pakistan*",
+ "description": "Germany, the UK, Greece and the Netherlands, all inside Pakistan at true size, and there is still room left. Real World Bank land area data for 2024. Does your country fit inside Pakistan? Comment your flag.",
+ "tags": [
+  "how big is pakistan",
+  "pakistan true size",
+  "pakistan vs germany",
+  "pakistan vs uk",
+  "pakistan vs europe",
+  "pakistan land area",
+  "true size map",
+  "country size comparison",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024): Pakistan 770,880; Germany 349,430; UK 241,930; Greece 128,900; Netherlands 33,670 (together 753,930), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "pakistanvseurope",
+  "truesize",
+  "geography"
+ ],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "flags": [
+   "pk"
+  ],
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0 \u0627\u0646 4 \u0645\u0645\u0627\u0644\u06a9 \u0633\u06d2 \u0628\u0691\u0627 \u06c1\u06d2 (\u062d\u0635\u06c1 2)",
+   "description": "\u062c\u0631\u0645\u0646\u06cc\u060c \u0628\u0631\u0637\u0627\u0646\u06cc\u06c1\u060c \u06cc\u0648\u0646\u0627\u0646 \u0627\u0648\u0631 \u0646\u06cc\u062f\u0631\u0644\u06cc\u0646\u0688\u0632\u060c \u0633\u0628 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u06a9\u06d2 \u0627\u0646\u062f\u0631 \u0627\u0635\u0644 \u0633\u0627\u0626\u0632 \u0645\u06cc\u06ba\u060c \u0627\u0648\u0631 \u067e\u06be\u0631 \u0628\u06be\u06cc \u062c\u06af\u06c1 \u0628\u0627\u0642\u06cc \u06c1\u06d2\u06d4 \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 2024\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "Germany and the UK fit inside Pakistan. Watch.",
+   "props": {
+    "title": "True size: Pakistan",
+    "base": {
+     "flag": "pk",
+     "label": "Pakistan"
+    }
+   },
+   "start": 0.05,
+   "end": 3.421,
+   "words": [
+    {
+     "word": "Germany",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "word": "and",
+     "start": 0.36,
+     "end": 0.64
+    },
+    {
+     "word": "the",
+     "start": 0.64,
+     "end": 0.78
+    },
+    {
+     "word": "UK",
+     "start": 0.78,
+     "end": 1.0
+    },
+    {
+     "word": "fit",
+     "start": 1.0,
+     "end": 1.46
+    },
+    {
+     "word": "inside",
+     "start": 1.46,
+     "end": 1.82
+    },
+    {
+     "word": "Pakistan.",
+     "start": 1.82,
+     "end": 2.42
+    },
+    {
+     "word": "Watch.",
+     "start": 3.0,
+     "end": 3.1
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Germany.",
+   "props": {
+    "item": {
+     "flag": "de",
+     "label": "Germany"
+    },
+    "at": "germany"
+   },
+   "start": 3.481,
+   "end": 3.994,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 3.1,
+     "end": 3.7
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "The UK.",
+   "props": {
+    "item": {
+     "flag": "gb",
+     "label": "UK"
+    },
+    "at": "UK"
+   },
+   "start": 4.054,
+   "end": 4.546,
+   "words": [
+    {
+     "word": "The",
+     "start": 4.02,
+     "end": 4.1
+    },
+    {
+     "word": "UK.",
+     "start": 4.1,
+     "end": 4.34
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Greece.",
+   "props": {
+    "item": {
+     "flag": "gr",
+     "label": "Greece"
+    },
+    "at": "greece"
+   },
+   "start": 4.606,
+   "end": 5.123,
+   "words": [
+    {
+     "word": "Greece.",
+     "start": 4.58,
+     "end": 4.74
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And the Netherlands. Still room left.",
+   "props": {
+    "item": {
+     "flag": "nl",
+     "label": "Netherlands"
+    },
+    "at": "netherlands"
+   },
+   "start": 5.183,
+   "end": 7.271,
+   "words": [
+    {
+     "word": "And",
+     "start": 5.22,
+     "end": 5.38
+    },
+    {
+     "word": "the",
+     "start": 5.38,
+     "end": 5.54
+    },
+    {
+     "word": "Netherlands.",
+     "start": 5.54,
+     "end": 5.84
+    },
+    {
+     "word": "Still",
+     "start": 6.32,
+     "end": 6.52
+    },
+    {
+     "word": "room",
+     "start": 6.52,
+     "end": 6.72
+    },
+    {
+     "word": "left.",
+     "start": 6.72,
+     "end": 6.98
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Does your country fit inside Pakistan?",
+   "props": {},
+   "start": 7.331,
+   "end": 9.2,
+   "words": [
+    {
+     "word": "Does",
+     "start": 7.36,
+     "end": 7.42
+    },
+    {
+     "word": "your",
+     "start": 7.42,
+     "end": 7.58
+    },
+    {
+     "word": "country",
+     "start": 7.58,
+     "end": 7.82
+    },
+    {
+     "word": "fit",
+     "start": 7.82,
+     "end": 8.12
+    },
+    {
+     "word": "inside",
+     "start": 8.12,
+     "end": 8.36
+    },
+    {
+     "word": "Pakistan?",
+     "start": 8.36,
+     "end": 8.8
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 296,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
