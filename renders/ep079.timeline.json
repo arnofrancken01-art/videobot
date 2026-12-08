@@ -1,0 +1,347 @@
+{
+ "id": "ep079",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 facts that sound fake but are true (Part 3)",
+ "topic": "Indonesia: sounds fake, but true",
+ "headline": "This volcano burns *blue*",
+ "description": "Three Indonesia facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": [
+  "indonesia",
+  "indonesia facts",
+  "kawah ijen",
+  "blue fire volcano",
+  "javan rhino",
+  "java island",
+  "sounds fake but true",
+  "fun facts",
+  "wonderful indonesia"
+ ],
+ "source": "Wikipedia: Kawah Ijen, Javan rhinoceros, Java (Java 159.2 million people). World Bank population 2025: Russia 143,513,328. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "indonesia",
+  "facts",
+  "soundsfakebuttrue",
+  "didyouknow"
+ ],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "badge": "ALL TRUE"
+ },
+ "localizations": {
+  "id": {
+   "title": "Fakta Indonesia \ud83c\uddee\ud83c\udde9 yang terdengar palsu tapi nyata (Bagian 3)",
+   "description": "Tiga fakta Indonesia yang terdengar palsu, tapi nyata. Dicek di Wikipedia. Mana yang sudah kamu tahu? Komen nomornya."
+  }
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "This volcano in Indonesia burns with blue fire.",
+   "props": {
+    "image": {
+     "wiki": "Kawah Ijen"
+    },
+    "kicker": "Kawah Ijen, Indonesia",
+    "flag": "id",
+    "big": "It burns *BLUE*",
+    "num": 1,
+    "at": "blue",
+    "source": {
+     "wiki": "Kawah Ijen",
+     "check": [
+      "largest",
+      "blue flame"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 2.631,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "volcano",
+     "start": 0.16,
+     "end": 0.4
+    },
+    {
+     "word": "in",
+     "start": 0.4,
+     "end": 0.74
+    },
+    {
+     "word": "Indonesia",
+     "start": 0.74,
+     "end": 1.06
+    },
+    {
+     "word": "burns",
+     "start": 1.06,
+     "end": 1.56
+    },
+    {
+     "word": "with",
+     "start": 1.56,
+     "end": 1.8
+    },
+    {
+     "word": "blue",
+     "start": 1.8,
+     "end": 2.0
+    },
+    {
+     "word": "fire.",
+     "start": 2.0,
+     "end": 2.32
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Number two is even rarer. Only about seventy-four of these rhinos are left.",
+   "props": {
+    "image": {
+     "wiki": "Javan rhinoceros"
+    },
+    "kicker": "Ujung Kulon, Indonesia",
+    "flag": "id",
+    "big": "Only *74* left",
+    "num": 2,
+    "at": "seventy",
+    "source": {
+     "wiki": "Javan rhinoceros",
+     "check": [
+      "74",
+      "Ujung Kulon"
+     ]
+    }
+   },
+   "start": 2.691,
+   "end": 6.451,
+   "words": [
+    {
+     "word": "Number",
+     "start": 2.86,
+     "end": 2.86
+    },
+    {
+     "word": "two",
+     "start": 2.86,
+     "end": 3.18
+    },
+    {
+     "word": "is",
+     "start": 3.18,
+     "end": 3.4
+    },
+    {
+     "word": "even",
+     "start": 3.4,
+     "end": 3.64
+    },
+    {
+     "word": "rarer.",
+     "start": 3.64,
+     "end": 4.02
+    },
+    {
+     "word": "Only",
+     "start": 4.36,
+     "end": 4.44
+    },
+    {
+     "word": "about",
+     "start": 4.44,
+     "end": 4.66
+    },
+    {
+     "word": "seventy-four",
+     "start": 4.66,
+     "end": 5.06
+    },
+    {
+     "word": "of",
+     "start": 5.06,
+     "end": 5.4
+    },
+    {
+     "word": "these",
+     "start": 5.4,
+     "end": 5.52
+    },
+    {
+     "word": "rhinos",
+     "start": 5.52,
+     "end": 5.8
+    },
+    {
+     "word": "are",
+     "start": 5.8,
+     "end": 5.96
+    },
+    {
+     "word": "left.",
+     "start": 5.96,
+     "end": 6.14
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "And number three is the craziest. One island here has more people than Russia.",
+   "props": {
+    "image": {
+     "wiki": "Mount Bromo"
+    },
+    "kicker": "Java, Indonesia",
+    "flag": "id",
+    "big": "More people than *Russia*",
+    "num": 3,
+    "at": "more",
+    "source": {
+     "wiki": "Java",
+     "check": [
+      "most populous island",
+      "159.2 million"
+     ]
+    }
+   },
+   "start": 6.511,
+   "end": 10.893,
+   "words": [
+    {
+     "word": "And",
+     "start": 6.62,
+     "end": 6.62
+    },
+    {
+     "word": "number",
+     "start": 6.62,
+     "end": 6.82
+    },
+    {
+     "word": "three",
+     "start": 6.82,
+     "end": 7.3
+    },
+    {
+     "word": "is",
+     "start": 7.3,
+     "end": 7.6
+    },
+    {
+     "word": "the",
+     "start": 7.6,
+     "end": 7.74
+    },
+    {
+     "word": "craziest.",
+     "start": 7.74,
+     "end": 8.22
+    },
+    {
+     "word": "One",
+     "start": 8.72,
+     "end": 8.8
+    },
+    {
+     "word": "island",
+     "start": 8.8,
+     "end": 9.04
+    },
+    {
+     "word": "here",
+     "start": 9.04,
+     "end": 9.36
+    },
+    {
+     "word": "has",
+     "start": 9.36,
+     "end": 9.64
+    },
+    {
+     "word": "more",
+     "start": 9.64,
+     "end": 9.82
+    },
+    {
+     "word": "people",
+     "start": 9.82,
+     "end": 10.12
+    },
+    {
+     "word": "than",
+     "start": 10.12,
+     "end": 10.34
+    },
+    {
+     "word": "Russia.",
+     "start": 10.34,
+     "end": 10.5
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which one did you know? Comment the number.",
+   "props": {},
+   "start": 10.953,
+   "end": 12.744,
+   "words": [
+    {
+     "word": "Which",
+     "start": 10.98,
+     "end": 11.04
+    },
+    {
+     "word": "one",
+     "start": 11.04,
+     "end": 11.18
+    },
+    {
+     "word": "did",
+     "start": 11.18,
+     "end": 11.32
+    },
+    {
+     "word": "you",
+     "start": 11.32,
+     "end": 11.4
+    },
+    {
+     "word": "know?",
+     "start": 11.4,
+     "end": 11.6
+    },
+    {
+     "word": "Comment",
+     "start": 11.92,
+     "end": 12.1
+    },
+    {
+     "word": "the",
+     "start": 12.1,
+     "end": 12.32
+    },
+    {
+     "word": "number.",
+     "start": 12.32,
+     "end": 12.52
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 403,
+ "fps": 30,
+ "aligned": true,
+ "credits": [
+  "Sulfur mining in Kawah Ijen - Indonesia - 20110608.jpg by S\u00e9mhur (talk) (CC BY-SA 4.0), via Wikimedia Commons",
+  "Stamp of Indonesia - 2009 - Colnect 385274 - Javan Rhinoceros Rhinoceros sondaicus Vatica bantamensis.jpeg by Post of Indonesia (Public domain), via Wikimedia Commons",
+  "Bromo-Semeru-Batok-Widodaren.jpg by Riza Nugraha\u00a0? from Utrecht, The Netherlands (CC BY 2.0), via Wikimedia Commons"
+ ]
+}
