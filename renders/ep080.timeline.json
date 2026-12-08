@@ -1,0 +1,483 @@
+{
+ "id": "ep080",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Germany \ud83c\udde9\ud83c\uddea: who wins? 3 rounds, real data",
+ "topic": "India vs Germany",
+ "headline": "India or *Germany*?",
+ "description": "India against Germany in three rounds: size of the economy, army spending and the stock market. Real World Bank data. India or Germany? Comment your flag.",
+ "tags": [
+  "india vs germany",
+  "germany vs india",
+  "india vs germany comparison",
+  "india vs germany economy",
+  "india germany quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "germany"
+ ],
+ "source": "World Bank (2025): GDP in current US$ (India 3.96T, Germany 5.05T), military expenditure in current US$ (India 92.1B, Germany 113.6B), market capitalization of listed companies (India 10.56T, Germany 2.90T), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "germany",
+  "indiavsgermany",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "de"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091c\u0930\u094d\u092e\u0928\u0940 \ud83c\udde9\ud83c\uddea: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u091c\u0930\u094d\u092e\u0928\u0940: \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e, \u0938\u0947\u0928\u093e \u092a\u0930 \u0916\u0930\u094d\u091a \u0914\u0930 \u0936\u0947\u092f\u0930 \u092c\u093e\u091c\u093c\u093e\u0930\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "de": {
+   "title": "Indien \ud83c\uddee\ud83c\uddf3 vs Deutschland \ud83c\udde9\ud83c\uddea: Wer gewinnt? 3 Runden",
+   "description": "Indien oder Deutschland: Wirtschaft, Milit\u00e4rausgaben und B\u00f6rse. Echte Weltbank-Daten. Schreib deine Flagge in die Kommentare."
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Germany. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "value": 5.05
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.827,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "or",
+     "start": 0.28,
+     "end": 0.6
+    },
+    {
+     "word": "Germany.",
+     "start": 0.6,
+     "end": 0.88
+    },
+    {
+     "word": "Whose",
+     "start": 1.32,
+     "end": 1.58
+    },
+    {
+     "word": "economy",
+     "start": 1.58,
+     "end": 1.96
+    },
+    {
+     "word": "is",
+     "start": 1.96,
+     "end": 2.32
+    },
+    {
+     "word": "bigger?",
+     "start": 2.32,
+     "end": 2.54
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Germany. By about one point one trillion dollars. But wait for round three.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.487,
+   "end": 8.296,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 4.16,
+     "end": 4.72
+    },
+    {
+     "word": "By",
+     "start": 5.0,
+     "end": 5.26
+    },
+    {
+     "word": "about",
+     "start": 5.26,
+     "end": 5.44
+    },
+    {
+     "word": "one",
+     "start": 5.44,
+     "end": 5.68
+    },
+    {
+     "word": "point",
+     "start": 5.68,
+     "end": 5.92
+    },
+    {
+     "word": "one",
+     "start": 5.92,
+     "end": 6.16
+    },
+    {
+     "word": "trillion",
+     "start": 6.16,
+     "end": 6.42
+    },
+    {
+     "word": "dollars.",
+     "start": 6.42,
+     "end": 7.16
+    },
+    {
+     "word": "But",
+     "start": 7.16,
+     "end": 7.3
+    },
+    {
+     "word": "wait",
+     "start": 7.3,
+     "end": 7.46
+    },
+    {
+     "word": "for",
+     "start": 7.46,
+     "end": 7.66
+    },
+    {
+     "word": "round",
+     "start": 7.66,
+     "end": 7.82
+    },
+    {
+     "word": "three.",
+     "start": 7.82,
+     "end": 8.5
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or Germany. Who spends more on its army?",
+   "props": {
+    "question": "Who spends more on the army?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 92.1
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "value": 113.6
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.356,
+   "end": 11.934,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.5,
+     "end": 8.5
+    },
+    {
+     "word": "two.",
+     "start": 8.5,
+     "end": 9.56
+    },
+    {
+     "word": "India",
+     "start": 9.56,
+     "end": 9.56
+    },
+    {
+     "word": "or",
+     "start": 9.56,
+     "end": 9.88
+    },
+    {
+     "word": "Germany.",
+     "start": 9.88,
+     "end": 10.18
+    },
+    {
+     "word": "Who",
+     "start": 10.56,
+     "end": 10.64
+    },
+    {
+     "word": "spends",
+     "start": 10.64,
+     "end": 10.88
+    },
+    {
+     "word": "more",
+     "start": 10.88,
+     "end": 11.14
+    },
+    {
+     "word": "on",
+     "start": 11.14,
+     "end": 11.3
+    },
+    {
+     "word": "its",
+     "start": 11.3,
+     "end": 11.42
+    },
+    {
+     "word": "army?",
+     "start": 11.42,
+     "end": 11.72
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Germany. By over twenty billion dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.594,
+   "end": 15.957,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 13.3,
+     "end": 13.86
+    },
+    {
+     "word": "By",
+     "start": 14.2,
+     "end": 14.42
+    },
+    {
+     "word": "over",
+     "start": 14.42,
+     "end": 14.64
+    },
+    {
+     "word": "twenty",
+     "start": 14.64,
+     "end": 14.96
+    },
+    {
+     "word": "billion",
+     "start": 14.96,
+     "end": 15.2
+    },
+    {
+     "word": "dollars.",
+     "start": 15.2,
+     "end": 15.98
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or Germany. Whose stock market is worth more?",
+   "props": {
+    "question": "Whose stock market is worth more?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 10.56
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "value": 2.9
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 16.017,
+   "end": 19.296,
+   "words": [
+    {
+     "word": "Final",
+     "start": 15.98,
+     "end": 16.16
+    },
+    {
+     "word": "round.",
+     "start": 16.16,
+     "end": 16.46
+    },
+    {
+     "word": "India",
+     "start": 16.8,
+     "end": 16.98
+    },
+    {
+     "word": "or",
+     "start": 16.98,
+     "end": 17.28
+    },
+    {
+     "word": "Germany.",
+     "start": 17.28,
+     "end": 17.48
+    },
+    {
+     "word": "Whose",
+     "start": 17.88,
+     "end": 18.02
+    },
+    {
+     "word": "stock",
+     "start": 18.02,
+     "end": 18.22
+    },
+    {
+     "word": "market",
+     "start": 18.22,
+     "end": 18.52
+    },
+    {
+     "word": "is",
+     "start": 18.52,
+     "end": 18.7
+    },
+    {
+     "word": "worth",
+     "start": 18.7,
+     "end": 18.84
+    },
+    {
+     "word": "more?",
+     "start": 18.84,
+     "end": 19.08
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than three times bigger.",
+   "props": {
+    "reveal": true
+   },
+   "start": 21.156,
+   "end": 23.358,
+   "words": [
+    {
+     "word": "India.",
+     "start": 20.8,
+     "end": 21.36
+    },
+    {
+     "word": "More",
+     "start": 21.72,
+     "end": 21.94
+    },
+    {
+     "word": "than",
+     "start": 21.94,
+     "end": 22.12
+    },
+    {
+     "word": "three",
+     "start": 22.12,
+     "end": 22.46
+    },
+    {
+     "word": "times",
+     "start": 22.46,
+     "end": 22.82
+    },
+    {
+     "word": "bigger.",
+     "start": 22.82,
+     "end": 23.04
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Germany? Comment your flag.",
+   "props": {},
+   "start": 23.418,
+   "end": 25.647,
+   "words": [
+    {
+     "word": "India",
+     "start": 23.44,
+     "end": 23.6
+    },
+    {
+     "word": "or",
+     "start": 23.6,
+     "end": 24.06
+    },
+    {
+     "word": "Germany?",
+     "start": 24.06,
+     "end": 24.38
+    },
+    {
+     "word": "Comment",
+     "start": 24.76,
+     "end": 24.92
+    },
+    {
+     "word": "your",
+     "start": 24.92,
+     "end": 25.14
+    },
+    {
+     "word": "flag.",
+     "start": 25.14,
+     "end": 25.34
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 790,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
