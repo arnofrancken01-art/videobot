@@ -1,0 +1,151 @@
+{
+ "id": "ep080",
+ "title": "India 🇮🇳 vs Germany 🇩🇪: who wins? 3 rounds, real data",
+ "topic": "India vs Germany",
+ "headline": "India or *Germany*?",
+ "description": "India against Germany in three rounds: size of the economy, army spending and the stock market. Real World Bank data. India or Germany? Comment your flag.",
+ "tags": [
+  "india vs germany",
+  "germany vs india",
+  "india vs germany comparison",
+  "india vs germany economy",
+  "india germany quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "germany"
+ ],
+ "source": "World Bank (2025): GDP in current US$ (India 3.96T, Germany 5.05T), military expenditure in current US$ (India 92.1B, Germany 113.6B), market capitalization of listed companies (India 10.56T, Germany 2.90T), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "germany",
+  "indiavsgermany",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "de"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs जर्मनी 🇩🇪: कौन जीतेगा? 3 राउंड",
+   "description": "भारत या जर्मनी: अर्थव्यवस्था, सेना पर खर्च और शेयर बाज़ार। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  },
+  "de": {
+   "title": "Indien 🇮🇳 vs Deutschland 🇩🇪: Wer gewinnt? 3 Runden",
+   "description": "Indien oder Deutschland: Wirtschaft, Militärausgaben und Börse. Echte Weltbank-Daten. Schreib deine Flagge in die Kommentare."
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Germany. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "value": 5.05
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Germany. By about one point one trillion dollars. But wait for round three.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or Germany. Who spends more on its army?",
+   "props": {
+    "question": "Who spends more on the army?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 92.1
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "value": 113.6
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Germany. By over twenty billion dollars.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or Germany. Whose stock market is worth more?",
+   "props": {
+    "question": "Whose stock market is worth more?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 10.56
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "value": 2.9
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than three times bigger.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or Germany? Comment your flag.",
+   "props": {}
+  }
+ ]
+}

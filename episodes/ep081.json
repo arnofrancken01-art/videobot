@@ -1,0 +1,166 @@
+{
+ "id": "ep081",
+ "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle",
+ "topic": "India vs Pakistan bragging",
+ "headline": "Your football is *Pakistani*?",
+ "description": "Pakistan and India try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment 🇮🇳 or 🇵🇰.",
+ "tags": [
+  "india vs pakistan",
+  "pakistan vs india",
+  "countryballs",
+  "india",
+  "pakistan",
+  "sialkot footballs",
+  "narendra modi stadium",
+  "k2",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Sialkot, Narendra Modi Stadium, K2",
+ "voice": "am_puck",
+ "hashtags": [
+  "indiavspakistan",
+  "countryballs",
+  "india",
+  "pakistan"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "pk",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs पाकिस्तान 🇵🇰: शेखी की जंग",
+   "description": "पाकिस्तान और भारत एक-दूसरे से बढ़कर शेखी मारते हैं, असली तथ्यों के साथ। कौन जीता? 🇮🇳 या 🇵🇰 कमेंट करें।"
+  },
+  "ur": {
+   "title": "انڈیا 🇮🇳 بمقابلہ پاکستان 🇵🇰: شیخی کی جنگ",
+   "description": "پاکستان اور انڈیا ایک دوسرے سے بڑھ کر شیخی مارتے ہیں، اصلی حقائق کے ساتھ۔ کون جیتا؟ 🇮🇳 یا 🇵🇰 کمنٹ کریں۔"
+  }
+ },
+ "cast": [
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.3
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "India, that football you kick? Probably made by me.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*70%* of all footballs",
+    "at": "made",
+    "prop": "football",
+    "source": {
+     "wiki": "Sialkot",
+     "check": [
+      "70%",
+      "footballs"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Seventy percent?!",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Seven out of ten. Made in Sialkot.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "sad",
+    "big": "Made in *SIALKOT*",
+    "at": "sialkot"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. My cricket stadium seats one hundred thirty-two thousand.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "angry",
+    "big": "*132,000* seats",
+    "at": "one",
+    "prop": "stadium",
+    "bubble": "Cute. My cricket stadium seats 132,000.",
+    "source": {
+     "wiki": "Narendra Modi Stadium",
+     "check": [
+      "132,000",
+      "largest cricket stadium"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Nice chairs. But K two? Second-highest mountain on Earth. Mine.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*8,611 m* high",
+    "at": "second",
+    "prop": "trophy",
+    "twist": true,
+    "source": {
+     "wiki": "K2",
+     "check": [
+      "second-highest mountain",
+      "8,611"
+     ]
+    },
+    "bubble": "Nice chairs. But K2? Second-highest mountain on Earth. Mine."
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Okay. That one hurts.",
+   "props": {
+    "who": "in",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Pakistan or India? Comment below!",
+   "props": {
+    "who": "pk",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}

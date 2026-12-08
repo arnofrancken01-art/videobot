@@ -1,0 +1,108 @@
+{
+ "id": "ep079",
+ "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 3)",
+ "topic": "Indonesia: sounds fake, but true",
+ "headline": "This volcano burns *blue*",
+ "description": "Three Indonesia facts that sound made up but are real, each checked on Wikipedia. Which one did you know? Comment the number.",
+ "tags": [
+  "indonesia",
+  "indonesia facts",
+  "kawah ijen",
+  "blue fire volcano",
+  "javan rhino",
+  "java island",
+  "sounds fake but true",
+  "fun facts",
+  "wonderful indonesia"
+ ],
+ "source": "Wikipedia: Kawah Ijen, Javan rhinoceros, Java (Java 159.2 million people). World Bank population 2025: Russia 143,513,328. Photos: Wikimedia Commons",
+ "voice": "af_heart",
+ "hashtags": [
+  "indonesia",
+  "facts",
+  "soundsfakebuttrue",
+  "didyouknow"
+ ],
+ "format": "facts",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "badge": "ALL TRUE"
+ },
+ "localizations": {
+  "id": {
+   "title": "Fakta Indonesia 🇮🇩 yang terdengar palsu tapi nyata (Bagian 3)",
+   "description": "Tiga fakta Indonesia yang terdengar palsu, tapi nyata. Dicek di Wikipedia. Mana yang sudah kamu tahu? Komen nomornya."
+  }
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "This volcano in Indonesia burns with blue fire.",
+   "props": {
+    "image": {
+     "wiki": "Kawah Ijen"
+    },
+    "kicker": "Kawah Ijen, Indonesia",
+    "flag": "id",
+    "big": "It burns *BLUE*",
+    "num": 1,
+    "at": "blue",
+    "source": {
+     "wiki": "Kawah Ijen",
+     "check": [
+      "largest",
+      "blue flame"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "Number two is even rarer. Only about seventy-four of these rhinos are left.",
+   "props": {
+    "image": {
+     "wiki": "Javan rhinoceros"
+    },
+    "kicker": "Ujung Kulon, Indonesia",
+    "flag": "id",
+    "big": "Only *74* left",
+    "num": 2,
+    "at": "seventy",
+    "source": {
+     "wiki": "Javan rhinoceros",
+     "check": [
+      "74",
+      "Ujung Kulon"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "photo",
+   "text": "And number three is the craziest. One island here has more people than Russia.",
+   "props": {
+    "image": {
+     "wiki": "Mount Bromo"
+    },
+    "kicker": "Java, Indonesia",
+    "flag": "id",
+    "big": "More people than *Russia*",
+    "num": 3,
+    "at": "more",
+    "source": {
+     "wiki": "Java",
+     "check": [
+      "most populous island",
+      "159.2 million"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "Which one did you know? Comment the number.",
+   "props": {}
+  }
+ ]
+}
