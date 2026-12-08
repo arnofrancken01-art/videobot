@@ -1,0 +1,453 @@
+{
+ "id": "ep081",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Pakistan \ud83c\uddf5\ud83c\uddf0: the bragging battle",
+ "topic": "India vs Pakistan bragging",
+ "headline": "Your football is *Pakistani*?",
+ "description": "Pakistan and India try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\uddf3 or \ud83c\uddf5\ud83c\uddf0.",
+ "tags": [
+  "india vs pakistan",
+  "pakistan vs india",
+  "countryballs",
+  "india",
+  "pakistan",
+  "sialkot footballs",
+  "narendra modi stadium",
+  "k2",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Sialkot, Narendra Modi Stadium, K2",
+ "voice": "am_puck",
+ "hashtags": [
+  "indiavspakistan",
+  "countryballs",
+  "india",
+  "pakistan"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "pk",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \ud83c\uddf5\ud83c\uddf0: \u0936\u0947\u0916\u0940 \u0915\u0940 \u091c\u0902\u0917",
+   "description": "\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0914\u0930 \u092d\u093e\u0930\u0924 \u090f\u0915-\u0926\u0942\u0938\u0930\u0947 \u0938\u0947 \u092c\u0922\u093c\u0915\u0930 \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u0947 \u0939\u0948\u0902, \u0905\u0938\u0932\u0940 \u0924\u0925\u094d\u092f\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925\u0964 \u0915\u094c\u0928 \u091c\u0940\u0924\u093e? \ud83c\uddee\ud83c\uddf3 \u092f\u093e \ud83c\uddf5\ud83c\uddf0 \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "ur": {
+   "title": "\u0627\u0646\u0688\u06cc\u0627 \ud83c\uddee\ud83c\uddf3 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0: \u0634\u06cc\u062e\u06cc \u06a9\u06cc \u062c\u0646\u06af",
+   "description": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u0627\u0648\u0631 \u0627\u0646\u0688\u06cc\u0627 \u0627\u06cc\u06a9 \u062f\u0648\u0633\u0631\u06d2 \u0633\u06d2 \u0628\u0691\u06be \u06a9\u0631 \u0634\u06cc\u062e\u06cc \u0645\u0627\u0631\u062a\u06d2 \u06c1\u06cc\u06ba\u060c \u0627\u0635\u0644\u06cc \u062d\u0642\u0627\u0626\u0642 \u06a9\u06d2 \u0633\u0627\u062a\u06be\u06d4 \u06a9\u0648\u0646 \u062c\u06cc\u062a\u0627\u061f \ud83c\uddee\ud83c\uddf3 \u06cc\u0627 \ud83c\uddf5\ud83c\uddf0 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "cast": [
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.3
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "India, that football you kick? Probably made by me.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*70%* of all footballs",
+    "at": "made",
+    "prop": "football",
+    "source": {
+     "wiki": "Sialkot",
+     "check": [
+      "70%",
+      "footballs"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 3.146,
+   "words": [
+    {
+     "word": "India,",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "that",
+     "start": 0.62,
+     "end": 0.78
+    },
+    {
+     "word": "football",
+     "start": 0.78,
+     "end": 1.04
+    },
+    {
+     "word": "you",
+     "start": 1.04,
+     "end": 1.38
+    },
+    {
+     "word": "kick?",
+     "start": 1.38,
+     "end": 1.62
+    },
+    {
+     "word": "Probably",
+     "start": 1.96,
+     "end": 2.26
+    },
+    {
+     "word": "made",
+     "start": 2.26,
+     "end": 2.5
+    },
+    {
+     "word": "by",
+     "start": 2.5,
+     "end": 2.76
+    },
+    {
+     "word": "me.",
+     "start": 2.76,
+     "end": 2.94
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Seventy percent?!",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 3.246,
+   "end": 4.984,
+   "words": [
+    {
+     "word": "Wait.",
+     "start": 3.22,
+     "end": 3.38
+    },
+    {
+     "word": "Seventy",
+     "start": 3.38,
+     "end": 4.013
+    },
+    {
+     "word": "percent?!",
+     "start": 4.013,
+     "end": 4.647
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Seven out of ten. Made in Sialkot.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "sad",
+    "big": "Made in *SIALKOT*",
+    "at": "sialkot"
+   },
+   "start": 5.084,
+   "end": 7.233,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 4.647,
+     "end": 5.28
+    },
+    {
+     "word": "out",
+     "start": 5.28,
+     "end": 5.5
+    },
+    {
+     "word": "of",
+     "start": 5.5,
+     "end": 5.62
+    },
+    {
+     "word": "ten.",
+     "start": 5.62,
+     "end": 6.16
+    },
+    {
+     "word": "Made",
+     "start": 6.16,
+     "end": 6.38
+    },
+    {
+     "word": "in",
+     "start": 6.38,
+     "end": 6.6
+    },
+    {
+     "word": "Sialkot.",
+     "start": 6.6,
+     "end": 7.26
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. My cricket stadium seats one hundred thirty-two thousand.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "angry",
+    "big": "*132,000* seats",
+    "at": "one",
+    "prop": "stadium",
+    "bubble": "Cute. My cricket stadium seats 132,000.",
+    "source": {
+     "wiki": "Narendra Modi Stadium",
+     "check": [
+      "132,000",
+      "largest cricket stadium"
+     ]
+    }
+   },
+   "start": 7.333,
+   "end": 11.282,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 7.26,
+     "end": 7.64
+    },
+    {
+     "word": "My",
+     "start": 8.28,
+     "end": 8.3
+    },
+    {
+     "word": "cricket",
+     "start": 8.3,
+     "end": 8.48
+    },
+    {
+     "word": "stadium",
+     "start": 8.48,
+     "end": 8.86
+    },
+    {
+     "word": "seats",
+     "start": 8.86,
+     "end": 9.3
+    },
+    {
+     "word": "one",
+     "start": 9.3,
+     "end": 9.8
+    },
+    {
+     "word": "hundred",
+     "start": 9.8,
+     "end": 10.3
+    },
+    {
+     "word": "thirty-two",
+     "start": 10.3,
+     "end": 10.8
+    },
+    {
+     "word": "thousand.",
+     "start": 10.8,
+     "end": 11.3
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Nice chairs. But K two? Second-highest mountain on Earth. Mine.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*8,611 m* high",
+    "at": "second",
+    "prop": "trophy",
+    "twist": true,
+    "source": {
+     "wiki": "K2",
+     "check": [
+      "second-highest mountain",
+      "8,611"
+     ]
+    },
+    "bubble": "Nice chairs. But K2? Second-highest mountain on Earth. Mine."
+   },
+   "start": 11.382,
+   "end": 15.81,
+   "words": [
+    {
+     "word": "Nice",
+     "start": 11.3,
+     "end": 11.56
+    },
+    {
+     "word": "chairs.",
+     "start": 11.56,
+     "end": 11.88
+    },
+    {
+     "word": "But",
+     "start": 12.68,
+     "end": 12.68
+    },
+    {
+     "word": "K",
+     "start": 12.68,
+     "end": 13.207
+    },
+    {
+     "word": "two?",
+     "start": 13.207,
+     "end": 13.733
+    },
+    {
+     "word": "Second-highest",
+     "start": 13.733,
+     "end": 14.26
+    },
+    {
+     "word": "mountain",
+     "start": 14.26,
+     "end": 14.54
+    },
+    {
+     "word": "on",
+     "start": 14.54,
+     "end": 14.88
+    },
+    {
+     "word": "Earth.",
+     "start": 14.88,
+     "end": 15.14
+    },
+    {
+     "word": "Mine.",
+     "start": 15.38,
+     "end": 15.5
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Okay. That one hurts.",
+   "props": {
+    "who": "in",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 15.91,
+   "end": 18.002,
+   "words": [
+    {
+     "word": "Ugh.",
+     "start": 15.91,
+     "end": 15.9
+    },
+    {
+     "word": "Okay.",
+     "start": 15.9,
+     "end": 16.22
+    },
+    {
+     "word": "That",
+     "start": 17.08,
+     "end": 17.26
+    },
+    {
+     "word": "one",
+     "start": 17.26,
+     "end": 17.44
+    },
+    {
+     "word": "hurts.",
+     "start": 17.44,
+     "end": 17.66
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Pakistan or India? Comment below!",
+   "props": {
+    "who": "pk",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 18.402,
+   "end": 21.598,
+   "words": [
+    {
+     "word": "So",
+     "start": 18.52,
+     "end": 18.54
+    },
+    {
+     "word": "who",
+     "start": 18.54,
+     "end": 18.7
+    },
+    {
+     "word": "won?",
+     "start": 18.7,
+     "end": 18.94
+    },
+    {
+     "word": "Pakistan",
+     "start": 18.94,
+     "end": 19.78
+    },
+    {
+     "word": "or",
+     "start": 19.78,
+     "end": 20.2
+    },
+    {
+     "word": "India?",
+     "start": 20.2,
+     "end": 20.5
+    },
+    {
+     "word": "Comment",
+     "start": 20.84,
+     "end": 20.98
+    },
+    {
+     "word": "below!",
+     "start": 20.98,
+     "end": 21.36
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 669,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
