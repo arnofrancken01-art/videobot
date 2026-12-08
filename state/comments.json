@@ -1,19 +1,58 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-07T17:42:09Z",
+ "fetched_at": "2026-12-08T14:42:08Z",
  "videos": [
+  {
+   "video_id": "fa258BtBlhM",
+   "title": "India 🇮🇳 vs Germany 🇩🇪: who wins? 3 rounds, real data #shorts",
+   "views": 6,
+   "question_posted": false,
+   "question": "India or Germany?",
+   "comments": []
+  },
+  {
+   "video_id": "u3zCQ3gv9Uc",
+   "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 3) #shorts",
+   "views": 40,
+   "question_posted": false,
+   "question": "Which one did you know?",
+   "comments": [
+    {
+     "id": "UgyOwRiGPMTRCpA0Sc94AaABAg",
+     "author": "@IniAku-777",
+     "text": "First bro🎉🎉",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
   {
    "video_id": "cVMNKrVVsS8",
    "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? 3 rounds, real data #shorts",
-   "views": 132,
+   "views": 669,
    "question_posted": true,
    "question": "India or Russia?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgxTtkxLNjHpyUVmMDR4AaABAg",
+     "author": "@manika1831",
+     "text": "India",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgywV6ixwNcrqnbHBLB4AaABAg",
+     "author": "@ajayghoshr4752",
+     "text": "Both bc we are best friends",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "WhQCsOc8Xno",
    "title": "Pakistan 🇵🇰 is bigger than these 4 countries (Part 2) #shorts",
-   "views": 81,
+   "views": 173,
    "question_posted": true,
    "question": "Does your country fit inside Pakistan?",
    "comments": []
@@ -21,7 +60,7 @@
   {
    "video_id": "pgCUgUoHpSg",
    "title": "India 🇮🇳 inside Bangladesh 🇧🇩 inside India: a true story #shorts",
-   "views": 257,
+   "views": 292,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -29,7 +68,7 @@
   {
    "video_id": "aUabzwmFQqk",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 new rounds #shorts",
-   "views": 942,
+   "views": 1031,
    "question_posted": true,
    "question": "India or Pakistan?",
    "comments": [
@@ -74,7 +113,7 @@
   {
    "video_id": "BWi3QPm1z5I",
    "title": "India 🇮🇳 facts that sound fake but are true (Part 3) #shorts",
-   "views": 846,
+   "views": 845,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": []
@@ -82,7 +121,7 @@
   {
    "video_id": "gUpggMnlzDc",
    "title": "India 🇮🇳: 200,000 lunches a day, delivered by hand #shorts",
-   "views": 608,
+   "views": 616,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -90,25 +129,9 @@
   {
    "video_id": "fPmk5yneMys",
    "title": "India 🇮🇳 was richer than China 🇨🇳 in 1990. What happened?",
-   "views": 71,
+   "views": 107,
    "question_posted": true,
    "question": "India or China?",
-   "comments": []
-  },
-  {
-   "video_id": "ia6X-R5vmRM",
-   "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 2) #shorts",
-   "views": 1122,
-   "question_posted": true,
-   "question": "India or the UK?",
-   "comments": []
-  },
-  {
-   "video_id": "UIdbCiQD8WQ",
-   "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 2) #shorts",
-   "views": 1012,
-   "question_posted": true,
-   "question": "Which one did you know?",
    "comments": []
   }
  ]
