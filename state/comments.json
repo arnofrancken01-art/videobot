@@ -1,35 +1,48 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-08T14:42:08Z",
+ "fetched_at": "2026-12-08T17:42:03Z",
  "videos": [
+  {
+   "video_id": "bCsyu6SuwnY",
+   "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle #shorts",
+   "views": 12,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "fa258BtBlhM",
    "title": "India 🇮🇳 vs Germany 🇩🇪: who wins? 3 rounds, real data #shorts",
-   "views": 6,
-   "question_posted": false,
+   "views": 67,
+   "question_posted": true,
    "question": "India or Germany?",
    "comments": []
   },
   {
    "video_id": "u3zCQ3gv9Uc",
    "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 3) #shorts",
-   "views": 40,
-   "question_posted": false,
+   "views": 54,
+   "question_posted": true,
    "question": "Which one did you know?",
    "comments": [
     {
      "id": "UgyOwRiGPMTRCpA0Sc94AaABAg",
      "author": "@IniAku-777",
      "text": "First bro🎉🎉",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "You were first! 🎉 Which fact surprised you most: the blue fire, the rhinos or Java? Where are you watching from?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "cVMNKrVVsS8",
    "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? 3 rounds, real data #shorts",
-   "views": 669,
+   "views": 818,
    "question_posted": true,
    "question": "India or Russia?",
    "comments": [
@@ -37,22 +50,32 @@
      "id": "UgxTtkxLNjHpyUVmMDR4AaABAg",
      "author": "@manika1831",
      "text": "India",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "India took 2 of 3 rounds, so the data agrees with you 🇮🇳 Did Russia's army spending surprise you?"
+      }
+     ]
     },
     {
      "id": "UgywV6ixwNcrqnbHBLB4AaABAg",
      "author": "@ajayghoshr4752",
      "text": "Both bc we are best friends",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Love that answer 🤝 And it was close: India's reserves beat Russia's by only about $35 billion. Which round surprised you most?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "WhQCsOc8Xno",
    "title": "Pakistan 🇵🇰 is bigger than these 4 countries (Part 2) #shorts",
-   "views": 173,
+   "views": 188,
    "question_posted": true,
    "question": "Does your country fit inside Pakistan?",
    "comments": []
@@ -60,7 +83,7 @@
   {
    "video_id": "pgCUgUoHpSg",
    "title": "India 🇮🇳 inside Bangladesh 🇧🇩 inside India: a true story #shorts",
-   "views": 292,
+   "views": 300,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -68,7 +91,7 @@
   {
    "video_id": "aUabzwmFQqk",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 new rounds #shorts",
-   "views": 1031,
+   "views": 1057,
    "question_posted": true,
    "question": "India or Pakistan?",
    "comments": [
@@ -116,22 +139,6 @@
    "views": 845,
    "question_posted": true,
    "question": "Which one did you know?",
-   "comments": []
-  },
-  {
-   "video_id": "gUpggMnlzDc",
-   "title": "India 🇮🇳: 200,000 lunches a day, delivered by hand #shorts",
-   "views": 616,
-   "question_posted": false,
-   "question": null,
-   "comments": []
-  },
-  {
-   "video_id": "fPmk5yneMys",
-   "title": "India 🇮🇳 was richer than China 🇨🇳 in 1990. What happened?",
-   "views": 107,
-   "question_posted": true,
-   "question": "India or China?",
    "comments": []
   }
  ]
