@@ -1,35 +1,48 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-09T14:41:55Z",
+ "fetched_at": "2026-12-09T17:42:08Z",
  "videos": [
+  {
+   "video_id": "XMBi3OFWkKA",
+   "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
+   "views": 42,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "mowafvxSycU",
    "title": "India 🇮🇳 vs Indonesia 🇮🇩: who wins? 3 rounds, real data #shorts",
-   "views": 691,
-   "question_posted": false,
+   "views": 910,
+   "question_posted": true,
    "question": "India or Indonesia?",
    "comments": []
   },
   {
    "video_id": "g7pr_bG8dwM",
    "title": "India 🇮🇳 is bigger than these 7 countries combined #shorts",
-   "views": 1380,
-   "question_posted": false,
+   "views": 1456,
+   "question_posted": true,
    "question": "Does your country fit inside India?",
    "comments": [
     {
      "id": "Ugw4JS26OrhH1xz3pdp4AaABAg",
      "author": "@JosephThomas-w4w",
      "text": "Iam 🇮🇳",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Welcome! France, Spain, Japan, Germany, Poland, Italy and the UK together still fit inside India. Which state are you from?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "bCsyu6SuwnY",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle #shorts",
-   "views": 905,
+   "views": 1026,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -44,8 +57,13 @@
      "id": "UgyfbWgspC5hSKxJuDB4AaABAg",
      "author": "@A.DeivasigamaniSigamani",
      "text": "India 🇮🇳🇮🇳",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team India it is! Was it the 132,000-seat stadium that won you over? 🏏"
+      }
+     ]
     },
     {
      "id": "UgxfattonxZeMFQ2-LV4AaABAg",
@@ -58,22 +76,44 @@
      "id": "UgzPIQhkcxUiPPK2H4J4AaABAg",
      "author": "@mumtazsidra18b",
      "text": "😊😊Pakistan",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Pakistan did land a big one: K2 is the second-highest mountain on Earth. Was that the winning brag for you?"
+      },
+      {
+       "author": "@palashbaiddya9960",
+       "text": "Pakistan murdhabad 😂😂"
+      },
+      {
+       "author": "@palashbaiddya9960",
+       "text": "​@Money_mapped1 you fello you don't even know that kasmir is ours and k2 is also ours"
+      }
+     ]
     },
     {
      "id": "UgxCFazSiiXrjzgo8Wd4AaABAg",
      "author": "@palashbaiddya9960",
      "text": "India is best",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Strong vote! Pakistan says 7 in 10 footballs come from Sialkot though. Does India have a comeback for that?"
+      },
+      {
+       "author": "@palashbaiddya9960",
+       "text": "​@Money_mapped1 after the football came from sialkot but india defeat pakistan by 2 , 1  india 2 pakistan 1😂😂😂😂"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "fa258BtBlhM",
    "title": "India 🇮🇳 vs Germany 🇩🇪: who wins? 3 rounds, real data #shorts",
-   "views": 189,
+   "views": 302,
    "question_posted": true,
    "question": "India or Germany?",
    "comments": []
@@ -81,7 +121,7 @@
   {
    "video_id": "u3zCQ3gv9Uc",
    "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 3) #shorts",
-   "views": 201,
+   "views": 276,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": [
@@ -135,17 +175,9 @@
   {
    "video_id": "WhQCsOc8Xno",
    "title": "Pakistan 🇵🇰 is bigger than these 4 countries (Part 2) #shorts",
-   "views": 220,
+   "views": 221,
    "question_posted": true,
    "question": "Does your country fit inside Pakistan?",
-   "comments": []
-  },
-  {
-   "video_id": "pgCUgUoHpSg",
-   "title": "India 🇮🇳 inside Bangladesh 🇧🇩 inside India: a true story #shorts",
-   "views": 300,
-   "question_posted": false,
-   "question": null,
    "comments": []
   }
  ]
