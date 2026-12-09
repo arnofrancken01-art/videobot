@@ -1,0 +1,306 @@
+{
+ "id": "ep082",
+ "title": "India \ud83c\uddee\ud83c\uddf3 is bigger than these 7 countries combined",
+ "topic": "True size: India",
+ "headline": "7 countries fit in *India*",
+ "description": "France, Spain, Japan, Germany, Poland, Italy and the UK, all inside India at true size, and there is still room left. Real World Bank land area data for 2024. Does your country fit inside India? Comment your flag.",
+ "tags": [
+  "how big is india",
+  "india true size",
+  "india vs europe",
+  "india vs japan",
+  "india land area",
+  "true size map",
+  "country size comparison",
+  "india",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024): India 2,973,190; France 538,950; Spain 499,686; Japan 364,500; Germany 349,430; Poland 306,070; Italy 295,720; UK 241,930 (together 2,596,286), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "indiavseurope",
+  "truesize",
+  "geography"
+ ],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 \u0907\u0928 7 \u0926\u0947\u0936\u094b\u0902 \u0915\u094b \u092e\u093f\u0932\u093e\u0915\u0930 \u092d\u0940 \u092c\u0921\u093c\u093e \u0939\u0948",
+   "description": "\u092b\u094d\u0930\u093e\u0902\u0938, \u0938\u094d\u092a\u0947\u0928, \u091c\u093e\u092a\u093e\u0928, \u091c\u0930\u094d\u092e\u0928\u0940, \u092a\u094b\u0932\u0948\u0902\u0921, \u0907\u091f\u0932\u0940 \u0914\u0930 \u092c\u094d\u0930\u093f\u091f\u0947\u0928, \u0938\u092c \u092d\u093e\u0930\u0924 \u0915\u0947 \u0905\u0902\u0926\u0930 \u0905\u0938\u0932\u0940 \u0906\u0915\u093e\u0930 \u092e\u0947\u0902, \u092b\u093f\u0930 \u092d\u0940 \u091c\u0917\u0939 \u092c\u093e\u0915\u0940\u0964 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 2024\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "Seven big countries fit inside India. Watch.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    }
+   },
+   "start": 0.05,
+   "end": 2.801,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": "big",
+     "start": 0.32,
+     "end": 0.56
+    },
+    {
+     "word": "countries",
+     "start": 0.56,
+     "end": 0.92
+    },
+    {
+     "word": "fit",
+     "start": 0.92,
+     "end": 1.24
+    },
+    {
+     "word": "inside",
+     "start": 1.24,
+     "end": 1.46
+    },
+    {
+     "word": "India.",
+     "start": 1.46,
+     "end": 1.96
+    },
+    {
+     "word": "Watch.",
+     "start": 2.3,
+     "end": 2.44
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "France.",
+   "props": {
+    "item": {
+     "flag": "fr",
+     "label": "France"
+    },
+    "at": "france"
+   },
+   "start": 2.861,
+   "end": 3.366,
+   "words": [
+    {
+     "word": "France.",
+     "start": 2.86,
+     "end": 3.04
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Spain.",
+   "props": {
+    "item": {
+     "flag": "es",
+     "label": "Spain"
+    },
+    "at": "spain"
+   },
+   "start": 3.426,
+   "end": 3.942,
+   "words": [
+    {
+     "word": "Spain.",
+     "start": 3.38,
+     "end": 3.58
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Japan.",
+   "props": {
+    "item": {
+     "flag": "jp",
+     "label": "Japan"
+    },
+    "at": "japan"
+   },
+   "start": 4.002,
+   "end": 4.671,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 3.94,
+     "end": 4.18
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Germany.",
+   "props": {
+    "item": {
+     "flag": "de",
+     "label": "Germany"
+    },
+    "at": "germany"
+   },
+   "start": 4.731,
+   "end": 5.268,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 4.66,
+     "end": 5.06
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Poland.",
+   "props": {
+    "item": {
+     "flag": "pl",
+     "label": "Poland"
+    },
+    "at": "poland"
+   },
+   "start": 5.328,
+   "end": 5.852,
+   "words": [
+    {
+     "word": "Poland.",
+     "start": 5.24,
+     "end": 5.46
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Italy.",
+   "props": {
+    "item": {
+     "flag": "it",
+     "label": "Italy"
+    },
+    "at": "italy"
+   },
+   "start": 5.912,
+   "end": 6.461,
+   "words": [
+    {
+     "word": "Italy.",
+     "start": 5.9,
+     "end": 6.16
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And the UK. India still has room.",
+   "props": {
+    "item": {
+     "flag": "gb",
+     "label": "UK"
+    },
+    "at": "UK"
+   },
+   "start": 6.521,
+   "end": 8.606,
+   "words": [
+    {
+     "word": "And",
+     "start": 6.58,
+     "end": 6.66
+    },
+    {
+     "word": "the",
+     "start": 6.66,
+     "end": 6.78
+    },
+    {
+     "word": "UK.",
+     "start": 6.78,
+     "end": 7.04
+    },
+    {
+     "word": "India",
+     "start": 7.46,
+     "end": 7.62
+    },
+    {
+     "word": "still",
+     "start": 7.62,
+     "end": 7.88
+    },
+    {
+     "word": "has",
+     "start": 7.88,
+     "end": 8.1
+    },
+    {
+     "word": "room.",
+     "start": 8.1,
+     "end": 8.34
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Does your country fit inside India?",
+   "props": {},
+   "start": 8.666,
+   "end": 10.164,
+   "words": [
+    {
+     "word": "Does",
+     "start": 8.68,
+     "end": 8.76
+    },
+    {
+     "word": "your",
+     "start": 8.76,
+     "end": 8.92
+    },
+    {
+     "word": "country",
+     "start": 8.92,
+     "end": 9.18
+    },
+    {
+     "word": "fit",
+     "start": 9.18,
+     "end": 9.42
+    },
+    {
+     "word": "inside",
+     "start": 9.42,
+     "end": 9.58
+    },
+    {
+     "word": "India?",
+     "start": 9.58,
+     "end": 9.9
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 325,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
