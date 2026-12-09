@@ -1,0 +1,182 @@
+{
+ "id": "ep084",
+ "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder?",
+ "topic": "Pakistan vs Bangladesh bragging",
+ "headline": "Made in *Bangladesh*?",
+ "description": "Bangladesh and Pakistan try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment 🇵🇰 or 🇧🇩.",
+ "tags": [
+  "pakistan vs bangladesh",
+  "bangladesh vs pakistan",
+  "countryballs",
+  "pakistan",
+  "bangladesh",
+  "made in bangladesh",
+  "khewra salt mine",
+  "cox's bazar",
+  "mohenjo daro",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Textile industry in Bangladesh, Khewra Salt Mine, Cox's Bazar Beach, Mohenjo-daro",
+ "voice": "am_eric",
+ "hashtags": [
+  "pakistanvsbangladesh",
+  "countryballs",
+  "pakistan",
+  "bangladesh"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "bd",
+   "pk"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "ur": {
+   "title": "پاکستان 🇵🇰 بمقابلہ بنگلہ دیش 🇧🇩: کون زیادہ شیخی مارتا ہے؟",
+   "description": "بنگلہ دیش اور پاکستان ایک دوسرے سے بڑھ کر شیخی مارتے ہیں، اصلی حقائق کے ساتھ۔ کون جیتا؟ 🇵🇰 یا 🇧🇩 کمنٹ کریں۔"
+  },
+  "bn": {
+   "title": "পাকিস্তান 🇵🇰 বনাম বাংলাদেশ 🇧🇩: কে বেশি বড়াই করে?",
+   "description": "বাংলাদেশ আর পাকিস্তান একে অপরকে টেক্কা দিতে বড়াই করে, আসল তথ্য দিয়ে। কে জিতল? 🇵🇰 না 🇧🇩 কমেন্ট করুন।"
+  }
+ },
+ "cast": [
+  {
+   "id": "bd",
+   "flag": "bd",
+   "name": "Bangladesh",
+   "voice": "am_eric",
+   "speed": 1.27
+  },
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Pakistan. Check your T-shirt label. Made in Bangladesh?",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*#2* clothes exporter",
+    "at": "made",
+    "prop": "coin",
+    "source": {
+     "wiki": "Textile industry in Bangladesh",
+     "check": [
+      "second-largest"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Mine too?!",
+   "props": {
+    "who": "pk",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Second-biggest clothes exporter on the planet. You're welcome.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "sad",
+    "big": "Made in *BANGLADESH*",
+    "at": "second"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. Ever tried pink salt? Second-largest salt mine on Earth. Mine.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "angry",
+    "big": "*#2* salt mine on Earth",
+    "at": "second",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Khewra Salt Mine",
+     "check": [
+      "second largest salt mine"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Salt? Okay. My beach is one hundred twenty kilometers long.",
+   "props": {
+    "who": "bd",
+    "mood": "angry",
+    "react": "shocked",
+    "big": "*120 km* of beach",
+    "at": "hundred",
+    "bubble": "Salt? Okay. My beach is 120 km long.",
+    "source": {
+     "wiki": "Cox's Bazar Beach",
+     "check": [
+      "longest natural sea beach",
+      "120"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Long beach. Mohenjo-daro is four and a half thousand years old.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*4,500* years old",
+    "at": "four",
+    "prop": "trophy",
+    "twist": true,
+    "bubble": "Long beach. Mohenjo-daro is 4,500 years old.",
+    "source": {
+     "wiki": "Mohenjo-daro",
+     "check": [
+      "2500"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. You win that one.",
+   "props": {
+    "who": "bd",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Pakistan or Bangladesh? Comment below!",
+   "props": {
+    "who": "pk",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}

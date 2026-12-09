@@ -1,0 +1,35 @@
+{
+ "id": "ep083",
+ "title": "India 🇮🇳 vs Indonesia 🇮🇩: who wins? 3 rounds, real data",
+ "topic": "India vs Indonesia",
+ "headline": "India or *Indonesia*?",
+ "description": "India against Indonesia in three rounds: size of the economy, life expectancy and money per person. Real World Bank data. India or Indonesia? Comment your flag.",
+ "tags": ["india vs indonesia", "indonesia vs india", "india vs indonesia comparison", "india vs indonesia economy", "india indonesia quiz", "country comparison", "geography quiz", "india", "indonesia"],
+ "source": "World Bank: GDP in current US$ 2025 (India 3.96T, Indonesia 1.45T), life expectancy at birth 2024 (India 72.2, Indonesia 71.3 years), GDP per person in current US$ 2025 (India 2,702, Indonesia 5,060), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "indonesia", "indiavsindonesia", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "id"], "vs": true, "badge": "3 ROUNDS"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs इंडोनेशिया 🇮🇩: कौन जीतेगा? 3 राउंड",
+   "description": "भारत या इंडोनेशिया: अर्थव्यवस्था, औसत उम्र और प्रति व्यक्ति पैसा। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  },
+  "id": {
+   "title": "India 🇮🇳 vs Indonesia 🇮🇩: siapa menang? 3 ronde",
+   "description": "India atau Indonesia: ukuran ekonomi, harapan hidup dan uang per orang. Data asli Bank Dunia. Tulis benderamu di komentar."
+  }
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or Indonesia. Whose economy is bigger?", "props": {"question": "Whose economy is bigger?", "format": {"prefix": "$", "suffix": "T", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 3.96}, {"label": "Indonesia", "flag": "id", "value": 1.45}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. Over two and a half times bigger. But wait for round three.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. India or Indonesia. Who lives longer?", "props": {"question": "Who lives longer?", "format": {"suffix": " yrs", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 72.2}, {"label": "Indonesia", "flag": "id", "value": 71.3}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. By about one year.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. India or Indonesia. Who is richer per person?", "props": {"question": "Who is richer per person?", "format": {"prefix": "$"}, "options": [{"label": "India", "flag": "in", "value": 2702}, {"label": "Indonesia", "flag": "id", "value": 5060}], "pause": 1.8}},
+  {"scene": "quiz", "text": "Indonesia. Almost double.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or Indonesia? Comment your flag.", "props": {}}
+ ]
+}

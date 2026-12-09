@@ -1,0 +1,32 @@
+{
+ "id": "ep082",
+ "title": "India 🇮🇳 is bigger than these 7 countries combined",
+ "topic": "True size: India",
+ "headline": "7 countries fit in *India*",
+ "description": "France, Spain, Japan, Germany, Poland, Italy and the UK, all inside India at true size, and there is still room left. Real World Bank land area data for 2024. Does your country fit inside India? Comment your flag.",
+ "tags": ["how big is india", "india true size", "india vs europe", "india vs japan", "india land area", "true size map", "country size comparison", "india", "geography"],
+ "source": "World Bank, land area in square kilometers (2024): India 2,973,190; France 538,950; Spain 499,686; Japan 364,500; Germany 349,430; Poland 306,070; Italy 295,720; UK 241,930 (together 2,596,286), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "indiavseurope", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["in"], "badge": "TRUE SIZE"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 इन 7 देशों को मिलाकर भी बड़ा है",
+   "description": "फ्रांस, स्पेन, जापान, जर्मनी, पोलैंड, इटली और ब्रिटेन, सब भारत के अंदर असली आकार में, फिर भी जगह बाकी। वर्ल्ड बैंक 2024। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Seven big countries fit inside India. Watch.", "props": {"title": "True size: India", "base": {"flag": "in", "label": "India"}}},
+  {"scene": "truesize", "text": "France.", "props": {"item": {"flag": "fr", "label": "France"}, "at": "france"}},
+  {"scene": "truesize", "text": "Spain.", "props": {"item": {"flag": "es", "label": "Spain"}, "at": "spain"}},
+  {"scene": "truesize", "text": "Japan.", "props": {"item": {"flag": "jp", "label": "Japan"}, "at": "japan"}},
+  {"scene": "truesize", "text": "Germany.", "props": {"item": {"flag": "de", "label": "Germany"}, "at": "germany"}},
+  {"scene": "truesize", "text": "Poland.", "props": {"item": {"flag": "pl", "label": "Poland"}, "at": "poland"}},
+  {"scene": "truesize", "text": "Italy.", "props": {"item": {"flag": "it", "label": "Italy"}, "at": "italy"}},
+  {"scene": "truesize", "text": "And the UK. India still has room.", "props": {"item": {"flag": "gb", "label": "UK"}, "at": "UK"}},
+  {"scene": "outro", "text": "Does your country fit inside India?", "props": {}}
+ ]
+}
