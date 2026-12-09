@@ -1,0 +1,440 @@
+{
+ "id": "ep083",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Indonesia \ud83c\uddee\ud83c\udde9: who wins? 3 rounds, real data",
+ "topic": "India vs Indonesia",
+ "headline": "India or *Indonesia*?",
+ "description": "India against Indonesia in three rounds: size of the economy, life expectancy and money per person. Real World Bank data. India or Indonesia? Comment your flag.",
+ "tags": [
+  "india vs indonesia",
+  "indonesia vs india",
+  "india vs indonesia comparison",
+  "india vs indonesia economy",
+  "india indonesia quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "indonesia"
+ ],
+ "source": "World Bank: GDP in current US$ 2025 (India 3.96T, Indonesia 1.45T), life expectancy at birth 2024 (India 72.2, Indonesia 71.3 years), GDP per person in current US$ 2025 (India 2,702, Indonesia 5,060), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "indonesia",
+  "indiavsindonesia",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "id"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u0907\u0902\u0921\u094b\u0928\u0947\u0936\u093f\u092f\u093e \ud83c\uddee\ud83c\udde9: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u0907\u0902\u0921\u094b\u0928\u0947\u0936\u093f\u092f\u093e: \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e, \u0914\u0938\u0924 \u0909\u092e\u094d\u0930 \u0914\u0930 \u092a\u094d\u0930\u0924\u093f \u0935\u094d\u092f\u0915\u094d\u0924\u093f \u092a\u0948\u0938\u093e\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "id": {
+   "title": "India \ud83c\uddee\ud83c\uddf3 vs Indonesia \ud83c\uddee\ud83c\udde9: siapa menang? 3 ronde",
+   "description": "India atau Indonesia: ukuran ekonomi, harapan hidup dan uang per orang. Data asli Bank Dunia. Tulis benderamu di komentar."
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Indonesia. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "Indonesia",
+      "flag": "id",
+      "value": 1.45
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.843,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "or",
+     "start": 0.3,
+     "end": 0.7
+    },
+    {
+     "word": "Indonesia.",
+     "start": 0.7,
+     "end": 0.96
+    },
+    {
+     "word": "Whose",
+     "start": 1.62,
+     "end": 1.68
+    },
+    {
+     "word": "economy",
+     "start": 1.68,
+     "end": 1.96
+    },
+    {
+     "word": "is",
+     "start": 1.96,
+     "end": 2.32
+    },
+    {
+     "word": "bigger?",
+     "start": 2.32,
+     "end": 2.54
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Over two and a half times bigger. But wait for round three.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.503,
+   "end": 8.015,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.2,
+     "end": 4.76
+    },
+    {
+     "word": "Over",
+     "start": 5.1,
+     "end": 5.38
+    },
+    {
+     "word": "two",
+     "start": 5.38,
+     "end": 5.62
+    },
+    {
+     "word": "and",
+     "start": 5.62,
+     "end": 5.74
+    },
+    {
+     "word": "a",
+     "start": 5.74,
+     "end": 5.76
+    },
+    {
+     "word": "half",
+     "start": 5.76,
+     "end": 5.9
+    },
+    {
+     "word": "times",
+     "start": 5.9,
+     "end": 6.12
+    },
+    {
+     "word": "bigger.",
+     "start": 6.12,
+     "end": 6.4
+    },
+    {
+     "word": "But",
+     "start": 6.86,
+     "end": 6.9
+    },
+    {
+     "word": "wait",
+     "start": 6.9,
+     "end": 7.04
+    },
+    {
+     "word": "for",
+     "start": 7.04,
+     "end": 7.26
+    },
+    {
+     "word": "round",
+     "start": 7.26,
+     "end": 7.44
+    },
+    {
+     "word": "three.",
+     "start": 7.44,
+     "end": 7.74
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or Indonesia. Who lives longer?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "Indonesia",
+      "flag": "id",
+      "value": 71.3
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.075,
+   "end": 10.711,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.14,
+     "end": 8.2
+    },
+    {
+     "word": "two.",
+     "start": 8.2,
+     "end": 8.42
+    },
+    {
+     "word": "India",
+     "start": 8.98,
+     "end": 8.98
+    },
+    {
+     "word": "or",
+     "start": 8.98,
+     "end": 9.26
+    },
+    {
+     "word": "Indonesia.",
+     "start": 9.26,
+     "end": 9.52
+    },
+    {
+     "word": "Who",
+     "start": 10.0,
+     "end": 10.12
+    },
+    {
+     "word": "lives",
+     "start": 10.12,
+     "end": 10.22
+    },
+    {
+     "word": "longer?",
+     "start": 10.22,
+     "end": 10.56
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By about one year.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.371,
+   "end": 13.948,
+   "words": [
+    {
+     "word": "India.",
+     "start": 12.0,
+     "end": 12.56
+    },
+    {
+     "word": "By",
+     "start": 12.88,
+     "end": 13.06
+    },
+    {
+     "word": "about",
+     "start": 13.06,
+     "end": 13.24
+    },
+    {
+     "word": "one",
+     "start": 13.24,
+     "end": 13.44
+    },
+    {
+     "word": "year.",
+     "start": 13.44,
+     "end": 13.7
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or Indonesia. Who is richer per person?",
+   "props": {
+    "question": "Who is richer per person?",
+    "format": {
+     "prefix": "$"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 2702
+     },
+     {
+      "label": "Indonesia",
+      "flag": "id",
+      "value": 5060
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 14.008,
+   "end": 17.345,
+   "words": [
+    {
+     "word": "Final",
+     "start": 14.0,
+     "end": 14.14
+    },
+    {
+     "word": "round.",
+     "start": 14.14,
+     "end": 14.4
+    },
+    {
+     "word": "India",
+     "start": 15.04,
+     "end": 15.04
+    },
+    {
+     "word": "or",
+     "start": 15.04,
+     "end": 15.32
+    },
+    {
+     "word": "Indonesia.",
+     "start": 15.32,
+     "end": 15.56
+    },
+    {
+     "word": "Who",
+     "start": 16.06,
+     "end": 16.24
+    },
+    {
+     "word": "is",
+     "start": 16.24,
+     "end": 16.36
+    },
+    {
+     "word": "richer",
+     "start": 16.36,
+     "end": 16.48
+    },
+    {
+     "word": "per",
+     "start": 16.48,
+     "end": 16.76
+    },
+    {
+     "word": "person?",
+     "start": 16.76,
+     "end": 17.1
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Indonesia. Almost double.",
+   "props": {
+    "reveal": true
+   },
+   "start": 19.205,
+   "end": 20.884,
+   "words": [
+    {
+     "word": "Indonesia.",
+     "start": 18.86,
+     "end": 19.42
+    },
+    {
+     "word": "Almost",
+     "start": 20.16,
+     "end": 20.32
+    },
+    {
+     "word": "double.",
+     "start": 20.32,
+     "end": 20.6
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Indonesia? Comment your flag.",
+   "props": {},
+   "start": 20.944,
+   "end": 23.536,
+   "words": [
+    {
+     "word": "India",
+     "start": 21.16,
+     "end": 21.18
+    },
+    {
+     "word": "or",
+     "start": 21.18,
+     "end": 21.6
+    },
+    {
+     "word": "Indonesia?",
+     "start": 21.6,
+     "end": 22.12
+    },
+    {
+     "word": "Comment",
+     "start": 22.68,
+     "end": 22.82
+    },
+    {
+     "word": "your",
+     "start": 22.82,
+     "end": 23.06
+    },
+    {
+     "word": "flag.",
+     "start": 23.06,
+     "end": 23.24
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 726,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
