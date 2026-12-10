@@ -1,0 +1,31 @@
+{
+ "id": "ep086",
+ "title": "India 🇮🇳 vs Australia 🇦🇺: who wins? 3 rounds, real data",
+ "topic": "India vs Australia",
+ "headline": "India or *Australia*?",
+ "description": "India against Australia in three rounds: size of the economy, land and money in reserve. Real World Bank data. India or Australia? Comment your flag.",
+ "tags": ["india vs australia", "australia vs india", "india vs australia comparison", "india vs australia economy", "india australia quiz", "country comparison", "geography quiz", "india", "australia"],
+ "source": "World Bank: GDP in current US$ 2025 (India 3.96T, Australia 1.80T), land area 2024 (India 2.97 million km², Australia 7.69 million km²), total reserves including gold in current US$ 2025 (India 700B, Australia 73B), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "australia", "indiavsaustralia", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "au"], "vs": true, "badge": "3 ROUNDS"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs ऑस्ट्रेलिया 🇦🇺: कौन जीतेगा? 3 राउंड",
+   "description": "भारत या ऑस्ट्रेलिया: अर्थव्यवस्था, ज़मीन और विदेशी मुद्रा भंडार। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or Australia. Whose economy is bigger?", "props": {"question": "Whose economy is bigger?", "format": {"prefix": "$", "suffix": "T", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 3.96}, {"label": "Australia", "flag": "au", "value": 1.8}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. More than twice as big. But round two flips it.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. India or Australia. Who has more land?", "props": {"question": "Who has more land?", "format": {"suffix": "M km²", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 2.97}, {"label": "Australia", "flag": "au", "value": 7.69}], "pause": 1.6}},
+  {"scene": "quiz", "text": "Australia. Over two and a half times more.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. India or Australia. Who has more money saved?", "props": {"question": "Who has bigger reserves?", "format": {"prefix": "$", "suffix": "B"}, "options": [{"label": "India", "flag": "in", "value": 700}, {"label": "Australia", "flag": "au", "value": 73}], "pause": 1.8}},
+  {"scene": "quiz", "text": "India. Almost ten times more.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or Australia? Comment your flag.", "props": {}}
+ ]
+}

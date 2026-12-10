@@ -1,0 +1,32 @@
+{
+ "id": "ep085",
+ "title": "India 🇮🇳 is bigger than these 7 countries combined (Part 2)",
+ "topic": "True size: India",
+ "headline": "7 more fit in *India*",
+ "description": "Turkey, Thailand, Sweden, Norway, Vietnam, the Philippines and New Zealand, all inside India at true size, and there is still room left. Real World Bank land area data for 2024. Does your country fit inside India? Comment your flag.",
+ "tags": ["how big is india", "india true size", "india size comparison", "india vs turkey", "india vs philippines", "india land area", "true size map", "country size comparison", "india", "geography"],
+ "source": "World Bank, land area in square kilometers (2024): India 2,973,190; Turkey 769,630; Thailand 510,890; Sweden 407,270; Norway 364,270; Vietnam 313,429; Philippines 298,170; New Zealand 263,310 (together 2,926,969), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "indiatruesize", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["in"], "badge": "PART 2"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 इन 7 देशों को मिलाकर भी बड़ा है (भाग 2)",
+   "description": "तुर्की, थाईलैंड, स्वीडन, नॉर्वे, वियतनाम, फिलीपींस और न्यूज़ीलैंड, सब भारत के अंदर असली आकार में, फिर भी जगह बाकी। वर्ल्ड बैंक 2024। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Seven more countries fit inside India. Watch.", "props": {"title": "True size: India", "base": {"flag": "in", "label": "India"}}},
+  {"scene": "truesize", "text": "Turkey.", "props": {"item": {"flag": "tr", "label": "Turkey"}, "at": "turkey"}},
+  {"scene": "truesize", "text": "Thailand.", "props": {"item": {"flag": "th", "label": "Thailand"}, "at": "thailand"}},
+  {"scene": "truesize", "text": "Sweden.", "props": {"item": {"flag": "se", "label": "Sweden"}, "at": "sweden"}},
+  {"scene": "truesize", "text": "Norway.", "props": {"item": {"flag": "no", "label": "Norway"}, "at": "norway"}},
+  {"scene": "truesize", "text": "Vietnam.", "props": {"item": {"flag": "vn", "label": "Vietnam"}, "at": "vietnam"}},
+  {"scene": "truesize", "text": "The Philippines.", "props": {"item": {"flag": "ph", "label": "Philippines"}, "at": "philippines"}},
+  {"scene": "truesize", "text": "And New Zealand. India still has room.", "props": {"item": {"flag": "nz", "label": "New Zealand"}, "at": "new"}},
+  {"scene": "outro", "text": "Does your country fit inside India?", "props": {}}
+ ]
+}

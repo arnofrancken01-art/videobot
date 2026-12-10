@@ -1,0 +1,40 @@
+{
+ "id": "ep087",
+ "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder?",
+ "topic": "Indonesia vs Malaysia bragging",
+ "headline": "Malaysia's *679 m* tower",
+ "description": "Malaysia and Indonesia try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment 🇮🇩 or 🇲🇾.",
+ "tags": ["indonesia vs malaysia", "malaysia vs indonesia", "countryballs", "indonesia", "malaysia", "merdeka 118", "komodo dragon", "17000 islands", "funny facts"],
+ "source": "Wikipedia: Merdeka 118 (678.9 m, second tallest building in the world), Komodo dragon (largest living lizard), Indonesia (more than 17,000 islands)",
+ "voice": "am_puck",
+ "hashtags": ["indonesiavsmalaysia", "countryballs", "indonesia", "malaysia"],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {"badge": "ALL TRUE", "flags": ["my", "id"], "vs": true},
+ "localizations": {
+  "id": {
+   "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: siapa paling sombong?",
+   "description": "Malaysia dan Indonesia saling pamer, dengan fakta asli dari Wikipedia. Siapa yang menang? Komen 🇮🇩 atau 🇲🇾."
+  },
+  "ms": {
+   "title": "Indonesia 🇮🇩 lawan Malaysia 🇲🇾: siapa lebih berlagak?",
+   "description": "Malaysia dan Indonesia berlumba-lumba berlagak, dengan fakta sebenar dari Wikipedia. Siapa menang? Komen 🇮🇩 atau 🇲🇾."
+  }
+ },
+ "cast": [
+  {"id": "my", "flag": "my", "name": "Malaysia", "voice": "am_puck", "speed": 1.27},
+  {"id": "id", "flag": "id", "name": "Indonesia", "voice": "am_adam", "speed": 1.27}
+ ],
+ "segments": [
+  {"scene": "chat", "text": "Hey Indonesia. Look up. Second-tallest building on Earth. Mine.", "props": {"who": "my", "mood": "smug", "react": "shocked", "big": "*#2* tallest on Earth", "at": "second", "prop": "trophy", "source": {"wiki": "Merdeka 118", "check": ["second tallest", "678.9"]}}},
+  {"scene": "chat", "text": "Wait. How tall?", "props": {"who": "id", "mood": "shocked", "react": "smug"}},
+  {"scene": "chat", "text": "Six hundred seventy-nine meters. Taller than two Eiffel Towers.", "props": {"who": "my", "mood": "smug", "react": "sad", "big": "*679* meters", "at": "six", "bubble": "679 meters. Taller than two Eiffel Towers."}},
+  {"scene": "chat", "text": "Cute. I have real dragons. Biggest lizards on the planet.", "props": {"who": "id", "mood": "smug", "react": "shocked", "big": "Real *DRAGONS*", "at": "dragons", "source": {"wiki": "Komodo dragon", "check": ["largest", "lizard"]}}},
+  {"scene": "chat", "text": "Dragons? Okay. That's actually cool.", "props": {"who": "my", "mood": "shocked", "react": "smug"}},
+  {"scene": "chat", "text": "Oh, and I'm made of over seventeen thousand islands.", "props": {"who": "id", "mood": "smug", "react": "shocked", "big": "*17,000+* islands", "at": "seventeen", "prop": "trophy", "twist": true, "bubble": "Oh, and I'm made of 17,000+ islands.", "source": {"wiki": "Indonesia", "check": ["17,000 islands"]}}},
+  {"scene": "chat", "text": "Seventeen thousand? Ugh. Fine. You win this one.", "props": {"who": "my", "mood": "sad", "react": "happy"}},
+  {"scene": "chat", "text": "So who won? Indonesia or Malaysia? Comment below!", "props": {"who": "id", "mood": "happy", "react": "angry", "big": "Who *won*?", "at": "who"}}
+ ],
+ "gap": 0.1
+}
