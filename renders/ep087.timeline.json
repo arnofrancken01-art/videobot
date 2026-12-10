@@ -1,0 +1,514 @@
+{
+ "id": "ep087",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs Malaysia \ud83c\uddf2\ud83c\uddfe: who flexes harder?",
+ "topic": "Indonesia vs Malaysia bragging",
+ "headline": "Malaysia's *679 m* tower",
+ "description": "Malaysia and Indonesia try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\udde9 or \ud83c\uddf2\ud83c\uddfe.",
+ "tags": [
+  "indonesia vs malaysia",
+  "malaysia vs indonesia",
+  "countryballs",
+  "indonesia",
+  "malaysia",
+  "merdeka 118",
+  "komodo dragon",
+  "17000 islands",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Merdeka 118 (678.9 m, second tallest building in the world), Komodo dragon (largest living lizard), Indonesia (more than 17,000 islands)",
+ "voice": "am_puck",
+ "hashtags": [
+  "indonesiavsmalaysia",
+  "countryballs",
+  "indonesia",
+  "malaysia"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "my",
+   "id"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs Malaysia \ud83c\uddf2\ud83c\uddfe: siapa paling sombong?",
+   "description": "Malaysia dan Indonesia saling pamer, dengan fakta asli dari Wikipedia. Siapa yang menang? Komen \ud83c\uddee\ud83c\udde9 atau \ud83c\uddf2\ud83c\uddfe."
+  },
+  "ms": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 lawan Malaysia \ud83c\uddf2\ud83c\uddfe: siapa lebih berlagak?",
+   "description": "Malaysia dan Indonesia berlumba-lumba berlagak, dengan fakta sebenar dari Wikipedia. Siapa menang? Komen \ud83c\uddee\ud83c\udde9 atau \ud83c\uddf2\ud83c\uddfe."
+  }
+ },
+ "cast": [
+  {
+   "id": "my",
+   "flag": "my",
+   "name": "Malaysia",
+   "voice": "am_puck",
+   "speed": 1.27
+  },
+  {
+   "id": "id",
+   "flag": "id",
+   "name": "Indonesia",
+   "voice": "am_adam",
+   "speed": 1.27
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Indonesia. Look up. Second-tallest building on Earth. Mine.",
+   "props": {
+    "who": "my",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*#2* tallest on Earth",
+    "at": "second",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Merdeka 118",
+     "check": [
+      "second tallest",
+      "678.9"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 4.32,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "Indonesia.",
+     "start": 0.44,
+     "end": 0.62
+    },
+    {
+     "word": "Look",
+     "start": 1.32,
+     "end": 1.36
+    },
+    {
+     "word": "up.",
+     "start": 1.36,
+     "end": 1.56
+    },
+    {
+     "word": "Second-tallest",
+     "start": 1.56,
+     "end": 2.46
+    },
+    {
+     "word": "building",
+     "start": 2.46,
+     "end": 2.82
+    },
+    {
+     "word": "on",
+     "start": 2.82,
+     "end": 3.08
+    },
+    {
+     "word": "Earth.",
+     "start": 3.08,
+     "end": 3.26
+    },
+    {
+     "word": "Mine.",
+     "start": 3.86,
+     "end": 3.92
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. How tall?",
+   "props": {
+    "who": "id",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 4.42,
+   "end": 5.452,
+   "words": [
+    {
+     "word": "Wait.",
+     "start": 4.42,
+     "end": 4.52
+    },
+    {
+     "word": "How",
+     "start": 4.84,
+     "end": 4.96
+    },
+    {
+     "word": "tall?",
+     "start": 4.96,
+     "end": 5.2
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Six hundred seventy-nine meters. Taller than two Eiffel Towers.",
+   "props": {
+    "who": "my",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*679* meters",
+    "at": "six",
+    "bubble": "679 meters. Taller than two Eiffel Towers."
+   },
+   "start": 5.552,
+   "end": 8.659,
+   "words": [
+    {
+     "word": "Six",
+     "start": 5.552,
+     "end": 5.688
+    },
+    {
+     "word": "hundred",
+     "start": 5.688,
+     "end": 5.824
+    },
+    {
+     "word": "seventy-nine",
+     "start": 5.824,
+     "end": 5.96
+    },
+    {
+     "word": "meters.",
+     "start": 5.96,
+     "end": 6.38
+    },
+    {
+     "word": "Taller",
+     "start": 6.96,
+     "end": 7.2
+    },
+    {
+     "word": "than",
+     "start": 7.2,
+     "end": 7.36
+    },
+    {
+     "word": "two",
+     "start": 7.36,
+     "end": 7.6
+    },
+    {
+     "word": "Eiffel",
+     "start": 7.6,
+     "end": 8.02
+    },
+    {
+     "word": "Towers.",
+     "start": 8.02,
+     "end": 8.2
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. I have real dragons. Biggest lizards on the planet.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "Real *DRAGONS*",
+    "at": "dragons",
+    "source": {
+     "wiki": "Komodo dragon",
+     "check": [
+      "largest",
+      "lizard"
+     ]
+    }
+   },
+   "start": 8.759,
+   "end": 12.256,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 8.8,
+     "end": 8.94
+    },
+    {
+     "word": "I",
+     "start": 9.52,
+     "end": 9.66
+    },
+    {
+     "word": "have",
+     "start": 9.66,
+     "end": 9.82
+    },
+    {
+     "word": "real",
+     "start": 9.82,
+     "end": 10.04
+    },
+    {
+     "word": "dragons.",
+     "start": 10.04,
+     "end": 10.34
+    },
+    {
+     "word": "Biggest",
+     "start": 11.08,
+     "end": 11.26
+    },
+    {
+     "word": "lizards",
+     "start": 11.26,
+     "end": 11.5
+    },
+    {
+     "word": "on",
+     "start": 11.5,
+     "end": 11.72
+    },
+    {
+     "word": "the",
+     "start": 11.72,
+     "end": 11.82
+    },
+    {
+     "word": "planet.",
+     "start": 11.82,
+     "end": 12.04
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Dragons? Okay. That's actually cool.",
+   "props": {
+    "who": "my",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 12.356,
+   "end": 14.747,
+   "words": [
+    {
+     "word": "Dragons?",
+     "start": 12.46,
+     "end": 12.6
+    },
+    {
+     "word": "Okay.",
+     "start": 13.34,
+     "end": 13.52
+    },
+    {
+     "word": "That's",
+     "start": 13.82,
+     "end": 14.04
+    },
+    {
+     "word": "actually",
+     "start": 14.04,
+     "end": 14.26
+    },
+    {
+     "word": "cool.",
+     "start": 14.26,
+     "end": 14.5
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and I'm made of over seventeen thousand islands.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*17,000+* islands",
+    "at": "seventeen",
+    "prop": "trophy",
+    "twist": true,
+    "bubble": "Oh, and I'm made of 17,000+ islands.",
+    "source": {
+     "wiki": "Indonesia",
+     "check": [
+      "17,000 islands"
+     ]
+    }
+   },
+   "start": 14.847,
+   "end": 17.932,
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 14.82,
+     "end": 14.98
+    },
+    {
+     "word": "and",
+     "start": 15.28,
+     "end": 15.54
+    },
+    {
+     "word": "I'm",
+     "start": 15.54,
+     "end": 15.68
+    },
+    {
+     "word": "made",
+     "start": 15.68,
+     "end": 15.82
+    },
+    {
+     "word": "of",
+     "start": 15.82,
+     "end": 15.96
+    },
+    {
+     "word": "over",
+     "start": 15.96,
+     "end": 16.2
+    },
+    {
+     "word": "seventeen",
+     "start": 16.2,
+     "end": 16.72
+    },
+    {
+     "word": "thousand",
+     "start": 16.72,
+     "end": 17.24
+    },
+    {
+     "word": "islands.",
+     "start": 17.24,
+     "end": 17.54
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Seventeen thousand? Ugh. Fine. You win this one.",
+   "props": {
+    "who": "my",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 18.032,
+   "end": 21.155,
+   "words": [
+    {
+     "word": "Seventeen",
+     "start": 18.032,
+     "end": 18.595
+    },
+    {
+     "word": "thousand?",
+     "start": 18.595,
+     "end": 19.157
+    },
+    {
+     "word": "Ugh.",
+     "start": 19.157,
+     "end": 19.72
+    },
+    {
+     "word": "Fine.",
+     "start": 19.72,
+     "end": 20.06
+    },
+    {
+     "word": "You",
+     "start": 20.44,
+     "end": 20.5
+    },
+    {
+     "word": "win",
+     "start": 20.5,
+     "end": 20.62
+    },
+    {
+     "word": "this",
+     "start": 20.62,
+     "end": 20.8
+    },
+    {
+     "word": "one.",
+     "start": 20.8,
+     "end": 20.98
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Indonesia or Malaysia? Comment below!",
+   "props": {
+    "who": "id",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 21.555,
+   "end": 24.119,
+   "words": [
+    {
+     "word": "So",
+     "start": 21.6,
+     "end": 21.66
+    },
+    {
+     "word": "who",
+     "start": 21.66,
+     "end": 21.8
+    },
+    {
+     "word": "won?",
+     "start": 21.8,
+     "end": 22.0
+    },
+    {
+     "word": "Indonesia",
+     "start": 22.54,
+     "end": 22.54
+    },
+    {
+     "word": "or",
+     "start": 22.54,
+     "end": 23.36
+    },
+    {
+     "word": "Malaysia?",
+     "start": 23.36,
+     "end": 23.36
+    },
+    {
+     "word": "Comment",
+     "start": 23.48,
+     "end": 23.58
+    },
+    {
+     "word": "below!",
+     "start": 23.58,
+     "end": 23.92
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 745,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
