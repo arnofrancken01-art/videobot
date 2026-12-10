@@ -1,49 +1,72 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-10T14:42:14Z",
+ "fetched_at": "2026-12-10T17:42:05Z",
  "videos": [
+  {
+   "video_id": "1X0q7SmFdmY",
+   "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder? #shorts",
+   "views": 4,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "POWBgHe5XAI",
    "title": "India 🇮🇳 vs Australia 🇦🇺: who wins? 3 rounds, real data #shorts",
-   "views": 63,
-   "question_posted": false,
+   "views": 195,
+   "question_posted": true,
    "question": "India or Australia?",
    "comments": []
   },
   {
    "video_id": "Yt6OeQexuyo",
    "title": "India 🇮🇳 is bigger than these 7 countries combined (Part 2) #shorts",
-   "views": 730,
-   "question_posted": false,
+   "views": 904,
+   "question_posted": true,
    "question": "Does your country fit inside India?",
    "comments": [
     {
      "id": "Ugwc-UZuhvBEeQYfScl4AaABAg",
      "author": "@MannAli-g6v",
      "text": "100/100%",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Love the confidence! Which country should we squeeze into India next?"
+      }
+     ]
     },
     {
      "id": "UgwHvlv3_IQELrxI9xh4AaABAg",
      "author": "@Pandominium",
      "text": "With overlap. More like 2-3😊",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Fair point on the shapes 😄 By land area they do fit: the 7 add up to 2.93M km² vs India's 2.97M. Where are you watching from?"
+      }
+     ]
     },
     {
      "id": "Ugy1tlC33ZRB0jp71tZ4AaABAg",
      "author": "@bhagwati108",
      "text": "India map??",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "That outline is India at true size, 2.97M km² of land (World Bank). Which country would you like to see next to it?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "XMBi3OFWkKA",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
-   "views": 1168,
+   "views": 1248,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -51,22 +74,32 @@
      "id": "UgzfGEzMgkhgpKSV-LV4AaABAg",
      "author": "@YeshwinhGanesh",
      "text": "India",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Ha, India crashing the chat 😄 Who should India battle next?"
+      }
+     ]
     },
     {
      "id": "UgxygnR3uNeSQp70QCh4AaABAg",
      "author": "@MrQais-ts2ms",
      "text": "You switch them up",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Good catch: the title puts Pakistan first, but Bangladesh throws the first punch. So who won it for you?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "mowafvxSycU",
    "title": "India 🇮🇳 vs Indonesia 🇮🇩: who wins? 3 rounds, real data #shorts",
-   "views": 956,
+   "views": 957,
    "question_posted": true,
    "question": "India or Indonesia?",
    "comments": []
@@ -74,7 +107,7 @@
   {
    "video_id": "g7pr_bG8dwM",
    "title": "India 🇮🇳 is bigger than these 7 countries combined #shorts",
-   "views": 1629,
+   "views": 1726,
    "question_posted": true,
    "question": "Does your country fit inside India?",
    "comments": [
@@ -99,7 +132,7 @@
   {
    "video_id": "bCsyu6SuwnY",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle #shorts",
-   "views": 1188,
+   "views": 1225,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -180,7 +213,7 @@
   {
    "video_id": "fa258BtBlhM",
    "title": "India 🇮🇳 vs Germany 🇩🇪: who wins? 3 rounds, real data #shorts",
-   "views": 575,
+   "views": 682,
    "question_posted": true,
    "question": "India or Germany?",
    "comments": []
@@ -188,7 +221,7 @@
   {
    "video_id": "u3zCQ3gv9Uc",
    "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 3) #shorts",
-   "views": 503,
+   "views": 502,
    "question_posted": true,
    "question": "Which one did you know?",
    "comments": [
