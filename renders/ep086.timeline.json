@@ -1,0 +1,457 @@
+{
+ "id": "ep086",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Australia \ud83c\udde6\ud83c\uddfa: who wins? 3 rounds, real data",
+ "topic": "India vs Australia",
+ "headline": "India or *Australia*?",
+ "description": "India against Australia in three rounds: size of the economy, land and money in reserve. Real World Bank data. India or Australia? Comment your flag.",
+ "tags": [
+  "india vs australia",
+  "australia vs india",
+  "india vs australia comparison",
+  "india vs australia economy",
+  "india australia quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "australia"
+ ],
+ "source": "World Bank: GDP in current US$ 2025 (India 3.96T, Australia 1.80T), land area 2024 (India 2.97 million km\u00b2, Australia 7.69 million km\u00b2), total reserves including gold in current US$ 2025 (India 700B, Australia 73B), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "australia",
+  "indiavsaustralia",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "au"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u0911\u0938\u094d\u091f\u094d\u0930\u0947\u0932\u093f\u092f\u093e \ud83c\udde6\ud83c\uddfa: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u0911\u0938\u094d\u091f\u094d\u0930\u0947\u0932\u093f\u092f\u093e: \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e, \u091c\u093c\u092e\u0940\u0928 \u0914\u0930 \u0935\u093f\u0926\u0947\u0936\u0940 \u092e\u0941\u0926\u094d\u0930\u093e \u092d\u0902\u0921\u093e\u0930\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Australia. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "Australia",
+      "flag": "au",
+      "value": 1.8
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.042,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "or",
+     "start": 0.3,
+     "end": 0.66
+    },
+    {
+     "word": "Australia.",
+     "start": 0.66,
+     "end": 1.08
+    },
+    {
+     "word": "Whose",
+     "start": 1.54,
+     "end": 1.74
+    },
+    {
+     "word": "economy",
+     "start": 1.74,
+     "end": 2.04
+    },
+    {
+     "word": "is",
+     "start": 2.04,
+     "end": 2.48
+    },
+    {
+     "word": "bigger?",
+     "start": 2.48,
+     "end": 2.72
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than twice as big. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.702,
+   "end": 7.94,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.7,
+     "end": 4.88
+    },
+    {
+     "word": "More",
+     "start": 5.28,
+     "end": 5.5
+    },
+    {
+     "word": "than",
+     "start": 5.5,
+     "end": 5.64
+    },
+    {
+     "word": "twice",
+     "start": 5.64,
+     "end": 5.76
+    },
+    {
+     "word": "as",
+     "start": 5.76,
+     "end": 5.98
+    },
+    {
+     "word": "big.",
+     "start": 5.98,
+     "end": 6.18
+    },
+    {
+     "word": "But",
+     "start": 6.62,
+     "end": 6.72
+    },
+    {
+     "word": "round",
+     "start": 6.72,
+     "end": 6.92
+    },
+    {
+     "word": "two",
+     "start": 6.92,
+     "end": 7.22
+    },
+    {
+     "word": "flips",
+     "start": 7.22,
+     "end": 7.46
+    },
+    {
+     "word": "it.",
+     "start": 7.46,
+     "end": 7.74
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or Australia. Who has more land?",
+   "props": {
+    "question": "Who has more land?",
+    "format": {
+     "suffix": "M km\u00b2",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 2.97
+     },
+     {
+      "label": "Australia",
+      "flag": "au",
+      "value": 7.69
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.0,
+   "end": 11.111,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.06,
+     "end": 8.12
+    },
+    {
+     "word": "two.",
+     "start": 8.12,
+     "end": 8.46
+    },
+    {
+     "word": "India",
+     "start": 9.04,
+     "end": 9.06
+    },
+    {
+     "word": "or",
+     "start": 9.06,
+     "end": 9.32
+    },
+    {
+     "word": "Australia.",
+     "start": 9.32,
+     "end": 9.72
+    },
+    {
+     "word": "Who",
+     "start": 10.14,
+     "end": 10.3
+    },
+    {
+     "word": "has",
+     "start": 10.3,
+     "end": 10.44
+    },
+    {
+     "word": "more",
+     "start": 10.44,
+     "end": 10.6
+    },
+    {
+     "word": "land?",
+     "start": 10.6,
+     "end": 10.86
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Australia. Over two and a half times more.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.771,
+   "end": 15.113,
+   "words": [
+    {
+     "word": "Australia.",
+     "start": 12.52,
+     "end": 13.04
+    },
+    {
+     "word": "Over",
+     "start": 13.5,
+     "end": 13.72
+    },
+    {
+     "word": "two",
+     "start": 13.72,
+     "end": 13.98
+    },
+    {
+     "word": "and",
+     "start": 13.98,
+     "end": 14.12
+    },
+    {
+     "word": "a",
+     "start": 14.12,
+     "end": 14.18
+    },
+    {
+     "word": "half",
+     "start": 14.18,
+     "end": 14.34
+    },
+    {
+     "word": "times",
+     "start": 14.34,
+     "end": 14.6
+    },
+    {
+     "word": "more.",
+     "start": 14.6,
+     "end": 14.88
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or Australia. Who has more money saved?",
+   "props": {
+    "question": "Who has bigger reserves?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 700
+     },
+     {
+      "label": "Australia",
+      "flag": "au",
+      "value": 73
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 15.173,
+   "end": 18.262,
+   "words": [
+    {
+     "word": "Final",
+     "start": 15.22,
+     "end": 15.32
+    },
+    {
+     "word": "round.",
+     "start": 15.32,
+     "end": 15.58
+    },
+    {
+     "word": "India",
+     "start": 15.98,
+     "end": 16.18
+    },
+    {
+     "word": "or",
+     "start": 16.18,
+     "end": 16.44
+    },
+    {
+     "word": "Australia.",
+     "start": 16.44,
+     "end": 16.78
+    },
+    {
+     "word": "Who",
+     "start": 17.16,
+     "end": 17.22
+    },
+    {
+     "word": "has",
+     "start": 17.22,
+     "end": 17.36
+    },
+    {
+     "word": "more",
+     "start": 17.36,
+     "end": 17.54
+    },
+    {
+     "word": "money",
+     "start": 17.54,
+     "end": 17.72
+    },
+    {
+     "word": "saved?",
+     "start": 17.72,
+     "end": 17.96
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Almost ten times more.",
+   "props": {
+    "reveal": true
+   },
+   "start": 20.122,
+   "end": 22.149,
+   "words": [
+    {
+     "word": "India.",
+     "start": 20.14,
+     "end": 20.34
+    },
+    {
+     "word": "Almost",
+     "start": 20.68,
+     "end": 21.0
+    },
+    {
+     "word": "ten",
+     "start": 21.0,
+     "end": 21.3
+    },
+    {
+     "word": "times",
+     "start": 21.3,
+     "end": 21.56
+    },
+    {
+     "word": "more.",
+     "start": 21.56,
+     "end": 21.86
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Australia? Comment your flag.",
+   "props": {},
+   "start": 22.209,
+   "end": 24.275,
+   "words": [
+    {
+     "word": "India",
+     "start": 22.3,
+     "end": 22.4
+    },
+    {
+     "word": "or",
+     "start": 22.4,
+     "end": 22.86
+    },
+    {
+     "word": "Australia?",
+     "start": 22.86,
+     "end": 23.18
+    },
+    {
+     "word": "Comment",
+     "start": 23.5,
+     "end": 23.66
+    },
+    {
+     "word": "your",
+     "start": 23.66,
+     "end": 23.82
+    },
+    {
+     "word": "flag.",
+     "start": 23.82,
+     "end": 24.02
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 749,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
