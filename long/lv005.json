@@ -1,0 +1,991 @@
+{
+ "id": "lv005",
+ "long": true,
+ "title": "In 1993 Japan 🇯🇵 was 16x bigger than India 🇮🇳. Now?",
+ "headline": "1993: Japan *16x* bigger",
+ "topic": "India vs Japan",
+ "cover": {
+  "flags": [
+   "in",
+   "jp"
+  ],
+  "vs": true,
+  "badge": "15 ROUNDS"
+ },
+ "description": "In 1993, Japan's economy was more than sixteen times bigger than India's. In 2025, Japan is ahead by just twelve percent. Fifteen rounds, an economy race and a quiz, all with real World Bank data. When will India pass Japan? Comment the year.",
+ "tags": [
+  "india vs japan",
+  "japan vs india",
+  "india vs japan economy",
+  "india japan comparison",
+  "india economy",
+  "japan economy",
+  "india gdp",
+  "biggest economies",
+  "country comparison",
+  "india vs japan 2025"
+ ],
+ "hashtags": [
+  "india",
+  "japan",
+  "indiavsjapan",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators (latest year with data for both countries per round, 2019-2025; economy size 1993 and 2025), data.worldbank.org",
+ "voice": "af_heart",
+ "format": "battle",
+ "music": 2,
+ "localizations": {
+  "hi": {
+   "title": "1993 में जापान 🇯🇵 भारत 🇮🇳 से 16 गुना बड़ा था। अब?",
+   "description": "1993 में जापान की अर्थव्यवस्था भारत से 16 गुना बड़ी थी। 2025 में फ़र्क सिर्फ़ 12% है। 15 राउंड, असली विश्व बैंक आंकड़े। भारत जापान से कब आगे निकलेगा? साल कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "In 1993, Japan's economy was more than sixteen times bigger than India's.",
+   "props": {
+    "kicker": "Size of the economy, 1993",
+    "big": 16.6,
+    "format": {
+     "suffix": "x",
+     "decimals": 1
+    },
+    "sub": "Japan $4.63T · India $279B",
+    "flag": "jp"
+   }
+  },
+  {
+   "scene": "hook",
+   "text": "Today, Japan is ahead by just twelve percent. How did that happen? And who wins everything else?",
+   "props": {
+    "kicker": "Japan's lead, 2025",
+    "big": 12,
+    "format": {
+     "suffix": "%"
+    },
+    "sub": "Japan $4.44T · India $3.96T",
+    "flag": "in"
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "Start with Japan. In 1993, its economy was worth four point six trillion dollars.",
+   "props": {
+    "label": "Size of the economy, Japan",
+    "flag": "jp",
+    "then": {
+     "year": 1993,
+     "value": 4.63
+    },
+    "now": {
+     "year": 2025,
+     "value": 4.44
+    },
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "good": true,
+    "chapter": "1993: Japan *16x* bigger"
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "In 2025, four point four trillion. Smaller than in 1993. Partly because the yen lost value.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "Now India. In 1993, its economy was worth just two hundred eighty billion dollars.",
+   "props": {
+    "label": "Size of the economy, India",
+    "flag": "in",
+    "then": {
+     "year": 1993,
+     "value": 0.28
+    },
+    "now": {
+     "year": 2025,
+     "value": 3.96
+    },
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "good": true
+   }
+  },
+  {
+   "scene": "thennow",
+   "text": "In 2025, almost four trillion. Fourteen times bigger.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "race",
+   "text": "Now watch India chase Japan. Eight big economies since 1990.",
+   "props": {
+    "title": "Biggest economies",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "years": [
+     1990,
+     1991,
+     1992,
+     1993,
+     1994,
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "focus": "India",
+    "show": 6,
+    "to": 1990,
+    "items": [
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "values": [
+       3.25,
+       3.72,
+       4.06,
+       4.63,
+       5.1,
+       5.64,
+       5.02,
+       4.58,
+       4.15,
+       4.69,
+       5.04,
+       4.44,
+       4.25,
+       4.57,
+       4.94,
+       4.88,
+       4.65,
+       4.62,
+       5.16,
+       5.34,
+       5.81,
+       6.28,
+       6.33,
+       5.27,
+       4.99,
+       4.53,
+       5.11,
+       5.04,
+       5.15,
+       5.25,
+       5.19,
+       5.23,
+       4.45,
+       4.38,
+       4.19,
+       4.44
+      ]
+     },
+     {
+      "label": "Germany",
+      "flag": "de",
+      "values": [
+       1.78,
+       1.88,
+       2.14,
+       2.08,
+       2.22,
+       2.59,
+       2.51,
+       2.22,
+       2.25,
+       2.21,
+       1.97,
+       1.97,
+       2.1,
+       2.53,
+       2.85,
+       2.89,
+       3.05,
+       3.48,
+       3.81,
+       3.48,
+       3.47,
+       3.82,
+       3.6,
+       3.81,
+       3.96,
+       3.43,
+       3.54,
+       3.77,
+       4.06,
+       3.96,
+       3.94,
+       4.36,
+       4.2,
+       4.56,
+       4.69,
+       5.05
+      ]
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "values": [
+       1.09,
+       1.14,
+       1.18,
+       1.06,
+       1.14,
+       1.35,
+       1.43,
+       1.57,
+       1.66,
+       1.69,
+       1.67,
+       1.66,
+       1.79,
+       2.06,
+       2.43,
+       2.55,
+       2.72,
+       3.1,
+       2.95,
+       2.43,
+       2.5,
+       2.68,
+       2.72,
+       2.8,
+       3.09,
+       2.95,
+       2.71,
+       2.7,
+       2.9,
+       2.88,
+       2.72,
+       3.19,
+       3.18,
+       3.42,
+       3.7,
+       4.0
+      ]
+     },
+     {
+      "label": "France",
+      "flag": "fr",
+      "values": [
+       1.26,
+       1.26,
+       1.39,
+       1.31,
+       1.39,
+       1.6,
+       1.6,
+       1.45,
+       1.5,
+       1.49,
+       1.36,
+       1.37,
+       1.49,
+       1.84,
+       2.11,
+       2.19,
+       2.32,
+       2.66,
+       2.93,
+       2.7,
+       2.65,
+       2.87,
+       2.68,
+       2.82,
+       2.86,
+       2.44,
+       2.47,
+       2.59,
+       2.78,
+       2.72,
+       2.65,
+       2.97,
+       2.79,
+       3.06,
+       3.16,
+       3.37
+      ]
+     },
+     {
+      "label": "Italy",
+      "flag": "it",
+      "values": [
+       1.18,
+       1.25,
+       1.32,
+       1.07,
+       1.1,
+       1.18,
+       1.31,
+       1.24,
+       1.27,
+       1.26,
+       1.15,
+       1.17,
+       1.28,
+       1.58,
+       1.81,
+       1.86,
+       1.96,
+       2.22,
+       2.42,
+       2.21,
+       2.14,
+       2.31,
+       2.1,
+       2.15,
+       2.17,
+       1.85,
+       1.89,
+       1.97,
+       2.1,
+       2.02,
+       1.91,
+       2.18,
+       2.1,
+       2.32,
+       2.38,
+       2.55
+      ]
+     },
+     {
+      "label": "India",
+      "flag": "in",
+      "values": [
+       0.32,
+       0.27,
+       0.29,
+       0.28,
+       0.33,
+       0.36,
+       0.39,
+       0.42,
+       0.42,
+       0.46,
+       0.47,
+       0.49,
+       0.51,
+       0.61,
+       0.71,
+       0.82,
+       0.94,
+       1.22,
+       1.2,
+       1.34,
+       1.68,
+       1.82,
+       1.83,
+       1.86,
+       2.04,
+       2.1,
+       2.29,
+       2.65,
+       2.7,
+       2.84,
+       2.67,
+       3.17,
+       3.25,
+       3.5,
+       3.76,
+       3.96
+      ]
+     },
+     {
+      "label": "Brazil",
+      "flag": "br",
+      "values": [
+       0.38,
+       0.34,
+       0.33,
+       0.37,
+       0.53,
+       0.77,
+       0.85,
+       0.88,
+       0.86,
+       0.6,
+       0.66,
+       0.56,
+       0.51,
+       0.56,
+       0.67,
+       0.89,
+       1.11,
+       1.4,
+       1.7,
+       1.67,
+       2.21,
+       2.62,
+       2.47,
+       2.47,
+       2.46,
+       1.8,
+       1.8,
+       2.06,
+       1.92,
+       1.87,
+       1.48,
+       1.67,
+       1.95,
+       2.19,
+       2.19,
+       2.28
+      ]
+     },
+     {
+      "label": "Canada",
+      "flag": "ca",
+      "values": [
+       0.6,
+       0.61,
+       0.59,
+       0.58,
+       0.58,
+       0.61,
+       0.63,
+       0.65,
+       0.63,
+       0.68,
+       0.74,
+       0.74,
+       0.76,
+       0.9,
+       1.03,
+       1.17,
+       1.32,
+       1.47,
+       1.55,
+       1.37,
+       1.62,
+       1.79,
+       1.83,
+       1.85,
+       1.81,
+       1.56,
+       1.53,
+       1.65,
+       1.73,
+       1.74,
+       1.66,
+       2.02,
+       2.2,
+       2.2,
+       2.27,
+       2.32
+      ]
+     }
+    ],
+    "chapter": "Chasing *Japan*"
+   }
+  },
+  {
+   "scene": "race",
+   "text": "In 1990, India is not even in this top six.",
+   "props": {
+    "to": 1993
+   }
+  },
+  {
+   "scene": "race",
+   "text": "In 2010, it passes Canada.",
+   "props": {
+    "to": 2010
+   }
+  },
+  {
+   "scene": "race",
+   "text": "In 2015, Italy and Brazil.",
+   "props": {
+    "to": 2015
+   }
+  },
+  {
+   "scene": "race",
+   "text": "By 2019, France too.",
+   "props": {
+    "to": 2019
+   }
+  },
+  {
+   "scene": "race",
+   "text": "In 2022, Britain. Only Germany and Japan are left.",
+   "props": {
+    "to": 2022
+   }
+  },
+  {
+   "scene": "race",
+   "text": "In 2023, Germany passes Japan. And in 2025, Britain sneaks back ahead of India. By forty-seven billion dollars.",
+   "props": {
+    "to": 2025
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "First battle. India against Japan. People. Keep score.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "Japan",
+     "flag": "jp"
+    },
+    "chapter": "India vs Japan: *People*"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Population. India has almost twelve times more people.",
+   "props": {
+    "stat": {
+     "label": "Population (2025)",
+     "a": 1464,
+     "b": 123,
+     "format": {
+      "suffix": "M"
+     }
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Growth. Japan has lost almost five million people since 2010. India adds about thirteen million every year.",
+   "props": {
+    "stat": {
+     "label": "Population growth (2025)",
+     "a": 0.89,
+     "b": -0.49,
+     "format": {
+      "suffix": "%",
+      "decimals": 2
+     }
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Age. Three in ten Japanese are over sixty-five. In India, fewer than one in ten.",
+   "props": {
+    "stat": {
+     "label": "Aged 65+ (2025)",
+     "a": 7.4,
+     "b": 30.0,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     },
+     "pick": "lower"
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "But the Japanese live almost twelve years longer. Eighty-four years.",
+   "props": {
+    "stat": {
+     "label": "Life expectancy (2024)",
+     "a": 72.2,
+     "b": 84.0,
+     "format": {
+      "suffix": " yrs",
+      "decimals": 1
+     }
+    },
+    "at": "longer"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "India takes people. Three to one.",
+   "props": {}
+  },
+  {
+   "scene": "battle",
+   "text": "Next battle. Money. India leads three to one.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "Japan",
+     "flag": "jp"
+    },
+    "chapter": "India vs Japan: *Money*"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Income per person. Japan is thirteen times richer.",
+   "props": {
+    "stat": {
+     "label": "Income per person (2025)",
+     "a": 2702,
+     "b": 35951,
+     "format": {
+      "prefix": "$"
+     }
+    },
+    "at": "Japan"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Growth. In 2025, India's economy grew seven and a half percent. Japan's, just over one.",
+   "props": {
+    "stat": {
+     "label": "Economic growth (2025)",
+     "a": 7.6,
+     "b": 1.2,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     }
+    },
+    "at": "India's"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Exports. Japan sells a bit more to the world. Nine hundred twenty billion dollars against eight hundred thirty.",
+   "props": {
+    "stat": {
+     "label": "Exports (2024)",
+     "a": 830,
+     "b": 921,
+     "format": {
+      "prefix": "$",
+      "suffix": "B"
+     }
+    },
+    "at": "Japan"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Reserves and gold. Japan holds almost twice as much.",
+   "props": {
+    "stat": {
+     "label": "Reserves and gold (2025)",
+     "a": 700,
+     "b": 1371,
+     "format": {
+      "prefix": "$",
+      "suffix": "B"
+     }
+    },
+    "at": "Japan"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Three to one for Japan. Overall, four all.",
+   "props": {}
+  },
+  {
+   "scene": "quiz",
+   "text": "Your turn. Three questions. They count too. Whose airlines carry more passengers?",
+   "props": {
+    "question": "More air passengers? (2023)",
+    "format": {
+     "suffix": "M"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 180
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 120
+     }
+    ],
+    "pause": 2.0,
+    "chapter": "Quiz: *your* turn"
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. A hundred eighty million passengers. Japan, a hundred twenty.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Who spends more on its army?",
+   "props": {
+    "question": "Bigger army budget? (2025)",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 92
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 62
+     }
+    ],
+    "pause": 2.0
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Ninety-two billion dollars. Japan, sixty-two.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Last one. Who gets more foreign tourists?",
+   "props": {
+    "question": "More tourists? (2019)",
+    "format": {
+     "suffix": "M",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 17.9
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 31.9
+     }
+    ],
+    "pause": 2.0
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Japan. Almost thirty-two million in 2019. India, eighteen million.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "How many did you get? India wins the quiz two to one. Overall, India leads six to five.",
+   "props": {}
+  },
+  {
+   "scene": "bubbles",
+   "text": "No points here. Just your wallet. Spend one hundred dollars in India. It feels like four hundred thirty-five.",
+   "props": {
+    "title": "What $100 feels like (2025)",
+    "format": {
+     "prefix": "$"
+    },
+    "item": {
+     "label": "India",
+     "flag": "in",
+     "value": 435
+    },
+    "at": "India",
+    "chapter": "Your *$100* there"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "In Japan, it feels like one hundred fifty-four.",
+   "props": {
+    "item": {
+     "label": "Japan",
+     "flag": "jp",
+     "value": 154
+    },
+    "at": "Japan"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "In America, just one hundred.",
+   "props": {
+    "item": {
+     "label": "USA",
+     "flag": "us",
+     "value": 100
+    },
+    "at": "America"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "Japan earns a lot, but it is cheaper than America. And India is almost three times cheaper than Japan.",
+   "props": {}
+  },
+  {
+   "scene": "battle",
+   "text": "Last battle. Daily life. India leads six to five. Four rounds decide everything.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "Japan",
+     "flag": "jp"
+    },
+    "chapter": "The *decider*"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "People online. More than eight in ten in Japan. About two in three in India.",
+   "props": {
+    "stat": {
+     "label": "People online (2024)",
+     "a": 64.9,
+     "b": 85.5,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     }
+    },
+    "at": "Japan"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Food. India grows thirty-four times more grain than Japan.",
+   "props": {
+    "stat": {
+     "label": "Grain harvest (2024)",
+     "a": 391.1,
+     "b": 11.4,
+     "format": {
+      "suffix": "M t",
+      "decimals": 1
+     }
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Jobs. Only two and a half percent of Japanese workers are out of work. In India, four point two.",
+   "props": {
+    "stat": {
+     "label": "Unemployment (2025)",
+     "a": 4.2,
+     "b": 2.5,
+     "format": {
+      "suffix": "%",
+      "decimals": 1
+     },
+     "pick": "lower"
+    },
+    "at": "Japanese"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Electricity. The average Japanese uses more than six times as much.",
+   "props": {
+    "stat": {
+     "label": "Electricity per person (2024)",
+     "a": 1223,
+     "b": 7781,
+     "format": {
+      "suffix": " kWh"
+     }
+    },
+    "at": "Japanese"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Three to one for Japan. What a finish.",
+   "props": {}
+  },
+  {
+   "scene": "bignumber",
+   "text": "Final score. Japan eight. India seven.",
+   "props": {
+    "value": 8,
+    "format": {
+     "suffix": " – 7"
+    },
+    "caption": "Japan vs India, 15 rounds",
+    "at": "eight",
+    "chapter": "The *final* score"
+   }
+  },
+  {
+   "scene": "bignumber",
+   "text": "Japan is still richer. But India grows six times faster. And the gap is just twelve percent.",
+   "props": {
+    "value": 12,
+    "format": {
+     "suffix": "%"
+    },
+    "caption": "Japan's lead in economy size, 2025",
+    "at": "twelve"
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "When will India pass Japan? Comment the year.",
+   "props": {}
+  }
+ ]
+}
