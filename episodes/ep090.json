@@ -1,0 +1,184 @@
+{
+ "id": "ep090",
+ "title": "India 🇮🇳 vs Bangladesh 🇧🇩: who flexes harder?",
+ "topic": "India vs Bangladesh bragging",
+ "headline": "*97%* of all ilish?",
+ "description": "Bangladesh and India try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment 🇮🇳 or 🇧🇩.",
+ "tags": [
+  "india vs bangladesh",
+  "bangladesh vs india",
+  "countryballs",
+  "india",
+  "bangladesh",
+  "ilish",
+  "hilsa",
+  "sundarbans",
+  "statue of unity",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Ilish, Sundarbans, Indian Railways, Statue of Unity",
+ "voice": "am_eric",
+ "hashtags": [
+  "indiavsbangladesh",
+  "countryballs",
+  "india",
+  "bangladesh"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "bd",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs बांग्लादेश 🇧🇩: कौन ज़्यादा शेखी मारता है?",
+   "description": "बांग्लादेश और भारत एक-दूसरे से बढ़कर शेखी मारते हैं, असली तथ्यों के साथ। कौन जीता? 🇮🇳 या 🇧🇩 कमेंट करें।"
+  },
+  "bn": {
+   "title": "ভারত 🇮🇳 বনাম বাংলাদেশ 🇧🇩: কে বেশি বড়াই করে?",
+   "description": "বাংলাদেশ আর ভারত একে অপরকে টেক্কা দিতে বড়াই করে, আসল তথ্য দিয়ে। কে জিতল? 🇮🇳 না 🇧🇩 কমেন্ট করুন।"
+  }
+ },
+ "cast": [
+  {
+   "id": "bd",
+   "flag": "bd",
+   "name": "Bangladesh",
+   "voice": "am_eric",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. Love ilish fish? Ninety-seven percent comes from me.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*97%* of all ilish",
+    "at": "ninety",
+    "prop": "lunch",
+    "bubble": "Hey India. Love ilish fish? 97% comes from me.",
+    "source": {
+     "wiki": "Ilish",
+     "check": [
+      "97%",
+      "ilish supply"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Ninety-seven?! My fish curry is Bangladeshi?",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Yep. And the Sundarbans? Biggest mangrove forest. Sixty percent mine.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*60%* of the Sundarbans",
+    "at": "sixty",
+    "bubble": "Yep. And the Sundarbans? Biggest mangrove forest. 60% mine.",
+    "source": {
+     "wiki": "Sundarbans",
+     "check": [
+      "60 percent"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But my railway employs one point two million people.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*1.2 million* workers",
+    "at": "one",
+    "prop": "coin",
+    "bubble": "Okay. But my railway employs 1.2 million people.",
+    "source": {
+     "wiki": "Indian Railways",
+     "check": [
+      "1.2 million",
+      "employer"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "One railway? That's a whole city of workers!",
+   "props": {
+    "who": "bd",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and my statue? Tallest on Earth. One hundred eighty-two meters.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*182 m* tall",
+    "at": "hundred",
+    "prop": "trophy",
+    "twist": true,
+    "bubble": "Oh, and my statue? Tallest on Earth. 182 m.",
+    "source": {
+     "wiki": "Statue of Unity",
+     "check": [
+      "world's tallest statue",
+      "182"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. But you still need my fish.",
+   "props": {
+    "who": "bd",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or Bangladesh? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}

@@ -1,0 +1,31 @@
+{
+ "id": "ep089",
+ "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 3)",
+ "topic": "India vs Japan",
+ "headline": "India or *Japan*?",
+ "description": "India against Japan, part three: money in reserve, how long people live and how much grain each grows. Real World Bank data. India or Japan? Comment your flag.",
+ "tags": ["india vs japan", "japan vs india", "india vs japan comparison", "india japan quiz", "india vs japan part 3", "country comparison", "geography quiz", "india", "japan"],
+ "source": "World Bank: total reserves including gold in current US$ 2025 (India 700B, Japan 1,371B), life expectancy at birth 2024 (India 72.2, Japan 84.0 years), cereal production 2024 (India 391.1 million tonnes, Japan 11.4 million tonnes), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "japan", "indiavsjapan", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "jp"], "vs": true, "badge": "PART 3"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs जापान 🇯🇵: कौन जीतेगा? (पार्ट 3)",
+   "description": "भारत या जापान: विदेशी मुद्रा भंडार, कौन ज़्यादा जीता है और कौन ज़्यादा अनाज उगाता है। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or Japan. Part three. Who has more money saved?", "props": {"question": "Who has bigger reserves?", "format": {"prefix": "$", "suffix": "T", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 0.70}, {"label": "Japan", "flag": "jp", "value": 1.37}], "pause": 1.6}},
+  {"scene": "quiz", "text": "Japan. Almost twice as much.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. Where do people live longer? India or Japan?", "props": {"question": "Who lives longer?", "format": {"suffix": " yrs", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 72.2}, {"label": "Japan", "flag": "jp", "value": 84.0}], "pause": 1.6}},
+  {"scene": "quiz", "text": "Japan. Almost twelve years longer. But the last round is a blowout.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. Who grows more grain? India or Japan?", "props": {"question": "Who grows more grain?", "format": {"suffix": "M t", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 391.1}, {"label": "Japan", "flag": "jp", "value": 11.4}], "pause": 1.8}},
+  {"scene": "quiz", "text": "India. Thirty-four times more.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or Japan? Comment your flag.", "props": {}}
+ ]
+}
