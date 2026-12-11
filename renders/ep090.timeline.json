@@ -1,0 +1,580 @@
+{
+ "id": "ep090",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Bangladesh \ud83c\udde7\ud83c\udde9: who flexes harder?",
+ "topic": "India vs Bangladesh bragging",
+ "headline": "*97%* of all ilish?",
+ "description": "Bangladesh and India try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\uddf3 or \ud83c\udde7\ud83c\udde9.",
+ "tags": [
+  "india vs bangladesh",
+  "bangladesh vs india",
+  "countryballs",
+  "india",
+  "bangladesh",
+  "ilish",
+  "hilsa",
+  "sundarbans",
+  "statue of unity",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Ilish, Sundarbans, Indian Railways, Statue of Unity",
+ "voice": "am_eric",
+ "hashtags": [
+  "indiavsbangladesh",
+  "countryballs",
+  "india",
+  "bangladesh"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "bd",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092c\u093e\u0902\u0917\u094d\u0932\u093e\u0926\u0947\u0936 \ud83c\udde7\ud83c\udde9: \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u093e \u0939\u0948?",
+   "description": "\u092c\u093e\u0902\u0917\u094d\u0932\u093e\u0926\u0947\u0936 \u0914\u0930 \u092d\u093e\u0930\u0924 \u090f\u0915-\u0926\u0942\u0938\u0930\u0947 \u0938\u0947 \u092c\u0922\u093c\u0915\u0930 \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u0947 \u0939\u0948\u0902, \u0905\u0938\u0932\u0940 \u0924\u0925\u094d\u092f\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925\u0964 \u0915\u094c\u0928 \u091c\u0940\u0924\u093e? \ud83c\uddee\ud83c\uddf3 \u092f\u093e \ud83c\udde7\ud83c\udde9 \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "bn": {
+   "title": "\u09ad\u09be\u09b0\u09a4 \ud83c\uddee\ud83c\uddf3 \u09ac\u09a8\u09be\u09ae \u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \ud83c\udde7\ud83c\udde9: \u0995\u09c7 \u09ac\u09c7\u09b6\u09bf \u09ac\u09a1\u09bc\u09be\u0987 \u0995\u09b0\u09c7?",
+   "description": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \u0986\u09b0 \u09ad\u09be\u09b0\u09a4 \u098f\u0995\u09c7 \u0985\u09aa\u09b0\u0995\u09c7 \u099f\u09c7\u0995\u09cd\u0995\u09be \u09a6\u09bf\u09a4\u09c7 \u09ac\u09a1\u09bc\u09be\u0987 \u0995\u09b0\u09c7, \u0986\u09b8\u09b2 \u09a4\u09a5\u09cd\u09af \u09a6\u09bf\u09af\u09bc\u09c7\u0964 \u0995\u09c7 \u099c\u09bf\u09a4\u09b2? \ud83c\uddee\ud83c\uddf3 \u09a8\u09be \ud83c\udde7\ud83c\udde9 \u0995\u09ae\u09c7\u09a8\u09cd\u099f \u0995\u09b0\u09c1\u09a8\u0964"
+  }
+ },
+ "cast": [
+  {
+   "id": "bd",
+   "flag": "bd",
+   "name": "Bangladesh",
+   "voice": "am_eric",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.27
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. Love ilish fish? Ninety-seven percent comes from me.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*97%* of all ilish",
+    "at": "ninety",
+    "prop": "lunch",
+    "bubble": "Hey India. Love ilish fish? 97% comes from me.",
+    "source": {
+     "wiki": "Ilish",
+     "check": [
+      "97%",
+      "ilish supply"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 4.018,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "India.",
+     "start": 0.18,
+     "end": 0.36
+    },
+    {
+     "word": "Love",
+     "start": 0.78,
+     "end": 1.14
+    },
+    {
+     "word": "ilish",
+     "start": 1.14,
+     "end": 1.6
+    },
+    {
+     "word": "fish?",
+     "start": 1.6,
+     "end": 1.76
+    },
+    {
+     "word": "Ninety-seven",
+     "start": 1.76,
+     "end": 2.48
+    },
+    {
+     "word": "percent",
+     "start": 2.48,
+     "end": 3.2
+    },
+    {
+     "word": "comes",
+     "start": 3.2,
+     "end": 3.48
+    },
+    {
+     "word": "from",
+     "start": 3.48,
+     "end": 3.68
+    },
+    {
+     "word": "me.",
+     "start": 3.68,
+     "end": 3.9
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Ninety-seven?! My fish curry is Bangladeshi?",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 4.118,
+   "end": 7.224,
+   "words": [
+    {
+     "word": "Wait.",
+     "start": 4.08,
+     "end": 4.22
+    },
+    {
+     "word": "Ninety-seven?!",
+     "start": 4.22,
+     "end": 5.6
+    },
+    {
+     "word": "My",
+     "start": 5.6,
+     "end": 5.64
+    },
+    {
+     "word": "fish",
+     "start": 5.64,
+     "end": 5.92
+    },
+    {
+     "word": "curry",
+     "start": 5.92,
+     "end": 6.16
+    },
+    {
+     "word": "is",
+     "start": 6.16,
+     "end": 6.4
+    },
+    {
+     "word": "Bangladeshi?",
+     "start": 6.4,
+     "end": 7.08
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Yep. And the Sundarbans? Biggest mangrove forest. Sixty percent mine.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*60%* of the Sundarbans",
+    "at": "sixty",
+    "bubble": "Yep. And the Sundarbans? Biggest mangrove forest. 60% mine.",
+    "source": {
+     "wiki": "Sundarbans",
+     "check": [
+      "60 percent"
+     ]
+    }
+   },
+   "start": 7.324,
+   "end": 12.154,
+   "words": [
+    {
+     "word": "Yep.",
+     "start": 7.24,
+     "end": 7.52
+    },
+    {
+     "word": "And",
+     "start": 7.84,
+     "end": 8.14
+    },
+    {
+     "word": "the",
+     "start": 8.14,
+     "end": 8.28
+    },
+    {
+     "word": "Sundarbans?",
+     "start": 8.28,
+     "end": 8.96
+    },
+    {
+     "word": "Biggest",
+     "start": 9.22,
+     "end": 9.54
+    },
+    {
+     "word": "mangrove",
+     "start": 9.54,
+     "end": 10.32
+    },
+    {
+     "word": "forest.",
+     "start": 10.32,
+     "end": 10.54
+    },
+    {
+     "word": "Sixty",
+     "start": 10.54,
+     "end": 11.11
+    },
+    {
+     "word": "percent",
+     "start": 11.11,
+     "end": 11.68
+    },
+    {
+     "word": "mine.",
+     "start": 11.68,
+     "end": 11.94
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But my railway employs one point two million people.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*1.2 million* workers",
+    "at": "one",
+    "prop": "coin",
+    "bubble": "Okay. But my railway employs 1.2 million people.",
+    "source": {
+     "wiki": "Indian Railways",
+     "check": [
+      "1.2 million",
+      "employer"
+     ]
+    }
+   },
+   "start": 12.254,
+   "end": 15.702,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 12.24,
+     "end": 12.5
+    },
+    {
+     "word": "But",
+     "start": 12.94,
+     "end": 13.18
+    },
+    {
+     "word": "my",
+     "start": 13.18,
+     "end": 13.32
+    },
+    {
+     "word": "railway",
+     "start": 13.32,
+     "end": 13.54
+    },
+    {
+     "word": "employs",
+     "start": 13.54,
+     "end": 13.98
+    },
+    {
+     "word": "one",
+     "start": 13.98,
+     "end": 14.267
+    },
+    {
+     "word": "point",
+     "start": 14.267,
+     "end": 14.553
+    },
+    {
+     "word": "two",
+     "start": 14.553,
+     "end": 14.84
+    },
+    {
+     "word": "million",
+     "start": 14.84,
+     "end": 15.02
+    },
+    {
+     "word": "people.",
+     "start": 15.02,
+     "end": 15.5
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "One railway? That's a whole city of workers!",
+   "props": {
+    "who": "bd",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 15.802,
+   "end": 18.957,
+   "words": [
+    {
+     "word": "One",
+     "start": 15.78,
+     "end": 16.0
+    },
+    {
+     "word": "railway?",
+     "start": 16.0,
+     "end": 16.24
+    },
+    {
+     "word": "That's",
+     "start": 17.12,
+     "end": 17.3
+    },
+    {
+     "word": "a",
+     "start": 17.3,
+     "end": 17.38
+    },
+    {
+     "word": "whole",
+     "start": 17.38,
+     "end": 17.52
+    },
+    {
+     "word": "city",
+     "start": 17.52,
+     "end": 18.02
+    },
+    {
+     "word": "of",
+     "start": 18.02,
+     "end": 18.28
+    },
+    {
+     "word": "workers!",
+     "start": 18.28,
+     "end": 18.52
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and my statue? Tallest on Earth. One hundred eighty-two meters.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*182 m* tall",
+    "at": "hundred",
+    "prop": "trophy",
+    "twist": true,
+    "bubble": "Oh, and my statue? Tallest on Earth. 182 m.",
+    "source": {
+     "wiki": "Statue of Unity",
+     "check": [
+      "world's tallest statue",
+      "182"
+     ]
+    }
+   },
+   "start": 19.057,
+   "end": 23.459,
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 19.04,
+     "end": 19.24
+    },
+    {
+     "word": "and",
+     "start": 19.46,
+     "end": 19.66
+    },
+    {
+     "word": "my",
+     "start": 19.66,
+     "end": 19.86
+    },
+    {
+     "word": "statue?",
+     "start": 19.86,
+     "end": 20.12
+    },
+    {
+     "word": "Tallest",
+     "start": 20.12,
+     "end": 21.04
+    },
+    {
+     "word": "on",
+     "start": 21.04,
+     "end": 21.2
+    },
+    {
+     "word": "Earth.",
+     "start": 21.2,
+     "end": 21.4
+    },
+    {
+     "word": "One",
+     "start": 21.4,
+     "end": 21.747
+    },
+    {
+     "word": "hundred",
+     "start": 21.747,
+     "end": 22.093
+    },
+    {
+     "word": "eighty-two",
+     "start": 22.093,
+     "end": 22.44
+    },
+    {
+     "word": "meters.",
+     "start": 22.44,
+     "end": 22.98
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. But you still need my fish.",
+   "props": {
+    "who": "bd",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 23.559,
+   "end": 26.274,
+   "words": [
+    {
+     "word": "Ugh.",
+     "start": 23.559,
+     "end": 23.96
+    },
+    {
+     "word": "Fine.",
+     "start": 23.96,
+     "end": 24.3
+    },
+    {
+     "word": "But",
+     "start": 24.9,
+     "end": 25.04
+    },
+    {
+     "word": "you",
+     "start": 25.04,
+     "end": 25.16
+    },
+    {
+     "word": "still",
+     "start": 25.16,
+     "end": 25.38
+    },
+    {
+     "word": "need",
+     "start": 25.38,
+     "end": 25.54
+    },
+    {
+     "word": "my",
+     "start": 25.54,
+     "end": 25.7
+    },
+    {
+     "word": "fish.",
+     "start": 25.7,
+     "end": 25.98
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or Bangladesh? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 26.674,
+   "end": 30.283,
+   "words": [
+    {
+     "word": "So",
+     "start": 25.98,
+     "end": 26.84
+    },
+    {
+     "word": "who",
+     "start": 27.24,
+     "end": 27.36
+    },
+    {
+     "word": "won?",
+     "start": 27.36,
+     "end": 27.62
+    },
+    {
+     "word": "India",
+     "start": 28.1,
+     "end": 28.32
+    },
+    {
+     "word": "or",
+     "start": 28.32,
+     "end": 28.66
+    },
+    {
+     "word": "Bangladesh?",
+     "start": 28.66,
+     "end": 29.06
+    },
+    {
+     "word": "Comment",
+     "start": 29.06,
+     "end": 29.76
+    },
+    {
+     "word": "below!",
+     "start": 29.76,
+     "end": 29.98
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 930,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
