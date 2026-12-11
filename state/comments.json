@@ -1,19 +1,70 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-10T17:42:05Z",
+ "fetched_at": "2026-12-11T14:41:57Z",
  "videos": [
+  {
+   "video_id": "zhYH1_lp0bU",
+   "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 3) #shorts",
+   "views": 150,
+   "question_posted": false,
+   "question": "India or Japan?",
+   "comments": []
+  },
+  {
+   "video_id": "rfWW8EOvyuI",
+   "title": "Indonesia 🇮🇩: only 13 countries are bigger #shorts",
+   "views": 990,
+   "question_posted": false,
+   "question": "Is your country bigger than Indonesia?",
+   "comments": [
+    {
+     "id": "UgzSgYrF4jt7EKaqvDl4AaABAg",
+     "author": "@crazzyy-c3g",
+     "text": "I'm living in Indonesia 🇮🇩",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgyD_cDp56vmP-NxKLd4AaABAg",
+     "author": "@burno-d7j",
+     "text": "Algeria is small than indonesia",
+     "answered": false,
+     "replies": [
+      {
+       "author": "@RiyadDameche",
+       "text": "Noo"
+      }
+     ]
+    }
+   ]
+  },
   {
    "video_id": "1X0q7SmFdmY",
    "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder? #shorts",
-   "views": 4,
+   "views": 1082,
    "question_posted": false,
    "question": null,
-   "comments": []
+   "comments": [
+    {
+     "id": "Ugwa12gX_cvKierUuT94AaABAg",
+     "author": "@haqqmohdnurulnizam271",
+     "text": "Malaysia",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgwMY-_EAkkoqN6z5Yp4AaABAg",
+     "author": "@chengahju9971",
+     "text": "Malaysia",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "POWBgHe5XAI",
    "title": "India 🇮🇳 vs Australia 🇦🇺: who wins? 3 rounds, real data #shorts",
-   "views": 195,
+   "views": 671,
    "question_posted": true,
    "question": "India or Australia?",
    "comments": []
@@ -21,7 +72,7 @@
   {
    "video_id": "Yt6OeQexuyo",
    "title": "India 🇮🇳 is bigger than these 7 countries combined (Part 2) #shorts",
-   "views": 904,
+   "views": 985,
    "question_posted": true,
    "question": "Does your country fit inside India?",
    "comments": [
@@ -58,6 +109,10 @@
       {
        "author": "@Money_mapped1",
        "text": "That outline is India at true size, 2.97M km² of land (World Bank). Which country would you like to see next to it?"
+      },
+      {
+       "author": "@bhagwati108",
+       "text": "@Money_mapped1 no worries references may varry"
       }
      ]
     }
@@ -66,7 +121,7 @@
   {
    "video_id": "XMBi3OFWkKA",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
-   "views": 1248,
+   "views": 1350,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -99,7 +154,7 @@
   {
    "video_id": "mowafvxSycU",
    "title": "India 🇮🇳 vs Indonesia 🇮🇩: who wins? 3 rounds, real data #shorts",
-   "views": 957,
+   "views": 1221,
    "question_posted": true,
    "question": "India or Indonesia?",
    "comments": []
@@ -107,7 +162,7 @@
   {
    "video_id": "g7pr_bG8dwM",
    "title": "India 🇮🇳 is bigger than these 7 countries combined #shorts",
-   "views": 1726,
+   "views": 1915,
    "question_posted": true,
    "question": "Does your country fit inside India?",
    "comments": [
@@ -132,7 +187,7 @@
   {
    "video_id": "bCsyu6SuwnY",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle #shorts",
-   "views": 1225,
+   "views": 1253,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -205,35 +260,6 @@
       {
        "author": "@palashbaiddya9960",
        "text": "​@Money_mapped1 after the football came from sialkot but india defeat pakistan by 2 , 1  india 2 pakistan 1😂😂😂😂"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "fa258BtBlhM",
-   "title": "India 🇮🇳 vs Germany 🇩🇪: who wins? 3 rounds, real data #shorts",
-   "views": 682,
-   "question_posted": true,
-   "question": "India or Germany?",
-   "comments": []
-  },
-  {
-   "video_id": "u3zCQ3gv9Uc",
-   "title": "Indonesia 🇮🇩 facts that sound fake but are true (Part 3) #shorts",
-   "views": 502,
-   "question_posted": true,
-   "question": "Which one did you know?",
-   "comments": [
-    {
-     "id": "UgyOwRiGPMTRCpA0Sc94AaABAg",
-     "author": "@IniAku-777",
-     "text": "First bro🎉🎉",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "You were first! 🎉 Which fact surprised you most: the blue fire, the rhinos or Java? Where are you watching from?"
       }
      ]
     }
