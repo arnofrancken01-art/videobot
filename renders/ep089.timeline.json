@@ -1,0 +1,457 @@
+{
+ "id": "ep089",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Japan \ud83c\uddef\ud83c\uddf5: who wins? (Part 3)",
+ "topic": "India vs Japan",
+ "headline": "India or *Japan*?",
+ "description": "India against Japan, part three: money in reserve, how long people live and how much grain each grows. Real World Bank data. India or Japan? Comment your flag.",
+ "tags": [
+  "india vs japan",
+  "japan vs india",
+  "india vs japan comparison",
+  "india japan quiz",
+  "india vs japan part 3",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "japan"
+ ],
+ "source": "World Bank: total reserves including gold in current US$ 2025 (India 700B, Japan 1,371B), life expectancy at birth 2024 (India 72.2, Japan 84.0 years), cereal production 2024 (India 391.1 million tonnes, Japan 11.4 million tonnes), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "japan",
+  "indiavsjapan",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "jp"
+  ],
+  "vs": true,
+  "badge": "PART 3"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091c\u093e\u092a\u093e\u0928 \ud83c\uddef\ud83c\uddf5: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092a\u093e\u0930\u094d\u091f 3)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u091c\u093e\u092a\u093e\u0928: \u0935\u093f\u0926\u0947\u0936\u0940 \u092e\u0941\u0926\u094d\u0930\u093e \u092d\u0902\u0921\u093e\u0930, \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u091c\u0940\u0924\u093e \u0939\u0948 \u0914\u0930 \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0905\u0928\u093e\u091c \u0909\u0917\u093e\u0924\u093e \u0939\u0948\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Japan. Part three. Who has more money saved?",
+   "props": {
+    "question": "Who has bigger reserves?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 0.7
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 1.37
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.241,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "or",
+     "start": 0.28,
+     "end": 0.64
+    },
+    {
+     "word": "Japan.",
+     "start": 0.64,
+     "end": 0.84
+    },
+    {
+     "word": "Part",
+     "start": 1.26,
+     "end": 1.32
+    },
+    {
+     "word": "three.",
+     "start": 1.32,
+     "end": 1.96
+    },
+    {
+     "word": "Who",
+     "start": 1.96,
+     "end": 2.06
+    },
+    {
+     "word": "has",
+     "start": 2.06,
+     "end": 2.2
+    },
+    {
+     "word": "more",
+     "start": 2.2,
+     "end": 2.4
+    },
+    {
+     "word": "money",
+     "start": 2.4,
+     "end": 2.6
+    },
+    {
+     "word": "saved?",
+     "start": 2.6,
+     "end": 2.92
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Japan. Almost twice as much.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.901,
+   "end": 6.653,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 4.86,
+     "end": 5.04
+    },
+    {
+     "word": "Almost",
+     "start": 5.46,
+     "end": 5.8
+    },
+    {
+     "word": "twice",
+     "start": 5.8,
+     "end": 5.98
+    },
+    {
+     "word": "as",
+     "start": 5.98,
+     "end": 6.2
+    },
+    {
+     "word": "much.",
+     "start": 6.2,
+     "end": 6.36
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Where do people live longer? India or Japan?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 84.0
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 6.713,
+   "end": 9.855,
+   "words": [
+    {
+     "word": "Round",
+     "start": 6.76,
+     "end": 6.82
+    },
+    {
+     "word": "two.",
+     "start": 6.82,
+     "end": 7.52
+    },
+    {
+     "word": "Where",
+     "start": 7.52,
+     "end": 7.72
+    },
+    {
+     "word": "do",
+     "start": 7.72,
+     "end": 7.82
+    },
+    {
+     "word": "people",
+     "start": 7.82,
+     "end": 7.96
+    },
+    {
+     "word": "live",
+     "start": 7.96,
+     "end": 8.22
+    },
+    {
+     "word": "longer?",
+     "start": 8.22,
+     "end": 8.5
+    },
+    {
+     "word": "India",
+     "start": 8.82,
+     "end": 8.96
+    },
+    {
+     "word": "or",
+     "start": 8.96,
+     "end": 9.3
+    },
+    {
+     "word": "Japan?",
+     "start": 9.3,
+     "end": 9.48
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Japan. Almost twelve years longer. But the last round is a blowout.",
+   "props": {
+    "reveal": true
+   },
+   "start": 11.515,
+   "end": 15.168,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 11.1,
+     "end": 11.62
+    },
+    {
+     "word": "Almost",
+     "start": 12.06,
+     "end": 12.42
+    },
+    {
+     "word": "twelve",
+     "start": 12.42,
+     "end": 12.74
+    },
+    {
+     "word": "years",
+     "start": 12.74,
+     "end": 12.9
+    },
+    {
+     "word": "longer.",
+     "start": 12.9,
+     "end": 13.2
+    },
+    {
+     "word": "But",
+     "start": 13.6,
+     "end": 13.76
+    },
+    {
+     "word": "the",
+     "start": 13.76,
+     "end": 13.84
+    },
+    {
+     "word": "last",
+     "start": 13.84,
+     "end": 14.0
+    },
+    {
+     "word": "round",
+     "start": 14.0,
+     "end": 14.26
+    },
+    {
+     "word": "is",
+     "start": 14.26,
+     "end": 14.48
+    },
+    {
+     "word": "a",
+     "start": 14.48,
+     "end": 14.54
+    },
+    {
+     "word": "blowout.",
+     "start": 14.54,
+     "end": 14.92
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who grows more grain? India or Japan?",
+   "props": {
+    "question": "Who grows more grain?",
+    "format": {
+     "suffix": "M t",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 391.1
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 11.4
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 15.228,
+   "end": 18.261,
+   "words": [
+    {
+     "word": "Final",
+     "start": 15.24,
+     "end": 15.38
+    },
+    {
+     "word": "round.",
+     "start": 15.38,
+     "end": 15.62
+    },
+    {
+     "word": "Who",
+     "start": 16.1,
+     "end": 16.22
+    },
+    {
+     "word": "grows",
+     "start": 16.22,
+     "end": 16.38
+    },
+    {
+     "word": "more",
+     "start": 16.38,
+     "end": 16.64
+    },
+    {
+     "word": "grain?",
+     "start": 16.64,
+     "end": 16.84
+    },
+    {
+     "word": "India",
+     "start": 17.28,
+     "end": 17.46
+    },
+    {
+     "word": "or",
+     "start": 17.46,
+     "end": 17.72
+    },
+    {
+     "word": "Japan?",
+     "start": 17.72,
+     "end": 17.9
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Thirty-four times more.",
+   "props": {
+    "reveal": true
+   },
+   "start": 20.121,
+   "end": 21.75,
+   "words": [
+    {
+     "word": "India.",
+     "start": 18.38,
+     "end": 20.24
+    },
+    {
+     "word": "Thirty-four",
+     "start": 20.24,
+     "end": 21.02
+    },
+    {
+     "word": "times",
+     "start": 21.02,
+     "end": 21.28
+    },
+    {
+     "word": "more.",
+     "start": 21.28,
+     "end": 21.54
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Japan? Comment your flag.",
+   "props": {},
+   "start": 21.81,
+   "end": 23.744,
+   "words": [
+    {
+     "word": "India",
+     "start": 21.86,
+     "end": 22.0
+    },
+    {
+     "word": "or",
+     "start": 22.0,
+     "end": 22.22
+    },
+    {
+     "word": "Japan?",
+     "start": 22.22,
+     "end": 22.44
+    },
+    {
+     "word": "Comment",
+     "start": 22.94,
+     "end": 23.06
+    },
+    {
+     "word": "your",
+     "start": 23.06,
+     "end": 23.28
+    },
+    {
+     "word": "flag.",
+     "start": 23.28,
+     "end": 23.5
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 733,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
