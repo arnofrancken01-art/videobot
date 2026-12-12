@@ -1,0 +1,146 @@
+{
+ "id": "ep092",
+ "title": "India 🇮🇳 vs France 🇫🇷: who wins? 3 rounds, real data",
+ "topic": "India vs France",
+ "headline": "India or *France*?",
+ "description": "India against France in three rounds: exports, money in reserve and size of the economy. Real World Bank data (2025). India or France? Comment your flag.",
+ "tags": [
+  "india vs france",
+  "france vs india",
+  "india vs france comparison",
+  "india vs france economy",
+  "india france quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "france"
+ ],
+ "source": "World Bank, 2025, current US$: exports of goods and services (India 880.7B, France 1,124.1B), total reserves including gold (India 700.1B, France 428.2B), GDP (India 3.96T, France 3.37T), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "france",
+  "indiavsfrance",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "fr"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs फ्रांस 🇫🇷: कौन जीतेगा? 3 राउंड",
+   "description": "भारत या फ्रांस: निर्यात, विदेशी मुद्रा भंडार और अर्थव्यवस्था का आकार। असली वर्ल्ड बैंक आंकड़े 2025। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or France. Who sells more to the world?",
+   "props": {
+    "question": "Who exports more?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 0.88
+     },
+     {
+      "label": "France",
+      "flag": "fr",
+      "value": 1.12
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "France. By over two hundred forty billion dollars. But round two flips it.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or France. Who has more money saved?",
+   "props": {
+    "question": "Who has bigger reserves?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 700
+     },
+     {
+      "label": "France",
+      "flag": "fr",
+      "value": 428
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Over two hundred seventy billion more.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or France. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "France",
+      "flag": "fr",
+      "value": 3.37
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By almost six hundred billion dollars.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or France? Comment your flag.",
+   "props": {}
+  }
+ ]
+}

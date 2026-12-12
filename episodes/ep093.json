@@ -1,0 +1,181 @@
+{
+ "id": "ep093",
+ "title": "Indonesia 🇮🇩 vs Philippines 🇵🇭: who flexes harder?",
+ "topic": "Indonesia vs Philippines bragging",
+ "headline": "A *34 kg* pearl?",
+ "description": "The Philippines and Indonesia try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment 🇮🇩 or 🇵🇭.",
+ "tags": [
+  "indonesia vs philippines",
+  "philippines vs indonesia",
+  "countryballs",
+  "indonesia",
+  "philippines",
+  "pearl of puerto",
+  "rafflesia",
+  "kopi luwak",
+  "funny facts",
+  "country comparison"
+ ],
+ "source": "Wikipedia: Pearl of Puerto, Rafflesia arnoldii, Kopi luwak",
+ "voice": "am_adam",
+ "hashtags": [
+  "indonesiavsphilippines",
+  "countryballs",
+  "indonesia",
+  "philippines"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "ph",
+   "id"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia 🇮🇩 vs Filipina 🇵🇭: siapa paling pamer?",
+   "description": "Filipina dan Indonesia saling pamer, dengan fakta asli dari Wikipedia. Siapa yang menang? Komentar 🇮🇩 atau 🇵🇭."
+  },
+  "fil": {
+   "title": "Indonesia 🇮🇩 vs Pilipinas 🇵🇭: sino ang mas mayabang?",
+   "description": "Nagpapayabangan ang Pilipinas at Indonesia, gamit ang totoong facts mula sa Wikipedia. Sino ang nanalo? I-comment ang 🇮🇩 o 🇵🇭."
+  }
+ },
+ "cast": [
+  {
+   "id": "ph",
+   "flag": "ph",
+   "name": "Philippines",
+   "voice": "am_michael",
+   "speed": 1.27
+  },
+  {
+   "id": "id",
+   "flag": "id",
+   "name": "Indonesia",
+   "voice": "am_adam",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Indonesia. My fisherman found a pearl. Thirty-four kilos!",
+   "props": {
+    "who": "ph",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*34 kg* pearl",
+    "at": "thirty",
+    "prop": "trophy",
+    "bubble": "Hey Indonesia. My fisherman found a pearl. 34 kg!",
+    "source": {
+     "wiki": "Pearl of Puerto",
+     "check": [
+      "34 kilograms"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? That's heavier than my little brother!",
+   "props": {
+    "who": "id",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Yep. Sixty-seven centimeters long. Try wearing that.",
+   "props": {
+    "who": "ph",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*67 cm* long",
+    "at": "sixty",
+    "bubble": "Yep. 67 cm long. Try wearing that.",
+    "source": {
+     "wiki": "Pearl of Puerto",
+     "check": [
+      "67 cm"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. I grow the biggest flower on Earth. Smells like rotting meat.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Biggest* flower on Earth",
+    "at": "biggest",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Rafflesia arnoldii",
+     "check": [
+      "largest",
+      "flower"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ew. Why would you brag about that?",
+   "props": {
+    "who": "ph",
+    "mood": "angry",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and one of the priciest coffees? Pooped out by my civets.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Civet poop* coffee",
+    "at": "pooped",
+    "prop": "coin",
+    "twist": true,
+    "source": {
+     "wiki": "Kopi luwak",
+     "check": [
+      "defecated",
+      "civet"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That's gross. But I kinda respect it.",
+   "props": {
+    "who": "ph",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Indonesia or the Philippines? Comment below!",
+   "props": {
+    "who": "id",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}
