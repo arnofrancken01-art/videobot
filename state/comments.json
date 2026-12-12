@@ -1,46 +1,97 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-11T17:42:04Z",
+ "fetched_at": "2026-12-12T14:41:55Z",
  "videos": [
   {
-   "video_id": "CBvAgqu7Pe4",
-   "title": "India 🇮🇳 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
-   "views": 78,
+   "video_id": "G0rbBgnbIGo",
+   "title": "India 🇮🇳 vs France 🇫🇷: who wins? 3 rounds, real data #shorts",
+   "views": 423,
    "question_posted": false,
-   "question": null,
+   "question": "India or France?",
    "comments": []
   },
   {
-   "video_id": "9MMS5mSg6Go",
-   "title": "In 1993 Japan 🇯🇵 was 16x bigger than India 🇮🇳. Now?",
-   "views": 0,
+   "video_id": "DE3M6wqf9TY",
+   "title": "India 🇮🇳: only 4 countries spend more on their army #shorts",
+   "views": 1007,
    "question_posted": false,
-   "question": "When will India pass Japan?",
-   "comments": []
-  },
-  {
-   "video_id": "zhYH1_lp0bU",
-   "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 3) #shorts",
-   "views": 355,
-   "question_posted": true,
-   "question": "India or Japan?",
+   "question": "Can you name all four?",
    "comments": [
     {
-     "id": "UgyfZ9r37tS3iondqoB4AaABAg",
-     "author": "@supriyabs3476",
-     "text": "🇮🇳",
+     "id": "UgyvEhX8TSmItOa5JkV4AaABAg",
+     "author": "@kysonplays6837",
+     "text": "Germany USA Russia china",
      "answered": false,
      "replies": []
     }
    ]
   },
   {
+   "video_id": "CBvAgqu7Pe4",
+   "title": "India 🇮🇳 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
+   "views": 1305,
+   "question_posted": false,
+   "question": null,
+   "comments": [
+    {
+     "id": "UgwEKFc1_fKBk7NzqAR4AaABAg",
+     "author": "@mdimamhossain345",
+     "text": "There in the wrong place",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "video_id": "9MMS5mSg6Go",
+   "title": "In 1993 Japan 🇯🇵 was 16x bigger than India 🇮🇳. Now?",
+   "views": 1,
+   "question_posted": true,
+   "question": "When will India pass Japan?",
+   "comments": []
+  },
+  {
+   "video_id": "zhYH1_lp0bU",
+   "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 3) #shorts",
+   "views": 994,
+   "question_posted": true,
+   "question": "India or Japan?",
+   "comments": [
+    {
+     "id": "Ugy3T6i8_oF2kaYwg7F4AaABAg",
+     "author": "@ketaamin1",
+     "text": "India",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgyfZ9r37tS3iondqoB4AaABAg",
+     "author": "@supriyabs3476",
+     "text": "🇮🇳",
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team India it is! India grows about 34x more grain than Japan, a huge win. Which round surprised you most?"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "video_id": "rfWW8EOvyuI",
    "title": "Indonesia 🇮🇩: only 13 countries are bigger #shorts",
-   "views": 990,
+   "views": 1095,
    "question_posted": true,
    "question": "Is your country bigger than Indonesia?",
    "comments": [
+    {
+     "id": "UgwJ6nzSaVOpPOf60Dt4AaABAg",
+     "author": "@elihram3048",
+     "text": "Indonesia is bigger then america",
+     "answered": false,
+     "replies": []
+    },
     {
      "id": "UgzSgYrF4jt7EKaqvDl4AaABAg",
      "author": "@crazzyy-c3g",
@@ -74,7 +125,7 @@
   {
    "video_id": "1X0q7SmFdmY",
    "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder? #shorts",
-   "views": 1107,
+   "views": 1217,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -107,7 +158,7 @@
   {
    "video_id": "POWBgHe5XAI",
    "title": "India 🇮🇳 vs Australia 🇦🇺: who wins? 3 rounds, real data #shorts",
-   "views": 714,
+   "views": 1000,
    "question_posted": true,
    "question": "India or Australia?",
    "comments": []
@@ -115,7 +166,7 @@
   {
    "video_id": "Yt6OeQexuyo",
    "title": "India 🇮🇳 is bigger than these 7 countries combined (Part 2) #shorts",
-   "views": 985,
+   "views": 1028,
    "question_posted": true,
    "question": "Does your country fit inside India?",
    "comments": [
@@ -164,7 +215,7 @@
   {
    "video_id": "XMBi3OFWkKA",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
-   "views": 1350,
+   "views": 1387,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -189,39 +240,6 @@
       {
        "author": "@Money_mapped1",
        "text": "Good catch: the title puts Pakistan first, but Bangladesh throws the first punch. So who won it for you?"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "mowafvxSycU",
-   "title": "India 🇮🇳 vs Indonesia 🇮🇩: who wins? 3 rounds, real data #shorts",
-   "views": 1224,
-   "question_posted": true,
-   "question": "India or Indonesia?",
-   "comments": []
-  },
-  {
-   "video_id": "g7pr_bG8dwM",
-   "title": "India 🇮🇳 is bigger than these 7 countries combined #shorts",
-   "views": 1927,
-   "question_posted": true,
-   "question": "Does your country fit inside India?",
-   "comments": [
-    {
-     "id": "Ugw4JS26OrhH1xz3pdp4AaABAg",
-     "author": "@JosephThomas-w4w",
-     "text": "Iam 🇮🇳",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Welcome! France, Spain, Japan, Germany, Poland, Italy and the UK together still fit inside India. Which state are you from?"
-      },
-      {
-       "author": "@ejuejucuen",
-       "text": "I live in india india emoji"
       }
      ]
     }
