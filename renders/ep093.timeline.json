@@ -1,0 +1,577 @@
+{
+ "id": "ep093",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs Philippines \ud83c\uddf5\ud83c\udded: who flexes harder?",
+ "topic": "Indonesia vs Philippines bragging",
+ "headline": "A *34 kg* pearl?",
+ "description": "The Philippines and Indonesia try to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\udde9 or \ud83c\uddf5\ud83c\udded.",
+ "tags": [
+  "indonesia vs philippines",
+  "philippines vs indonesia",
+  "countryballs",
+  "indonesia",
+  "philippines",
+  "pearl of puerto",
+  "rafflesia",
+  "kopi luwak",
+  "funny facts",
+  "country comparison"
+ ],
+ "source": "Wikipedia: Pearl of Puerto, Rafflesia arnoldii, Kopi luwak",
+ "voice": "am_adam",
+ "hashtags": [
+  "indonesiavsphilippines",
+  "countryballs",
+  "indonesia",
+  "philippines"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "ph",
+   "id"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs Filipina \ud83c\uddf5\ud83c\udded: siapa paling pamer?",
+   "description": "Filipina dan Indonesia saling pamer, dengan fakta asli dari Wikipedia. Siapa yang menang? Komentar \ud83c\uddee\ud83c\udde9 atau \ud83c\uddf5\ud83c\udded."
+  },
+  "fil": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs Pilipinas \ud83c\uddf5\ud83c\udded: sino ang mas mayabang?",
+   "description": "Nagpapayabangan ang Pilipinas at Indonesia, gamit ang totoong facts mula sa Wikipedia. Sino ang nanalo? I-comment ang \ud83c\uddee\ud83c\udde9 o \ud83c\uddf5\ud83c\udded."
+  }
+ },
+ "cast": [
+  {
+   "id": "ph",
+   "flag": "ph",
+   "name": "Philippines",
+   "voice": "am_michael",
+   "speed": 1.27
+  },
+  {
+   "id": "id",
+   "flag": "id",
+   "name": "Indonesia",
+   "voice": "am_adam",
+   "speed": 1.27
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Indonesia. My fisherman found a pearl. Thirty-four kilos!",
+   "props": {
+    "who": "ph",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*34 kg* pearl",
+    "at": "thirty",
+    "prop": "trophy",
+    "bubble": "Hey Indonesia. My fisherman found a pearl. 34 kg!",
+    "source": {
+     "wiki": "Pearl of Puerto",
+     "check": [
+      "34 kilograms"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 4.01,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "Indonesia.",
+     "start": 0.16,
+     "end": 0.32
+    },
+    {
+     "word": "My",
+     "start": 0.88,
+     "end": 1.0
+    },
+    {
+     "word": "fisherman",
+     "start": 1.0,
+     "end": 1.32
+    },
+    {
+     "word": "found",
+     "start": 1.32,
+     "end": 1.76
+    },
+    {
+     "word": "a",
+     "start": 1.76,
+     "end": 1.88
+    },
+    {
+     "word": "pearl.",
+     "start": 1.88,
+     "end": 2.08
+    },
+    {
+     "word": "Thirty-four",
+     "start": 2.08,
+     "end": 2.9
+    },
+    {
+     "word": "kilos!",
+     "start": 2.9,
+     "end": 3.84
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? That's heavier than my little brother!",
+   "props": {
+    "who": "id",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 4.11,
+   "end": 6.131,
+   "words": [
+    {
+     "word": "Wait,",
+     "start": 4.08,
+     "end": 4.18
+    },
+    {
+     "word": "what?",
+     "start": 4.24,
+     "end": 4.42
+    },
+    {
+     "word": "That's",
+     "start": 4.9,
+     "end": 5.0
+    },
+    {
+     "word": "heavier",
+     "start": 5.0,
+     "end": 5.18
+    },
+    {
+     "word": "than",
+     "start": 5.18,
+     "end": 5.38
+    },
+    {
+     "word": "my",
+     "start": 5.38,
+     "end": 5.52
+    },
+    {
+     "word": "little",
+     "start": 5.52,
+     "end": 5.62
+    },
+    {
+     "word": "brother!",
+     "start": 5.62,
+     "end": 5.86
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Yep. Sixty-seven centimeters long. Try wearing that.",
+   "props": {
+    "who": "ph",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*67 cm* long",
+    "at": "sixty",
+    "bubble": "Yep. 67 cm long. Try wearing that.",
+    "source": {
+     "wiki": "Pearl of Puerto",
+     "check": [
+      "67 cm"
+     ]
+    }
+   },
+   "start": 6.231,
+   "end": 10.005,
+   "words": [
+    {
+     "word": "Yep.",
+     "start": 6.231,
+     "end": 6.906
+    },
+    {
+     "word": "Sixty-seven",
+     "start": 6.906,
+     "end": 7.58
+    },
+    {
+     "word": "centimeters",
+     "start": 7.58,
+     "end": 8.18
+    },
+    {
+     "word": "long.",
+     "start": 8.18,
+     "end": 8.82
+    },
+    {
+     "word": "Try",
+     "start": 9.26,
+     "end": 9.34
+    },
+    {
+     "word": "wearing",
+     "start": 9.34,
+     "end": 9.6
+    },
+    {
+     "word": "that.",
+     "start": 9.6,
+     "end": 9.88
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. I grow the biggest flower on Earth. Smells like rotting meat.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Biggest* flower on Earth",
+    "at": "biggest",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Rafflesia arnoldii",
+     "check": [
+      "largest",
+      "flower"
+     ]
+    }
+   },
+   "start": 10.105,
+   "end": 13.456,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 10.2,
+     "end": 10.28
+    },
+    {
+     "word": "I",
+     "start": 10.98,
+     "end": 11.04
+    },
+    {
+     "word": "grow",
+     "start": 11.04,
+     "end": 11.22
+    },
+    {
+     "word": "the",
+     "start": 11.22,
+     "end": 11.36
+    },
+    {
+     "word": "biggest",
+     "start": 11.36,
+     "end": 11.56
+    },
+    {
+     "word": "flower",
+     "start": 11.56,
+     "end": 11.78
+    },
+    {
+     "word": "on",
+     "start": 11.78,
+     "end": 12.04
+    },
+    {
+     "word": "Earth.",
+     "start": 12.04,
+     "end": 12.22
+    },
+    {
+     "word": "Smells",
+     "start": 12.62,
+     "end": 12.7
+    },
+    {
+     "word": "like",
+     "start": 12.7,
+     "end": 12.86
+    },
+    {
+     "word": "rotting",
+     "start": 12.86,
+     "end": 13.02
+    },
+    {
+     "word": "meat.",
+     "start": 13.02,
+     "end": 13.3
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ew. Why would you brag about that?",
+   "props": {
+    "who": "ph",
+    "mood": "angry",
+    "react": "smug"
+   },
+   "start": 13.556,
+   "end": 15.71,
+   "words": [
+    {
+     "word": "Ew.",
+     "start": 13.64,
+     "end": 13.78
+    },
+    {
+     "word": "Why",
+     "start": 14.26,
+     "end": 14.46
+    },
+    {
+     "word": "would",
+     "start": 14.46,
+     "end": 14.64
+    },
+    {
+     "word": "you",
+     "start": 14.64,
+     "end": 14.76
+    },
+    {
+     "word": "brag",
+     "start": 14.76,
+     "end": 15.06
+    },
+    {
+     "word": "about",
+     "start": 15.06,
+     "end": 15.32
+    },
+    {
+     "word": "that?",
+     "start": 15.32,
+     "end": 15.58
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and one of the priciest coffees? Pooped out by my civets.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Civet poop* coffee",
+    "at": "pooped",
+    "prop": "coin",
+    "twist": true,
+    "source": {
+     "wiki": "Kopi luwak",
+     "check": [
+      "defecated",
+      "civet"
+     ]
+    }
+   },
+   "start": 15.81,
+   "end": 19.722,
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 15.94,
+     "end": 16.06
+    },
+    {
+     "word": "and",
+     "start": 16.2,
+     "end": 16.46
+    },
+    {
+     "word": "one",
+     "start": 16.46,
+     "end": 16.88
+    },
+    {
+     "word": "of",
+     "start": 16.88,
+     "end": 16.98
+    },
+    {
+     "word": "the",
+     "start": 16.98,
+     "end": 17.06
+    },
+    {
+     "word": "priciest",
+     "start": 17.06,
+     "end": 17.54
+    },
+    {
+     "word": "coffees?",
+     "start": 17.54,
+     "end": 18.04
+    },
+    {
+     "word": "Pooped",
+     "start": 18.04,
+     "end": 18.56
+    },
+    {
+     "word": "out",
+     "start": 18.56,
+     "end": 18.76
+    },
+    {
+     "word": "by",
+     "start": 18.76,
+     "end": 18.92
+    },
+    {
+     "word": "my",
+     "start": 18.92,
+     "end": 19.08
+    },
+    {
+     "word": "civets.",
+     "start": 19.08,
+     "end": 19.44
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That's gross. But I kinda respect it.",
+   "props": {
+    "who": "ph",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 19.822,
+   "end": 22.742,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 19.822,
+     "end": 20.64
+    },
+    {
+     "word": "That's",
+     "start": 20.64,
+     "end": 21.12
+    },
+    {
+     "word": "gross.",
+     "start": 21.12,
+     "end": 21.32
+    },
+    {
+     "word": "But",
+     "start": 21.68,
+     "end": 21.84
+    },
+    {
+     "word": "I",
+     "start": 21.84,
+     "end": 21.9
+    },
+    {
+     "word": "kinda",
+     "start": 21.9,
+     "end": 22.14
+    },
+    {
+     "word": "respect",
+     "start": 22.14,
+     "end": 22.44
+    },
+    {
+     "word": "it.",
+     "start": 22.44,
+     "end": 22.66
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Indonesia or the Philippines? Comment below!",
+   "props": {
+    "who": "id",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 23.142,
+   "end": 26.347,
+   "words": [
+    {
+     "word": "So",
+     "start": 23.18,
+     "end": 23.28
+    },
+    {
+     "word": "who",
+     "start": 23.28,
+     "end": 23.46
+    },
+    {
+     "word": "won?",
+     "start": 23.46,
+     "end": 23.72
+    },
+    {
+     "word": "Indonesia",
+     "start": 24.42,
+     "end": 24.42
+    },
+    {
+     "word": "or",
+     "start": 24.42,
+     "end": 24.8
+    },
+    {
+     "word": "the",
+     "start": 24.8,
+     "end": 24.9
+    },
+    {
+     "word": "Philippines?",
+     "start": 24.9,
+     "end": 25.26
+    },
+    {
+     "word": "Comment",
+     "start": 25.7,
+     "end": 25.78
+    },
+    {
+     "word": "below!",
+     "start": 25.78,
+     "end": 26.14
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 812,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
