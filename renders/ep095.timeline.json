@@ -1,0 +1,525 @@
+{
+ "id": "ep095",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs China \ud83c\udde8\ud83c\uddf3: who wins? (Part 3)",
+ "topic": "India vs China",
+ "headline": "India or *China*?",
+ "description": "India against China, part three: people over 65, unemployment and the number of workers. Real World Bank data (2025). India or China? Comment your flag.",
+ "tags": [
+  "india vs china",
+  "china vs india",
+  "india vs china comparison",
+  "india vs china population",
+  "india china quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "china"
+ ],
+ "source": "World Bank, 2025: people aged 65+ (China 209.7 million, India 108.0 million; share of population x total population), unemployment (India 4.2%, China 4.6%), labour force (China 768.1 million, India 617.6 million), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "china",
+  "indiavschina",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "cn"
+  ],
+  "vs": true,
+  "badge": "PART 3"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091a\u0940\u0928 \ud83c\udde8\ud83c\uddf3: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092d\u093e\u0917 3)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u091a\u0940\u0928: 65 \u0938\u0947 \u090a\u092a\u0930 \u0915\u0947 \u0932\u094b\u0917, \u092c\u0947\u0930\u094b\u091c\u093c\u0917\u093e\u0930\u0940 \u0914\u0930 \u0915\u093e\u092e\u0917\u093e\u0930\u094b\u0902 \u0915\u0940 \u0938\u0902\u0916\u094d\u092f\u093e\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947 2025\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or China. Who has more people over sixty-five?",
+   "props": {
+    "question": "More people over 65?",
+    "format": {
+     "suffix": "M"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 108
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 210
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.841,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "or",
+     "start": 0.26,
+     "end": 0.44
+    },
+    {
+     "word": "China.",
+     "start": 0.44,
+     "end": 0.64
+    },
+    {
+     "word": "Who",
+     "start": 1.12,
+     "end": 1.18
+    },
+    {
+     "word": "has",
+     "start": 1.18,
+     "end": 1.3
+    },
+    {
+     "word": "more",
+     "start": 1.3,
+     "end": 1.46
+    },
+    {
+     "word": "people",
+     "start": 1.46,
+     "end": 1.68
+    },
+    {
+     "word": "over",
+     "start": 1.68,
+     "end": 1.92
+    },
+    {
+     "word": "sixty-five?",
+     "start": 1.92,
+     "end": 4.14
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "China. Two hundred ten million. Almost double. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.501,
+   "end": 8.061,
+   "words": [
+    {
+     "word": "China.",
+     "start": 4.14,
+     "end": 4.66
+    },
+    {
+     "word": "Two",
+     "start": 4.66,
+     "end": 4.9
+    },
+    {
+     "word": "hundred",
+     "start": 4.9,
+     "end": 5.14
+    },
+    {
+     "word": "ten",
+     "start": 5.14,
+     "end": 5.38
+    },
+    {
+     "word": "million.",
+     "start": 5.38,
+     "end": 5.68
+    },
+    {
+     "word": "Almost",
+     "start": 6.18,
+     "end": 6.34
+    },
+    {
+     "word": "double.",
+     "start": 6.34,
+     "end": 6.58
+    },
+    {
+     "word": "But",
+     "start": 7.0,
+     "end": 7.02
+    },
+    {
+     "word": "round",
+     "start": 7.02,
+     "end": 7.18
+    },
+    {
+     "word": "two",
+     "start": 7.18,
+     "end": 7.46
+    },
+    {
+     "word": "flips",
+     "start": 7.46,
+     "end": 7.72
+    },
+    {
+     "word": "it.",
+     "start": 7.72,
+     "end": 7.94
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or China. Who has fewer people out of work?",
+   "props": {
+    "question": "Lower unemployment?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "pick": "lower",
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 4.2
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 4.6
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.121,
+   "end": 12.189,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.2,
+     "end": 8.24
+    },
+    {
+     "word": "two.",
+     "start": 8.24,
+     "end": 8.64
+    },
+    {
+     "word": "India",
+     "start": 9.32,
+     "end": 9.32
+    },
+    {
+     "word": "or",
+     "start": 9.32,
+     "end": 9.6
+    },
+    {
+     "word": "China.",
+     "start": 9.6,
+     "end": 9.86
+    },
+    {
+     "word": "Who",
+     "start": 10.48,
+     "end": 10.52
+    },
+    {
+     "word": "has",
+     "start": 10.52,
+     "end": 10.72
+    },
+    {
+     "word": "fewer",
+     "start": 10.72,
+     "end": 10.92
+    },
+    {
+     "word": "people",
+     "start": 10.92,
+     "end": 11.34
+    },
+    {
+     "word": "out",
+     "start": 11.34,
+     "end": 11.56
+    },
+    {
+     "word": "of",
+     "start": 11.56,
+     "end": 11.66
+    },
+    {
+     "word": "work?",
+     "start": 11.66,
+     "end": 11.88
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Four point two percent. China has four point six.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.849,
+   "end": 16.579,
+   "words": [
+    {
+     "word": "India.",
+     "start": 13.56,
+     "end": 14.08
+    },
+    {
+     "word": "Four",
+     "start": 14.08,
+     "end": 14.34
+    },
+    {
+     "word": "point",
+     "start": 14.34,
+     "end": 14.6
+    },
+    {
+     "word": "two",
+     "start": 14.6,
+     "end": 14.86
+    },
+    {
+     "word": "percent.",
+     "start": 14.86,
+     "end": 15.12
+    },
+    {
+     "word": "China",
+     "start": 15.12,
+     "end": 15.4
+    },
+    {
+     "word": "has",
+     "start": 15.4,
+     "end": 15.7
+    },
+    {
+     "word": "four",
+     "start": 15.7,
+     "end": 16.005
+    },
+    {
+     "word": "point",
+     "start": 16.005,
+     "end": 16.31
+    },
+    {
+     "word": "six.",
+     "start": 16.31,
+     "end": 16.615
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India has more people. But who has more workers? India or China?",
+   "props": {
+    "question": "Who has more workers?",
+    "format": {
+     "suffix": "M"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 618
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 768
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 16.639,
+   "end": 20.744,
+   "words": [
+    {
+     "word": "Final",
+     "start": 16.615,
+     "end": 16.92
+    },
+    {
+     "word": "round.",
+     "start": 16.92,
+     "end": 17.06
+    },
+    {
+     "word": "India",
+     "start": 17.62,
+     "end": 17.62
+    },
+    {
+     "word": "has",
+     "start": 17.62,
+     "end": 17.88
+    },
+    {
+     "word": "more",
+     "start": 17.88,
+     "end": 18.04
+    },
+    {
+     "word": "people.",
+     "start": 18.04,
+     "end": 18.34
+    },
+    {
+     "word": "But",
+     "start": 18.72,
+     "end": 18.72
+    },
+    {
+     "word": "who",
+     "start": 18.72,
+     "end": 18.86
+    },
+    {
+     "word": "has",
+     "start": 18.86,
+     "end": 19.0
+    },
+    {
+     "word": "more",
+     "start": 19.0,
+     "end": 19.16
+    },
+    {
+     "word": "workers?",
+     "start": 19.16,
+     "end": 19.42
+    },
+    {
+     "word": "India",
+     "start": 19.76,
+     "end": 19.88
+    },
+    {
+     "word": "or",
+     "start": 19.88,
+     "end": 20.2
+    },
+    {
+     "word": "China?",
+     "start": 20.2,
+     "end": 20.4
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "China. One hundred fifty million more workers.",
+   "props": {
+    "reveal": true
+   },
+   "start": 22.604,
+   "end": 25.297,
+   "words": [
+    {
+     "word": "China.",
+     "start": 22.2,
+     "end": 22.72
+    },
+    {
+     "word": "One",
+     "start": 22.72,
+     "end": 23.06
+    },
+    {
+     "word": "hundred",
+     "start": 23.06,
+     "end": 23.4
+    },
+    {
+     "word": "fifty",
+     "start": 23.4,
+     "end": 23.74
+    },
+    {
+     "word": "million",
+     "start": 23.74,
+     "end": 24.24
+    },
+    {
+     "word": "more",
+     "start": 24.24,
+     "end": 24.6
+    },
+    {
+     "word": "workers.",
+     "start": 24.6,
+     "end": 24.88
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or China? Comment your flag.",
+   "props": {},
+   "start": 25.357,
+   "end": 27.135,
+   "words": [
+    {
+     "word": "India",
+     "start": 25.38,
+     "end": 25.52
+    },
+    {
+     "word": "or",
+     "start": 25.52,
+     "end": 25.78
+    },
+    {
+     "word": "China?",
+     "start": 25.78,
+     "end": 26.02
+    },
+    {
+     "word": "Comment",
+     "start": 26.44,
+     "end": 26.52
+    },
+    {
+     "word": "your",
+     "start": 26.52,
+     "end": 26.72
+    },
+    {
+     "word": "flag.",
+     "start": 26.72,
+     "end": 26.9
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 834,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
