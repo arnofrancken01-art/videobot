@@ -1,0 +1,37 @@
+{
+ "id": "ep096",
+ "title": "India 🇮🇳 vs Japan 🇯🇵: who flexes harder?",
+ "topic": "India vs Japan bragging",
+ "headline": "*1,400* years old?",
+ "description": "Japan and India try to out-brag each other, with real facts. Every fact checked on Wikipedia and the World Bank. Who won? Comment 🇮🇳 or 🇯🇵.",
+ "tags": ["india vs japan", "japan vs india", "countryballs", "india", "japan", "shinkansen", "chenab bridge", "kongo gumi", "funny facts"],
+ "source": "Wikipedia: Kongō Gumi, Shinkansen, Chenab Rail Bridge, India; World Bank population 2025 (India 1,463,865,525; Japan 123,366,734: 11.9x)",
+ "voice": "bm_george",
+ "hashtags": ["indiavsjapan", "countryballs", "india", "japan"],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "backdrop": "sky",
+ "cover": {"badge": "ALL TRUE", "flags": ["jp", "in"], "vs": true},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs जापान 🇯🇵: कौन ज़्यादा शेखी मारता है?",
+   "description": "जापान और भारत एक-दूसरे से बढ़कर शेखी मारते हैं, असली तथ्यों के साथ। कौन जीता? 🇮🇳 या 🇯🇵 कमेंट करें।"
+  }
+ },
+ "cast": [
+  {"id": "jp", "flag": "jp", "name": "Japan", "voice": "bm_george", "speed": 1.27},
+  {"id": "in", "flag": "in", "name": "India", "voice": "am_puck", "speed": 1.27}
+ ],
+ "segments": [
+  {"scene": "chat", "text": "Hey India. One of my companies ran for fourteen hundred years.", "props": {"who": "jp", "mood": "smug", "react": "shocked", "big": "*1,400* years", "at": "fourteen", "prop": "trophy", "bubble": "Hey India. One of my companies ran for 1,400 years.", "source": {"wiki": "Kongō Gumi", "check": ["1,400", "family-owned"]}}},
+  {"scene": "chat", "text": "Wait, what? Fourteen hundred? That's older than most countries!", "props": {"who": "in", "mood": "shocked", "react": "smug", "bubble": "Wait, what? 1,400? That's older than most countries!"}},
+  {"scene": "chat", "text": "Yep. And my bullet trains? Late by twenty-four seconds. On average.", "props": {"who": "jp", "mood": "smug", "react": "sad", "big": "*24 s* late", "at": "twenty", "bubble": "Yep. And my bullet trains? Late by 24 seconds. On average.", "source": {"wiki": "Shinkansen", "check": ["average delay", "24 seconds"]}}},
+  {"scene": "chat", "text": "Okay. But my train bridge is taller than the Eiffel Tower.", "props": {"who": "in", "mood": "smug", "react": "shocked", "big": "*359 m* high", "at": "taller", "bubble": "Okay. But my train bridge is taller than the Eiffel Tower.", "source": {"wiki": "Chenab Rail Bridge", "check": ["359", "highest rail bridge"]}}},
+  {"scene": "chat", "text": "A train. Higher than the Eiffel Tower? That's insane!", "props": {"who": "jp", "mood": "shocked", "react": "smug"}},
+  {"scene": "chat", "text": "Oh, and I have almost twelve times more people than you.", "props": {"who": "in", "mood": "smug", "react": "shocked", "big": "*12x* more people", "at": "twelve", "prop": "cricket", "twist": true, "bubble": "Oh, and I have almost 12x more people than you.", "source": {"wiki": "India", "check": ["most populous"]}}},
+  {"scene": "chat", "text": "Ugh. Fine. But my trains still leave on time.", "props": {"who": "jp", "mood": "sad", "react": "happy"}},
+  {"scene": "chat", "text": "So who won? India or Japan? Comment below!", "props": {"who": "in", "mood": "happy", "react": "angry", "big": "Who *won*?", "at": "who"}}
+ ],
+ "gap": 0.1
+}

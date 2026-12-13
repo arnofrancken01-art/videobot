@@ -1,0 +1,31 @@
+{
+ "id": "ep094",
+ "title": "India 🇮🇳 is bigger than the rest of South Asia combined",
+ "topic": "True size: South Asia",
+ "headline": "South Asia fits in *India*",
+ "description": "Pakistan, Afghanistan, Nepal, Bangladesh, Sri Lanka and Bhutan, all inside India at true size, and there is still room left (even the Maldives fit). Real World Bank land area data for 2024. Where is your flag? Comment it.",
+ "tags": ["india true size", "south asia map", "india vs pakistan size", "how big is india", "india vs south asia", "true size map", "country size comparison", "india", "pakistan", "bangladesh"],
+ "source": "World Bank, land area in square kilometers (2024): India 2,973,190; Pakistan 770,880; Afghanistan 652,230; Nepal 143,350; Bangladesh 130,170; Sri Lanka 61,860; Bhutan 38,140; Maldives 298 (together 1,796,928), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "southasia", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["in"], "badge": "TRUE SIZE"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 बाकी पूरे दक्षिण एशिया से बड़ा है",
+   "description": "पाकिस्तान, अफ़ग़ानिस्तान, नेपाल, बांग्लादेश, श्रीलंका और भूटान, सब भारत के अंदर असली आकार में, फिर भी जगह बाकी। वर्ल्ड बैंक 2024। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "The rest of South Asia fits inside India. Watch.", "props": {"title": "True size: India", "base": {"flag": "in", "label": "India"}}},
+  {"scene": "truesize", "text": "Pakistan.", "props": {"item": {"flag": "pk", "label": "Pakistan"}, "at": "pakistan"}},
+  {"scene": "truesize", "text": "Afghanistan.", "props": {"item": {"flag": "af", "label": "Afghanistan"}, "at": "afghanistan"}},
+  {"scene": "truesize", "text": "Nepal.", "props": {"item": {"flag": "np", "label": "Nepal"}, "at": "nepal"}},
+  {"scene": "truesize", "text": "Bangladesh.", "props": {"item": {"flag": "bd", "label": "Bangladesh"}, "at": "bangladesh"}},
+  {"scene": "truesize", "text": "Sri Lanka.", "props": {"item": {"flag": "lk", "label": "Sri Lanka"}, "at": "sri"}},
+  {"scene": "truesize", "text": "And Bhutan. India still has room.", "props": {"item": {"flag": "bt", "label": "Bhutan"}, "at": "bhutan"}},
+  {"scene": "outro", "text": "Where is your flag on this map?", "props": {}}
+ ]
+}

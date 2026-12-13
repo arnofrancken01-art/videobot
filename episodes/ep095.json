@@ -1,0 +1,143 @@
+{
+ "id": "ep095",
+ "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 3)",
+ "topic": "India vs China",
+ "headline": "India or *China*?",
+ "description": "India against China, part three: people over 65, unemployment and the number of workers. Real World Bank data (2025). India or China? Comment your flag.",
+ "tags": [
+  "india vs china",
+  "china vs india",
+  "india vs china comparison",
+  "india vs china population",
+  "india china quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "china"
+ ],
+ "source": "World Bank, 2025: people aged 65+ (China 209.7 million, India 108.0 million; share of population x total population), unemployment (India 4.2%, China 4.6%), labour force (China 768.1 million, India 617.6 million), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "china",
+  "indiavschina",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "cn"
+  ],
+  "vs": true,
+  "badge": "PART 3"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs चीन 🇨🇳: कौन जीतेगा? (भाग 3)",
+   "description": "भारत या चीन: 65 से ऊपर के लोग, बेरोज़गारी और कामगारों की संख्या। असली वर्ल्ड बैंक आंकड़े 2025। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or China. Who has more people over sixty-five?",
+   "props": {
+    "question": "More people over 65?",
+    "format": {
+     "suffix": "M"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 108
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 210
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "China. Two hundred ten million. Almost double. But round two flips it.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or China. Who has fewer people out of work?",
+   "props": {
+    "question": "Lower unemployment?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "pick": "lower",
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 4.2
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 4.6
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Four point two percent. China has four point six.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India has more people. But who has more workers? India or China?",
+   "props": {
+    "question": "Who has more workers?",
+    "format": {
+     "suffix": "M"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 618
+     },
+     {
+      "label": "China",
+      "flag": "cn",
+      "value": 768
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "China. One hundred fifty million more workers.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or China? Comment your flag.",
+   "props": {}
+  }
+ ]
+}
