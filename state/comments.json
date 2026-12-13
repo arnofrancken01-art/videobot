@@ -1,11 +1,27 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-12T17:42:05Z",
+ "fetched_at": "2026-12-13T14:41:57Z",
  "videos": [
+  {
+   "video_id": "v8ecbLdK2yA",
+   "title": "India 🇮🇳 is bigger than the rest of South Asia combined #shorts",
+   "views": 1146,
+   "question_posted": false,
+   "question": "Where is your flag on this map?",
+   "comments": [
+    {
+     "id": "UgwY1VUdGeBJ4PnfVbF4AaABAg",
+     "author": "@AdityaJogdeo",
+     "text": "Wrong map..",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
   {
    "video_id": "gcUSseKPQFw",
    "title": "Indonesia 🇮🇩 vs Philippines 🇵🇭: who flexes harder? #shorts",
-   "views": 265,
+   "views": 900,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -13,7 +29,7 @@
   {
    "video_id": "G0rbBgnbIGo",
    "title": "India 🇮🇳 vs France 🇫🇷: who wins? 3 rounds, real data #shorts",
-   "views": 944,
+   "views": 970,
    "question_posted": true,
    "question": "India or France?",
    "comments": []
@@ -21,7 +37,7 @@
   {
    "video_id": "DE3M6wqf9TY",
    "title": "India 🇮🇳: only 4 countries spend more on their army #shorts",
-   "views": 1068,
+   "views": 1250,
    "question_posted": true,
    "question": "Can you name all four?",
    "comments": [
@@ -42,7 +58,7 @@
   {
    "video_id": "CBvAgqu7Pe4",
    "title": "India 🇮🇳 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
-   "views": 1290,
+   "views": 1461,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -71,7 +87,7 @@
   {
    "video_id": "zhYH1_lp0bU",
    "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 3) #shorts",
-   "views": 1005,
+   "views": 1045,
    "question_posted": true,
    "question": "India or Japan?",
    "comments": [
@@ -104,7 +120,7 @@
   {
    "video_id": "rfWW8EOvyuI",
    "title": "Indonesia 🇮🇩: only 13 countries are bigger #shorts",
-   "views": 1097,
+   "views": 1157,
    "question_posted": true,
    "question": "Is your country bigger than Indonesia?",
    "comments": [
@@ -153,7 +169,7 @@
   {
    "video_id": "1X0q7SmFdmY",
    "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder? #shorts",
-   "views": 1232,
+   "views": 1249,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -178,63 +194,6 @@
       {
        "author": "@Money_mapped1",
        "text": "Another vote for Malaysia! 🇲🇾 What made you pick it: the money or something else?"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "POWBgHe5XAI",
-   "title": "India 🇮🇳 vs Australia 🇦🇺: who wins? 3 rounds, real data #shorts",
-   "views": 1008,
-   "question_posted": true,
-   "question": "India or Australia?",
-   "comments": []
-  },
-  {
-   "video_id": "Yt6OeQexuyo",
-   "title": "India 🇮🇳 is bigger than these 7 countries combined (Part 2) #shorts",
-   "views": 1030,
-   "question_posted": true,
-   "question": "Does your country fit inside India?",
-   "comments": [
-    {
-     "id": "Ugwc-UZuhvBEeQYfScl4AaABAg",
-     "author": "@MannAli-g6v",
-     "text": "100/100%",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Love the confidence! Which country should we squeeze into India next?"
-      }
-     ]
-    },
-    {
-     "id": "UgwHvlv3_IQELrxI9xh4AaABAg",
-     "author": "@Pandominium",
-     "text": "With overlap. More like 2-3😊",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Fair point on the shapes 😄 By land area they do fit: the 7 add up to 2.93M km² vs India's 2.97M. Where are you watching from?"
-      }
-     ]
-    },
-    {
-     "id": "Ugy1tlC33ZRB0jp71tZ4AaABAg",
-     "author": "@bhagwati108",
-     "text": "India map??",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "That outline is India at true size, 2.97M km² of land (World Bank). Which country would you like to see next to it?"
-      },
-      {
-       "author": "@bhagwati108",
-       "text": "@Money_mapped1 no worries references may varry"
       }
      ]
     }
