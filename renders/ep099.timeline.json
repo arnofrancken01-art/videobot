@@ -1,0 +1,553 @@
+{
+ "id": "ep099",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs USA \ud83c\uddfa\ud83c\uddf8: who flexes harder?",
+ "topic": "India vs USA bragging",
+ "headline": "*12* on the Moon?",
+ "description": "America and India try to out-brag each other, with real facts. Every fact checked on Wikipedia and the World Bank. Who won? Comment \ud83c\uddee\ud83c\uddf3 or \ud83c\uddfa\ud83c\uddf8.",
+ "tags": [
+  "india vs usa",
+  "usa vs india",
+  "india vs america",
+  "countryballs",
+  "india",
+  "usa",
+  "chandrayaan 3",
+  "apollo",
+  "moon landing",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Apollo program (twelve people walked on the Moon), Chandrayaan-3 (first soft landing near the lunar south pole), India; World Bank population 2025 (India 1,463,865,525; USA 341,784,857: 4.3x)",
+ "voice": "am_michael",
+ "hashtags": [
+  "indiavsusa",
+  "countryballs",
+  "india",
+  "usa"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "backdrop": "sky",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "us",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u0905\u092e\u0947\u0930\u093f\u0915\u093e \ud83c\uddfa\ud83c\uddf8: \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u093e \u0939\u0948?",
+   "description": "\u0905\u092e\u0947\u0930\u093f\u0915\u093e \u0914\u0930 \u092d\u093e\u0930\u0924 \u090f\u0915-\u0926\u0942\u0938\u0930\u0947 \u0938\u0947 \u092c\u0922\u093c\u0915\u0930 \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u0947 \u0939\u0948\u0902, \u0905\u0938\u0932\u0940 \u0924\u0925\u094d\u092f\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925\u0964 \u0915\u094c\u0928 \u091c\u0940\u0924\u093e? \ud83c\uddee\ud83c\uddf3 \u092f\u093e \ud83c\uddfa\ud83c\uddf8 \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "cast": [
+  {
+   "id": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "am_michael",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.27
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. I put twelve people on the Moon. Twelve.",
+   "props": {
+    "who": "us",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*12* on the Moon",
+    "at": "twelve",
+    "prop": "trophy",
+    "bubble": "Hey India. I put 12 people on the Moon. Twelve.",
+    "source": {
+     "wiki": "Apollo program",
+     "check": [
+      "twelve people",
+      "walked on the Moon"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 3.355,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "India.",
+     "start": 0.28,
+     "end": 0.44
+    },
+    {
+     "word": "I",
+     "start": 0.74,
+     "end": 1.02
+    },
+    {
+     "word": "put",
+     "start": 1.02,
+     "end": 1.16
+    },
+    {
+     "word": "twelve",
+     "start": 1.16,
+     "end": 1.42
+    },
+    {
+     "word": "people",
+     "start": 1.42,
+     "end": 1.74
+    },
+    {
+     "word": "on",
+     "start": 1.74,
+     "end": 1.96
+    },
+    {
+     "word": "the",
+     "start": 1.96,
+     "end": 2.06
+    },
+    {
+     "word": "Moon.",
+     "start": 2.06,
+     "end": 2.24
+    },
+    {
+     "word": "Twelve.",
+     "start": 2.24,
+     "end": 3.18
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, twelve? Okay. That's actually cool.",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug",
+    "bubble": "Wait, 12? Okay. That's actually cool."
+   },
+   "start": 3.455,
+   "end": 5.85,
+   "words": [
+    {
+     "word": "Wait,",
+     "start": 3.18,
+     "end": 3.98
+    },
+    {
+     "word": "twelve?",
+     "start": 3.98,
+     "end": 4.66
+    },
+    {
+     "word": "Okay.",
+     "start": 4.66,
+     "end": 4.88
+    },
+    {
+     "word": "That's",
+     "start": 4.88,
+     "end": 5.18
+    },
+    {
+     "word": "actually",
+     "start": 5.18,
+     "end": 5.4
+    },
+    {
+     "word": "cool.",
+     "start": 5.4,
+     "end": 5.6
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "I know. Nobody else has done it. Not even close.",
+   "props": {
+    "who": "us",
+    "mood": "smug",
+    "react": "sad"
+   },
+   "start": 5.95,
+   "end": 9.148,
+   "words": [
+    {
+     "word": "I",
+     "start": 5.6,
+     "end": 6.04
+    },
+    {
+     "word": "know.",
+     "start": 6.04,
+     "end": 6.28
+    },
+    {
+     "word": "Nobody",
+     "start": 6.28,
+     "end": 7.12
+    },
+    {
+     "word": "else",
+     "start": 7.12,
+     "end": 7.36
+    },
+    {
+     "word": "has",
+     "start": 7.36,
+     "end": 7.52
+    },
+    {
+     "word": "done",
+     "start": 7.52,
+     "end": 7.76
+    },
+    {
+     "word": "it.",
+     "start": 7.76,
+     "end": 7.9
+    },
+    {
+     "word": "Not",
+     "start": 7.9,
+     "end": 8.22
+    },
+    {
+     "word": "even",
+     "start": 8.22,
+     "end": 8.46
+    },
+    {
+     "word": "close.",
+     "start": 8.46,
+     "end": 8.8
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. But I was the first to land near its south pole.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*1st* at south pole",
+    "at": "first",
+    "prop": "trophy",
+    "bubble": "Cute. But I was the first to land near its south pole.",
+    "source": {
+     "wiki": "Chandrayaan-3",
+     "check": [
+      "first in human history",
+      "south pole"
+     ]
+    }
+   },
+   "start": 9.248,
+   "end": 12.336,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 8.8,
+     "end": 9.42
+    },
+    {
+     "word": "But",
+     "start": 9.42,
+     "end": 10.2
+    },
+    {
+     "word": "I",
+     "start": 10.2,
+     "end": 10.34
+    },
+    {
+     "word": "was",
+     "start": 10.34,
+     "end": 10.48
+    },
+    {
+     "word": "the",
+     "start": 10.48,
+     "end": 10.6
+    },
+    {
+     "word": "first",
+     "start": 10.6,
+     "end": 10.82
+    },
+    {
+     "word": "to",
+     "start": 10.82,
+     "end": 11.04
+    },
+    {
+     "word": "land",
+     "start": 11.04,
+     "end": 11.24
+    },
+    {
+     "word": "near",
+     "start": 11.24,
+     "end": 11.46
+    },
+    {
+     "word": "its",
+     "start": 11.46,
+     "end": 11.58
+    },
+    {
+     "word": "south",
+     "start": 11.58,
+     "end": 11.82
+    },
+    {
+     "word": "pole.",
+     "start": 11.82,
+     "end": 12.14
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? The south pole? Before me?",
+   "props": {
+    "who": "us",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 12.436,
+   "end": 15.561,
+   "words": [
+    {
+     "word": "Wait,",
+     "start": 12.14,
+     "end": 12.52
+    },
+    {
+     "word": "what?",
+     "start": 12.52,
+     "end": 13.08
+    },
+    {
+     "word": "The",
+     "start": 13.08,
+     "end": 13.84
+    },
+    {
+     "word": "south",
+     "start": 13.84,
+     "end": 14.16
+    },
+    {
+     "word": "pole?",
+     "start": 14.16,
+     "end": 14.5
+    },
+    {
+     "word": "Before",
+     "start": 14.5,
+     "end": 15.18
+    },
+    {
+     "word": "me?",
+     "start": 15.18,
+     "end": 15.42
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and I have four times more people than you.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*4x* more people",
+    "at": "four",
+    "prop": "cricket",
+    "twist": true,
+    "bubble": "Oh, and I have 4x more people than you.",
+    "source": {
+     "wiki": "India",
+     "check": [
+      "most populous"
+     ]
+    }
+   },
+   "start": 15.661,
+   "end": 18.634,
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 15.42,
+     "end": 15.78
+    },
+    {
+     "word": "and",
+     "start": 16.1,
+     "end": 16.28
+    },
+    {
+     "word": "I",
+     "start": 16.28,
+     "end": 16.46
+    },
+    {
+     "word": "have",
+     "start": 16.46,
+     "end": 16.62
+    },
+    {
+     "word": "four",
+     "start": 16.62,
+     "end": 16.9
+    },
+    {
+     "word": "times",
+     "start": 16.9,
+     "end": 17.38
+    },
+    {
+     "word": "more",
+     "start": 17.38,
+     "end": 17.66
+    },
+    {
+     "word": "people",
+     "start": 17.66,
+     "end": 17.92
+    },
+    {
+     "word": "than",
+     "start": 17.92,
+     "end": 18.26
+    },
+    {
+     "word": "you.",
+     "start": 18.26,
+     "end": 18.46
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. That one hurts.",
+   "props": {
+    "who": "us",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 18.734,
+   "end": 20.903,
+   "words": [
+    {
+     "word": "Ugh.",
+     "start": 18.734,
+     "end": 18.46
+    },
+    {
+     "word": "Fine.",
+     "start": 18.46,
+     "end": 19.22
+    },
+    {
+     "word": "That",
+     "start": 19.22,
+     "end": 20.16
+    },
+    {
+     "word": "one",
+     "start": 20.16,
+     "end": 20.38
+    },
+    {
+     "word": "hurts.",
+     "start": 20.38,
+     "end": 20.6
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or the USA? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 21.303,
+   "end": 24.415,
+   "words": [
+    {
+     "word": "So",
+     "start": 20.94,
+     "end": 21.46
+    },
+    {
+     "word": "who",
+     "start": 21.46,
+     "end": 21.6
+    },
+    {
+     "word": "won?",
+     "start": 21.6,
+     "end": 21.86
+    },
+    {
+     "word": "India",
+     "start": 21.86,
+     "end": 22.42
+    },
+    {
+     "word": "or",
+     "start": 22.42,
+     "end": 22.86
+    },
+    {
+     "word": "the",
+     "start": 22.86,
+     "end": 22.98
+    },
+    {
+     "word": "USA?",
+     "start": 22.98,
+     "end": 23.22
+    },
+    {
+     "word": "Comment",
+     "start": 23.22,
+     "end": 23.8
+    },
+    {
+     "word": "below!",
+     "start": 23.8,
+     "end": 24.16
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 754,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
