@@ -1,0 +1,143 @@
+{
+ "id": "ep098",
+ "title": "India 🇮🇳 vs South Korea 🇰🇷: who wins? 3 rounds, real data",
+ "topic": "India vs South Korea",
+ "headline": "India or *Korea*?",
+ "description": "India against South Korea in three rounds: exports, how long people live and babies per woman. Real World Bank data (2024-2025). India or Korea? Comment your flag.",
+ "tags": [
+  "india vs south korea",
+  "south korea vs india",
+  "india vs korea",
+  "india vs korea comparison",
+  "india korea quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "south korea"
+ ],
+ "source": "World Bank: exports of goods and services 2025 (India $880.7B, South Korea $856.9B), life expectancy 2024 (South Korea 83.6, India 72.2 years), births per woman 2024 (India 1.96, South Korea 0.75; lowest of any country, only Macao lower), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "southkorea",
+  "indiavskorea",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "kr"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs दक्षिण कोरिया 🇰🇷: कौन जीतेगा? 3 राउंड",
+   "description": "भारत या दक्षिण कोरिया: निर्यात, उम्र और प्रति महिला बच्चे। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or South Korea. Who sells more to the world?",
+   "props": {
+    "question": "Who exports more?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 881
+     },
+     {
+      "label": "South Korea",
+      "flag": "kr",
+      "value": 857
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By twenty-four billion dollars. But round two flips it.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or South Korea. Who lives longer?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "South Korea",
+      "flag": "kr",
+      "value": 83.6
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "South Korea. Over eleven years longer.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or South Korea. More babies per woman?",
+   "props": {
+    "question": "More babies per woman?",
+    "format": {
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 1.96
+     },
+     {
+      "label": "South Korea",
+      "flag": "kr",
+      "value": 0.75
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. South Korea has the fewest babies of any country.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or South Korea? Comment your flag.",
+   "props": {}
+  }
+ ]
+}

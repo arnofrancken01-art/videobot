@@ -1,0 +1,172 @@
+{
+ "id": "ep099",
+ "title": "India 🇮🇳 vs USA 🇺🇸: who flexes harder?",
+ "topic": "India vs USA bragging",
+ "headline": "*12* on the Moon?",
+ "description": "America and India try to out-brag each other, with real facts. Every fact checked on Wikipedia and the World Bank. Who won? Comment 🇮🇳 or 🇺🇸.",
+ "tags": [
+  "india vs usa",
+  "usa vs india",
+  "india vs america",
+  "countryballs",
+  "india",
+  "usa",
+  "chandrayaan 3",
+  "apollo",
+  "moon landing",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Apollo program (twelve people walked on the Moon), Chandrayaan-3 (first soft landing near the lunar south pole), India; World Bank population 2025 (India 1,463,865,525; USA 341,784,857: 4.3x)",
+ "voice": "am_michael",
+ "hashtags": [
+  "indiavsusa",
+  "countryballs",
+  "india",
+  "usa"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "backdrop": "sky",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "us",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs अमेरिका 🇺🇸: कौन ज़्यादा शेखी मारता है?",
+   "description": "अमेरिका और भारत एक-दूसरे से बढ़कर शेखी मारते हैं, असली तथ्यों के साथ। कौन जीता? 🇮🇳 या 🇺🇸 कमेंट करें।"
+  }
+ },
+ "cast": [
+  {
+   "id": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "am_michael",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. I put twelve people on the Moon. Twelve.",
+   "props": {
+    "who": "us",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*12* on the Moon",
+    "at": "twelve",
+    "prop": "trophy",
+    "bubble": "Hey India. I put 12 people on the Moon. Twelve.",
+    "source": {
+     "wiki": "Apollo program",
+     "check": [
+      "twelve people",
+      "walked on the Moon"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, twelve? Okay. That's actually cool.",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug",
+    "bubble": "Wait, 12? Okay. That's actually cool."
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "I know. Nobody else has done it. Not even close.",
+   "props": {
+    "who": "us",
+    "mood": "smug",
+    "react": "sad"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. But I was the first to land near its south pole.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*1st* at south pole",
+    "at": "first",
+    "prop": "trophy",
+    "bubble": "Cute. But I was the first to land near its south pole.",
+    "source": {
+     "wiki": "Chandrayaan-3",
+     "check": [
+      "first in human history",
+      "south pole"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? The south pole? Before me?",
+   "props": {
+    "who": "us",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and I have four times more people than you.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*4x* more people",
+    "at": "four",
+    "prop": "cricket",
+    "twist": true,
+    "bubble": "Oh, and I have 4x more people than you.",
+    "source": {
+     "wiki": "India",
+     "check": [
+      "most populous"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. That one hurts.",
+   "props": {
+    "who": "us",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or the USA? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}
