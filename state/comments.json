@@ -1,50 +1,68 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-14T14:42:03Z",
+ "fetched_at": "2026-12-14T17:42:57Z",
  "videos": [
+  {
+   "video_id": "pGiK_bC5P5g",
+   "title": "India 🇮🇳 vs USA 🇺🇸: who flexes harder? #shorts",
+   "views": 52,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "SQeSxFGUi78",
    "title": "India 🇮🇳 vs South Korea 🇰🇷: who wins? 3 rounds, real data #shorts",
-   "views": 68,
-   "question_posted": false,
+   "views": 398,
+   "question_posted": true,
    "question": "India or South Korea?",
    "comments": []
   },
   {
    "video_id": "v-s9sP9UeIo",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 3) #shorts",
-   "views": 447,
-   "question_posted": false,
+   "views": 930,
+   "question_posted": true,
    "question": "India or China?",
    "comments": []
   },
   {
    "video_id": "Clp9Vcj_aqw",
    "title": "India 🇮🇳: only 2 countries have a bigger economy (PPP) #shorts",
-   "views": 963,
-   "question_posted": false,
+   "views": 977,
+   "question_posted": true,
    "question": "Which two beat India?",
    "comments": [
     {
      "id": "UgzcqT4dhc32qArmDJV4AaABAg",
      "author": "@ApiwatSuboonma",
      "text": "United States of America and China",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Spot on! China ($41.3T) and the USA ($30.8T) are the only two ahead of India's $17.2T, adjusted for prices 🎯 Where are you watching from?"
+      }
+     ]
     },
     {
      "id": "UgwJDpesmAnJfMMmEvR4AaABAg",
      "author": "@TheFailed_Star",
      "text": "It's Probably the Bigger Economy",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Bigger it is! India's $17.2T (PPP) even beats Russia and Japan combined ($14.1T). Did you expect that?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "v8ecbLdK2yA",
    "title": "India 🇮🇳 is bigger than the rest of South Asia combined #shorts",
-   "views": 1446,
+   "views": 1535,
    "question_posted": true,
    "question": "Where is your flag on this map?",
    "comments": [
@@ -65,7 +83,7 @@
   {
    "video_id": "gcUSseKPQFw",
    "title": "Indonesia 🇮🇩 vs Philippines 🇵🇭: who flexes harder? #shorts",
-   "views": 1059,
+   "views": 1061,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -73,8 +91,13 @@
      "id": "UgztXsiJqjWKRVPxTeB4AaABAg",
      "author": "@Joannaxuelin2",
      "text": "❤hv",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Thanks for the love ❤️ So who flexes harder for you, Indonesia or the Philippines?"
+      }
+     ]
     }
    ]
   },
@@ -89,7 +112,7 @@
   {
    "video_id": "DE3M6wqf9TY",
    "title": "India 🇮🇳: only 4 countries spend more on their army #shorts",
-   "views": 1419,
+   "views": 1423,
    "question_posted": true,
    "question": "Can you name all four?",
    "comments": [
@@ -106,35 +129,6 @@
      ]
     }
    ]
-  },
-  {
-   "video_id": "CBvAgqu7Pe4",
-   "title": "India 🇮🇳 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
-   "views": 1541,
-   "question_posted": false,
-   "question": null,
-   "comments": [
-    {
-     "id": "UgwEKFc1_fKBk7NzqAR4AaABAg",
-     "author": "@mdimamhossain345",
-     "text": "There in the wrong place",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Thanks for watching closely! What looked out of place to you? Tell us and we'll fix it in the next one."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "9MMS5mSg6Go",
-   "title": "In 1993 Japan 🇯🇵 was 16x bigger than India 🇮🇳. Now?",
-   "views": 1,
-   "question_posted": true,
-   "question": "When will India pass Japan?",
-   "comments": []
   }
  ]
 }
