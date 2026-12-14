@@ -1,0 +1,485 @@
+{
+ "id": "ep098",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs South Korea \ud83c\uddf0\ud83c\uddf7: who wins? 3 rounds, real data",
+ "topic": "India vs South Korea",
+ "headline": "India or *Korea*?",
+ "description": "India against South Korea in three rounds: exports, how long people live and babies per woman. Real World Bank data (2024-2025). India or Korea? Comment your flag.",
+ "tags": [
+  "india vs south korea",
+  "south korea vs india",
+  "india vs korea",
+  "india vs korea comparison",
+  "india korea quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "south korea"
+ ],
+ "source": "World Bank: exports of goods and services 2025 (India $880.7B, South Korea $856.9B), life expectancy 2024 (South Korea 83.6, India 72.2 years), births per woman 2024 (India 1.96, South Korea 0.75; lowest of any country, only Macao lower), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "southkorea",
+  "indiavskorea",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "kr"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u0926\u0915\u094d\u0937\u093f\u0923 \u0915\u094b\u0930\u093f\u092f\u093e \ud83c\uddf0\ud83c\uddf7: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u0926\u0915\u094d\u0937\u093f\u0923 \u0915\u094b\u0930\u093f\u092f\u093e: \u0928\u093f\u0930\u094d\u092f\u093e\u0924, \u0909\u092e\u094d\u0930 \u0914\u0930 \u092a\u094d\u0930\u0924\u093f \u092e\u0939\u093f\u0932\u093e \u092c\u091a\u094d\u091a\u0947\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or South Korea. Who sells more to the world?",
+   "props": {
+    "question": "Who exports more?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 881
+     },
+     {
+      "label": "South Korea",
+      "flag": "kr",
+      "value": 857
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.866,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "or",
+     "start": 0.26,
+     "end": 0.6
+    },
+    {
+     "word": "South",
+     "start": 0.6,
+     "end": 0.74
+    },
+    {
+     "word": "Korea.",
+     "start": 0.74,
+     "end": 1.0
+    },
+    {
+     "word": "Who",
+     "start": 1.44,
+     "end": 1.6
+    },
+    {
+     "word": "sells",
+     "start": 1.6,
+     "end": 1.78
+    },
+    {
+     "word": "more",
+     "start": 1.78,
+     "end": 2.1
+    },
+    {
+     "word": "to",
+     "start": 2.1,
+     "end": 2.28
+    },
+    {
+     "word": "the",
+     "start": 2.28,
+     "end": 2.36
+    },
+    {
+     "word": "world?",
+     "start": 2.36,
+     "end": 2.64
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By twenty-four billion dollars. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.526,
+   "end": 7.959,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.22,
+     "end": 4.74
+    },
+    {
+     "word": "By",
+     "start": 5.06,
+     "end": 5.32
+    },
+    {
+     "word": "twenty-four",
+     "start": 5.32,
+     "end": 5.74
+    },
+    {
+     "word": "billion",
+     "start": 5.74,
+     "end": 5.98
+    },
+    {
+     "word": "dollars.",
+     "start": 5.98,
+     "end": 6.68
+    },
+    {
+     "word": "But",
+     "start": 6.68,
+     "end": 6.8
+    },
+    {
+     "word": "round",
+     "start": 6.8,
+     "end": 6.98
+    },
+    {
+     "word": "two",
+     "start": 6.98,
+     "end": 7.26
+    },
+    {
+     "word": "flips",
+     "start": 7.26,
+     "end": 7.48
+    },
+    {
+     "word": "it.",
+     "start": 7.48,
+     "end": 7.72
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or South Korea. Who lives longer?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "South Korea",
+      "flag": "kr",
+      "value": 83.6
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.019,
+   "end": 11.071,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.06,
+     "end": 8.16
+    },
+    {
+     "word": "two.",
+     "start": 8.16,
+     "end": 8.52
+    },
+    {
+     "word": "India",
+     "start": 8.84,
+     "end": 9.08
+    },
+    {
+     "word": "or",
+     "start": 9.08,
+     "end": 9.44
+    },
+    {
+     "word": "South",
+     "start": 9.44,
+     "end": 9.64
+    },
+    {
+     "word": "Korea.",
+     "start": 9.64,
+     "end": 9.9
+    },
+    {
+     "word": "Who",
+     "start": 10.22,
+     "end": 10.38
+    },
+    {
+     "word": "lives",
+     "start": 10.38,
+     "end": 10.52
+    },
+    {
+     "word": "longer?",
+     "start": 10.52,
+     "end": 10.88
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "South Korea. Over eleven years longer.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.731,
+   "end": 15.103,
+   "words": [
+    {
+     "word": "South",
+     "start": 12.78,
+     "end": 12.88
+    },
+    {
+     "word": "Korea.",
+     "start": 12.88,
+     "end": 13.18
+    },
+    {
+     "word": "Over",
+     "start": 13.58,
+     "end": 13.88
+    },
+    {
+     "word": "eleven",
+     "start": 13.88,
+     "end": 14.22
+    },
+    {
+     "word": "years",
+     "start": 14.22,
+     "end": 14.46
+    },
+    {
+     "word": "longer.",
+     "start": 14.46,
+     "end": 14.78
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or South Korea. More babies per woman?",
+   "props": {
+    "question": "More babies per woman?",
+    "format": {
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 1.96
+     },
+     {
+      "label": "South Korea",
+      "flag": "kr",
+      "value": 0.75
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 15.163,
+   "end": 18.358,
+   "words": [
+    {
+     "word": "Final",
+     "start": 15.2,
+     "end": 15.3
+    },
+    {
+     "word": "round.",
+     "start": 15.3,
+     "end": 15.6
+    },
+    {
+     "word": "India",
+     "start": 16.02,
+     "end": 16.2
+    },
+    {
+     "word": "or",
+     "start": 16.2,
+     "end": 16.46
+    },
+    {
+     "word": "South",
+     "start": 16.46,
+     "end": 16.62
+    },
+    {
+     "word": "Korea.",
+     "start": 16.62,
+     "end": 16.86
+    },
+    {
+     "word": "More",
+     "start": 17.28,
+     "end": 17.42
+    },
+    {
+     "word": "babies",
+     "start": 17.42,
+     "end": 17.66
+    },
+    {
+     "word": "per",
+     "start": 17.66,
+     "end": 17.9
+    },
+    {
+     "word": "woman?",
+     "start": 17.9,
+     "end": 18.14
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. South Korea has the fewest babies of any country.",
+   "props": {
+    "reveal": true
+   },
+   "start": 20.218,
+   "end": 23.36,
+   "words": [
+    {
+     "word": "India.",
+     "start": 19.82,
+     "end": 20.34
+    },
+    {
+     "word": "South",
+     "start": 20.84,
+     "end": 21.02
+    },
+    {
+     "word": "Korea",
+     "start": 21.02,
+     "end": 21.26
+    },
+    {
+     "word": "has",
+     "start": 21.26,
+     "end": 21.58
+    },
+    {
+     "word": "the",
+     "start": 21.58,
+     "end": 21.72
+    },
+    {
+     "word": "fewest",
+     "start": 21.72,
+     "end": 22.04
+    },
+    {
+     "word": "babies",
+     "start": 22.04,
+     "end": 22.24
+    },
+    {
+     "word": "of",
+     "start": 22.24,
+     "end": 22.48
+    },
+    {
+     "word": "any",
+     "start": 22.48,
+     "end": 22.66
+    },
+    {
+     "word": "country.",
+     "start": 22.66,
+     "end": 23.04
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or South Korea? Comment your flag.",
+   "props": {},
+   "start": 23.42,
+   "end": 25.718,
+   "words": [
+    {
+     "word": "India",
+     "start": 23.42,
+     "end": 23.64
+    },
+    {
+     "word": "or",
+     "start": 23.64,
+     "end": 23.96
+    },
+    {
+     "word": "South",
+     "start": 23.96,
+     "end": 24.14
+    },
+    {
+     "word": "Korea?",
+     "start": 24.14,
+     "end": 24.4
+    },
+    {
+     "word": "Comment",
+     "start": 24.84,
+     "end": 25.0
+    },
+    {
+     "word": "your",
+     "start": 25.0,
+     "end": 25.26
+    },
+    {
+     "word": "flag.",
+     "start": 25.26,
+     "end": 25.44
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 792,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
