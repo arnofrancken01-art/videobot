@@ -1,0 +1,365 @@
+{
+ "id": "ep097",
+ "title": "India \ud83c\uddee\ud83c\uddf3: only 2 countries have a bigger economy (PPP)",
+ "topic": "Bigger economy than India?",
+ "headline": "Only *2* are bigger",
+ "description": "Adjusted for prices, India's economy is $17.2 trillion. Only China and the USA are bigger. Russia, Japan and Germany are not. India is even bigger than Russia and Japan combined. Real World Bank data (2025, PPP). Comment your flag.",
+ "tags": [
+  "india economy",
+  "india gdp ppp",
+  "india vs world",
+  "biggest economies 2025",
+  "india vs japan economy",
+  "india vs russia",
+  "largest economies in the world",
+  "world map",
+  "country comparison",
+  "india"
+ ],
+ "source": "World Bank, GDP adjusted for prices (PPP, current international $, 2025): China 41.26T, USA 30.77T, India 17.20T, Russia 7.24T, Japan 6.84T, Germany 6.30T (Russia + Japan 14.08T), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "indiaeconomy",
+  "geography",
+  "countrycomparison"
+ ],
+ "format": "worldsplit",
+ "slot": "07:30",
+ "hook_type": "number",
+ "music": 2,
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3: \u0938\u093f\u0930\u094d\u092b 2 \u0926\u0947\u0936\u094b\u0902 \u0915\u0940 \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e \u092c\u0921\u093c\u0940 \u0939\u0948 (PPP)",
+   "description": "\u0915\u0940\u092e\u0924\u094b\u0902 \u0915\u0947 \u0939\u093f\u0938\u093e\u092c \u0938\u0947 \u092d\u093e\u0930\u0924 \u0915\u0940 \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e 17.2 \u091f\u094d\u0930\u093f\u0932\u093f\u092f\u0928 \u0921\u0949\u0932\u0930\u0964 \u0938\u093f\u0930\u094d\u092b \u091a\u0940\u0928 \u0914\u0930 \u0905\u092e\u0947\u0930\u093f\u0915\u093e \u092c\u0921\u093c\u0947 \u0939\u0948\u0902\u0964 \u0930\u0942\u0938 \u0914\u0930 \u091c\u093e\u092a\u093e\u0928 \u092e\u093f\u0932\u093e\u0915\u0930 \u092d\u0940 \u091b\u094b\u091f\u0947\u0964 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 2025\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "worldsplit",
+   "text": "Only two countries have a bigger economy than India. Adjusted for prices. Not Japan. Not Russia.",
+   "props": {
+    "title": "Bigger economy than India?",
+    "ref": {
+     "flag": "in",
+     "label": "India"
+    },
+    "legend": {
+     "above": "Bigger economy",
+     "below": "Smaller economy"
+    },
+    "above": [
+     "cn",
+     "us"
+    ],
+    "below": [
+     "ad",
+     "ag",
+     "al",
+     "am",
+     "ao",
+     "ar",
+     "at",
+     "au",
+     "az",
+     "ba",
+     "bb",
+     "bd",
+     "be",
+     "bf",
+     "bg",
+     "bh",
+     "bi",
+     "bj",
+     "bn",
+     "bo",
+     "br",
+     "bt",
+     "bw",
+     "by",
+     "bz",
+     "ca",
+     "cd",
+     "cf",
+     "cg",
+     "ch",
+     "ci",
+     "cl",
+     "cm",
+     "co",
+     "cr",
+     "cv",
+     "cy",
+     "cz",
+     "de",
+     "dj",
+     "dk",
+     "dm",
+     "do",
+     "dz",
+     "ec",
+     "ee",
+     "eg",
+     "es",
+     "et",
+     "fi",
+     "fj",
+     "fm",
+     "fr",
+     "ga",
+     "gb",
+     "gd",
+     "ge",
+     "gh",
+     "gm",
+     "gn",
+     "gq",
+     "gr",
+     "gt",
+     "gw",
+     "gy",
+     "hk",
+     "hn",
+     "hr",
+     "ht",
+     "hu",
+     "id",
+     "ie",
+     "il",
+     "iq",
+     "ir",
+     "is",
+     "it",
+     "jm",
+     "jo",
+     "jp",
+     "ke",
+     "kg",
+     "kh",
+     "ki",
+     "km",
+     "kn",
+     "kr",
+     "kw",
+     "kz",
+     "la",
+     "lc",
+     "lk",
+     "lr",
+     "ls",
+     "lt",
+     "lu",
+     "lv",
+     "ly",
+     "ma",
+     "md",
+     "me",
+     "mg",
+     "mh",
+     "mk",
+     "ml",
+     "mm",
+     "mn",
+     "mo",
+     "mr",
+     "mt",
+     "mu",
+     "mv",
+     "mw",
+     "mx",
+     "my",
+     "mz",
+     "na",
+     "ne",
+     "ng",
+     "ni",
+     "nl",
+     "no",
+     "np",
+     "nr",
+     "nz",
+     "om",
+     "pa",
+     "pe",
+     "pg",
+     "ph",
+     "pk",
+     "pl",
+     "pr",
+     "ps",
+     "pt",
+     "pw",
+     "py",
+     "qa",
+     "ro",
+     "rs",
+     "ru",
+     "rw",
+     "sa",
+     "sb",
+     "sc",
+     "sd",
+     "se",
+     "sg",
+     "si",
+     "sk",
+     "sl",
+     "sn",
+     "so",
+     "sr",
+     "st",
+     "sv",
+     "sx",
+     "sz",
+     "td",
+     "tg",
+     "th",
+     "tj",
+     "tl",
+     "tm",
+     "tn",
+     "to",
+     "tr",
+     "tt",
+     "tv",
+     "tz",
+     "ua",
+     "ug",
+     "uy",
+     "uz",
+     "vc",
+     "vn",
+     "vu",
+     "ws",
+     "za",
+     "zm",
+     "zw"
+    ],
+    "at": "two"
+   },
+   "start": 0.05,
+   "end": 4.863,
+   "words": [
+    {
+     "word": "Only",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "two",
+     "start": 0.26,
+     "end": 0.46
+    },
+    {
+     "word": "countries",
+     "start": 0.46,
+     "end": 0.76
+    },
+    {
+     "word": "have",
+     "start": 0.76,
+     "end": 1.0
+    },
+    {
+     "word": "a",
+     "start": 1.0,
+     "end": 1.06
+    },
+    {
+     "word": "bigger",
+     "start": 1.06,
+     "end": 1.26
+    },
+    {
+     "word": "economy",
+     "start": 1.26,
+     "end": 1.52
+    },
+    {
+     "word": "than",
+     "start": 1.52,
+     "end": 1.82
+    },
+    {
+     "word": "India.",
+     "start": 1.82,
+     "end": 2.1
+    },
+    {
+     "word": "Adjusted",
+     "start": 2.42,
+     "end": 2.62
+    },
+    {
+     "word": "for",
+     "start": 2.62,
+     "end": 2.9
+    },
+    {
+     "word": "prices.",
+     "start": 2.9,
+     "end": 3.1
+    },
+    {
+     "word": "Not",
+     "start": 3.64,
+     "end": 3.66
+    },
+    {
+     "word": "Japan.",
+     "start": 3.66,
+     "end": 3.86
+    },
+    {
+     "word": "Not",
+     "start": 4.26,
+     "end": 4.32
+    },
+    {
+     "word": "Russia.",
+     "start": 4.32,
+     "end": 4.6
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which two beat India?",
+   "props": {},
+   "start": 4.923,
+   "end": 5.825,
+   "words": [
+    {
+     "word": "Which",
+     "start": 4.9,
+     "end": 5.02
+    },
+    {
+     "word": "two",
+     "start": 5.02,
+     "end": 5.18
+    },
+    {
+     "word": "beat",
+     "start": 5.18,
+     "end": 5.32
+    },
+    {
+     "word": "India?",
+     "start": 5.32,
+     "end": 5.6
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 195,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
