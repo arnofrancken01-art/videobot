@@ -1,11 +1,50 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-13T17:41:53Z",
+ "fetched_at": "2026-12-14T14:42:03Z",
  "videos": [
+  {
+   "video_id": "SQeSxFGUi78",
+   "title": "India 🇮🇳 vs South Korea 🇰🇷: who wins? 3 rounds, real data #shorts",
+   "views": 68,
+   "question_posted": false,
+   "question": "India or South Korea?",
+   "comments": []
+  },
+  {
+   "video_id": "v-s9sP9UeIo",
+   "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 3) #shorts",
+   "views": 447,
+   "question_posted": false,
+   "question": "India or China?",
+   "comments": []
+  },
+  {
+   "video_id": "Clp9Vcj_aqw",
+   "title": "India 🇮🇳: only 2 countries have a bigger economy (PPP) #shorts",
+   "views": 963,
+   "question_posted": false,
+   "question": "Which two beat India?",
+   "comments": [
+    {
+     "id": "UgzcqT4dhc32qArmDJV4AaABAg",
+     "author": "@ApiwatSuboonma",
+     "text": "United States of America and China",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgwJDpesmAnJfMMmEvR4AaABAg",
+     "author": "@TheFailed_Star",
+     "text": "It's Probably the Bigger Economy",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
   {
    "video_id": "v8ecbLdK2yA",
    "title": "India 🇮🇳 is bigger than the rest of South Asia combined #shorts",
-   "views": 1258,
+   "views": 1446,
    "question_posted": true,
    "question": "Where is your flag on this map?",
    "comments": [
@@ -13,23 +52,36 @@
      "id": "UgwY1VUdGeBJ4PnfVbF4AaABAg",
      "author": "@AdityaJogdeo",
      "text": "Wrong map..",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Thanks for flagging it! Which part looks wrong to you, the outline or where a country was placed? Tell us and we'll fix it in the next map."
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "gcUSseKPQFw",
    "title": "Indonesia 🇮🇩 vs Philippines 🇵🇭: who flexes harder? #shorts",
-   "views": 909,
+   "views": 1059,
    "question_posted": false,
    "question": null,
-   "comments": []
+   "comments": [
+    {
+     "id": "UgztXsiJqjWKRVPxTeB4AaABAg",
+     "author": "@Joannaxuelin2",
+     "text": "❤hv",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "G0rbBgnbIGo",
    "title": "India 🇮🇳 vs France 🇫🇷: who wins? 3 rounds, real data #shorts",
-   "views": 971,
+   "views": 1005,
    "question_posted": true,
    "question": "India or France?",
    "comments": []
@@ -37,7 +89,7 @@
   {
    "video_id": "DE3M6wqf9TY",
    "title": "India 🇮🇳: only 4 countries spend more on their army #shorts",
-   "views": 1341,
+   "views": 1419,
    "question_posted": true,
    "question": "Can you name all four?",
    "comments": [
@@ -58,7 +110,7 @@
   {
    "video_id": "CBvAgqu7Pe4",
    "title": "India 🇮🇳 vs Bangladesh 🇧🇩: who flexes harder? #shorts",
-   "views": 1487,
+   "views": 1541,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -83,88 +135,6 @@
    "question_posted": true,
    "question": "When will India pass Japan?",
    "comments": []
-  },
-  {
-   "video_id": "zhYH1_lp0bU",
-   "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 3) #shorts",
-   "views": 1047,
-   "question_posted": true,
-   "question": "India or Japan?",
-   "comments": [
-    {
-     "id": "Ugy3T6i8_oF2kaYwg7F4AaABAg",
-     "author": "@ketaamin1",
-     "text": "India",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Team India 🇮🇳 Which round won it for you?"
-      }
-     ]
-    },
-    {
-     "id": "UgyfZ9r37tS3iondqoB4AaABAg",
-     "author": "@supriyabs3476",
-     "text": "🇮🇳",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Team India it is! India grows about 34x more grain than Japan, a huge win. Which round surprised you most?"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "rfWW8EOvyuI",
-   "title": "Indonesia 🇮🇩: only 13 countries are bigger #shorts",
-   "views": 1172,
-   "question_posted": true,
-   "question": "Is your country bigger than Indonesia?",
-   "comments": [
-    {
-     "id": "UgwJ6nzSaVOpPOf60Dt4AaABAg",
-     "author": "@elihram3048",
-     "text": "Indonesia is bigger then america",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Not quite: the US has about 9.15 million km² of land, almost 5x Indonesia's 1.89 million. But only 13 countries beat Indonesia! Where are you watching from?"
-      }
-     ]
-    },
-    {
-     "id": "UgzSgYrF4jt7EKaqvDl4AaABAg",
-     "author": "@crazzyy-c3g",
-     "text": "I'm living in Indonesia 🇮🇩",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Greetings to Indonesia! 🇮🇩 You share the country with about 286 million people. Which island are you on?"
-      }
-     ]
-    },
-    {
-     "id": "UgyD_cDp56vmP-NxKLd4AaABAg",
-     "author": "@burno-d7j",
-     "text": "Algeria is small than indonesia",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@RiyadDameche",
-       "text": "Noo"
-      },
-      {
-       "author": "@Money_mapped1",
-       "text": "Surprisingly, it's the other way round: Algeria has about 2.38 million km² of land, Indonesia about 1.89 million. Did you expect that?"
-      }
-     ]
-    }
-   ]
   }
  ]
 }
