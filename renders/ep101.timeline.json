@@ -1,0 +1,476 @@
+{
+ "id": "ep101",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Brazil \ud83c\udde7\ud83c\uddf7: who wins? 3 rounds, real data",
+ "topic": "India vs Brazil",
+ "headline": "India or *Brazil*?",
+ "description": "India against Brazil in three rounds: size of the economy, size of the country and army spending. Real World Bank data (2024-2025). India or Brazil? Comment your flag.",
+ "tags": [
+  "india vs brazil",
+  "brazil vs india",
+  "india vs brazil comparison",
+  "india brazil quiz",
+  "brics countries",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "brazil"
+ ],
+ "source": "World Bank: GDP 2025 (India $3,956B, Brazil $2,280B), land area 2024 (Brazil 8,358,140 km\u00b2, India 2,973,190 km\u00b2: 2.8x), military expenditure 2025 (India $92.1B, Brazil $23.9B: 3.8x), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "brazil",
+  "indiavsbrazil",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "br"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092c\u094d\u0930\u093e\u091c\u093c\u0940\u0932 \ud83c\udde7\ud83c\uddf7: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u092c\u094d\u0930\u093e\u091c\u093c\u0940\u0932: \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e, \u0926\u0947\u0936 \u0915\u093e \u0906\u0915\u093e\u0930 \u0914\u0930 \u0938\u0947\u0928\u093e \u092a\u0930 \u0916\u0930\u094d\u091a\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "pt": {
+   "title": "\u00cdndia \ud83c\uddee\ud83c\uddf3 vs Brasil \ud83c\udde7\ud83c\uddf7: quem vence? 3 rodadas",
+   "description": "\u00cdndia ou Brasil: economia, tamanho do pa\u00eds e gastos militares. Dados reais do Banco Mundial. Comente sua bandeira."
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Brazil. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "Brazil",
+      "flag": "br",
+      "value": 2.28
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.43,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "or",
+     "start": 0.3,
+     "end": 0.7
+    },
+    {
+     "word": "Brazil.",
+     "start": 0.7,
+     "end": 0.92
+    },
+    {
+     "word": "Whose",
+     "start": 1.28,
+     "end": 1.4
+    },
+    {
+     "word": "economy",
+     "start": 1.4,
+     "end": 1.66
+    },
+    {
+     "word": "is",
+     "start": 1.66,
+     "end": 1.96
+    },
+    {
+     "word": "bigger?",
+     "start": 1.96,
+     "end": 2.14
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By almost one point seven trillion dollars. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.09,
+   "end": 8.662,
+   "words": [
+    {
+     "word": "India.",
+     "start": 3.7,
+     "end": 4.3
+    },
+    {
+     "word": "By",
+     "start": 4.62,
+     "end": 4.9
+    },
+    {
+     "word": "almost",
+     "start": 4.9,
+     "end": 5.18
+    },
+    {
+     "word": "one",
+     "start": 5.18,
+     "end": 5.46
+    },
+    {
+     "word": "point",
+     "start": 5.46,
+     "end": 5.74
+    },
+    {
+     "word": "seven",
+     "start": 5.74,
+     "end": 6.02
+    },
+    {
+     "word": "trillion",
+     "start": 6.02,
+     "end": 6.36
+    },
+    {
+     "word": "dollars.",
+     "start": 6.36,
+     "end": 7.26
+    },
+    {
+     "word": "But",
+     "start": 7.26,
+     "end": 7.42
+    },
+    {
+     "word": "round",
+     "start": 7.42,
+     "end": 7.58
+    },
+    {
+     "word": "two",
+     "start": 7.58,
+     "end": 7.88
+    },
+    {
+     "word": "flips",
+     "start": 7.88,
+     "end": 8.18
+    },
+    {
+     "word": "it.",
+     "start": 8.18,
+     "end": 8.44
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or Brazil. Which country is bigger?",
+   "props": {
+    "question": "Which country is bigger?",
+    "format": {
+     "suffix": "M km\u00b2",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 2.97
+     },
+     {
+      "label": "Brazil",
+      "flag": "br",
+      "value": 8.36
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.723,
+   "end": 12.725,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.8,
+     "end": 8.86
+    },
+    {
+     "word": "two.",
+     "start": 8.86,
+     "end": 9.62
+    },
+    {
+     "word": "India",
+     "start": 9.62,
+     "end": 10.0
+    },
+    {
+     "word": "or",
+     "start": 10.0,
+     "end": 10.4
+    },
+    {
+     "word": "Brazil.",
+     "start": 10.4,
+     "end": 10.66
+    },
+    {
+     "word": "Which",
+     "start": 11.22,
+     "end": 11.44
+    },
+    {
+     "word": "country",
+     "start": 11.44,
+     "end": 11.74
+    },
+    {
+     "word": "is",
+     "start": 11.74,
+     "end": 12.12
+    },
+    {
+     "word": "bigger?",
+     "start": 12.12,
+     "end": 12.4
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Brazil. Almost three times bigger than India.",
+   "props": {
+    "reveal": true
+   },
+   "start": 14.385,
+   "end": 16.731,
+   "words": [
+    {
+     "word": "Brazil.",
+     "start": 14.6,
+     "end": 14.6
+    },
+    {
+     "word": "Almost",
+     "start": 14.94,
+     "end": 15.28
+    },
+    {
+     "word": "three",
+     "start": 15.28,
+     "end": 15.5
+    },
+    {
+     "word": "times",
+     "start": 15.5,
+     "end": 15.78
+    },
+    {
+     "word": "bigger",
+     "start": 15.78,
+     "end": 16.0
+    },
+    {
+     "word": "than",
+     "start": 16.0,
+     "end": 16.22
+    },
+    {
+     "word": "India.",
+     "start": 16.22,
+     "end": 16.46
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or Brazil. Who spends more on its army?",
+   "props": {
+    "question": "Who spends more on the army?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 92
+     },
+     {
+      "label": "Brazil",
+      "flag": "br",
+      "value": 24
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 16.791,
+   "end": 20.576,
+   "words": [
+    {
+     "word": "Final",
+     "start": 16.86,
+     "end": 16.98
+    },
+    {
+     "word": "round.",
+     "start": 16.98,
+     "end": 17.28
+    },
+    {
+     "word": "India",
+     "start": 17.74,
+     "end": 17.94
+    },
+    {
+     "word": "or",
+     "start": 17.94,
+     "end": 18.34
+    },
+    {
+     "word": "Brazil.",
+     "start": 18.34,
+     "end": 18.6
+    },
+    {
+     "word": "Who",
+     "start": 18.96,
+     "end": 19.14
+    },
+    {
+     "word": "spends",
+     "start": 19.14,
+     "end": 19.4
+    },
+    {
+     "word": "more",
+     "start": 19.4,
+     "end": 19.7
+    },
+    {
+     "word": "on",
+     "start": 19.7,
+     "end": 19.96
+    },
+    {
+     "word": "its",
+     "start": 19.96,
+     "end": 20.1
+    },
+    {
+     "word": "army?",
+     "start": 20.1,
+     "end": 20.34
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Almost four times as much.",
+   "props": {
+    "reveal": true
+   },
+   "start": 22.436,
+   "end": 24.079,
+   "words": [
+    {
+     "word": "India.",
+     "start": 22.436,
+     "end": 22.5
+    },
+    {
+     "word": "Almost",
+     "start": 22.5,
+     "end": 22.96
+    },
+    {
+     "word": "four",
+     "start": 22.96,
+     "end": 23.2
+    },
+    {
+     "word": "times",
+     "start": 23.2,
+     "end": 23.46
+    },
+    {
+     "word": "as",
+     "start": 23.46,
+     "end": 23.62
+    },
+    {
+     "word": "much.",
+     "start": 23.62,
+     "end": 23.8
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Brazil? Comment your flag.",
+   "props": {},
+   "start": 24.139,
+   "end": 26.024,
+   "words": [
+    {
+     "word": "India",
+     "start": 24.16,
+     "end": 24.34
+    },
+    {
+     "word": "or",
+     "start": 24.34,
+     "end": 24.6
+    },
+    {
+     "word": "Brazil?",
+     "start": 24.6,
+     "end": 24.8
+    },
+    {
+     "word": "Comment",
+     "start": 25.16,
+     "end": 25.36
+    },
+    {
+     "word": "your",
+     "start": 25.36,
+     "end": 25.54
+    },
+    {
+     "word": "flag.",
+     "start": 25.54,
+     "end": 25.74
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 801,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
