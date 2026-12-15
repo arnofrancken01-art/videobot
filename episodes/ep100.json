@@ -1,0 +1,31 @@
+{
+ "id": "ep100",
+ "title": "India 🇮🇳 is bigger than all 6 Gulf countries combined",
+ "topic": "True size: the Gulf",
+ "headline": "The Gulf fits in *India*",
+ "description": "Saudi Arabia, Oman, the UAE, Kuwait, Qatar and Bahrain, all inside India at true size, and there is still room for a whole Germany. Real World Bank land area data for 2024. Have you worked in one of these? Comment your flag.",
+ "tags": ["india true size", "india vs saudi arabia size", "gulf countries map", "how big is india", "india vs gulf", "true size map", "country size comparison", "india", "saudi arabia", "uae"],
+ "source": "World Bank, land area in square kilometers (2024): India 2,973,190; Saudi Arabia 2,149,690; Oman 309,500; UAE 71,020; Kuwait 17,820; Qatar 11,490; Bahrain 800 (together 2,560,320, 86% of India; 412,870 left, more than Germany's 349,430), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "saudiarabia", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["in"], "badge": "TRUE SIZE"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 सभी 6 खाड़ी देशों से मिलाकर भी बड़ा है",
+   "description": "सऊदी अरब, ओमान, यूएई, कुवैत, क़तर और बहरीन, सब भारत के अंदर असली आकार में, फिर भी एक पूरे जर्मनी की जगह बाकी। वर्ल्ड बैंक 2024। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Every Gulf country fits inside India. Watch.", "props": {"title": "True size: India", "base": {"flag": "in", "label": "India"}}},
+  {"scene": "truesize", "text": "Saudi Arabia.", "props": {"item": {"flag": "sa", "label": "Saudi Arabia"}, "at": "saudi"}},
+  {"scene": "truesize", "text": "Oman.", "props": {"item": {"flag": "om", "label": "Oman"}, "at": "oman"}},
+  {"scene": "truesize", "text": "The UAE.", "props": {"item": {"flag": "ae", "label": "UAE"}, "at": "uae"}},
+  {"scene": "truesize", "text": "Kuwait.", "props": {"item": {"flag": "kw", "label": "Kuwait"}, "at": "kuwait"}},
+  {"scene": "truesize", "text": "Qatar.", "props": {"item": {"flag": "qa", "label": "Qatar"}, "at": "qatar"}},
+  {"scene": "truesize", "text": "And Bahrain. India still has room for a whole Germany.", "props": {"item": {"flag": "bh", "label": "Bahrain"}, "at": "bahrain"}},
+  {"scene": "outro", "text": "Have you worked in one of these?", "props": {}}
+ ]
+}

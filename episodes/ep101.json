@@ -1,0 +1,35 @@
+{
+ "id": "ep101",
+ "title": "India 🇮🇳 vs Brazil 🇧🇷: who wins? 3 rounds, real data",
+ "topic": "India vs Brazil",
+ "headline": "India or *Brazil*?",
+ "description": "India against Brazil in three rounds: size of the economy, size of the country and army spending. Real World Bank data (2024-2025). India or Brazil? Comment your flag.",
+ "tags": ["india vs brazil", "brazil vs india", "india vs brazil comparison", "india brazil quiz", "brics countries", "country comparison", "geography quiz", "india", "brazil"],
+ "source": "World Bank: GDP 2025 (India $3,956B, Brazil $2,280B), land area 2024 (Brazil 8,358,140 km², India 2,973,190 km²: 2.8x), military expenditure 2025 (India $92.1B, Brazil $23.9B: 3.8x), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "brazil", "indiavsbrazil", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "br"], "vs": true, "badge": "3 ROUNDS"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs ब्राज़ील 🇧🇷: कौन जीतेगा? 3 राउंड",
+   "description": "भारत या ब्राज़ील: अर्थव्यवस्था, देश का आकार और सेना पर खर्च। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  },
+  "pt": {
+   "title": "Índia 🇮🇳 vs Brasil 🇧🇷: quem vence? 3 rodadas",
+   "description": "Índia ou Brasil: economia, tamanho do país e gastos militares. Dados reais do Banco Mundial. Comente sua bandeira."
+  }
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or Brazil. Whose economy is bigger?", "props": {"question": "Whose economy is bigger?", "format": {"prefix": "$", "suffix": "T", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 3.96}, {"label": "Brazil", "flag": "br", "value": 2.28}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. By almost one point seven trillion dollars. But round two flips it.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. India or Brazil. Which country is bigger?", "props": {"question": "Which country is bigger?", "format": {"suffix": "M km²", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 2.97}, {"label": "Brazil", "flag": "br", "value": 8.36}], "pause": 1.6}},
+  {"scene": "quiz", "text": "Brazil. Almost three times bigger than India.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. India or Brazil. Who spends more on its army?", "props": {"question": "Who spends more on the army?", "format": {"prefix": "$", "suffix": "B"}, "options": [{"label": "India", "flag": "in", "value": 92}, {"label": "Brazil", "flag": "br", "value": 24}], "pause": 1.8}},
+  {"scene": "quiz", "text": "India. Almost four times as much.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or Brazil? Comment your flag.", "props": {}}
+ ]
+}

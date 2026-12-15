@@ -1,0 +1,40 @@
+{
+ "id": "ep102",
+ "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle (Part 2)",
+ "topic": "India vs Pakistan bragging",
+ "headline": "Pakistan: *4* World Cups",
+ "description": "Pakistan and India try to out-brag each other again: hockey, a giant dam and the biggest film studio on Earth. Every fact checked on Wikipedia. Who won? Comment 🇮🇳 or 🇵🇰.",
+ "tags": ["india vs pakistan", "pakistan vs india", "countryballs", "india", "pakistan", "hockey world cup", "olympic hockey", "tarbela dam", "ramoji film city", "funny facts"],
+ "source": "Wikipedia: Pakistan men's national field hockey team (four World Cups: 1971, 1978, 1982, 1994), India men's national field hockey team (record eight Olympic gold medals), Tarbela Dam (largest earth-filled dam in the world), Cinema of India (Ramoji Film City, largest film studio complex in the world)",
+ "voice": "am_puck",
+ "hashtags": ["indiavspakistan", "countryballs", "india", "pakistan"],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {"badge": "PART 2", "flags": ["pk", "in"], "vs": true},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs पाकिस्तान 🇵🇰: शेखी की जंग (भाग 2)",
+   "description": "पाकिस्तान और भारत फिर से एक-दूसरे से बढ़कर शेखी मारते हैं: हॉकी, एक विशाल बांध और दुनिया का सबसे बड़ा फ़िल्म स्टूडियो। कौन जीता? 🇮🇳 या 🇵🇰 कमेंट करें।"
+  },
+  "ur": {
+   "title": "انڈیا 🇮🇳 بمقابلہ پاکستان 🇵🇰: شیخی کی جنگ (حصہ 2)",
+   "description": "پاکستان اور انڈیا پھر ایک دوسرے سے بڑھ کر شیخی مارتے ہیں: ہاکی، ایک بڑا ڈیم اور دنیا کا سب سے بڑا فلم اسٹوڈیو۔ کون جیتا؟ 🇮🇳 یا 🇵🇰 کمنٹ کریں۔"
+  }
+ },
+ "cast": [
+  {"id": "pk", "flag": "pk", "name": "Pakistan", "voice": "bm_george", "speed": 1.27},
+  {"id": "in", "flag": "in", "name": "India", "voice": "am_puck", "speed": 1.3}
+ ],
+ "segments": [
+  {"scene": "chat", "text": "Hey India. Hockey World Cup? I've won it four times.", "props": {"who": "pk", "mood": "smug", "react": "shocked", "big": "*4* World Cups", "at": "four", "prop": "trophy", "source": {"wiki": "Pakistan men's national field hockey team", "check": ["most successful", "1994"]}}},
+  {"scene": "chat", "text": "Wait. Four?! That's more than anyone.", "props": {"who": "in", "mood": "shocked", "react": "smug"}},
+  {"scene": "chat", "text": "Yep. Nobody has more. Look it up.", "props": {"who": "pk", "mood": "smug", "react": "sad", "big": "*NOBODY* has more", "at": "nobody"}},
+  {"scene": "chat", "text": "Okay. But Olympic hockey gold? I've won eight.", "props": {"who": "in", "mood": "smug", "react": "angry", "big": "*8* Olympic golds", "at": "eight", "prop": "trophy", "source": {"wiki": "India men's national field hockey team", "check": ["eight Olympic gold"]}}},
+  {"scene": "chat", "text": "Ugh. Fine. Tarbela Dam? Biggest earth-filled dam on Earth.", "props": {"who": "pk", "mood": "smug", "react": "shocked", "big": "*BIGGEST* earth dam", "at": "biggest", "source": {"wiki": "Tarbela Dam", "check": ["largest earth-filled dam"]}}},
+  {"scene": "chat", "text": "Cute. My Ramoji Film City? The world's biggest film studio.", "props": {"who": "in", "mood": "smug", "react": "shocked", "big": "World's *#1* film studio", "at": "biggest", "twist": true, "source": {"wiki": "Cinema of India", "check": ["largest film studio complex"]}}},
+  {"scene": "chat", "text": "Okay. That one hurts. Can I get a movie role?", "props": {"who": "pk", "mood": "sad", "react": "happy"}},
+  {"scene": "chat", "text": "So who won? India or Pakistan? Comment below!", "props": {"who": "in", "mood": "happy", "react": "smug", "big": "Who *won*?", "at": "who"}}
+ ],
+ "gap": 0.1
+}
