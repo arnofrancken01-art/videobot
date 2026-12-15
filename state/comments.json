@@ -1,27 +1,35 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-15T14:41:54Z",
+ "fetched_at": "2026-12-15T17:42:11Z",
  "videos": [
+  {
+   "video_id": "LhRijpNjH3s",
+   "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle (Part 2) #shorts",
+   "views": 32,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "qLO5fi1wP1k",
    "title": "India 🇮🇳 vs Brazil 🇧🇷: who wins? 3 rounds, real data #shorts",
-   "views": 140,
-   "question_posted": false,
+   "views": 220,
+   "question_posted": true,
    "question": "India or Brazil?",
    "comments": []
   },
   {
    "video_id": "mUvFNI1FIG0",
    "title": "India 🇮🇳 is bigger than all 6 Gulf countries combined #shorts",
-   "views": 587,
-   "question_posted": false,
+   "views": 764,
+   "question_posted": true,
    "question": "Have you worked in one of these?",
    "comments": []
   },
   {
    "video_id": "pGiK_bC5P5g",
    "title": "India 🇮🇳 vs USA 🇺🇸: who flexes harder? #shorts",
-   "views": 980,
+   "views": 1017,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -29,10 +37,18 @@
   {
    "video_id": "SQeSxFGUi78",
    "title": "India 🇮🇳 vs South Korea 🇰🇷: who wins? 3 rounds, real data #shorts",
-   "views": 760,
+   "views": 829,
    "question_posted": true,
    "question": "India or South Korea?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgzgEJkmMKZi6gzbyzd4AaABAg",
+     "author": "@AnnuBaisla-001",
+     "text": "India 🇮🇳❤",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "v-s9sP9UeIo",
@@ -45,7 +61,7 @@
   {
    "video_id": "Clp9Vcj_aqw",
    "title": "India 🇮🇳: only 2 countries have a bigger economy (PPP) #shorts",
-   "views": 1035,
+   "views": 1031,
    "question_posted": true,
    "question": "Which two beat India?",
    "comments": [
@@ -78,7 +94,7 @@
   {
    "video_id": "v8ecbLdK2yA",
    "title": "India 🇮🇳 is bigger than the rest of South Asia combined #shorts",
-   "views": 1673,
+   "views": 1733,
    "question_posted": true,
    "question": "Where is your flag on this map?",
    "comments": [
@@ -91,27 +107,6 @@
       {
        "author": "@Money_mapped1",
        "text": "Thanks for flagging it! Which part looks wrong to you, the outline or where a country was placed? Tell us and we'll fix it in the next map."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "gcUSseKPQFw",
-   "title": "Indonesia 🇮🇩 vs Philippines 🇵🇭: who flexes harder? #shorts",
-   "views": 1098,
-   "question_posted": false,
-   "question": null,
-   "comments": [
-    {
-     "id": "UgztXsiJqjWKRVPxTeB4AaABAg",
-     "author": "@Joannaxuelin2",
-     "text": "❤hv",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Thanks for the love ❤️ So who flexes harder for you, Indonesia or the Philippines?"
       }
      ]
     }
