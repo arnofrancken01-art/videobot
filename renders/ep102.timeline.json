@@ -1,0 +1,555 @@
+{
+ "id": "ep102",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Pakistan \ud83c\uddf5\ud83c\uddf0: the bragging battle (Part 2)",
+ "topic": "India vs Pakistan bragging",
+ "headline": "Pakistan: *4* World Cups",
+ "description": "Pakistan and India try to out-brag each other again: hockey, a giant dam and the biggest film studio on Earth. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\uddf3 or \ud83c\uddf5\ud83c\uddf0.",
+ "tags": [
+  "india vs pakistan",
+  "pakistan vs india",
+  "countryballs",
+  "india",
+  "pakistan",
+  "hockey world cup",
+  "olympic hockey",
+  "tarbela dam",
+  "ramoji film city",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Pakistan men's national field hockey team (four World Cups: 1971, 1978, 1982, 1994), India men's national field hockey team (record eight Olympic gold medals), Tarbela Dam (largest earth-filled dam in the world), Cinema of India (Ramoji Film City, largest film studio complex in the world)",
+ "voice": "am_puck",
+ "hashtags": [
+  "indiavspakistan",
+  "countryballs",
+  "india",
+  "pakistan"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "PART 2",
+  "flags": [
+   "pk",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \ud83c\uddf5\ud83c\uddf0: \u0936\u0947\u0916\u0940 \u0915\u0940 \u091c\u0902\u0917 (\u092d\u093e\u0917 2)",
+   "description": "\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0914\u0930 \u092d\u093e\u0930\u0924 \u092b\u093f\u0930 \u0938\u0947 \u090f\u0915-\u0926\u0942\u0938\u0930\u0947 \u0938\u0947 \u092c\u0922\u093c\u0915\u0930 \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u0947 \u0939\u0948\u0902: \u0939\u0949\u0915\u0940, \u090f\u0915 \u0935\u093f\u0936\u093e\u0932 \u092c\u093e\u0902\u0927 \u0914\u0930 \u0926\u0941\u0928\u093f\u092f\u093e \u0915\u093e \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u092b\u093c\u093f\u0932\u094d\u092e \u0938\u094d\u091f\u0942\u0921\u093f\u092f\u094b\u0964 \u0915\u094c\u0928 \u091c\u0940\u0924\u093e? \ud83c\uddee\ud83c\uddf3 \u092f\u093e \ud83c\uddf5\ud83c\uddf0 \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "ur": {
+   "title": "\u0627\u0646\u0688\u06cc\u0627 \ud83c\uddee\ud83c\uddf3 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0: \u0634\u06cc\u062e\u06cc \u06a9\u06cc \u062c\u0646\u06af (\u062d\u0635\u06c1 2)",
+   "description": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u0627\u0648\u0631 \u0627\u0646\u0688\u06cc\u0627 \u067e\u06be\u0631 \u0627\u06cc\u06a9 \u062f\u0648\u0633\u0631\u06d2 \u0633\u06d2 \u0628\u0691\u06be \u06a9\u0631 \u0634\u06cc\u062e\u06cc \u0645\u0627\u0631\u062a\u06d2 \u06c1\u06cc\u06ba: \u06c1\u0627\u06a9\u06cc\u060c \u0627\u06cc\u06a9 \u0628\u0691\u0627 \u0688\u06cc\u0645 \u0627\u0648\u0631 \u062f\u0646\u06cc\u0627 \u06a9\u0627 \u0633\u0628 \u0633\u06d2 \u0628\u0691\u0627 \u0641\u0644\u0645 \u0627\u0633\u0679\u0648\u0688\u06cc\u0648\u06d4 \u06a9\u0648\u0646 \u062c\u06cc\u062a\u0627\u061f \ud83c\uddee\ud83c\uddf3 \u06cc\u0627 \ud83c\uddf5\ud83c\uddf0 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "cast": [
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.3
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. Hockey World Cup? I've won it four times.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*4* World Cups",
+    "at": "four",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Pakistan men's national field hockey team",
+     "check": [
+      "most successful",
+      "1994"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 3.56,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "India.",
+     "start": 0.16,
+     "end": 0.42
+    },
+    {
+     "word": "Hockey",
+     "start": 1.12,
+     "end": 1.2
+    },
+    {
+     "word": "World",
+     "start": 1.2,
+     "end": 1.44
+    },
+    {
+     "word": "Cup?",
+     "start": 1.44,
+     "end": 1.7
+    },
+    {
+     "word": "I've",
+     "start": 2.18,
+     "end": 2.32
+    },
+    {
+     "word": "won",
+     "start": 2.32,
+     "end": 2.42
+    },
+    {
+     "word": "it",
+     "start": 2.42,
+     "end": 2.56
+    },
+    {
+     "word": "four",
+     "start": 2.56,
+     "end": 2.8
+    },
+    {
+     "word": "times.",
+     "start": 2.8,
+     "end": 3.22
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Four?! That's more than anyone.",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 3.66,
+   "end": 6.813,
+   "words": [
+    {
+     "word": "Wait.",
+     "start": 3.62,
+     "end": 3.96
+    },
+    {
+     "word": "Four?!",
+     "start": 4.46,
+     "end": 4.94
+    },
+    {
+     "word": "That's",
+     "start": 5.44,
+     "end": 5.72
+    },
+    {
+     "word": "more",
+     "start": 5.72,
+     "end": 5.88
+    },
+    {
+     "word": "than",
+     "start": 5.88,
+     "end": 6.04
+    },
+    {
+     "word": "anyone.",
+     "start": 6.04,
+     "end": 6.42
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Yep. Nobody has more. Look it up.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*NOBODY* has more",
+    "at": "nobody"
+   },
+   "start": 6.913,
+   "end": 8.729,
+   "words": [
+    {
+     "word": "Yep.",
+     "start": 6.88,
+     "end": 7.14
+    },
+    {
+     "word": "Nobody",
+     "start": 7.46,
+     "end": 7.58
+    },
+    {
+     "word": "has",
+     "start": 7.58,
+     "end": 7.88
+    },
+    {
+     "word": "more.",
+     "start": 7.88,
+     "end": 8.14
+    },
+    {
+     "word": "Look",
+     "start": 8.38,
+     "end": 8.4
+    },
+    {
+     "word": "it",
+     "start": 8.4,
+     "end": 8.52
+    },
+    {
+     "word": "up.",
+     "start": 8.52,
+     "end": 8.62
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But Olympic hockey gold? I've won eight.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "angry",
+    "big": "*8* Olympic golds",
+    "at": "eight",
+    "prop": "trophy",
+    "source": {
+     "wiki": "India men's national field hockey team",
+     "check": [
+      "eight Olympic gold"
+     ]
+    }
+   },
+   "start": 8.829,
+   "end": 11.729,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 8.96,
+     "end": 9.08
+    },
+    {
+     "word": "But",
+     "start": 9.48,
+     "end": 9.64
+    },
+    {
+     "word": "Olympic",
+     "start": 9.64,
+     "end": 9.8
+    },
+    {
+     "word": "hockey",
+     "start": 9.8,
+     "end": 10.22
+    },
+    {
+     "word": "gold?",
+     "start": 10.22,
+     "end": 10.52
+    },
+    {
+     "word": "I've",
+     "start": 10.86,
+     "end": 11.06
+    },
+    {
+     "word": "won",
+     "start": 11.06,
+     "end": 11.18
+    },
+    {
+     "word": "eight.",
+     "start": 11.18,
+     "end": 11.44
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. Tarbela Dam? Biggest earth-filled dam on Earth.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*BIGGEST* earth dam",
+    "at": "biggest",
+    "source": {
+     "wiki": "Tarbela Dam",
+     "check": [
+      "largest earth-filled dam"
+     ]
+    }
+   },
+   "start": 11.829,
+   "end": 15.936,
+   "words": [
+    {
+     "word": "Ugh.",
+     "start": 11.92,
+     "end": 12.1
+    },
+    {
+     "word": "Fine.",
+     "start": 12.66,
+     "end": 12.66
+    },
+    {
+     "word": "Tarbela",
+     "start": 12.66,
+     "end": 13.4
+    },
+    {
+     "word": "Dam?",
+     "start": 13.4,
+     "end": 13.62
+    },
+    {
+     "word": "Biggest",
+     "start": 14.0,
+     "end": 14.46
+    },
+    {
+     "word": "earth-filled",
+     "start": 14.46,
+     "end": 15.06
+    },
+    {
+     "word": "dam",
+     "start": 15.06,
+     "end": 15.34
+    },
+    {
+     "word": "on",
+     "start": 15.34,
+     "end": 15.5
+    },
+    {
+     "word": "Earth.",
+     "start": 15.5,
+     "end": 15.72
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. My Ramoji Film City? The world's biggest film studio.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "World's *#1* film studio",
+    "at": "biggest",
+    "twist": true,
+    "source": {
+     "wiki": "Cinema of India",
+     "check": [
+      "largest film studio complex"
+     ]
+    }
+   },
+   "start": 16.036,
+   "end": 20.106,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 16.0,
+     "end": 16.34
+    },
+    {
+     "word": "My",
+     "start": 16.9,
+     "end": 16.98
+    },
+    {
+     "word": "Ramoji",
+     "start": 16.98,
+     "end": 17.34
+    },
+    {
+     "word": "Film",
+     "start": 17.34,
+     "end": 17.62
+    },
+    {
+     "word": "City?",
+     "start": 17.62,
+     "end": 17.98
+    },
+    {
+     "word": "The",
+     "start": 18.38,
+     "end": 18.46
+    },
+    {
+     "word": "world's",
+     "start": 18.46,
+     "end": 18.82
+    },
+    {
+     "word": "biggest",
+     "start": 18.82,
+     "end": 19.08
+    },
+    {
+     "word": "film",
+     "start": 19.08,
+     "end": 19.36
+    },
+    {
+     "word": "studio.",
+     "start": 19.36,
+     "end": 19.78
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That one hurts. Can I get a movie role?",
+   "props": {
+    "who": "pk",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 20.206,
+   "end": 23.12,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 20.2,
+     "end": 20.46
+    },
+    {
+     "word": "That",
+     "start": 20.78,
+     "end": 21.02
+    },
+    {
+     "word": "one",
+     "start": 21.02,
+     "end": 21.22
+    },
+    {
+     "word": "hurts.",
+     "start": 21.22,
+     "end": 21.4
+    },
+    {
+     "word": "Can",
+     "start": 22.18,
+     "end": 22.22
+    },
+    {
+     "word": "I",
+     "start": 22.22,
+     "end": 22.32
+    },
+    {
+     "word": "get",
+     "start": 22.32,
+     "end": 22.42
+    },
+    {
+     "word": "a",
+     "start": 22.42,
+     "end": 22.5
+    },
+    {
+     "word": "movie",
+     "start": 22.5,
+     "end": 22.64
+    },
+    {
+     "word": "role?",
+     "start": 22.64,
+     "end": 22.92
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or Pakistan? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "smug",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 23.52,
+   "end": 27.597,
+   "words": [
+    {
+     "word": "So",
+     "start": 23.54,
+     "end": 23.76
+    },
+    {
+     "word": "who",
+     "start": 23.76,
+     "end": 24.04
+    },
+    {
+     "word": "won?",
+     "start": 24.04,
+     "end": 24.3
+    },
+    {
+     "word": "India",
+     "start": 25.06,
+     "end": 25.06
+    },
+    {
+     "word": "or",
+     "start": 25.06,
+     "end": 25.72
+    },
+    {
+     "word": "Pakistan?",
+     "start": 25.72,
+     "end": 25.98
+    },
+    {
+     "word": "Comment",
+     "start": 26.7,
+     "end": 26.92
+    },
+    {
+     "word": "below!",
+     "start": 26.92,
+     "end": 27.32
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 849,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
