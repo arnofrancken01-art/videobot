@@ -1,0 +1,179 @@
+{
+ "id": "ep105",
+ "title": "India 🇮🇳 vs Bangladesh 🇧🇩: who flexes harder? (Part 2)",
+ "topic": "India vs Bangladesh bragging",
+ "headline": "*1.5 million* rickshaws?",
+ "description": "Bangladesh and India are back for round two, with real facts. Every fact checked on Wikipedia. Who won? Comment 🇮🇳 or 🇧🇩.",
+ "tags": [
+  "india vs bangladesh",
+  "bangladesh vs india",
+  "countryballs",
+  "india",
+  "bangladesh",
+  "dhaka rickshaw",
+  "ganges delta",
+  "chandrayaan 3",
+  "mangalyaan",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Ganges Delta, Dhaka, Mars Orbiter Mission, Chandrayaan-3",
+ "voice": "am_eric",
+ "hashtags": [
+  "indiavsbangladesh",
+  "countryballs",
+  "india",
+  "bangladesh"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "PART 2",
+  "flags": [
+   "bd",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs बांग्लादेश 🇧🇩: कौन ज़्यादा शेखी मारता है? (भाग 2)",
+   "description": "बांग्लादेश और भारत फिर से आमने-सामने, असली तथ्यों के साथ। कौन जीता? 🇮🇳 या 🇧🇩 कमेंट करें।"
+  },
+  "bn": {
+   "title": "ভারত 🇮🇳 বনাম বাংলাদেশ 🇧🇩: কে বেশি বড়াই করে? (পর্ব ২)",
+   "description": "বাংলাদেশ আর ভারত আবার মুখোমুখি, আসল তথ্য দিয়ে। কে জিতল? 🇮🇳 না 🇧🇩 কমেন্ট করুন।"
+  }
+ },
+ "cast": [
+  {
+   "id": "bd",
+   "flag": "bd",
+   "name": "Bangladesh",
+   "voice": "am_eric",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.27
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. One point five million rickshaws. Every day. One city. Mine.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*1.5 million* rickshaws",
+    "at": "one",
+    "bubble": "Hey India. 1.5 million rickshaws. Every day. One city. Mine.",
+    "source": {
+     "wiki": "Dhaka",
+     "check": [
+      "1.5 million",
+      "rickshaws"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. One city?! How does anyone get anywhere?",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Slowly. Oh, and the world's biggest river delta? You're standing on it.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "sad",
+    "big": "World's *biggest* delta",
+    "at": "biggest",
+    "source": {
+     "wiki": "Ganges Delta",
+     "check": [
+      "largest river delta"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But I reached Mars. On my very first try.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "Mars on *try #1*",
+    "at": "Mars",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Mars Orbiter Mission",
+     "check": [
+      "first nation",
+      "first attempt"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "First try?! I can't even park a rickshaw first try.",
+   "props": {
+    "who": "bd",
+    "mood": "shocked",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and the Moon's south pole? I landed there first. Ever.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "Moon's south pole: *#1*",
+    "at": "first",
+    "twist": true,
+    "source": {
+     "wiki": "Chandrayaan-3",
+     "check": [
+      "first in human history",
+      "south pole"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. Can I come next time? I'll bring a rickshaw.",
+   "props": {
+    "who": "bd",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or Bangladesh? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ]
+}

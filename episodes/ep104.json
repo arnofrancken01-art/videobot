@@ -1,0 +1,145 @@
+{
+ "id": "ep104",
+ "title": "India 🇮🇳 vs Canada 🇨🇦: who wins? 3 rounds, real data",
+ "topic": "India vs Canada",
+ "headline": "India or *Canada*?",
+ "description": "India against Canada in three rounds: size of the economy, size of the country and cash and gold saved. Real World Bank data (2024-2025). India or Canada? Comment your flag.",
+ "tags": [
+  "india vs canada",
+  "canada vs india",
+  "india vs canada comparison",
+  "india canada quiz",
+  "indians in canada",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "canada"
+ ],
+ "source": "World Bank: GDP 2025 (India $3,956B, Canada $2,320B), land area 2024 (Canada 8,788,700 km², India 2,973,190 km²: 3.0x), total reserves including gold 2025 (India $700.1B, Canada $125.6B: 5.6x), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "canada",
+  "indiavscanada",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "ca"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs कनाडा 🇨🇦: कौन जीतेगा? 3 राउंड",
+   "description": "भारत या कनाडा: अर्थव्यवस्था, देश का आकार और नकद व सोने का भंडार। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Canada. Whose economy is bigger?",
+   "props": {
+    "question": "Whose economy is bigger?",
+    "format": {
+     "prefix": "$",
+     "suffix": "T",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.96
+     },
+     {
+      "label": "Canada",
+      "flag": "ca",
+      "value": 2.32
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By over one point six trillion dollars. But round two flips it.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. India or Canada. Which country is bigger?",
+   "props": {
+    "question": "Which country is bigger?",
+    "format": {
+     "suffix": "M km²",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 2.97
+     },
+     {
+      "label": "Canada",
+      "flag": "ca",
+      "value": 8.79
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Canada. Almost three times bigger than India.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. India or Canada. Who has more cash and gold saved?",
+   "props": {
+    "question": "More cash and gold saved?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 700
+     },
+     {
+      "label": "Canada",
+      "flag": "ca",
+      "value": 126
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than five times as much.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or Canada? Comment your flag.",
+   "props": {}
+  }
+ ]
+}
