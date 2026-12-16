@@ -1,35 +1,40 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-16T14:42:04Z",
+ "fetched_at": "2026-12-16T17:42:20Z",
  "videos": [
   {
    "video_id": "OD4122dlruA",
    "title": "India 🇮🇳 vs Canada 🇨🇦: who wins? 3 rounds, real data #shorts",
-   "views": 1,
-   "question_posted": false,
+   "views": 208,
+   "question_posted": true,
    "question": "India or Canada?",
    "comments": []
   },
   {
    "video_id": "k4t7QamEvbs",
    "title": "Indonesia 🇮🇩: only 8 countries have a bigger army #shorts",
-   "views": 625,
-   "question_posted": false,
+   "views": 957,
+   "question_posted": true,
    "question": "Can you name all eight?",
    "comments": [
     {
      "id": "UgzRaOOM9ywt1YYtCod4AaABAg",
      "author": "@RenjixBuenaventura",
      "text": "casually shows the 8 at the start.",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Haha, fair point, the map gave it away 😅 Did you guess which one is #1? India, with about 3 million in its armed forces."
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "LhRijpNjH3s",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle (Part 2) #shorts",
-   "views": 1077,
+   "views": 1093,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -37,15 +42,20 @@
      "id": "UgwjmqOJK1hTrvhtx2V4AaABAg",
      "author": "@subhashiniiyer1502",
      "text": "INDIA INDIA INDIA INDIA",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team India is loud today! 🇮🇳 Eight Olympic hockey golds is hard to beat. Which brag was your favourite?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "qLO5fi1wP1k",
    "title": "India 🇮🇳 vs Brazil 🇧🇷: who wins? 3 rounds, real data #shorts",
-   "views": 323,
+   "views": 331,
    "question_posted": true,
    "question": "India or Brazil?",
    "comments": []
@@ -53,7 +63,7 @@
   {
    "video_id": "mUvFNI1FIG0",
    "title": "India 🇮🇳 is bigger than all 6 Gulf countries combined #shorts",
-   "views": 1074,
+   "views": 1134,
    "question_posted": true,
    "question": "Have you worked in one of these?",
    "comments": []
@@ -61,7 +71,7 @@
   {
    "video_id": "pGiK_bC5P5g",
    "title": "India 🇮🇳 vs USA 🇺🇸: who flexes harder? #shorts",
-   "views": 1060,
+   "views": 1059,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -98,7 +108,7 @@
   {
    "video_id": "Clp9Vcj_aqw",
    "title": "India 🇮🇳: only 2 countries have a bigger economy (PPP) #shorts",
-   "views": 1059,
+   "views": 1066,
    "question_posted": true,
    "question": "Which two beat India?",
    "comments": [
