@@ -1,19 +1,51 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-15T17:42:11Z",
+ "fetched_at": "2026-12-16T14:42:04Z",
  "videos": [
+  {
+   "video_id": "OD4122dlruA",
+   "title": "India 🇮🇳 vs Canada 🇨🇦: who wins? 3 rounds, real data #shorts",
+   "views": 1,
+   "question_posted": false,
+   "question": "India or Canada?",
+   "comments": []
+  },
+  {
+   "video_id": "k4t7QamEvbs",
+   "title": "Indonesia 🇮🇩: only 8 countries have a bigger army #shorts",
+   "views": 625,
+   "question_posted": false,
+   "question": "Can you name all eight?",
+   "comments": [
+    {
+     "id": "UgzRaOOM9ywt1YYtCod4AaABAg",
+     "author": "@RenjixBuenaventura",
+     "text": "casually shows the 8 at the start.",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
   {
    "video_id": "LhRijpNjH3s",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle (Part 2) #shorts",
-   "views": 32,
+   "views": 1077,
    "question_posted": false,
    "question": null,
-   "comments": []
+   "comments": [
+    {
+     "id": "UgwjmqOJK1hTrvhtx2V4AaABAg",
+     "author": "@subhashiniiyer1502",
+     "text": "INDIA INDIA INDIA INDIA",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "qLO5fi1wP1k",
    "title": "India 🇮🇳 vs Brazil 🇧🇷: who wins? 3 rounds, real data #shorts",
-   "views": 220,
+   "views": 323,
    "question_posted": true,
    "question": "India or Brazil?",
    "comments": []
@@ -21,7 +53,7 @@
   {
    "video_id": "mUvFNI1FIG0",
    "title": "India 🇮🇳 is bigger than all 6 Gulf countries combined #shorts",
-   "views": 764,
+   "views": 1074,
    "question_posted": true,
    "question": "Have you worked in one of these?",
    "comments": []
@@ -29,7 +61,7 @@
   {
    "video_id": "pGiK_bC5P5g",
    "title": "India 🇮🇳 vs USA 🇺🇸: who flexes harder? #shorts",
-   "views": 1017,
+   "views": 1060,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -37,7 +69,7 @@
   {
    "video_id": "SQeSxFGUi78",
    "title": "India 🇮🇳 vs South Korea 🇰🇷: who wins? 3 rounds, real data #shorts",
-   "views": 829,
+   "views": 992,
    "question_posted": true,
    "question": "India or South Korea?",
    "comments": [
@@ -45,15 +77,20 @@
      "id": "UgzgEJkmMKZi6gzbyzd4AaABAg",
      "author": "@AnnuBaisla-001",
      "text": "India 🇮🇳❤",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team India 🇮🇳 And India took the exports round too, $881B vs $857B. Which round surprised you most?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "v-s9sP9UeIo",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 3) #shorts",
-   "views": 981,
+   "views": 1054,
    "question_posted": true,
    "question": "India or China?",
    "comments": []
@@ -61,7 +98,7 @@
   {
    "video_id": "Clp9Vcj_aqw",
    "title": "India 🇮🇳: only 2 countries have a bigger economy (PPP) #shorts",
-   "views": 1031,
+   "views": 1059,
    "question_posted": true,
    "question": "Which two beat India?",
    "comments": [
@@ -86,27 +123,6 @@
       {
        "author": "@Money_mapped1",
        "text": "Bigger it is! India's $17.2T (PPP) even beats Russia and Japan combined ($14.1T). Did you expect that?"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "v8ecbLdK2yA",
-   "title": "India 🇮🇳 is bigger than the rest of South Asia combined #shorts",
-   "views": 1733,
-   "question_posted": true,
-   "question": "Where is your flag on this map?",
-   "comments": [
-    {
-     "id": "UgwY1VUdGeBJ4PnfVbF4AaABAg",
-     "author": "@AdityaJogdeo",
-     "text": "Wrong map..",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Thanks for flagging it! Which part looks wrong to you, the outline or where a country was placed? Tell us and we'll fix it in the next map."
       }
      ]
     }
