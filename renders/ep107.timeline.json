@@ -1,0 +1,492 @@
+{
+ "id": "ep107",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs UK \ud83c\uddec\ud83c\udde7: who wins? (Part 3)",
+ "topic": "India vs UK",
+ "headline": "India or the *UK*?",
+ "description": "India against the UK in three new rounds: economic growth, how long people live and foreign investment. Real World Bank data (2024-2025). India or the UK? Comment your flag.",
+ "tags": [
+  "india vs uk",
+  "uk vs india",
+  "india vs britain",
+  "india vs uk comparison",
+  "india uk quiz",
+  "india economy growth",
+  "country comparison",
+  "india",
+  "united kingdom"
+ ],
+ "source": "World Bank: GDP growth 2025 (India 7.57%, UK 1.39%), life expectancy at birth 2024 (UK 81.4, India 72.2 years), foreign direct investment received 2025 (India $40.8B, UK $37.6B), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "uk",
+  "indiavsuk",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "gb"
+  ],
+  "vs": true,
+  "badge": "PART 3"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092c\u094d\u0930\u093f\u091f\u0947\u0928 \ud83c\uddec\ud83c\udde7: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092d\u093e\u0917 3)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u092c\u094d\u0930\u093f\u091f\u0947\u0928: \u0906\u0930\u094d\u0925\u093f\u0915 \u0935\u093f\u0915\u093e\u0938, \u091c\u0940\u0935\u0928 \u092a\u094d\u0930\u0924\u094d\u092f\u093e\u0936\u093e \u0914\u0930 \u0935\u093f\u0926\u0947\u0936\u0940 \u0928\u093f\u0935\u0947\u0936\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or the UK. Part three. Whose economy grows faster?",
+   "props": {
+    "question": "Whose economy grows faster?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 7.6
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "value": 1.4
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.992,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "or",
+     "start": 0.28,
+     "end": 0.56
+    },
+    {
+     "word": "the",
+     "start": 0.56,
+     "end": 0.68
+    },
+    {
+     "word": "UK.",
+     "start": 0.68,
+     "end": 0.92
+    },
+    {
+     "word": "Part",
+     "start": 1.66,
+     "end": 1.66
+    },
+    {
+     "word": "three.",
+     "start": 1.66,
+     "end": 2.36
+    },
+    {
+     "word": "Whose",
+     "start": 2.36,
+     "end": 2.52
+    },
+    {
+     "word": "economy",
+     "start": 2.52,
+     "end": 2.9
+    },
+    {
+     "word": "grows",
+     "start": 2.9,
+     "end": 3.2
+    },
+    {
+     "word": "faster?",
+     "start": 3.2,
+     "end": 3.56
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than five times faster. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 5.652,
+   "end": 8.873,
+   "words": [
+    {
+     "word": "India.",
+     "start": 5.28,
+     "end": 5.8
+    },
+    {
+     "word": "More",
+     "start": 6.24,
+     "end": 6.44
+    },
+    {
+     "word": "than",
+     "start": 6.44,
+     "end": 6.58
+    },
+    {
+     "word": "five",
+     "start": 6.58,
+     "end": 6.76
+    },
+    {
+     "word": "times",
+     "start": 6.76,
+     "end": 6.98
+    },
+    {
+     "word": "faster.",
+     "start": 6.98,
+     "end": 7.26
+    },
+    {
+     "word": "But",
+     "start": 7.82,
+     "end": 7.86
+    },
+    {
+     "word": "round",
+     "start": 7.86,
+     "end": 8.04
+    },
+    {
+     "word": "two",
+     "start": 8.04,
+     "end": 8.3
+    },
+    {
+     "word": "flips",
+     "start": 8.3,
+     "end": 8.52
+    },
+    {
+     "word": "it.",
+     "start": 8.52,
+     "end": 8.74
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Where do people live longer? India or the UK?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "value": 81.4
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.933,
+   "end": 11.861,
+   "words": [
+    {
+     "word": "Round",
+     "start": 9.02,
+     "end": 9.02
+    },
+    {
+     "word": "two.",
+     "start": 9.02,
+     "end": 9.32
+    },
+    {
+     "word": "Where",
+     "start": 9.32,
+     "end": 9.66
+    },
+    {
+     "word": "do",
+     "start": 9.66,
+     "end": 9.74
+    },
+    {
+     "word": "people",
+     "start": 9.74,
+     "end": 9.86
+    },
+    {
+     "word": "live",
+     "start": 9.86,
+     "end": 10.12
+    },
+    {
+     "word": "longer?",
+     "start": 10.12,
+     "end": 10.38
+    },
+    {
+     "word": "India",
+     "start": 10.72,
+     "end": 10.86
+    },
+    {
+     "word": "or",
+     "start": 10.86,
+     "end": 11.18
+    },
+    {
+     "word": "the",
+     "start": 11.18,
+     "end": 11.28
+    },
+    {
+     "word": "UK?",
+     "start": 11.28,
+     "end": 11.52
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "The UK. About nine years longer.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.521,
+   "end": 15.32,
+   "words": [
+    {
+     "word": "The",
+     "start": 13.1,
+     "end": 13.62
+    },
+    {
+     "word": "UK.",
+     "start": 13.62,
+     "end": 13.82
+    },
+    {
+     "word": "About",
+     "start": 14.12,
+     "end": 14.38
+    },
+    {
+     "word": "nine",
+     "start": 14.38,
+     "end": 14.64
+    },
+    {
+     "word": "years",
+     "start": 14.64,
+     "end": 14.78
+    },
+    {
+     "word": "longer.",
+     "start": 14.78,
+     "end": 15.02
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Where do foreign companies invest more? India or the UK?",
+   "props": {
+    "question": "More foreign investment?",
+    "format": {
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 40.8
+     },
+     {
+      "label": "UK",
+      "flag": "gb",
+      "value": 37.6
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 15.38,
+   "end": 19.864,
+   "words": [
+    {
+     "word": "Final",
+     "start": 15.4,
+     "end": 15.54
+    },
+    {
+     "word": "round.",
+     "start": 15.54,
+     "end": 15.88
+    },
+    {
+     "word": "Where",
+     "start": 16.58,
+     "end": 16.72
+    },
+    {
+     "word": "do",
+     "start": 16.72,
+     "end": 16.82
+    },
+    {
+     "word": "foreign",
+     "start": 16.82,
+     "end": 16.98
+    },
+    {
+     "word": "companies",
+     "start": 16.98,
+     "end": 17.32
+    },
+    {
+     "word": "invest",
+     "start": 17.32,
+     "end": 17.7
+    },
+    {
+     "word": "more?",
+     "start": 17.7,
+     "end": 18.04
+    },
+    {
+     "word": "India",
+     "start": 18.64,
+     "end": 18.8
+    },
+    {
+     "word": "or",
+     "start": 18.8,
+     "end": 19.1
+    },
+    {
+     "word": "the",
+     "start": 19.1,
+     "end": 19.22
+    },
+    {
+     "word": "UK?",
+     "start": 19.22,
+     "end": 19.42
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. By about three billion dollars.",
+   "props": {
+    "reveal": true
+   },
+   "start": 21.724,
+   "end": 23.67,
+   "words": [
+    {
+     "word": "India.",
+     "start": 21.44,
+     "end": 21.96
+    },
+    {
+     "word": "By",
+     "start": 22.24,
+     "end": 22.4
+    },
+    {
+     "word": "about",
+     "start": 22.4,
+     "end": 22.56
+    },
+    {
+     "word": "three",
+     "start": 22.56,
+     "end": 22.76
+    },
+    {
+     "word": "billion",
+     "start": 22.76,
+     "end": 22.98
+    },
+    {
+     "word": "dollars.",
+     "start": 22.98,
+     "end": 23.38
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or the UK? Comment your flag.",
+   "props": {},
+   "start": 23.73,
+   "end": 25.489,
+   "words": [
+    {
+     "word": "India",
+     "start": 23.78,
+     "end": 23.92
+    },
+    {
+     "word": "or",
+     "start": 23.92,
+     "end": 24.14
+    },
+    {
+     "word": "the",
+     "start": 24.14,
+     "end": 24.28
+    },
+    {
+     "word": "UK?",
+     "start": 24.28,
+     "end": 24.46
+    },
+    {
+     "word": "Comment",
+     "start": 24.46,
+     "end": 24.88
+    },
+    {
+     "word": "your",
+     "start": 24.88,
+     "end": 25.06
+    },
+    {
+     "word": "flag.",
+     "start": 25.06,
+     "end": 25.28
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 785,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
