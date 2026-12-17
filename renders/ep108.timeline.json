@@ -1,0 +1,544 @@
+{
+ "id": "ep108",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0 vs Bangladesh \ud83c\udde7\ud83c\udde9: who flexes harder? (Part 2)",
+ "topic": "Pakistan vs Bangladesh bragging",
+ "headline": "*70%* of all footballs?",
+ "description": "Pakistan and Bangladesh are back to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddf5\ud83c\uddf0 or \ud83c\udde7\ud83c\udde9.",
+ "tags": [
+  "pakistan vs bangladesh",
+  "bangladesh vs pakistan",
+  "countryballs",
+  "pakistan",
+  "bangladesh",
+  "sialkot footballs",
+  "padma bridge",
+  "k2 mountain",
+  "jute bangladesh",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Sialkot, Padma Bridge, K2, Jute",
+ "voice": "am_eric",
+ "hashtags": [
+  "pakistanvsbangladesh",
+  "countryballs",
+  "pakistan",
+  "bangladesh"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "PART 2",
+  "flags": [
+   "pk",
+   "bd"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0628\u0646\u06af\u0644\u06c1 \u062f\u06cc\u0634 \ud83c\udde7\ud83c\udde9: \u06a9\u0648\u0646 \u0632\u06cc\u0627\u062f\u06c1 \u0634\u06cc\u062e\u06cc \u0645\u0627\u0631\u062a\u0627 \u06c1\u06d2\u061f (\u062d\u0635\u06c1 2)",
+   "description": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u0627\u0648\u0631 \u0628\u0646\u06af\u0644\u06c1 \u062f\u06cc\u0634 \u067e\u06be\u0631 \u0633\u06d2 \u0622\u0645\u0646\u06d2 \u0633\u0627\u0645\u0646\u06d2\u060c \u0627\u0635\u0644\u06cc \u062d\u0642\u0627\u0626\u0642 \u06a9\u06d2 \u0633\u0627\u062a\u06be\u06d4 \u06a9\u0648\u0646 \u062c\u06cc\u062a\u0627\u061f \ud83c\uddf5\ud83c\uddf0 \u06cc\u0627 \ud83c\udde7\ud83c\udde9 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  },
+  "bn": {
+   "title": "\u09aa\u09be\u0995\u09bf\u09b8\u09cd\u09a4\u09be\u09a8 \ud83c\uddf5\ud83c\uddf0 \u09ac\u09a8\u09be\u09ae \u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \ud83c\udde7\ud83c\udde9: \u0995\u09c7 \u09ac\u09c7\u09b6\u09bf \u09ac\u09a1\u09bc\u09be\u0987 \u0995\u09b0\u09c7? (\u09aa\u09b0\u09cd\u09ac \u09e8)",
+   "description": "\u09aa\u09be\u0995\u09bf\u09b8\u09cd\u09a4\u09be\u09a8 \u0986\u09b0 \u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \u0986\u09ac\u09be\u09b0 \u09ac\u09a1\u09bc\u09be\u0987\u09af\u09bc\u09c7\u09b0 \u09b2\u09a1\u09bc\u09be\u0987\u09af\u09bc\u09c7, \u0986\u09b8\u09b2 \u09a4\u09a5\u09cd\u09af \u09a6\u09bf\u09af\u09bc\u09c7\u0964 \u0995\u09c7 \u099c\u09bf\u09a4\u09b2? \ud83c\uddf5\ud83c\uddf0 \u09a8\u09be \ud83c\udde7\ud83c\udde9 \u0995\u09ae\u09c7\u09a8\u09cd\u099f \u0995\u09b0\u09c1\u09a8\u0964"
+  }
+ },
+ "cast": [
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.27
+  },
+  {
+   "id": "bd",
+   "flag": "bd",
+   "name": "Bangladesh",
+   "voice": "am_eric",
+   "speed": 1.27
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Bangladesh. Seventy percent of all footballs? Made in my Sialkot.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*70%* of all footballs",
+    "at": "seventy",
+    "prop": "football",
+    "bubble": "Hey Bangladesh. 70% of all footballs? Made in my Sialkot.",
+    "source": {
+     "wiki": "Sialkot",
+     "check": [
+      "70%",
+      "footballs"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 4.033,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "Bangladesh.",
+     "start": 0.16,
+     "end": 0.44
+    },
+    {
+     "word": "Seventy",
+     "start": 0.44,
+     "end": 0.98
+    },
+    {
+     "word": "percent",
+     "start": 0.98,
+     "end": 1.52
+    },
+    {
+     "word": "of",
+     "start": 1.52,
+     "end": 1.78
+    },
+    {
+     "word": "all",
+     "start": 1.78,
+     "end": 1.88
+    },
+    {
+     "word": "footballs?",
+     "start": 1.88,
+     "end": 2.52
+    },
+    {
+     "word": "Made",
+     "start": 2.8,
+     "end": 2.98
+    },
+    {
+     "word": "in",
+     "start": 2.98,
+     "end": 3.14
+    },
+    {
+     "word": "my",
+     "start": 3.14,
+     "end": 3.28
+    },
+    {
+     "word": "Sialkot.",
+     "start": 3.28,
+     "end": 4.04
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Seventy percent?!",
+   "props": {
+    "who": "bd",
+    "mood": "shocked",
+    "react": "smug",
+    "bubble": "Wait. 70%?!"
+   },
+   "start": 4.133,
+   "end": 5.82,
+   "words": [
+    {
+     "word": "Wait.",
+     "start": 4.04,
+     "end": 4.26
+    },
+    {
+     "word": "Seventy",
+     "start": 4.26,
+     "end": 5.09
+    },
+    {
+     "word": "percent?!",
+     "start": 5.09,
+     "end": 5.92
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Yep. Every goal you watch. Probably my ball.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "sad"
+   },
+   "start": 5.92,
+   "end": 8.777,
+   "words": [
+    {
+     "word": "Yep.",
+     "start": 5.92,
+     "end": 6.04
+    },
+    {
+     "word": "Every",
+     "start": 6.26,
+     "end": 6.54
+    },
+    {
+     "word": "goal",
+     "start": 6.54,
+     "end": 6.76
+    },
+    {
+     "word": "you",
+     "start": 6.76,
+     "end": 6.98
+    },
+    {
+     "word": "watch.",
+     "start": 6.98,
+     "end": 7.2
+    },
+    {
+     "word": "Probably",
+     "start": 8.04,
+     "end": 8.04
+    },
+    {
+     "word": "my",
+     "start": 8.04,
+     "end": 8.36
+    },
+    {
+     "word": "ball.",
+     "start": 8.36,
+     "end": 8.58
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. My bridge piles go one hundred twenty-seven meters down. World record.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*127 m* deep",
+    "at": "hundred",
+    "prop": "trophy",
+    "bubble": "Cute. My bridge piles go 127 m down. World record.",
+    "source": {
+     "wiki": "Padma Bridge",
+     "check": [
+      "deepest pile",
+      "127"
+     ]
+    }
+   },
+   "start": 8.877,
+   "end": 13.231,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 8.88,
+     "end": 9.04
+    },
+    {
+     "word": "My",
+     "start": 9.32,
+     "end": 9.4
+    },
+    {
+     "word": "bridge",
+     "start": 9.4,
+     "end": 9.62
+    },
+    {
+     "word": "piles",
+     "start": 9.62,
+     "end": 9.88
+    },
+    {
+     "word": "go",
+     "start": 9.88,
+     "end": 10.18
+    },
+    {
+     "word": "one",
+     "start": 10.18,
+     "end": 10.367
+    },
+    {
+     "word": "hundred",
+     "start": 10.367,
+     "end": 10.553
+    },
+    {
+     "word": "twenty-seven",
+     "start": 10.553,
+     "end": 10.74
+    },
+    {
+     "word": "meters",
+     "start": 10.74,
+     "end": 11.6
+    },
+    {
+     "word": "down.",
+     "start": 11.6,
+     "end": 11.92
+    },
+    {
+     "word": "World",
+     "start": 12.6,
+     "end": 12.64
+    },
+    {
+     "word": "record.",
+     "start": 12.64,
+     "end": 12.96
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That's deep. Like, really deep.",
+   "props": {
+    "who": "pk",
+    "mood": "shocked",
+    "react": "happy"
+   },
+   "start": 13.331,
+   "end": 16.512,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 13.48,
+     "end": 13.54
+    },
+    {
+     "word": "That's",
+     "start": 14.24,
+     "end": 14.54
+    },
+    {
+     "word": "deep.",
+     "start": 14.54,
+     "end": 14.76
+    },
+    {
+     "word": "Like,",
+     "start": 15.2,
+     "end": 15.24
+    },
+    {
+     "word": "really",
+     "start": 15.46,
+     "end": 15.82
+    },
+    {
+     "word": "deep.",
+     "start": 15.82,
+     "end": 16.32
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and the second-highest mountain on Earth? K-two. Mine.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*8,611 m* high",
+    "at": "second",
+    "prop": "trophy",
+    "twist": true,
+    "source": {
+     "wiki": "K2",
+     "check": [
+      "second-highest mountain",
+      "8,611"
+     ]
+    },
+    "bubble": "Oh, and the second-highest mountain on Earth? K2. Mine."
+   },
+   "start": 16.612,
+   "end": 20.674,
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 16.66,
+     "end": 16.74
+    },
+    {
+     "word": "and",
+     "start": 16.9,
+     "end": 17.0
+    },
+    {
+     "word": "the",
+     "start": 17.0,
+     "end": 17.1
+    },
+    {
+     "word": "second-highest",
+     "start": 17.1,
+     "end": 17.82
+    },
+    {
+     "word": "mountain",
+     "start": 17.82,
+     "end": 18.06
+    },
+    {
+     "word": "on",
+     "start": 18.06,
+     "end": 18.38
+    },
+    {
+     "word": "Earth?",
+     "start": 18.38,
+     "end": 18.6
+    },
+    {
+     "word": "K-two.",
+     "start": 18.6,
+     "end": 20.28
+    },
+    {
+     "word": "Mine.",
+     "start": 20.28,
+     "end": 20.36
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. But you still buy my jute.",
+   "props": {
+    "who": "bd",
+    "mood": "sad",
+    "react": "angry",
+    "source": {
+     "wiki": "Jute",
+     "check": [
+      "import",
+      "jute fiber"
+     ]
+    }
+   },
+   "start": 20.774,
+   "end": 23.308,
+   "words": [
+    {
+     "word": "Ugh.",
+     "start": 20.84,
+     "end": 20.98
+    },
+    {
+     "word": "Fine.",
+     "start": 21.46,
+     "end": 21.46
+    },
+    {
+     "word": "But",
+     "start": 21.94,
+     "end": 22.04
+    },
+    {
+     "word": "you",
+     "start": 22.04,
+     "end": 22.16
+    },
+    {
+     "word": "still",
+     "start": 22.16,
+     "end": 22.34
+    },
+    {
+     "word": "buy",
+     "start": 22.34,
+     "end": 22.6
+    },
+    {
+     "word": "my",
+     "start": 22.6,
+     "end": 22.78
+    },
+    {
+     "word": "jute.",
+     "start": 22.78,
+     "end": 23.08
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Pakistan or Bangladesh? Comment below!",
+   "props": {
+    "who": "pk",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 23.708,
+   "end": 27.357,
+   "words": [
+    {
+     "word": "So",
+     "start": 23.72,
+     "end": 23.86
+    },
+    {
+     "word": "who",
+     "start": 23.86,
+     "end": 24.02
+    },
+    {
+     "word": "won?",
+     "start": 24.02,
+     "end": 24.28
+    },
+    {
+     "word": "Pakistan",
+     "start": 24.76,
+     "end": 24.96
+    },
+    {
+     "word": "or",
+     "start": 24.96,
+     "end": 25.46
+    },
+    {
+     "word": "Bangladesh?",
+     "start": 25.46,
+     "end": 25.68
+    },
+    {
+     "word": "Comment",
+     "start": 26.52,
+     "end": 26.62
+    },
+    {
+     "word": "below!",
+     "start": 26.62,
+     "end": 27.06
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 842,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
