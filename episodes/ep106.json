@@ -1,0 +1,31 @@
+{
+ "id": "ep106",
+ "title": "Indonesia 🇮🇩 is bigger than these 6 countries combined",
+ "topic": "True size: Indonesia",
+ "headline": "6 countries fit in *Indonesia*",
+ "description": "France, Spain, Germany, Italy, Portugal and the Netherlands, all inside Indonesia at true size, and there is still room for Austria. Real World Bank land area data for 2024. Did you know Indonesia was this big? Comment your flag.",
+ "tags": ["indonesia true size", "how big is indonesia", "indonesia vs europe", "indonesia vs france size", "true size map", "country size comparison", "indonesia", "europe map", "geography"],
+ "source": "World Bank, land area in square kilometers (2024): Indonesia 1,892,410; France 538,950; Spain 499,686; Germany 349,430; Italy 295,720; Portugal 91,606; Netherlands 33,670 (together 1,809,061, 96% of Indonesia; 83,349 left, more than Austria's 82,520), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["indonesia", "europe", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["id"], "badge": "TRUE SIZE"},
+ "localizations": {
+  "id": {
+   "title": "Indonesia 🇮🇩 lebih luas dari 6 negara Eropa ini digabung",
+   "description": "Prancis, Spanyol, Jerman, Italia, Portugal dan Belanda, semua muat di Indonesia dalam ukuran asli, dan masih ada tempat untuk Austria. Data Bank Dunia 2024. Komen benderamu."
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Six European countries fit inside Indonesia. Watch.", "props": {"title": "True size: Indonesia", "base": {"flag": "id", "label": "Indonesia"}}},
+  {"scene": "truesize", "text": "France.", "props": {"item": {"flag": "fr", "label": "France"}, "at": "france"}},
+  {"scene": "truesize", "text": "Spain.", "props": {"item": {"flag": "es", "label": "Spain"}, "at": "spain"}},
+  {"scene": "truesize", "text": "Germany.", "props": {"item": {"flag": "de", "label": "Germany"}, "at": "germany"}},
+  {"scene": "truesize", "text": "Italy.", "props": {"item": {"flag": "it", "label": "Italy"}, "at": "italy"}},
+  {"scene": "truesize", "text": "Portugal.", "props": {"item": {"flag": "pt", "label": "Portugal"}, "at": "portugal"}},
+  {"scene": "truesize", "text": "And the Netherlands. Indonesia still has room for Austria.", "props": {"item": {"flag": "nl", "label": "Netherlands"}, "at": "netherlands"}},
+  {"scene": "outro", "text": "Did you know Indonesia was this big?", "props": {}}
+ ]
+}

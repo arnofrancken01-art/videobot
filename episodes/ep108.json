@@ -1,0 +1,183 @@
+{
+ "id": "ep108",
+ "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? (Part 2)",
+ "topic": "Pakistan vs Bangladesh bragging",
+ "headline": "*70%* of all footballs?",
+ "description": "Pakistan and Bangladesh are back to out-brag each other, with real facts. Every fact checked on Wikipedia. Who won? Comment 🇵🇰 or 🇧🇩.",
+ "tags": [
+  "pakistan vs bangladesh",
+  "bangladesh vs pakistan",
+  "countryballs",
+  "pakistan",
+  "bangladesh",
+  "sialkot footballs",
+  "padma bridge",
+  "k2 mountain",
+  "jute bangladesh",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Sialkot, Padma Bridge, K2, Jute",
+ "voice": "am_eric",
+ "hashtags": [
+  "pakistanvsbangladesh",
+  "countryballs",
+  "pakistan",
+  "bangladesh"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "PART 2",
+  "flags": [
+   "pk",
+   "bd"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "ur": {
+   "title": "پاکستان 🇵🇰 بمقابلہ بنگلہ دیش 🇧🇩: کون زیادہ شیخی مارتا ہے؟ (حصہ 2)",
+   "description": "پاکستان اور بنگلہ دیش پھر سے آمنے سامنے، اصلی حقائق کے ساتھ۔ کون جیتا؟ 🇵🇰 یا 🇧🇩 کمنٹ کریں۔"
+  },
+  "bn": {
+   "title": "পাকিস্তান 🇵🇰 বনাম বাংলাদেশ 🇧🇩: কে বেশি বড়াই করে? (পর্ব ২)",
+   "description": "পাকিস্তান আর বাংলাদেশ আবার বড়াইয়ের লড়াইয়ে, আসল তথ্য দিয়ে। কে জিতল? 🇵🇰 না 🇧🇩 কমেন্ট করুন।"
+  }
+ },
+ "cast": [
+  {
+   "id": "pk",
+   "flag": "pk",
+   "name": "Pakistan",
+   "voice": "bm_george",
+   "speed": 1.27
+  },
+  {
+   "id": "bd",
+   "flag": "bd",
+   "name": "Bangladesh",
+   "voice": "am_eric",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Bangladesh. Seventy percent of all footballs? Made in my Sialkot.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*70%* of all footballs",
+    "at": "seventy",
+    "prop": "football",
+    "bubble": "Hey Bangladesh. 70% of all footballs? Made in my Sialkot.",
+    "source": {
+     "wiki": "Sialkot",
+     "check": [
+      "70%",
+      "footballs"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Seventy percent?!",
+   "props": {
+    "who": "bd",
+    "mood": "shocked",
+    "react": "smug",
+    "bubble": "Wait. 70%?!"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Yep. Every goal you watch. Probably my ball.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "sad"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. My bridge piles go one hundred twenty-seven meters down. World record.",
+   "props": {
+    "who": "bd",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*127 m* deep",
+    "at": "hundred",
+    "prop": "trophy",
+    "bubble": "Cute. My bridge piles go 127 m down. World record.",
+    "source": {
+     "wiki": "Padma Bridge",
+     "check": [
+      "deepest pile",
+      "127"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That's deep. Like, really deep.",
+   "props": {
+    "who": "pk",
+    "mood": "shocked",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and the second-highest mountain on Earth? K-two. Mine.",
+   "props": {
+    "who": "pk",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*8,611 m* high",
+    "at": "second",
+    "prop": "trophy",
+    "twist": true,
+    "source": {
+     "wiki": "K2",
+     "check": [
+      "second-highest mountain",
+      "8,611"
+     ]
+    },
+    "bubble": "Oh, and the second-highest mountain on Earth? K2. Mine."
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. But you still buy my jute.",
+   "props": {
+    "who": "bd",
+    "mood": "sad",
+    "react": "angry",
+    "source": {
+     "wiki": "Jute",
+     "check": [
+      "import",
+      "jute fiber"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Pakistan or Bangladesh? Comment below!",
+   "props": {
+    "who": "pk",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}

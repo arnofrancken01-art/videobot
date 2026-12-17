@@ -1,0 +1,31 @@
+{
+ "id": "ep107",
+ "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 3)",
+ "topic": "India vs UK",
+ "headline": "India or the *UK*?",
+ "description": "India against the UK in three new rounds: economic growth, how long people live and foreign investment. Real World Bank data (2024-2025). India or the UK? Comment your flag.",
+ "tags": ["india vs uk", "uk vs india", "india vs britain", "india vs uk comparison", "india uk quiz", "india economy growth", "country comparison", "india", "united kingdom"],
+ "source": "World Bank: GDP growth 2025 (India 7.57%, UK 1.39%), life expectancy at birth 2024 (UK 81.4, India 72.2 years), foreign direct investment received 2025 (India $40.8B, UK $37.6B), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "uk", "indiavsuk", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "gb"], "vs": true, "badge": "PART 3"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs ब्रिटेन 🇬🇧: कौन जीतेगा? (भाग 3)",
+   "description": "भारत या ब्रिटेन: आर्थिक विकास, जीवन प्रत्याशा और विदेशी निवेश। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or the UK. Part three. Whose economy grows faster?", "props": {"question": "Whose economy grows faster?", "format": {"suffix": "%", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 7.6}, {"label": "UK", "flag": "gb", "value": 1.4}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. More than five times faster. But round two flips it.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. Where do people live longer? India or the UK?", "props": {"question": "Who lives longer?", "format": {"suffix": " yrs", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 72.2}, {"label": "UK", "flag": "gb", "value": 81.4}], "pause": 1.6}},
+  {"scene": "quiz", "text": "The UK. About nine years longer.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. Where do foreign companies invest more? India or the UK?", "props": {"question": "More foreign investment?", "format": {"prefix": "$", "suffix": "B", "decimals": 1}, "options": [{"label": "India", "flag": "in", "value": 40.8}, {"label": "UK", "flag": "gb", "value": 37.6}], "pause": 1.8}},
+  {"scene": "quiz", "text": "India. By about three billion dollars.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or the UK? Comment your flag.", "props": {}}
+ ]
+}
