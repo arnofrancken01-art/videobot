@@ -1,12 +1,20 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-17T14:42:15Z",
+ "fetched_at": "2026-12-17T17:42:22Z",
  "videos": [
+  {
+   "video_id": "9PSP8IlMhBk",
+   "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? (Part 2) #shorts",
+   "views": 0,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "SCyU-mvIuUw",
    "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 3) #shorts",
    "views": 0,
-   "question_posted": false,
+   "question_posted": true,
    "question": "India or the UK?",
    "comments": []
   },
@@ -14,7 +22,7 @@
    "video_id": "okcpHF_QvIk",
    "title": "Indonesia 🇮🇩 is bigger than these 6 countries combined #shorts",
    "views": 1,
-   "question_posted": false,
+   "question_posted": true,
    "question": "Did you know Indonesia was this big?",
    "comments": []
   },
@@ -50,7 +58,7 @@
   {
    "video_id": "LhRijpNjH3s",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle (Part 2) #shorts",
-   "views": 1260,
+   "views": 1261,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -79,17 +87,9 @@
   {
    "video_id": "mUvFNI1FIG0",
    "title": "India 🇮🇳 is bigger than all 6 Gulf countries combined #shorts",
-   "views": 1312,
+   "views": 1313,
    "question_posted": true,
    "question": "Have you worked in one of these?",
-   "comments": []
-  },
-  {
-   "video_id": "pGiK_bC5P5g",
-   "title": "India 🇮🇳 vs USA 🇺🇸: who flexes harder? #shorts",
-   "views": 1062,
-   "question_posted": false,
-   "question": null,
    "comments": []
   }
  ]
