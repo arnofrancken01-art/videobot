@@ -1,0 +1,301 @@
+{
+ "id": "ep106",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 is bigger than these 6 countries combined",
+ "topic": "True size: Indonesia",
+ "headline": "6 countries fit in *Indonesia*",
+ "description": "France, Spain, Germany, Italy, Portugal and the Netherlands, all inside Indonesia at true size, and there is still room for Austria. Real World Bank land area data for 2024. Did you know Indonesia was this big? Comment your flag.",
+ "tags": [
+  "indonesia true size",
+  "how big is indonesia",
+  "indonesia vs europe",
+  "indonesia vs france size",
+  "true size map",
+  "country size comparison",
+  "indonesia",
+  "europe map",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024): Indonesia 1,892,410; France 538,950; Spain 499,686; Germany 349,430; Italy 295,720; Portugal 91,606; Netherlands 33,670 (together 1,809,061, 96% of Indonesia; 83,349 left, more than Austria's 82,520), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "indonesia",
+  "europe",
+  "truesize",
+  "geography"
+ ],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "flags": [
+   "id"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 lebih luas dari 6 negara Eropa ini digabung",
+   "description": "Prancis, Spanyol, Jerman, Italia, Portugal dan Belanda, semua muat di Indonesia dalam ukuran asli, dan masih ada tempat untuk Austria. Data Bank Dunia 2024. Komen benderamu."
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "Six European countries fit inside Indonesia. Watch.",
+   "props": {
+    "title": "True size: Indonesia",
+    "base": {
+     "flag": "id",
+     "label": "Indonesia"
+    }
+   },
+   "start": 0.05,
+   "end": 3.024,
+   "words": [
+    {
+     "word": "Six",
+     "start": 0.05,
+     "end": 0.2
+    },
+    {
+     "word": "European",
+     "start": 0.2,
+     "end": 0.48
+    },
+    {
+     "word": "countries",
+     "start": 0.48,
+     "end": 1.06
+    },
+    {
+     "word": "fit",
+     "start": 1.06,
+     "end": 1.3
+    },
+    {
+     "word": "inside",
+     "start": 1.3,
+     "end": 1.56
+    },
+    {
+     "word": "Indonesia.",
+     "start": 1.56,
+     "end": 2.04
+    },
+    {
+     "word": "Watch.",
+     "start": 2.62,
+     "end": 2.66
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "France.",
+   "props": {
+    "item": {
+     "flag": "fr",
+     "label": "France"
+    },
+    "at": "france"
+   },
+   "start": 3.084,
+   "end": 3.779,
+   "words": [
+    {
+     "word": "France.",
+     "start": 3.084,
+     "end": 3.86
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Spain.",
+   "props": {
+    "item": {
+     "flag": "es",
+     "label": "Spain"
+    },
+    "at": "spain"
+   },
+   "start": 3.839,
+   "end": 4.511,
+   "words": [
+    {
+     "word": "Spain.",
+     "start": 3.86,
+     "end": 4.04
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Germany.",
+   "props": {
+    "item": {
+     "flag": "de",
+     "label": "Germany"
+    },
+    "at": "germany"
+   },
+   "start": 4.571,
+   "end": 5.185,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 4.54,
+     "end": 4.68
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Italy.",
+   "props": {
+    "item": {
+     "flag": "it",
+     "label": "Italy"
+    },
+    "at": "italy"
+   },
+   "start": 5.245,
+   "end": 5.696,
+   "words": [
+    {
+     "word": "Italy.",
+     "start": 5.08,
+     "end": 5.34
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Portugal.",
+   "props": {
+    "item": {
+     "flag": "pt",
+     "label": "Portugal"
+    },
+    "at": "portugal"
+   },
+   "start": 5.756,
+   "end": 6.402,
+   "words": [
+    {
+     "word": "Portugal.",
+     "start": 5.756,
+     "end": 6.72
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And the Netherlands. Indonesia still has room for Austria.",
+   "props": {
+    "item": {
+     "flag": "nl",
+     "label": "Netherlands"
+    },
+    "at": "netherlands"
+   },
+   "start": 6.462,
+   "end": 9.656,
+   "words": [
+    {
+     "word": "And",
+     "start": 6.72,
+     "end": 6.72
+    },
+    {
+     "word": "the",
+     "start": 6.72,
+     "end": 6.86
+    },
+    {
+     "word": "Netherlands.",
+     "start": 6.86,
+     "end": 7.18
+    },
+    {
+     "word": "Indonesia",
+     "start": 7.96,
+     "end": 7.96
+    },
+    {
+     "word": "still",
+     "start": 7.96,
+     "end": 8.38
+    },
+    {
+     "word": "has",
+     "start": 8.38,
+     "end": 8.64
+    },
+    {
+     "word": "room",
+     "start": 8.64,
+     "end": 8.8
+    },
+    {
+     "word": "for",
+     "start": 8.8,
+     "end": 9.0
+    },
+    {
+     "word": "Austria.",
+     "start": 9.0,
+     "end": 9.24
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Did you know Indonesia was this big?",
+   "props": {},
+   "start": 9.716,
+   "end": 11.556,
+   "words": [
+    {
+     "word": "Did",
+     "start": 9.82,
+     "end": 9.84
+    },
+    {
+     "word": "you",
+     "start": 9.84,
+     "end": 10.0
+    },
+    {
+     "word": "know",
+     "start": 10.0,
+     "end": 10.18
+    },
+    {
+     "word": "Indonesia",
+     "start": 10.18,
+     "end": 10.68
+    },
+    {
+     "word": "was",
+     "start": 10.68,
+     "end": 10.96
+    },
+    {
+     "word": "this",
+     "start": 10.96,
+     "end": 11.12
+    },
+    {
+     "word": "big?",
+     "start": 11.12,
+     "end": 11.34
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 367,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
