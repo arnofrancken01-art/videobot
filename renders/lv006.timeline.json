@@ -1,0 +1,3418 @@
+{
+ "id": "lv006",
+ "long": true,
+ "title": "Europe fits inside India \ud83c\uddee\ud83c\uddf3. So does the Gulf. True size, real data",
+ "headline": "*19* countries fit in India",
+ "topic": "True size of India",
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "description": "Seven European countries fit inside India at once. So do six Asian countries, and every Gulf country. A true size map, a quiz and India vs Russia, all with real World Bank data. Which country should we drop on India next?",
+ "tags": [
+  "true size of india",
+  "how big is india",
+  "india size comparison",
+  "india vs europe",
+  "india true size map",
+  "india vs russia",
+  "countries inside india",
+  "india map",
+  "country size comparison",
+  "true size map"
+ ],
+ "hashtags": [
+  "india",
+  "truesize",
+  "maps",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), population 2025, GDP and GDP per person 2025, data.worldbank.org",
+ "voice": "af_heart",
+ "format": "truesize",
+ "music": 2,
+ "localizations": {
+  "hi": {
+   "title": "\u092f\u0942\u0930\u094b\u092a \u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 \u092e\u0947\u0902 \u0938\u092e\u093e \u091c\u093e\u0924\u093e \u0939\u0948\u0964 \u0916\u093e\u0921\u093c\u0940 \u0926\u0947\u0936 \u092d\u0940\u0964 \u0905\u0938\u0932\u0940 \u0906\u0915\u093e\u0930",
+   "description": "\u0938\u093e\u0924 \u092f\u0942\u0930\u094b\u092a\u0940\u092f \u0926\u0947\u0936 \u090f\u0915 \u0938\u093e\u0925 \u092d\u093e\u0930\u0924 \u092e\u0947\u0902 \u0938\u092e\u093e \u091c\u093e\u0924\u0947 \u0939\u0948\u0902\u0964 \u091b\u0939 \u090f\u0936\u093f\u092f\u093e\u0908 \u0926\u0947\u0936 \u0914\u0930 \u0938\u093e\u0930\u0947 \u0916\u093e\u0921\u093c\u0940 \u0926\u0947\u0936 \u092d\u0940\u0964 \u0905\u0938\u0932\u0940 \u0906\u0915\u093e\u0930 \u0915\u093e \u0928\u0915\u094d\u0936\u093e, \u0915\u094d\u0935\u093f\u091c\u093c \u0914\u0930 \u092d\u093e\u0930\u0924 \u092c\u0928\u093e\u092e \u0930\u0942\u0938, \u0905\u0938\u0932\u0940 \u0935\u093f\u0936\u094d\u0935 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u0917\u0932\u093e \u0915\u094c\u0928 \u0938\u093e \u0926\u0947\u0936 \u092d\u093e\u0930\u0924 \u092a\u0930 \u0930\u0916\u0947\u0902?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Seven European countries fit inside India. All at once.",
+   "props": {
+    "kicker": "European countries inside India",
+    "big": 7,
+    "sub": "true size \u00b7 real data",
+    "flag": "in"
+   },
+   "start": 0.05,
+   "end": 3.068,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 0.05,
+     "end": 0.32
+    },
+    {
+     "word": "European",
+     "start": 0.32,
+     "end": 0.54
+    },
+    {
+     "word": "countries",
+     "start": 0.54,
+     "end": 1.14
+    },
+    {
+     "word": "fit",
+     "start": 1.14,
+     "end": 1.34
+    },
+    {
+     "word": "inside",
+     "start": 1.34,
+     "end": 1.54
+    },
+    {
+     "word": "India.",
+     "start": 1.54,
+     "end": 2.02
+    },
+    {
+     "word": "All",
+     "start": 2.3,
+     "end": 2.4
+    },
+    {
+     "word": "at",
+     "start": 2.4,
+     "end": 2.54
+    },
+    {
+     "word": "once.",
+     "start": 2.54,
+     "end": 2.72
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "text": "And that is just the start. By the end, nineteen countries will land on India. Then we flip it, and India lands on a country even bigger.",
+   "props": {
+    "kicker": "Countries we fit inside India",
+    "big": 19,
+    "sub": "in three rounds",
+    "flag": "in"
+   },
+   "start": 3.128,
+   "end": 10.542,
+   "words": [
+    {
+     "word": "And",
+     "start": 3.18,
+     "end": 3.26
+    },
+    {
+     "word": "that",
+     "start": 3.26,
+     "end": 3.48
+    },
+    {
+     "word": "is",
+     "start": 3.48,
+     "end": 3.68
+    },
+    {
+     "word": "just",
+     "start": 3.68,
+     "end": 3.86
+    },
+    {
+     "word": "the",
+     "start": 3.86,
+     "end": 4.08
+    },
+    {
+     "word": "start.",
+     "start": 4.08,
+     "end": 4.34
+    },
+    {
+     "word": "By",
+     "start": 4.8,
+     "end": 4.92
+    },
+    {
+     "word": "the",
+     "start": 4.92,
+     "end": 5.06
+    },
+    {
+     "word": "end,",
+     "start": 5.06,
+     "end": 5.3
+    },
+    {
+     "word": "nineteen",
+     "start": 5.3,
+     "end": 5.86
+    },
+    {
+     "word": "countries",
+     "start": 5.86,
+     "end": 6.2
+    },
+    {
+     "word": "will",
+     "start": 6.2,
+     "end": 6.46
+    },
+    {
+     "word": "land",
+     "start": 6.46,
+     "end": 6.64
+    },
+    {
+     "word": "on",
+     "start": 6.64,
+     "end": 6.8
+    },
+    {
+     "word": "India.",
+     "start": 6.8,
+     "end": 7.08
+    },
+    {
+     "word": "Then",
+     "start": 7.64,
+     "end": 7.76
+    },
+    {
+     "word": "we",
+     "start": 7.76,
+     "end": 7.98
+    },
+    {
+     "word": "flip",
+     "start": 7.98,
+     "end": 8.18
+    },
+    {
+     "word": "it,",
+     "start": 8.18,
+     "end": 8.4
+    },
+    {
+     "word": "and",
+     "start": 8.56,
+     "end": 8.62
+    },
+    {
+     "word": "India",
+     "start": 8.62,
+     "end": 8.92
+    },
+    {
+     "word": "lands",
+     "start": 8.92,
+     "end": 9.2
+    },
+    {
+     "word": "on",
+     "start": 9.2,
+     "end": 9.38
+    },
+    {
+     "word": "a",
+     "start": 9.38,
+     "end": 9.46
+    },
+    {
+     "word": "country",
+     "start": 9.46,
+     "end": 9.7
+    },
+    {
+     "word": "even",
+     "start": 9.7,
+     "end": 9.98
+    },
+    {
+     "word": "bigger.",
+     "start": 9.98,
+     "end": 10.24
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Round one is Europe. Watch them land.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    },
+    "chapter": "Europe inside *India*"
+   },
+   "start": 10.602,
+   "end": 12.701,
+   "words": [
+    {
+     "word": "Round",
+     "start": 10.76,
+     "end": 10.76
+    },
+    {
+     "word": "one",
+     "start": 10.76,
+     "end": 11.0
+    },
+    {
+     "word": "is",
+     "start": 11.0,
+     "end": 11.26
+    },
+    {
+     "word": "Europe.",
+     "start": 11.26,
+     "end": 11.48
+    },
+    {
+     "word": "Watch",
+     "start": 11.86,
+     "end": 11.92
+    },
+    {
+     "word": "them",
+     "start": 11.92,
+     "end": 12.2
+    },
+    {
+     "word": "land.",
+     "start": 12.2,
+     "end": 12.38
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "France.",
+   "props": {
+    "item": {
+     "flag": "fr",
+     "label": "France"
+    },
+    "at": "france"
+   },
+   "start": 12.761,
+   "end": 13.311,
+   "words": [
+    {
+     "word": "France.",
+     "start": 12.86,
+     "end": 12.94
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Spain.",
+   "props": {
+    "item": {
+     "flag": "es",
+     "label": "Spain"
+    },
+    "at": "spain"
+   },
+   "start": 13.371,
+   "end": 14.06,
+   "words": [
+    {
+     "word": "Spain.",
+     "start": 13.28,
+     "end": 13.72
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Sweden.",
+   "props": {
+    "item": {
+     "flag": "se",
+     "label": "Sweden"
+    },
+    "at": "sweden"
+   },
+   "start": 14.12,
+   "end": 14.694,
+   "words": [
+    {
+     "word": "Sweden.",
+     "start": 13.72,
+     "end": 14.44
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Germany.",
+   "props": {
+    "item": {
+     "flag": "de",
+     "label": "Germany"
+    },
+    "at": "germany"
+   },
+   "start": 14.754,
+   "end": 15.311,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 14.68,
+     "end": 15.08
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Poland.",
+   "props": {
+    "item": {
+     "flag": "pl",
+     "label": "Poland"
+    },
+    "at": "poland"
+   },
+   "start": 15.371,
+   "end": 15.92,
+   "words": [
+    {
+     "word": "Poland.",
+     "start": 15.22,
+     "end": 15.58
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Italy.",
+   "props": {
+    "item": {
+     "flag": "it",
+     "label": "Italy"
+    },
+    "at": "italy"
+   },
+   "start": 15.98,
+   "end": 16.497,
+   "words": [
+    {
+     "word": "Italy.",
+     "start": 15.94,
+     "end": 16.16
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And the UK. India still has room for a whole Finland.",
+   "props": {
+    "item": {
+     "flag": "gb",
+     "label": "UK"
+    },
+    "at": "UK"
+   },
+   "start": 16.557,
+   "end": 19.538,
+   "words": [
+    {
+     "word": "And",
+     "start": 16.58,
+     "end": 16.68
+    },
+    {
+     "word": "the",
+     "start": 16.68,
+     "end": 16.82
+    },
+    {
+     "word": "UK.",
+     "start": 16.82,
+     "end": 16.98
+    },
+    {
+     "word": "India",
+     "start": 17.72,
+     "end": 17.72
+    },
+    {
+     "word": "still",
+     "start": 17.72,
+     "end": 17.96
+    },
+    {
+     "word": "has",
+     "start": 17.96,
+     "end": 18.26
+    },
+    {
+     "word": "room",
+     "start": 18.26,
+     "end": 18.36
+    },
+    {
+     "word": "for",
+     "start": 18.36,
+     "end": 18.6
+    },
+    {
+     "word": "a",
+     "start": 18.6,
+     "end": 18.7
+    },
+    {
+     "word": "whole",
+     "start": 18.7,
+     "end": 18.86
+    },
+    {
+     "word": "Finland.",
+     "start": 18.86,
+     "end": 19.14
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Seven countries. Together they have three hundred seventy-seven million people. India has almost four times more.",
+   "props": {},
+   "start": 19.598,
+   "end": 25.219,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 19.598,
+     "end": 19.86
+    },
+    {
+     "word": "countries.",
+     "start": 19.86,
+     "end": 20.1
+    },
+    {
+     "word": "Together",
+     "start": 20.9,
+     "end": 20.9
+    },
+    {
+     "word": "they",
+     "start": 20.9,
+     "end": 21.14
+    },
+    {
+     "word": "have",
+     "start": 21.14,
+     "end": 21.3
+    },
+    {
+     "word": "three",
+     "start": 21.3,
+     "end": 21.453
+    },
+    {
+     "word": "hundred",
+     "start": 21.453,
+     "end": 21.607
+    },
+    {
+     "word": "seventy-seven",
+     "start": 21.607,
+     "end": 21.76
+    },
+    {
+     "word": "million",
+     "start": 21.76,
+     "end": 21.76
+    },
+    {
+     "word": "people.",
+     "start": 21.76,
+     "end": 23.02
+    },
+    {
+     "word": "India",
+     "start": 23.38,
+     "end": 23.58
+    },
+    {
+     "word": "has",
+     "start": 23.58,
+     "end": 23.88
+    },
+    {
+     "word": "almost",
+     "start": 23.88,
+     "end": 24.1
+    },
+    {
+     "word": "four",
+     "start": 24.1,
+     "end": 24.4
+    },
+    {
+     "word": "times",
+     "start": 24.4,
+     "end": 24.64
+    },
+    {
+     "word": "more.",
+     "start": 24.64,
+     "end": 24.94
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Most maps make Europe look huge. On a true size map, India is enormous.",
+   "props": {},
+   "start": 25.279,
+   "end": 29.38,
+   "words": [
+    {
+     "word": "Most",
+     "start": 25.48,
+     "end": 25.48
+    },
+    {
+     "word": "maps",
+     "start": 25.48,
+     "end": 25.64
+    },
+    {
+     "word": "make",
+     "start": 25.64,
+     "end": 25.92
+    },
+    {
+     "word": "Europe",
+     "start": 25.92,
+     "end": 26.12
+    },
+    {
+     "word": "look",
+     "start": 26.12,
+     "end": 26.34
+    },
+    {
+     "word": "huge.",
+     "start": 26.34,
+     "end": 26.6
+    },
+    {
+     "word": "On",
+     "start": 26.6,
+     "end": 27.3
+    },
+    {
+     "word": "a",
+     "start": 27.3,
+     "end": 27.38
+    },
+    {
+     "word": "true",
+     "start": 27.38,
+     "end": 27.56
+    },
+    {
+     "word": "size",
+     "start": 27.56,
+     "end": 27.74
+    },
+    {
+     "word": "map,",
+     "start": 27.74,
+     "end": 28.0
+    },
+    {
+     "word": "India",
+     "start": 28.08,
+     "end": 28.38
+    },
+    {
+     "word": "is",
+     "start": 28.38,
+     "end": 28.6
+    },
+    {
+     "word": "enormous.",
+     "start": 28.6,
+     "end": 28.82
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Seven down. Round two is Asia.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    },
+    "chapter": "Asia inside *India*"
+   },
+   "start": 29.44,
+   "end": 31.409,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 29.44,
+     "end": 29.62
+    },
+    {
+     "word": "down.",
+     "start": 29.62,
+     "end": 29.88
+    },
+    {
+     "word": "Round",
+     "start": 30.32,
+     "end": 30.4
+    },
+    {
+     "word": "two",
+     "start": 30.4,
+     "end": 30.61
+    },
+    {
+     "word": "is",
+     "start": 30.61,
+     "end": 30.82
+    },
+    {
+     "word": "Asia.",
+     "start": 30.82,
+     "end": 31.04
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Myanmar.",
+   "props": {
+    "item": {
+     "flag": "mm",
+     "label": "Myanmar"
+    },
+    "at": "myanmar"
+   },
+   "start": 31.469,
+   "end": 32.005,
+   "words": [
+    {
+     "word": "Myanmar.",
+     "start": 31.42,
+     "end": 31.64
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Thailand.",
+   "props": {
+    "item": {
+     "flag": "th",
+     "label": "Thailand"
+    },
+    "at": "thailand"
+   },
+   "start": 32.065,
+   "end": 32.838,
+   "words": [
+    {
+     "word": "Thailand.",
+     "start": 32.065,
+     "end": 32.96
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Japan.",
+   "props": {
+    "item": {
+     "flag": "jp",
+     "label": "Japan"
+    },
+    "at": "japan"
+   },
+   "start": 32.898,
+   "end": 33.56,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 32.96,
+     "end": 33.1
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Malaysia.",
+   "props": {
+    "item": {
+     "flag": "my",
+     "label": "Malaysia"
+    },
+    "at": "malaysia"
+   },
+   "start": 33.62,
+   "end": 34.186,
+   "words": [
+    {
+     "word": "Malaysia.",
+     "start": 33.6,
+     "end": 33.78
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Vietnam.",
+   "props": {
+    "item": {
+     "flag": "vn",
+     "label": "Vietnam"
+    },
+    "at": "vietnam"
+   },
+   "start": 34.246,
+   "end": 34.925,
+   "words": [
+    {
+     "word": "Vietnam.",
+     "start": 34.42,
+     "end": 34.46
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And the Philippines. There is still room for five South Koreas.",
+   "props": {
+    "item": {
+     "flag": "ph",
+     "label": "Philippines"
+    },
+    "at": "philippines"
+   },
+   "start": 34.985,
+   "end": 38.428,
+   "words": [
+    {
+     "word": "And",
+     "start": 34.9,
+     "end": 35.1
+    },
+    {
+     "word": "the",
+     "start": 35.1,
+     "end": 35.2
+    },
+    {
+     "word": "Philippines.",
+     "start": 35.2,
+     "end": 35.48
+    },
+    {
+     "word": "There",
+     "start": 36.14,
+     "end": 36.28
+    },
+    {
+     "word": "is",
+     "start": 36.28,
+     "end": 36.42
+    },
+    {
+     "word": "still",
+     "start": 36.42,
+     "end": 36.64
+    },
+    {
+     "word": "room",
+     "start": 36.64,
+     "end": 36.88
+    },
+    {
+     "word": "for",
+     "start": 36.88,
+     "end": 37.14
+    },
+    {
+     "word": "five",
+     "start": 37.14,
+     "end": 37.42
+    },
+    {
+     "word": "South",
+     "start": 37.42,
+     "end": 37.66
+    },
+    {
+     "word": "Koreas.",
+     "start": 37.66,
+     "end": 38.1
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "These six have about five hundred million people. India still has almost three times more.",
+   "props": {},
+   "start": 38.488,
+   "end": 43.143,
+   "words": [
+    {
+     "word": "These",
+     "start": 38.46,
+     "end": 38.62
+    },
+    {
+     "word": "six",
+     "start": 38.62,
+     "end": 38.86
+    },
+    {
+     "word": "have",
+     "start": 38.86,
+     "end": 39.1
+    },
+    {
+     "word": "about",
+     "start": 39.1,
+     "end": 39.26
+    },
+    {
+     "word": "five",
+     "start": 39.26,
+     "end": 39.46
+    },
+    {
+     "word": "hundred",
+     "start": 39.46,
+     "end": 39.66
+    },
+    {
+     "word": "million",
+     "start": 39.66,
+     "end": 40.0
+    },
+    {
+     "word": "people.",
+     "start": 40.0,
+     "end": 40.44
+    },
+    {
+     "word": "India",
+     "start": 41.18,
+     "end": 41.18
+    },
+    {
+     "word": "still",
+     "start": 41.18,
+     "end": 41.5
+    },
+    {
+     "word": "has",
+     "start": 41.5,
+     "end": 41.66
+    },
+    {
+     "word": "almost",
+     "start": 41.66,
+     "end": 41.92
+    },
+    {
+     "word": "three",
+     "start": 41.92,
+     "end": 42.24
+    },
+    {
+     "word": "times",
+     "start": 42.24,
+     "end": 42.5
+    },
+    {
+     "word": "more.",
+     "start": 42.5,
+     "end": 42.84
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Thirteen down. Round three. Every country in the Gulf.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    },
+    "chapter": "The Gulf inside *India*"
+   },
+   "start": 43.203,
+   "end": 45.81,
+   "words": [
+    {
+     "word": "Thirteen",
+     "start": 43.203,
+     "end": 43.4
+    },
+    {
+     "word": "down.",
+     "start": 43.4,
+     "end": 43.66
+    },
+    {
+     "word": "Round",
+     "start": 44.16,
+     "end": 44.16
+    },
+    {
+     "word": "three.",
+     "start": 44.16,
+     "end": 44.68
+    },
+    {
+     "word": "Every",
+     "start": 44.68,
+     "end": 44.86
+    },
+    {
+     "word": "country",
+     "start": 44.86,
+     "end": 45.12
+    },
+    {
+     "word": "in",
+     "start": 45.12,
+     "end": 45.32
+    },
+    {
+     "word": "the",
+     "start": 45.32,
+     "end": 45.4
+    },
+    {
+     "word": "Gulf.",
+     "start": 45.4,
+     "end": 45.54
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Saudi Arabia. On its own, it covers almost three quarters of India.",
+   "props": {
+    "item": {
+     "flag": "sa",
+     "label": "Saudi Arabia"
+    },
+    "at": "saudi"
+   },
+   "start": 45.87,
+   "end": 49.289,
+   "words": [
+    {
+     "word": "Saudi",
+     "start": 45.84,
+     "end": 45.98
+    },
+    {
+     "word": "Arabia.",
+     "start": 45.98,
+     "end": 46.36
+    },
+    {
+     "word": "On",
+     "start": 47.02,
+     "end": 47.06
+    },
+    {
+     "word": "its",
+     "start": 47.06,
+     "end": 47.16
+    },
+    {
+     "word": "own,",
+     "start": 47.16,
+     "end": 47.38
+    },
+    {
+     "word": "it",
+     "start": 47.56,
+     "end": 47.6
+    },
+    {
+     "word": "covers",
+     "start": 47.6,
+     "end": 47.82
+    },
+    {
+     "word": "almost",
+     "start": 47.82,
+     "end": 48.08
+    },
+    {
+     "word": "three",
+     "start": 48.08,
+     "end": 48.34
+    },
+    {
+     "word": "quarters",
+     "start": 48.34,
+     "end": 48.62
+    },
+    {
+     "word": "of",
+     "start": 48.62,
+     "end": 48.82
+    },
+    {
+     "word": "India.",
+     "start": 48.82,
+     "end": 49.04
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Oman.",
+   "props": {
+    "item": {
+     "flag": "om",
+     "label": "Oman"
+    },
+    "at": "oman"
+   },
+   "start": 49.349,
+   "end": 49.823,
+   "words": [
+    {
+     "word": "Oman.",
+     "start": 49.4,
+     "end": 49.48
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "The UAE.",
+   "props": {
+    "item": {
+     "flag": "ae",
+     "label": "UAE"
+    },
+    "at": "uae"
+   },
+   "start": 49.883,
+   "end": 50.755,
+   "words": [
+    {
+     "word": "The",
+     "start": 49.98,
+     "end": 50.0
+    },
+    {
+     "word": "UAE.",
+     "start": 50.0,
+     "end": 50.18
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Kuwait.",
+   "props": {
+    "item": {
+     "flag": "kw",
+     "label": "Kuwait"
+    },
+    "at": "kuwait"
+   },
+   "start": 50.815,
+   "end": 51.384,
+   "words": [
+    {
+     "word": "Kuwait.",
+     "start": 50.86,
+     "end": 50.92
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Qatar.",
+   "props": {
+    "item": {
+     "flag": "qa",
+     "label": "Qatar"
+    },
+    "at": "qatar"
+   },
+   "start": 51.444,
+   "end": 52.067,
+   "words": [
+    {
+     "word": "Qatar.",
+     "start": 51.66,
+     "end": 51.66
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And Bahrain. India still has room for Germany.",
+   "props": {
+    "item": {
+     "flag": "bh",
+     "label": "Bahrain"
+    },
+    "at": "bahrain"
+   },
+   "start": 52.127,
+   "end": 54.971,
+   "words": [
+    {
+     "word": "And",
+     "start": 52.16,
+     "end": 52.34
+    },
+    {
+     "word": "Bahrain.",
+     "start": 52.34,
+     "end": 52.56
+    },
+    {
+     "word": "India",
+     "start": 53.18,
+     "end": 53.38
+    },
+    {
+     "word": "still",
+     "start": 53.38,
+     "end": 53.66
+    },
+    {
+     "word": "has",
+     "start": 53.66,
+     "end": 53.92
+    },
+    {
+     "word": "room",
+     "start": 53.92,
+     "end": 54.08
+    },
+    {
+     "word": "for",
+     "start": 54.08,
+     "end": 54.32
+    },
+    {
+     "word": "Germany.",
+     "start": 54.32,
+     "end": 54.48
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "All six Gulf countries together have sixty-three million people. India has twenty-three times more.",
+   "props": {},
+   "start": 55.031,
+   "end": 60.211,
+   "words": [
+    {
+     "word": "All",
+     "start": 54.48,
+     "end": 55.16
+    },
+    {
+     "word": "six",
+     "start": 55.16,
+     "end": 55.42
+    },
+    {
+     "word": "Gulf",
+     "start": 55.42,
+     "end": 55.68
+    },
+    {
+     "word": "countries",
+     "start": 55.68,
+     "end": 56.08
+    },
+    {
+     "word": "together",
+     "start": 56.08,
+     "end": 56.42
+    },
+    {
+     "word": "have",
+     "start": 56.42,
+     "end": 56.74
+    },
+    {
+     "word": "sixty-three",
+     "start": 56.74,
+     "end": 57.14
+    },
+    {
+     "word": "million",
+     "start": 57.14,
+     "end": 57.52
+    },
+    {
+     "word": "people.",
+     "start": 57.52,
+     "end": 57.96
+    },
+    {
+     "word": "India",
+     "start": 58.68,
+     "end": 58.7
+    },
+    {
+     "word": "has",
+     "start": 58.7,
+     "end": 58.92
+    },
+    {
+     "word": "twenty-three",
+     "start": 58.92,
+     "end": 59.24
+    },
+    {
+     "word": "times",
+     "start": 59.24,
+     "end": 59.62
+    },
+    {
+     "word": "more.",
+     "start": 59.62,
+     "end": 59.9
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Your turn. Three questions about size. You get two seconds each. Which country is bigger? India or Argentina?",
+   "props": {
+    "question": "Bigger country? (2024)",
+    "format": {
+     "suffix": " km\u00b2"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 2973190
+     },
+     {
+      "label": "Argentina",
+      "flag": "ar",
+      "value": 2736690
+     }
+    ],
+    "pause": 2.0,
+    "chapter": "Bigger or *smaller*?"
+   },
+   "start": 60.271,
+   "end": 66.542,
+   "words": [
+    {
+     "word": "Your",
+     "start": 60.34,
+     "end": 60.4
+    },
+    {
+     "word": "turn.",
+     "start": 60.4,
+     "end": 60.64
+    },
+    {
+     "word": "Three",
+     "start": 60.64,
+     "end": 61.2
+    },
+    {
+     "word": "questions",
+     "start": 61.2,
+     "end": 61.58
+    },
+    {
+     "word": "about",
+     "start": 61.58,
+     "end": 61.84
+    },
+    {
+     "word": "size.",
+     "start": 61.84,
+     "end": 62.04
+    },
+    {
+     "word": "You",
+     "start": 62.62,
+     "end": 62.68
+    },
+    {
+     "word": "get",
+     "start": 62.68,
+     "end": 62.8
+    },
+    {
+     "word": "two",
+     "start": 62.8,
+     "end": 63.02
+    },
+    {
+     "word": "seconds",
+     "start": 63.02,
+     "end": 63.26
+    },
+    {
+     "word": "each.",
+     "start": 63.26,
+     "end": 63.44
+    },
+    {
+     "word": "Which",
+     "start": 63.96,
+     "end": 64.04
+    },
+    {
+     "word": "country",
+     "start": 64.04,
+     "end": 64.32
+    },
+    {
+     "word": "is",
+     "start": 64.32,
+     "end": 64.58
+    },
+    {
+     "word": "bigger?",
+     "start": 64.58,
+     "end": 64.74
+    },
+    {
+     "word": "India",
+     "start": 65.22,
+     "end": 65.46
+    },
+    {
+     "word": "or",
+     "start": 65.8,
+     "end": 65.82
+    },
+    {
+     "word": "Argentina?",
+     "start": 65.82,
+     "end": 66.12
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. But only by about nine percent.",
+   "props": {
+    "reveal": true
+   },
+   "start": 68.602,
+   "end": 70.588,
+   "words": [
+    {
+     "word": "India.",
+     "start": 68.22,
+     "end": 68.78
+    },
+    {
+     "word": "But",
+     "start": 69.28,
+     "end": 69.28
+    },
+    {
+     "word": "only",
+     "start": 69.28,
+     "end": 69.42
+    },
+    {
+     "word": "by",
+     "start": 69.42,
+     "end": 69.62
+    },
+    {
+     "word": "about",
+     "start": 69.62,
+     "end": 69.78
+    },
+    {
+     "word": "nine",
+     "start": 69.78,
+     "end": 70.12
+    },
+    {
+     "word": "percent.",
+     "start": 70.12,
+     "end": 70.46
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "A harder one. Pakistan or Turkey?",
+   "props": {
+    "question": "Bigger country? (2024)",
+    "format": {
+     "suffix": " km\u00b2"
+    },
+    "options": [
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 770880
+     },
+     {
+      "label": "Turkey",
+      "flag": "tr",
+      "value": 769630
+     }
+    ],
+    "pause": 2.0
+   },
+   "start": 70.648,
+   "end": 72.54,
+   "words": [
+    {
+     "word": "A",
+     "start": 70.46,
+     "end": 70.72
+    },
+    {
+     "word": "harder",
+     "start": 70.72,
+     "end": 70.9
+    },
+    {
+     "word": "one.",
+     "start": 70.9,
+     "end": 71.18
+    },
+    {
+     "word": "Pakistan",
+     "start": 71.68,
+     "end": 71.68
+    },
+    {
+     "word": "or",
+     "start": 71.68,
+     "end": 72.04
+    },
+    {
+     "word": "Turkey?",
+     "start": 72.04,
+     "end": 72.2
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Pakistan. By just twelve hundred fifty square kilometers. Less than one percent.",
+   "props": {
+    "reveal": true
+   },
+   "start": 74.6,
+   "end": 78.564,
+   "words": [
+    {
+     "word": "Pakistan.",
+     "start": 74.2,
+     "end": 74.76
+    },
+    {
+     "word": "By",
+     "start": 75.58,
+     "end": 75.6
+    },
+    {
+     "word": "just",
+     "start": 75.6,
+     "end": 75.76
+    },
+    {
+     "word": "twelve",
+     "start": 75.76,
+     "end": 76.02
+    },
+    {
+     "word": "hundred",
+     "start": 76.02,
+     "end": 76.28
+    },
+    {
+     "word": "fifty",
+     "start": 76.28,
+     "end": 76.54
+    },
+    {
+     "word": "square",
+     "start": 76.54,
+     "end": 76.78
+    },
+    {
+     "word": "kilometers.",
+     "start": 76.78,
+     "end": 77.08
+    },
+    {
+     "word": "Less",
+     "start": 77.6,
+     "end": 77.66
+    },
+    {
+     "word": "than",
+     "start": 77.66,
+     "end": 77.84
+    },
+    {
+     "word": "one",
+     "start": 77.84,
+     "end": 78.1
+    },
+    {
+     "word": "percent.",
+     "start": 78.1,
+     "end": 78.36
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Last one. Indonesia or Mexico?",
+   "props": {
+    "question": "Bigger country? (2024)",
+    "format": {
+     "suffix": " km\u00b2"
+    },
+    "options": [
+     {
+      "label": "Indonesia",
+      "flag": "id",
+      "value": 1892410
+     },
+     {
+      "label": "Mexico",
+      "flag": "mx",
+      "value": 1943950
+     }
+    ],
+    "pause": 2.0
+   },
+   "start": 78.624,
+   "end": 80.74,
+   "words": [
+    {
+     "word": "Last",
+     "start": 78.36,
+     "end": 78.74
+    },
+    {
+     "word": "one.",
+     "start": 78.74,
+     "end": 78.96
+    },
+    {
+     "word": "Indonesia",
+     "start": 79.44,
+     "end": 79.56
+    },
+    {
+     "word": "or",
+     "start": 79.56,
+     "end": 80.1
+    },
+    {
+     "word": "Mexico?",
+     "start": 80.1,
+     "end": 80.26
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Mexico, by about three percent. Indonesia is split into thousands of islands, so it looks smaller.",
+   "props": {
+    "reveal": true
+   },
+   "start": 82.8,
+   "end": 87.292,
+   "words": [
+    {
+     "word": "Mexico,",
+     "start": 80.26,
+     "end": 80.56
+    },
+    {
+     "word": "by",
+     "start": 80.56,
+     "end": 83.44
+    },
+    {
+     "word": "about",
+     "start": 83.44,
+     "end": 83.58
+    },
+    {
+     "word": "three",
+     "start": 83.58,
+     "end": 84.0
+    },
+    {
+     "word": "percent.",
+     "start": 84.0,
+     "end": 84.42
+    },
+    {
+     "word": "Indonesia",
+     "start": 84.42,
+     "end": 84.82
+    },
+    {
+     "word": "is",
+     "start": 84.82,
+     "end": 85.12
+    },
+    {
+     "word": "split",
+     "start": 85.12,
+     "end": 85.3
+    },
+    {
+     "word": "into",
+     "start": 85.3,
+     "end": 85.44
+    },
+    {
+     "word": "thousands",
+     "start": 85.44,
+     "end": 85.7
+    },
+    {
+     "word": "of",
+     "start": 85.7,
+     "end": 85.92
+    },
+    {
+     "word": "islands,",
+     "start": 85.92,
+     "end": 86.14
+    },
+    {
+     "word": "so",
+     "start": 86.4,
+     "end": 86.42
+    },
+    {
+     "word": "it",
+     "start": 86.42,
+     "end": 86.52
+    },
+    {
+     "word": "looks",
+     "start": 86.52,
+     "end": 86.62
+    },
+    {
+     "word": "smaller.",
+     "start": 86.62,
+     "end": 86.88
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "How many did you get right?",
+   "props": {},
+   "start": 87.352,
+   "end": 88.412,
+   "words": [
+    {
+     "word": "How",
+     "start": 87.4,
+     "end": 87.44
+    },
+    {
+     "word": "many",
+     "start": 87.44,
+     "end": 87.58
+    },
+    {
+     "word": "did",
+     "start": 87.58,
+     "end": 87.76
+    },
+    {
+     "word": "you",
+     "start": 87.76,
+     "end": 87.82
+    },
+    {
+     "word": "get",
+     "start": 87.82,
+     "end": 87.92
+    },
+    {
+     "word": "right?",
+     "start": 87.92,
+     "end": 88.1
+    }
+   ]
+  },
+  {
+   "scene": "worldsplit",
+   "text": "So how big is India really? Only six countries on earth have more land. India is number seven.",
+   "props": {
+    "title": "More land than India?",
+    "ref": {
+     "flag": "in",
+     "label": "India"
+    },
+    "legend": {
+     "above": "More land than India",
+     "below": "Less land than India"
+    },
+    "above": [
+     "au",
+     "br",
+     "ca",
+     "cn",
+     "ru",
+     "us"
+    ],
+    "below": [
+     "ad",
+     "ae",
+     "af",
+     "ag",
+     "al",
+     "am",
+     "ao",
+     "ar",
+     "as",
+     "at",
+     "aw",
+     "az",
+     "ba",
+     "bb",
+     "bd",
+     "be",
+     "bf",
+     "bg",
+     "bh",
+     "bi",
+     "bj",
+     "bm",
+     "bn",
+     "bo",
+     "bs",
+     "bt",
+     "bw",
+     "by",
+     "bz",
+     "cd",
+     "cf",
+     "cg",
+     "ch",
+     "ci",
+     "cl",
+     "cm",
+     "co",
+     "cr",
+     "cu",
+     "cv",
+     "cw",
+     "cy",
+     "cz",
+     "de",
+     "dj",
+     "dk",
+     "dm",
+     "do",
+     "dz",
+     "ec",
+     "ee",
+     "eg",
+     "er",
+     "es",
+     "et",
+     "fi",
+     "fj",
+     "fm",
+     "fo",
+     "fr",
+     "ga",
+     "gb",
+     "gd",
+     "ge",
+     "gh",
+     "gi",
+     "gl",
+     "gm",
+     "gn",
+     "gq",
+     "gr",
+     "gt",
+     "gu",
+     "gw",
+     "gy",
+     "hk",
+     "hn",
+     "hr",
+     "ht",
+     "hu",
+     "id",
+     "ie",
+     "il",
+     "im",
+     "iq",
+     "ir",
+     "is",
+     "it",
+     "jm",
+     "jo",
+     "jp",
+     "ke",
+     "kg",
+     "kh",
+     "ki",
+     "km",
+     "kn",
+     "kp",
+     "kr",
+     "kw",
+     "ky",
+     "kz",
+     "la",
+     "lb",
+     "lc",
+     "li",
+     "lk",
+     "lr",
+     "ls",
+     "lt",
+     "lu",
+     "lv",
+     "ly",
+     "ma",
+     "mc",
+     "md",
+     "me",
+     "mf",
+     "mg",
+     "mh",
+     "mk",
+     "ml",
+     "mm",
+     "mn",
+     "mo",
+     "mp",
+     "mr",
+     "mt",
+     "mu",
+     "mv",
+     "mw",
+     "mx",
+     "my",
+     "mz",
+     "na",
+     "nc",
+     "ne",
+     "ng",
+     "nl",
+     "no",
+     "np",
+     "nr",
+     "nz",
+     "om",
+     "pa",
+     "pe",
+     "pf",
+     "pg",
+     "ph",
+     "pk",
+     "pl",
+     "pr",
+     "ps",
+     "pt",
+     "pw",
+     "py",
+     "qa",
+     "ro",
+     "rs",
+     "rw",
+     "sa",
+     "sb",
+     "sc",
+     "sd",
+     "se",
+     "sg",
+     "si",
+     "sk",
+     "sl",
+     "sm",
+     "sn",
+     "so",
+     "sr",
+     "ss",
+     "st",
+     "sv",
+     "sx",
+     "sy",
+     "sz",
+     "tc",
+     "td",
+     "tg",
+     "th",
+     "tj",
+     "tl",
+     "tm",
+     "tn",
+     "to",
+     "tr",
+     "tt",
+     "tv",
+     "tz",
+     "ua",
+     "ug",
+     "uy",
+     "uz",
+     "vc",
+     "ve",
+     "vg",
+     "vi",
+     "vn",
+     "vu",
+     "ws",
+     "ye",
+     "za",
+     "zm",
+     "zw"
+    ],
+    "at": "six",
+    "chapter": "Bigger than *India*?"
+   },
+   "start": 88.472,
+   "end": 93.145,
+   "words": [
+    {
+     "word": "So",
+     "start": 88.5,
+     "end": 88.56
+    },
+    {
+     "word": "how",
+     "start": 88.56,
+     "end": 88.68
+    },
+    {
+     "word": "big",
+     "start": 88.68,
+     "end": 88.84
+    },
+    {
+     "word": "is",
+     "start": 88.84,
+     "end": 88.96
+    },
+    {
+     "word": "India",
+     "start": 88.96,
+     "end": 89.16
+    },
+    {
+     "word": "really?",
+     "start": 89.16,
+     "end": 89.38
+    },
+    {
+     "word": "Only",
+     "start": 89.94,
+     "end": 90.04
+    },
+    {
+     "word": "six",
+     "start": 90.04,
+     "end": 90.34
+    },
+    {
+     "word": "countries",
+     "start": 90.34,
+     "end": 90.56
+    },
+    {
+     "word": "on",
+     "start": 90.56,
+     "end": 90.82
+    },
+    {
+     "word": "earth",
+     "start": 90.82,
+     "end": 91.02
+    },
+    {
+     "word": "have",
+     "start": 91.02,
+     "end": 91.22
+    },
+    {
+     "word": "more",
+     "start": 91.22,
+     "end": 91.38
+    },
+    {
+     "word": "land.",
+     "start": 91.38,
+     "end": 91.54
+    },
+    {
+     "word": "India",
+     "start": 92.24,
+     "end": 92.24
+    },
+    {
+     "word": "is",
+     "start": 92.24,
+     "end": 92.4
+    },
+    {
+     "word": "number",
+     "start": 92.4,
+     "end": 92.52
+    },
+    {
+     "word": "seven.",
+     "start": 92.52,
+     "end": 93.28
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Now flip it. This is Russia.",
+   "props": {
+    "title": "True size: Russia",
+    "base": {
+     "flag": "ru",
+     "label": "Russia"
+    },
+    "chapter": "India inside *Russia*"
+   },
+   "start": 93.205,
+   "end": 94.901,
+   "words": [
+    {
+     "word": "Now",
+     "start": 93.28,
+     "end": 93.34
+    },
+    {
+     "word": "flip",
+     "start": 93.34,
+     "end": 93.48
+    },
+    {
+     "word": "it.",
+     "start": 93.48,
+     "end": 93.66
+    },
+    {
+     "word": "This",
+     "start": 94.12,
+     "end": 94.12
+    },
+    {
+     "word": "is",
+     "start": 94.12,
+     "end": 94.38
+    },
+    {
+     "word": "Russia.",
+     "start": 94.38,
+     "end": 94.54
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "India.",
+   "props": {
+    "item": {
+     "flag": "in",
+     "label": "India"
+    },
+    "at": "india"
+   },
+   "start": 94.961,
+   "end": 95.691,
+   "words": [
+    {
+     "word": "India.",
+     "start": 95.04,
+     "end": 95.32
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Algeria.",
+   "props": {
+    "item": {
+     "flag": "dz",
+     "label": "Algeria"
+    },
+    "at": "algeria"
+   },
+   "start": 95.751,
+   "end": 96.397,
+   "words": [
+    {
+     "word": "Algeria.",
+     "start": 96.14,
+     "end": 96.14
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Kazakhstan.",
+   "props": {
+    "item": {
+     "flag": "kz",
+     "label": "Kazakhstan"
+    },
+    "at": "kazakhstan"
+   },
+   "start": 96.457,
+   "end": 97.221,
+   "words": [
+    {
+     "word": "Kazakhstan.",
+     "start": 96.46,
+     "end": 96.6
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And Mongolia. Russia still has room for two more Indias.",
+   "props": {
+    "item": {
+     "flag": "mn",
+     "label": "Mongolia"
+    },
+    "at": "mongolia"
+   },
+   "start": 97.281,
+   "end": 100.302,
+   "words": [
+    {
+     "word": "And",
+     "start": 97.34,
+     "end": 97.46
+    },
+    {
+     "word": "Mongolia.",
+     "start": 97.46,
+     "end": 97.88
+    },
+    {
+     "word": "Russia",
+     "start": 98.44,
+     "end": 98.48
+    },
+    {
+     "word": "still",
+     "start": 98.48,
+     "end": 98.76
+    },
+    {
+     "word": "has",
+     "start": 98.76,
+     "end": 98.94
+    },
+    {
+     "word": "room",
+     "start": 98.94,
+     "end": 99.06
+    },
+    {
+     "word": "for",
+     "start": 99.06,
+     "end": 99.28
+    },
+    {
+     "word": "two",
+     "start": 99.28,
+     "end": 99.46
+    },
+    {
+     "word": "more",
+     "start": 99.46,
+     "end": 99.64
+    },
+    {
+     "word": "Indias.",
+     "start": 99.64,
+     "end": 100.16
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Four countries. More than nine and a half million square kilometers. And Russia is still not full.",
+   "props": {},
+   "start": 100.362,
+   "end": 104.911,
+   "words": [
+    {
+     "word": "Four",
+     "start": 100.362,
+     "end": 100.52
+    },
+    {
+     "word": "countries.",
+     "start": 100.52,
+     "end": 100.78
+    },
+    {
+     "word": "More",
+     "start": 101.48,
+     "end": 101.52
+    },
+    {
+     "word": "than",
+     "start": 101.52,
+     "end": 101.66
+    },
+    {
+     "word": "nine",
+     "start": 101.66,
+     "end": 101.82
+    },
+    {
+     "word": "and",
+     "start": 101.82,
+     "end": 101.98
+    },
+    {
+     "word": "a",
+     "start": 101.98,
+     "end": 102.14
+    },
+    {
+     "word": "half",
+     "start": 102.14,
+     "end": 102.3
+    },
+    {
+     "word": "million",
+     "start": 102.3,
+     "end": 102.64
+    },
+    {
+     "word": "square",
+     "start": 102.64,
+     "end": 102.92
+    },
+    {
+     "word": "kilometers.",
+     "start": 102.92,
+     "end": 103.14
+    },
+    {
+     "word": "And",
+     "start": 103.64,
+     "end": 103.7
+    },
+    {
+     "word": "Russia",
+     "start": 103.7,
+     "end": 103.84
+    },
+    {
+     "word": "is",
+     "start": 103.84,
+     "end": 104.1
+    },
+    {
+     "word": "still",
+     "start": 104.1,
+     "end": 104.3
+    },
+    {
+     "word": "not",
+     "start": 104.3,
+     "end": 104.5
+    },
+    {
+     "word": "full.",
+     "start": 104.5,
+     "end": 104.68
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Russia is bigger. But is it stronger? Four rounds. Keep score.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "Russia",
+     "flag": "ru"
+    },
+    "chapter": "India vs *Russia*"
+   },
+   "start": 104.971,
+   "end": 108.317,
+   "words": [
+    {
+     "word": "Russia",
+     "start": 105.02,
+     "end": 105.12
+    },
+    {
+     "word": "is",
+     "start": 105.12,
+     "end": 105.38
+    },
+    {
+     "word": "bigger.",
+     "start": 105.38,
+     "end": 105.58
+    },
+    {
+     "word": "But",
+     "start": 106.04,
+     "end": 106.06
+    },
+    {
+     "word": "is",
+     "start": 106.06,
+     "end": 106.16
+    },
+    {
+     "word": "it",
+     "start": 106.16,
+     "end": 106.26
+    },
+    {
+     "word": "stronger?",
+     "start": 106.26,
+     "end": 106.46
+    },
+    {
+     "word": "Four",
+     "start": 106.46,
+     "end": 107.05
+    },
+    {
+     "word": "rounds.",
+     "start": 107.05,
+     "end": 107.64
+    },
+    {
+     "word": "Keep",
+     "start": 107.64,
+     "end": 107.76
+    },
+    {
+     "word": "score.",
+     "start": 107.76,
+     "end": 108.04
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Land. Russia is five and a half times bigger.",
+   "props": {
+    "stat": {
+     "label": "Land area (2024)",
+     "a": 2.97,
+     "b": 16.38,
+     "format": {
+      "suffix": "M km\u00b2",
+      "decimals": 2
+     }
+    },
+    "at": "Russia"
+   },
+   "start": 108.377,
+   "end": 110.787,
+   "words": [
+    {
+     "word": "Land.",
+     "start": 108.36,
+     "end": 108.54
+    },
+    {
+     "word": "Russia",
+     "start": 109.0,
+     "end": 109.32
+    },
+    {
+     "word": "is",
+     "start": 109.32,
+     "end": 109.46
+    },
+    {
+     "word": "five",
+     "start": 109.46,
+     "end": 109.605
+    },
+    {
+     "word": "and",
+     "start": 109.605,
+     "end": 109.75
+    },
+    {
+     "word": "a",
+     "start": 109.75,
+     "end": 109.895
+    },
+    {
+     "word": "half",
+     "start": 109.895,
+     "end": 110.04
+    },
+    {
+     "word": "times",
+     "start": 110.04,
+     "end": 110.34
+    },
+    {
+     "word": "bigger.",
+     "start": 110.34,
+     "end": 110.48
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "People. India has ten times more.",
+   "props": {
+    "stat": {
+     "label": "Population (2025)",
+     "a": 1464,
+     "b": 144,
+     "format": {
+      "suffix": "M"
+     }
+    },
+    "at": "India"
+   },
+   "start": 110.847,
+   "end": 112.849,
+   "words": [
+    {
+     "word": "People.",
+     "start": 111.14,
+     "end": 111.34
+    },
+    {
+     "word": "India",
+     "start": 111.58,
+     "end": 111.74
+    },
+    {
+     "word": "has",
+     "start": 111.74,
+     "end": 111.98
+    },
+    {
+     "word": "ten",
+     "start": 111.98,
+     "end": 112.16
+    },
+    {
+     "word": "times",
+     "start": 112.16,
+     "end": 112.38
+    },
+    {
+     "word": "more.",
+     "start": 112.38,
+     "end": 112.66
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Economy. India's is more than fifty percent bigger. Almost four trillion dollars against two and a half.",
+   "props": {
+    "stat": {
+     "label": "Size of the economy (2025)",
+     "a": 3.96,
+     "b": 2.56,
+     "format": {
+      "prefix": "$",
+      "suffix": "T",
+      "decimals": 2
+     }
+    },
+    "at": "India's"
+   },
+   "start": 112.909,
+   "end": 117.923,
+   "words": [
+    {
+     "word": "Economy.",
+     "start": 112.92,
+     "end": 113.0
+    },
+    {
+     "word": "India's",
+     "start": 113.0,
+     "end": 113.96
+    },
+    {
+     "word": "is",
+     "start": 113.96,
+     "end": 114.14
+    },
+    {
+     "word": "more",
+     "start": 114.14,
+     "end": 114.38
+    },
+    {
+     "word": "than",
+     "start": 114.38,
+     "end": 114.54
+    },
+    {
+     "word": "fifty",
+     "start": 114.54,
+     "end": 114.84
+    },
+    {
+     "word": "percent",
+     "start": 114.84,
+     "end": 115.14
+    },
+    {
+     "word": "bigger.",
+     "start": 115.14,
+     "end": 115.36
+    },
+    {
+     "word": "Almost",
+     "start": 115.8,
+     "end": 115.94
+    },
+    {
+     "word": "four",
+     "start": 115.94,
+     "end": 116.22
+    },
+    {
+     "word": "trillion",
+     "start": 116.22,
+     "end": 116.56
+    },
+    {
+     "word": "dollars",
+     "start": 116.56,
+     "end": 117.0
+    },
+    {
+     "word": "against",
+     "start": 117.0,
+     "end": 117.16
+    },
+    {
+     "word": "two",
+     "start": 117.16,
+     "end": 117.36
+    },
+    {
+     "word": "and",
+     "start": 117.36,
+     "end": 117.56
+    },
+    {
+     "word": "a",
+     "start": 117.56,
+     "end": 117.76
+    },
+    {
+     "word": "half.",
+     "start": 117.76,
+     "end": 117.96
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Income per person. Russia is more than six times richer. Seventeen and a half thousand dollars against twenty-seven hundred.",
+   "props": {
+    "stat": {
+     "label": "Income per person (2025)",
+     "a": 2702,
+     "b": 17547,
+     "format": {
+      "prefix": "$"
+     }
+    },
+    "at": "Russia"
+   },
+   "start": 117.983,
+   "end": 123.431,
+   "words": [
+    {
+     "word": "Income",
+     "start": 117.96,
+     "end": 118.16
+    },
+    {
+     "word": "per",
+     "start": 118.16,
+     "end": 118.4
+    },
+    {
+     "word": "person.",
+     "start": 118.4,
+     "end": 118.72
+    },
+    {
+     "word": "Russia",
+     "start": 119.04,
+     "end": 119.24
+    },
+    {
+     "word": "is",
+     "start": 119.24,
+     "end": 119.42
+    },
+    {
+     "word": "more",
+     "start": 119.42,
+     "end": 119.6
+    },
+    {
+     "word": "than",
+     "start": 119.6,
+     "end": 119.76
+    },
+    {
+     "word": "six",
+     "start": 119.76,
+     "end": 119.98
+    },
+    {
+     "word": "times",
+     "start": 119.98,
+     "end": 120.22
+    },
+    {
+     "word": "richer.",
+     "start": 120.22,
+     "end": 120.42
+    },
+    {
+     "word": "Seventeen",
+     "start": 120.42,
+     "end": 120.67
+    },
+    {
+     "word": "and",
+     "start": 120.67,
+     "end": 120.92
+    },
+    {
+     "word": "a",
+     "start": 120.92,
+     "end": 121.17
+    },
+    {
+     "word": "half",
+     "start": 121.17,
+     "end": 121.42
+    },
+    {
+     "word": "thousand",
+     "start": 121.42,
+     "end": 121.7
+    },
+    {
+     "word": "dollars",
+     "start": 121.7,
+     "end": 122.1
+    },
+    {
+     "word": "against",
+     "start": 122.1,
+     "end": 122.26
+    },
+    {
+     "word": "twenty-seven",
+     "start": 122.26,
+     "end": 122.707
+    },
+    {
+     "word": "hundred.",
+     "start": 122.707,
+     "end": 123.153
+    }
+   ]
+  },
+  {
+   "scene": "battle",
+   "text": "Two all. A draw. Russia has the land. India has the people.",
+   "props": {},
+   "start": 123.491,
+   "end": 126.888,
+   "words": [
+    {
+     "word": "Two",
+     "start": 123.153,
+     "end": 123.6
+    },
+    {
+     "word": "all.",
+     "start": 123.6,
+     "end": 123.86
+    },
+    {
+     "word": "A",
+     "start": 124.22,
+     "end": 124.28
+    },
+    {
+     "word": "draw.",
+     "start": 124.28,
+     "end": 124.42
+    },
+    {
+     "word": "Russia",
+     "start": 125.0,
+     "end": 125.0
+    },
+    {
+     "word": "has",
+     "start": 125.0,
+     "end": 125.18
+    },
+    {
+     "word": "the",
+     "start": 125.18,
+     "end": 125.32
+    },
+    {
+     "word": "land.",
+     "start": 125.32,
+     "end": 125.44
+    },
+    {
+     "word": "India",
+     "start": 125.96,
+     "end": 125.96
+    },
+    {
+     "word": "has",
+     "start": 125.96,
+     "end": 126.28
+    },
+    {
+     "word": "the",
+     "start": 126.28,
+     "end": 126.4
+    },
+    {
+     "word": "people.",
+     "start": 126.4,
+     "end": 126.64
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "And how many people. India has one point four six billion.",
+   "props": {
+    "title": "Population, 2025",
+    "format": {
+     "suffix": "M"
+    },
+    "item": {
+     "label": "India",
+     "flag": "in",
+     "value": 1464
+    },
+    "at": "India",
+    "chapter": "India's *real* superpower"
+   },
+   "start": 126.948,
+   "end": 130.319,
+   "words": [
+    {
+     "word": "And",
+     "start": 126.96,
+     "end": 127.14
+    },
+    {
+     "word": "how",
+     "start": 127.14,
+     "end": 127.4
+    },
+    {
+     "word": "many",
+     "start": 127.4,
+     "end": 127.56
+    },
+    {
+     "word": "people.",
+     "start": 127.56,
+     "end": 127.9
+    },
+    {
+     "word": "India",
+     "start": 128.24,
+     "end": 128.44
+    },
+    {
+     "word": "has",
+     "start": 128.44,
+     "end": 128.72
+    },
+    {
+     "word": "one",
+     "start": 128.72,
+     "end": 128.905
+    },
+    {
+     "word": "point",
+     "start": 128.905,
+     "end": 129.09
+    },
+    {
+     "word": "four",
+     "start": 129.09,
+     "end": 129.275
+    },
+    {
+     "word": "six",
+     "start": 129.275,
+     "end": 129.46
+    },
+    {
+     "word": "billion.",
+     "start": 129.46,
+     "end": 129.9
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "America. Three hundred forty-two million.",
+   "props": {
+    "item": {
+     "label": "USA",
+     "flag": "us",
+     "value": 342
+    },
+    "at": "America"
+   },
+   "start": 130.379,
+   "end": 132.797,
+   "words": [
+    {
+     "word": "America.",
+     "start": 130.4,
+     "end": 130.56
+    },
+    {
+     "word": "Three",
+     "start": 130.56,
+     "end": 130.96
+    },
+    {
+     "word": "hundred",
+     "start": 130.96,
+     "end": 131.36
+    },
+    {
+     "word": "forty-two",
+     "start": 131.36,
+     "end": 131.76
+    },
+    {
+     "word": "million.",
+     "start": 131.76,
+     "end": 132.4
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "Indonesia. Two hundred eighty-six million.",
+   "props": {
+    "item": {
+     "label": "Indonesia",
+     "flag": "id",
+     "value": 286
+    },
+    "at": "Indonesia"
+   },
+   "start": 132.857,
+   "end": 135.179,
+   "words": [
+    {
+     "word": "Indonesia.",
+     "start": 133.36,
+     "end": 133.36
+    },
+    {
+     "word": "Two",
+     "start": 133.36,
+     "end": 133.673
+    },
+    {
+     "word": "hundred",
+     "start": 133.673,
+     "end": 133.987
+    },
+    {
+     "word": "eighty-six",
+     "start": 133.987,
+     "end": 134.3
+    },
+    {
+     "word": "million.",
+     "start": 134.3,
+     "end": 134.86
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "Pakistan. Two hundred fifty-five million.",
+   "props": {
+    "item": {
+     "label": "Pakistan",
+     "flag": "pk",
+     "value": 255
+    },
+    "at": "Pakistan"
+   },
+   "start": 135.239,
+   "end": 137.259,
+   "words": [
+    {
+     "word": "Pakistan.",
+     "start": 134.86,
+     "end": 135.46
+    },
+    {
+     "word": "Two",
+     "start": 135.46,
+     "end": 135.813
+    },
+    {
+     "word": "hundred",
+     "start": 135.813,
+     "end": 136.167
+    },
+    {
+     "word": "fifty-five",
+     "start": 136.167,
+     "end": 136.52
+    },
+    {
+     "word": "million.",
+     "start": 136.52,
+     "end": 136.92
+    }
+   ]
+  },
+  {
+   "scene": "bubbles",
+   "text": "Put all three together. India still has about five hundred eighty million more people. Enough to add Nigeria and Brazil too.",
+   "props": {},
+   "start": 137.319,
+   "end": 142.539,
+   "words": [
+    {
+     "word": "Put",
+     "start": 137.319,
+     "end": 137.38
+    },
+    {
+     "word": "all",
+     "start": 137.38,
+     "end": 137.5
+    },
+    {
+     "word": "three",
+     "start": 137.5,
+     "end": 137.64
+    },
+    {
+     "word": "together.",
+     "start": 137.64,
+     "end": 137.9
+    },
+    {
+     "word": "India",
+     "start": 138.44,
+     "end": 138.44
+    },
+    {
+     "word": "still",
+     "start": 138.44,
+     "end": 138.72
+    },
+    {
+     "word": "has",
+     "start": 138.72,
+     "end": 138.86
+    },
+    {
+     "word": "about",
+     "start": 138.86,
+     "end": 139.02
+    },
+    {
+     "word": "five",
+     "start": 139.02,
+     "end": 139.127
+    },
+    {
+     "word": "hundred",
+     "start": 139.127,
+     "end": 139.233
+    },
+    {
+     "word": "eighty",
+     "start": 139.233,
+     "end": 139.34
+    },
+    {
+     "word": "million",
+     "start": 139.34,
+     "end": 139.88
+    },
+    {
+     "word": "more",
+     "start": 139.88,
+     "end": 140.14
+    },
+    {
+     "word": "people.",
+     "start": 140.14,
+     "end": 140.44
+    },
+    {
+     "word": "Enough",
+     "start": 140.76,
+     "end": 140.86
+    },
+    {
+     "word": "to",
+     "start": 140.86,
+     "end": 141.02
+    },
+    {
+     "word": "add",
+     "start": 141.02,
+     "end": 141.1
+    },
+    {
+     "word": "Nigeria",
+     "start": 141.1,
+     "end": 141.42
+    },
+    {
+     "word": "and",
+     "start": 141.42,
+     "end": 141.74
+    },
+    {
+     "word": "Brazil",
+     "start": 141.74,
+     "end": 141.92
+    },
+    {
+     "word": "too.",
+     "start": 141.92,
+     "end": 142.3
+    }
+   ]
+  },
+  {
+   "scene": "bignumber",
+   "text": "Nineteen countries in three rounds. Seven from Europe. Six from Asia. Six from the Gulf. All at true size.",
+   "props": {
+    "value": 19,
+    "caption": "countries inside India, in 3 rounds",
+    "at": "Nineteen",
+    "chapter": "The *final* count"
+   },
+   "start": 142.599,
+   "end": 148.86,
+   "words": [
+    {
+     "word": "Nineteen",
+     "start": 142.599,
+     "end": 142.82
+    },
+    {
+     "word": "countries",
+     "start": 142.82,
+     "end": 143.38
+    },
+    {
+     "word": "in",
+     "start": 143.38,
+     "end": 143.68
+    },
+    {
+     "word": "three",
+     "start": 143.68,
+     "end": 143.94
+    },
+    {
+     "word": "rounds.",
+     "start": 143.94,
+     "end": 144.22
+    },
+    {
+     "word": "Seven",
+     "start": 144.22,
+     "end": 144.96
+    },
+    {
+     "word": "from",
+     "start": 144.96,
+     "end": 145.18
+    },
+    {
+     "word": "Europe.",
+     "start": 145.18,
+     "end": 145.34
+    },
+    {
+     "word": "Six",
+     "start": 145.34,
+     "end": 145.82
+    },
+    {
+     "word": "from",
+     "start": 145.82,
+     "end": 146.06
+    },
+    {
+     "word": "Asia.",
+     "start": 146.06,
+     "end": 146.22
+    },
+    {
+     "word": "Six",
+     "start": 146.22,
+     "end": 146.76
+    },
+    {
+     "word": "from",
+     "start": 146.76,
+     "end": 146.98
+    },
+    {
+     "word": "the",
+     "start": 146.98,
+     "end": 147.08
+    },
+    {
+     "word": "Gulf.",
+     "start": 147.08,
+     "end": 147.2
+    },
+    {
+     "word": "All",
+     "start": 147.68,
+     "end": 147.76
+    },
+    {
+     "word": "at",
+     "start": 147.76,
+     "end": 148.0
+    },
+    {
+     "word": "true",
+     "start": 148.0,
+     "end": 148.18
+    },
+    {
+     "word": "size.",
+     "start": 148.18,
+     "end": 148.48
+    }
+   ]
+  },
+  {
+   "scene": "bignumber",
+   "text": "And only six countries on earth are bigger than India. Most maps hide that.",
+   "props": {
+    "value": 6,
+    "caption": "countries with more land than India",
+    "at": "six"
+   },
+   "start": 148.92,
+   "end": 152.885,
+   "words": [
+    {
+     "word": "And",
+     "start": 149.0,
+     "end": 149.02
+    },
+    {
+     "word": "only",
+     "start": 149.02,
+     "end": 149.26
+    },
+    {
+     "word": "six",
+     "start": 149.26,
+     "end": 149.52
+    },
+    {
+     "word": "countries",
+     "start": 149.52,
+     "end": 149.84
+    },
+    {
+     "word": "on",
+     "start": 149.84,
+     "end": 150.06
+    },
+    {
+     "word": "earth",
+     "start": 150.06,
+     "end": 150.24
+    },
+    {
+     "word": "are",
+     "start": 150.24,
+     "end": 150.24
+    },
+    {
+     "word": "bigger",
+     "start": 150.24,
+     "end": 150.58
+    },
+    {
+     "word": "than",
+     "start": 150.58,
+     "end": 150.8
+    },
+    {
+     "word": "India.",
+     "start": 150.8,
+     "end": 151.0
+    },
+    {
+     "word": "Most",
+     "start": 151.7,
+     "end": 151.82
+    },
+    {
+     "word": "maps",
+     "start": 151.82,
+     "end": 152.04
+    },
+    {
+     "word": "hide",
+     "start": 152.04,
+     "end": 152.4
+    },
+    {
+     "word": "that.",
+     "start": 152.4,
+     "end": 152.62
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which country should we drop on India next?",
+   "props": {},
+   "start": 152.945,
+   "end": 155.003,
+   "words": [
+    {
+     "word": "Which",
+     "start": 152.98,
+     "end": 153.08
+    },
+    {
+     "word": "country",
+     "start": 153.08,
+     "end": 153.36
+    },
+    {
+     "word": "should",
+     "start": 153.36,
+     "end": 153.7
+    },
+    {
+     "word": "we",
+     "start": 153.7,
+     "end": 153.82
+    },
+    {
+     "word": "drop",
+     "start": 153.82,
+     "end": 153.96
+    },
+    {
+     "word": "on",
+     "start": 153.96,
+     "end": 154.16
+    },
+    {
+     "word": "India",
+     "start": 154.16,
+     "end": 154.32
+    },
+    {
+     "word": "next?",
+     "start": 154.32,
+     "end": 154.74
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 4670,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
