@@ -1,0 +1,176 @@
+{
+ "id": "ep111",
+ "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder? (Part 2)",
+ "topic": "Indonesia vs Malaysia bragging",
+ "headline": "*World's tallest*. Once.",
+ "description": "Malaysia and Indonesia are back to out-brag each other, with real facts: the Petronas Towers, the Sarawak Chamber, the giant Rafflesia flower and Lake Toba. Every fact checked on Wikipedia. Who won? Comment 🇮🇩 or 🇲🇾.",
+ "tags": [
+  "indonesia vs malaysia",
+  "malaysia vs indonesia",
+  "countryballs",
+  "indonesia",
+  "malaysia",
+  "petronas towers",
+  "lake toba",
+  "rafflesia",
+  "sarawak chamber"
+ ],
+ "source": "Wikipedia: Petronas Towers (tallest buildings in the world from 1998 to 2004), Sarawak Chamber (largest known cave chamber in the world by area), Rafflesia arnoldii (largest individual flower on Earth), Lake Toba (largest volcanic lake in the world)",
+ "voice": "am_puck",
+ "hashtags": [
+  "indonesiavsmalaysia",
+  "countryballs",
+  "indonesia",
+  "malaysia"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "PART 2",
+  "flags": [
+   "my",
+   "id"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: siapa paling sombong? (Bagian 2)",
+   "description": "Malaysia dan Indonesia saling pamer lagi, dengan fakta asli dari Wikipedia. Siapa yang menang? Komen 🇮🇩 atau 🇲🇾."
+  },
+  "ms": {
+   "title": "Indonesia 🇮🇩 lawan Malaysia 🇲🇾: siapa lebih berlagak? (Bahagian 2)",
+   "description": "Malaysia dan Indonesia berlagak lagi, dengan fakta sebenar dari Wikipedia. Siapa menang? Komen 🇮🇩 atau 🇲🇾."
+  }
+ },
+ "cast": [
+  {
+   "id": "my",
+   "flag": "my",
+   "name": "Malaysia",
+   "voice": "am_puck",
+   "speed": 1.27
+  },
+  {
+   "id": "id",
+   "flag": "id",
+   "name": "Indonesia",
+   "voice": "am_adam",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Indonesia. My Petronas Towers were the world's tallest. Six years.",
+   "props": {
+    "who": "my",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Tallest* on Earth",
+    "at": "tallest",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Petronas Towers",
+     "check": [
+      "tallest buildings",
+      "1998"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait. Were? So not anymore?",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "angry"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Okay. But my cave chamber is the world's largest by area.",
+   "props": {
+    "who": "my",
+    "mood": "angry",
+    "react": "shocked",
+    "big": "*Largest* cave chamber",
+    "at": "largest",
+    "source": {
+     "wiki": "Sarawak Chamber",
+     "check": [
+      "largest known cave chamber"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. I grow the biggest single flower on Earth.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Biggest* flower on Earth",
+    "at": "biggest",
+    "source": {
+     "wiki": "Rafflesia arnoldii",
+     "check": [
+      "largest individual flower"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "A flower? Seriously? Okay, that's weird but cool.",
+   "props": {
+    "who": "my",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and Lake Toba? Biggest volcano lake in the world.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Biggest* volcano lake",
+    "at": "biggest",
+    "prop": "trophy",
+    "twist": true,
+    "source": {
+     "wiki": "Lake Toba",
+     "check": [
+      "largest volcanic lake"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "A whole lake inside a volcano? Ugh. Fine. You win.",
+   "props": {
+    "who": "my",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Indonesia or Malaysia? Comment below!",
+   "props": {
+    "who": "id",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}

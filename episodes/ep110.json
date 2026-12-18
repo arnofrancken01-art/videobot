@@ -1,0 +1,148 @@
+{
+ "id": "ep110",
+ "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 fresh rounds",
+ "topic": "India vs Pakistan",
+ "headline": "India or *Pakistan*?",
+ "description": "India against Pakistan in three new rounds: people online, population growth and air travel. Real World Bank data (2023-2025). India or Pakistan? Comment your flag.",
+ "tags": [
+  "india vs pakistan",
+  "pakistan vs india",
+  "india vs pakistan comparison",
+  "india pakistan quiz",
+  "india vs pakistan internet",
+  "pakistan population growth",
+  "country comparison",
+  "india",
+  "pakistan"
+ ],
+ "source": "World Bank: internet users 2024 (India 64.9%, Pakistan 57.3% of people), population growth 2025 (Pakistan 1.56%, India 0.89% per year), air passengers carried 2023 (India 180.4 million, Pakistan 7.2 million), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "pakistan",
+  "indiavspakistan",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "pk"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs पाकिस्तान 🇵🇰: कौन जीतेगा? 3 नए राउंड",
+   "description": "भारत या पाकिस्तान: इंटरनेट, आबादी की बढ़त और हवाई यात्रा। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  },
+  "ur": {
+   "title": "بھارت 🇮🇳 بمقابلہ پاکستان 🇵🇰: کون جیتے گا؟ 3 نئے راؤنڈ",
+   "description": "بھارت یا پاکستان: انٹرنیٹ، آبادی میں اضافہ اور ہوائی سفر۔ ورلڈ بینک کے اصل اعداد و شمار۔ اپنا جھنڈا کمنٹ کریں۔"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Pakistan. Three new rounds. Who has more people online?",
+   "props": {
+    "question": "More people online?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 64.9
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 57.3
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Sixty-five percent online. But round two flips it.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Whose population grows faster? India or Pakistan?",
+   "props": {
+    "question": "Population grows faster?",
+    "format": {
+     "suffix": "%",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 0.89
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 1.56
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Pakistan. Almost twice as fast.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who flies more people? India or Pakistan?",
+   "props": {
+    "question": "More air passengers?",
+    "format": {
+     "suffix": "M",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 180.4
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 7.2
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Twenty-five times more passengers.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or Pakistan? Comment your flag.",
+   "props": {}
+  }
+ ]
+}
