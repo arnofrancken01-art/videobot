@@ -1,0 +1,885 @@
+{
+ "id": "lv006",
+ "long": true,
+ "title": "Europe fits inside India 🇮🇳. So does the Gulf. True size, real data",
+ "headline": "*19* countries fit in India",
+ "topic": "True size of India",
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "description": "Seven European countries fit inside India at once. So do six Asian countries, and every Gulf country. A true size map, a quiz and India vs Russia, all with real World Bank data. Which country should we drop on India next?",
+ "tags": [
+  "true size of india",
+  "how big is india",
+  "india size comparison",
+  "india vs europe",
+  "india true size map",
+  "india vs russia",
+  "countries inside india",
+  "india map",
+  "country size comparison",
+  "true size map"
+ ],
+ "hashtags": [
+  "india",
+  "truesize",
+  "maps",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), population 2025, GDP and GDP per person 2025, data.worldbank.org",
+ "voice": "af_heart",
+ "format": "truesize",
+ "music": 2,
+ "localizations": {
+  "hi": {
+   "title": "यूरोप भारत 🇮🇳 में समा जाता है। खाड़ी देश भी। असली आकार",
+   "description": "सात यूरोपीय देश एक साथ भारत में समा जाते हैं। छह एशियाई देश और सारे खाड़ी देश भी। असली आकार का नक्शा, क्विज़ और भारत बनाम रूस, असली विश्व बैंक आंकड़े। अगला कौन सा देश भारत पर रखें?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Seven European countries fit inside India. All at once.",
+   "props": {
+    "kicker": "European countries inside India",
+    "big": 7,
+    "sub": "true size · real data",
+    "flag": "in"
+   }
+  },
+  {
+   "scene": "hook",
+   "text": "And that is just the start. By the end, nineteen countries will land on India. Then we flip it, and India lands on a country even bigger.",
+   "props": {
+    "kicker": "Countries we fit inside India",
+    "big": 19,
+    "sub": "in three rounds",
+    "flag": "in"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Round one is Europe. Watch them land.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    },
+    "chapter": "Europe inside *India*"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "France.",
+   "props": {
+    "item": {
+     "flag": "fr",
+     "label": "France"
+    },
+    "at": "france"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Spain.",
+   "props": {
+    "item": {
+     "flag": "es",
+     "label": "Spain"
+    },
+    "at": "spain"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Sweden.",
+   "props": {
+    "item": {
+     "flag": "se",
+     "label": "Sweden"
+    },
+    "at": "sweden"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Germany.",
+   "props": {
+    "item": {
+     "flag": "de",
+     "label": "Germany"
+    },
+    "at": "germany"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Poland.",
+   "props": {
+    "item": {
+     "flag": "pl",
+     "label": "Poland"
+    },
+    "at": "poland"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Italy.",
+   "props": {
+    "item": {
+     "flag": "it",
+     "label": "Italy"
+    },
+    "at": "italy"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "And the UK. India still has room for a whole Finland.",
+   "props": {
+    "item": {
+     "flag": "gb",
+     "label": "UK"
+    },
+    "at": "UK"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Seven countries. Together they have three hundred seventy-seven million people. India has almost four times more.",
+   "props": {}
+  },
+  {
+   "scene": "truesize",
+   "text": "Most maps make Europe look huge. On a true size map, India is enormous.",
+   "props": {}
+  },
+  {
+   "scene": "truesize",
+   "text": "Seven down. Round two is Asia.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    },
+    "chapter": "Asia inside *India*"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Myanmar.",
+   "props": {
+    "item": {
+     "flag": "mm",
+     "label": "Myanmar"
+    },
+    "at": "myanmar"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Thailand.",
+   "props": {
+    "item": {
+     "flag": "th",
+     "label": "Thailand"
+    },
+    "at": "thailand"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Japan.",
+   "props": {
+    "item": {
+     "flag": "jp",
+     "label": "Japan"
+    },
+    "at": "japan"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Malaysia.",
+   "props": {
+    "item": {
+     "flag": "my",
+     "label": "Malaysia"
+    },
+    "at": "malaysia"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Vietnam.",
+   "props": {
+    "item": {
+     "flag": "vn",
+     "label": "Vietnam"
+    },
+    "at": "vietnam"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "And the Philippines. There is still room for five South Koreas.",
+   "props": {
+    "item": {
+     "flag": "ph",
+     "label": "Philippines"
+    },
+    "at": "philippines"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "These six have about five hundred million people. India still has almost three times more.",
+   "props": {}
+  },
+  {
+   "scene": "truesize",
+   "text": "Thirteen down. Round three. Every country in the Gulf.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    },
+    "chapter": "The Gulf inside *India*"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Saudi Arabia. On its own, it covers almost three quarters of India.",
+   "props": {
+    "item": {
+     "flag": "sa",
+     "label": "Saudi Arabia"
+    },
+    "at": "saudi"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Oman.",
+   "props": {
+    "item": {
+     "flag": "om",
+     "label": "Oman"
+    },
+    "at": "oman"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "The UAE.",
+   "props": {
+    "item": {
+     "flag": "ae",
+     "label": "UAE"
+    },
+    "at": "uae"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Kuwait.",
+   "props": {
+    "item": {
+     "flag": "kw",
+     "label": "Kuwait"
+    },
+    "at": "kuwait"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Qatar.",
+   "props": {
+    "item": {
+     "flag": "qa",
+     "label": "Qatar"
+    },
+    "at": "qatar"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "And Bahrain. India still has room for Germany.",
+   "props": {
+    "item": {
+     "flag": "bh",
+     "label": "Bahrain"
+    },
+    "at": "bahrain"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "All six Gulf countries together have sixty-three million people. India has twenty-three times more.",
+   "props": {}
+  },
+  {
+   "scene": "quiz",
+   "text": "Your turn. Three questions about size. You get two seconds each. Which country is bigger? India or Argentina?",
+   "props": {
+    "question": "Bigger country? (2024)",
+    "format": {
+     "suffix": " km²"
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 2973190
+     },
+     {
+      "label": "Argentina",
+      "flag": "ar",
+      "value": 2736690
+     }
+    ],
+    "pause": 2.0,
+    "chapter": "Bigger or *smaller*?"
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. But only by about nine percent.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "A harder one. Pakistan or Turkey?",
+   "props": {
+    "question": "Bigger country? (2024)",
+    "format": {
+     "suffix": " km²"
+    },
+    "options": [
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 770880
+     },
+     {
+      "label": "Turkey",
+      "flag": "tr",
+      "value": 769630
+     }
+    ],
+    "pause": 2.0
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Pakistan. By just twelve hundred fifty square kilometers. Less than one percent.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Last one. Indonesia or Mexico?",
+   "props": {
+    "question": "Bigger country? (2024)",
+    "format": {
+     "suffix": " km²"
+    },
+    "options": [
+     {
+      "label": "Indonesia",
+      "flag": "id",
+      "value": 1892410
+     },
+     {
+      "label": "Mexico",
+      "flag": "mx",
+      "value": 1943950
+     }
+    ],
+    "pause": 2.0
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Mexico, by about three percent. Indonesia is split into thousands of islands, so it looks smaller.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "How many did you get right?",
+   "props": {}
+  },
+  {
+   "scene": "worldsplit",
+   "text": "So how big is India really? Only six countries on earth have more land. India is number seven.",
+   "props": {
+    "title": "More land than India?",
+    "ref": {
+     "flag": "in",
+     "label": "India"
+    },
+    "legend": {
+     "above": "More land than India",
+     "below": "Less land than India"
+    },
+    "above": [
+     "au",
+     "br",
+     "ca",
+     "cn",
+     "ru",
+     "us"
+    ],
+    "below": [
+     "ad",
+     "ae",
+     "af",
+     "ag",
+     "al",
+     "am",
+     "ao",
+     "ar",
+     "as",
+     "at",
+     "aw",
+     "az",
+     "ba",
+     "bb",
+     "bd",
+     "be",
+     "bf",
+     "bg",
+     "bh",
+     "bi",
+     "bj",
+     "bm",
+     "bn",
+     "bo",
+     "bs",
+     "bt",
+     "bw",
+     "by",
+     "bz",
+     "cd",
+     "cf",
+     "cg",
+     "ch",
+     "ci",
+     "cl",
+     "cm",
+     "co",
+     "cr",
+     "cu",
+     "cv",
+     "cw",
+     "cy",
+     "cz",
+     "de",
+     "dj",
+     "dk",
+     "dm",
+     "do",
+     "dz",
+     "ec",
+     "ee",
+     "eg",
+     "er",
+     "es",
+     "et",
+     "fi",
+     "fj",
+     "fm",
+     "fo",
+     "fr",
+     "ga",
+     "gb",
+     "gd",
+     "ge",
+     "gh",
+     "gi",
+     "gl",
+     "gm",
+     "gn",
+     "gq",
+     "gr",
+     "gt",
+     "gu",
+     "gw",
+     "gy",
+     "hk",
+     "hn",
+     "hr",
+     "ht",
+     "hu",
+     "id",
+     "ie",
+     "il",
+     "im",
+     "iq",
+     "ir",
+     "is",
+     "it",
+     "jm",
+     "jo",
+     "jp",
+     "ke",
+     "kg",
+     "kh",
+     "ki",
+     "km",
+     "kn",
+     "kp",
+     "kr",
+     "kw",
+     "ky",
+     "kz",
+     "la",
+     "lb",
+     "lc",
+     "li",
+     "lk",
+     "lr",
+     "ls",
+     "lt",
+     "lu",
+     "lv",
+     "ly",
+     "ma",
+     "mc",
+     "md",
+     "me",
+     "mf",
+     "mg",
+     "mh",
+     "mk",
+     "ml",
+     "mm",
+     "mn",
+     "mo",
+     "mp",
+     "mr",
+     "mt",
+     "mu",
+     "mv",
+     "mw",
+     "mx",
+     "my",
+     "mz",
+     "na",
+     "nc",
+     "ne",
+     "ng",
+     "nl",
+     "no",
+     "np",
+     "nr",
+     "nz",
+     "om",
+     "pa",
+     "pe",
+     "pf",
+     "pg",
+     "ph",
+     "pk",
+     "pl",
+     "pr",
+     "ps",
+     "pt",
+     "pw",
+     "py",
+     "qa",
+     "ro",
+     "rs",
+     "rw",
+     "sa",
+     "sb",
+     "sc",
+     "sd",
+     "se",
+     "sg",
+     "si",
+     "sk",
+     "sl",
+     "sm",
+     "sn",
+     "so",
+     "sr",
+     "ss",
+     "st",
+     "sv",
+     "sx",
+     "sy",
+     "sz",
+     "tc",
+     "td",
+     "tg",
+     "th",
+     "tj",
+     "tl",
+     "tm",
+     "tn",
+     "to",
+     "tr",
+     "tt",
+     "tv",
+     "tz",
+     "ua",
+     "ug",
+     "uy",
+     "uz",
+     "vc",
+     "ve",
+     "vg",
+     "vi",
+     "vn",
+     "vu",
+     "ws",
+     "ye",
+     "za",
+     "zm",
+     "zw"
+    ],
+    "at": "six",
+    "chapter": "Bigger than *India*?"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Now flip it. This is Russia.",
+   "props": {
+    "title": "True size: Russia",
+    "base": {
+     "flag": "ru",
+     "label": "Russia"
+    },
+    "chapter": "India inside *Russia*"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "India.",
+   "props": {
+    "item": {
+     "flag": "in",
+     "label": "India"
+    },
+    "at": "india"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Algeria.",
+   "props": {
+    "item": {
+     "flag": "dz",
+     "label": "Algeria"
+    },
+    "at": "algeria"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Kazakhstan.",
+   "props": {
+    "item": {
+     "flag": "kz",
+     "label": "Kazakhstan"
+    },
+    "at": "kazakhstan"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "And Mongolia. Russia still has room for two more Indias.",
+   "props": {
+    "item": {
+     "flag": "mn",
+     "label": "Mongolia"
+    },
+    "at": "mongolia"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Four countries. More than nine and a half million square kilometers. And Russia is still not full.",
+   "props": {}
+  },
+  {
+   "scene": "battle",
+   "text": "Russia is bigger. But is it stronger? Four rounds. Keep score.",
+   "props": {
+    "a": {
+     "label": "India",
+     "flag": "in"
+    },
+    "b": {
+     "label": "Russia",
+     "flag": "ru"
+    },
+    "chapter": "India vs *Russia*"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Land. Russia is five and a half times bigger.",
+   "props": {
+    "stat": {
+     "label": "Land area (2024)",
+     "a": 2.97,
+     "b": 16.38,
+     "format": {
+      "suffix": "M km²",
+      "decimals": 2
+     }
+    },
+    "at": "Russia"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "People. India has ten times more.",
+   "props": {
+    "stat": {
+     "label": "Population (2025)",
+     "a": 1464,
+     "b": 144,
+     "format": {
+      "suffix": "M"
+     }
+    },
+    "at": "India"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Economy. India's is more than fifty percent bigger. Almost four trillion dollars against two and a half.",
+   "props": {
+    "stat": {
+     "label": "Size of the economy (2025)",
+     "a": 3.96,
+     "b": 2.56,
+     "format": {
+      "prefix": "$",
+      "suffix": "T",
+      "decimals": 2
+     }
+    },
+    "at": "India's"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Income per person. Russia is more than six times richer. Seventeen and a half thousand dollars against twenty-seven hundred.",
+   "props": {
+    "stat": {
+     "label": "Income per person (2025)",
+     "a": 2702,
+     "b": 17547,
+     "format": {
+      "prefix": "$"
+     }
+    },
+    "at": "Russia"
+   }
+  },
+  {
+   "scene": "battle",
+   "text": "Two all. A draw. Russia has the land. India has the people.",
+   "props": {}
+  },
+  {
+   "scene": "bubbles",
+   "text": "And how many people. India has one point four six billion.",
+   "props": {
+    "title": "Population, 2025",
+    "format": {
+     "suffix": "M"
+    },
+    "item": {
+     "label": "India",
+     "flag": "in",
+     "value": 1464
+    },
+    "at": "India",
+    "chapter": "India's *real* superpower"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "America. Three hundred forty-two million.",
+   "props": {
+    "item": {
+     "label": "USA",
+     "flag": "us",
+     "value": 342
+    },
+    "at": "America"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "Indonesia. Two hundred eighty-six million.",
+   "props": {
+    "item": {
+     "label": "Indonesia",
+     "flag": "id",
+     "value": 286
+    },
+    "at": "Indonesia"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "Pakistan. Two hundred fifty-five million.",
+   "props": {
+    "item": {
+     "label": "Pakistan",
+     "flag": "pk",
+     "value": 255
+    },
+    "at": "Pakistan"
+   }
+  },
+  {
+   "scene": "bubbles",
+   "text": "Put all three together. India still has about five hundred eighty million more people. Enough to add Nigeria and Brazil too.",
+   "props": {}
+  },
+  {
+   "scene": "bignumber",
+   "text": "Nineteen countries in three rounds. Seven from Europe. Six from Asia. Six from the Gulf. All at true size.",
+   "props": {
+    "value": 19,
+    "caption": "countries inside India, in 3 rounds",
+    "at": "Nineteen",
+    "chapter": "The *final* count"
+   }
+  },
+  {
+   "scene": "bignumber",
+   "text": "And only six countries on earth are bigger than India. Most maps hide that.",
+   "props": {
+    "value": 6,
+    "caption": "countries with more land than India",
+    "at": "six"
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "Which country should we drop on India next?",
+   "props": {}
+  }
+ ]
+}
