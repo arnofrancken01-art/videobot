@@ -1,0 +1,450 @@
+{
+ "id": "ep110",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Pakistan \ud83c\uddf5\ud83c\uddf0: who wins? 3 fresh rounds",
+ "topic": "India vs Pakistan",
+ "headline": "India or *Pakistan*?",
+ "description": "India against Pakistan in three new rounds: people online, population growth and air travel. Real World Bank data (2023-2025). India or Pakistan? Comment your flag.",
+ "tags": [
+  "india vs pakistan",
+  "pakistan vs india",
+  "india vs pakistan comparison",
+  "india pakistan quiz",
+  "india vs pakistan internet",
+  "pakistan population growth",
+  "country comparison",
+  "india",
+  "pakistan"
+ ],
+ "source": "World Bank: internet users 2024 (India 64.9%, Pakistan 57.3% of people), population growth 2025 (Pakistan 1.56%, India 0.89% per year), air passengers carried 2023 (India 180.4 million, Pakistan 7.2 million), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "pakistan",
+  "indiavspakistan",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "pk"
+  ],
+  "vs": true,
+  "badge": "3 ROUNDS"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \ud83c\uddf5\ud83c\uddf0: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? 3 \u0928\u090f \u0930\u093e\u0909\u0902\u0921",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928: \u0907\u0902\u091f\u0930\u0928\u0947\u091f, \u0906\u092c\u093e\u0926\u0940 \u0915\u0940 \u092c\u0922\u093c\u0924 \u0914\u0930 \u0939\u0935\u093e\u0908 \u092f\u093e\u0924\u094d\u0930\u093e\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  },
+  "ur": {
+   "title": "\u0628\u06be\u0627\u0631\u062a \ud83c\uddee\ud83c\uddf3 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0: \u06a9\u0648\u0646 \u062c\u06cc\u062a\u06d2 \u06af\u0627\u061f 3 \u0646\u0626\u06d2 \u0631\u0627\u0624\u0646\u0688",
+   "description": "\u0628\u06be\u0627\u0631\u062a \u06cc\u0627 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646: \u0627\u0646\u0679\u0631\u0646\u06cc\u0679\u060c \u0622\u0628\u0627\u062f\u06cc \u0645\u06cc\u06ba \u0627\u0636\u0627\u0641\u06c1 \u0627\u0648\u0631 \u06c1\u0648\u0627\u0626\u06cc \u0633\u0641\u0631\u06d4 \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 \u06a9\u06d2 \u0627\u0635\u0644 \u0627\u0639\u062f\u0627\u062f \u0648 \u0634\u0645\u0627\u0631\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Pakistan. Three new rounds. Who has more people online?",
+   "props": {
+    "question": "More people online?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 64.9
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 57.3
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 3.449,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "or",
+     "start": 0.24,
+     "end": 0.54
+    },
+    {
+     "word": "Pakistan.",
+     "start": 0.54,
+     "end": 0.78
+    },
+    {
+     "word": "Three",
+     "start": 1.4,
+     "end": 1.52
+    },
+    {
+     "word": "new",
+     "start": 1.52,
+     "end": 1.7
+    },
+    {
+     "word": "rounds.",
+     "start": 1.7,
+     "end": 1.88
+    },
+    {
+     "word": "Who",
+     "start": 2.3,
+     "end": 2.34
+    },
+    {
+     "word": "has",
+     "start": 2.34,
+     "end": 2.46
+    },
+    {
+     "word": "more",
+     "start": 2.46,
+     "end": 2.6
+    },
+    {
+     "word": "people",
+     "start": 2.6,
+     "end": 2.82
+    },
+    {
+     "word": "online?",
+     "start": 2.82,
+     "end": 3.02
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Sixty-five percent online. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 5.109,
+   "end": 8.404,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.76,
+     "end": 5.32
+    },
+    {
+     "word": "Sixty-five",
+     "start": 5.32,
+     "end": 5.96
+    },
+    {
+     "word": "percent",
+     "start": 5.96,
+     "end": 6.6
+    },
+    {
+     "word": "online.",
+     "start": 6.6,
+     "end": 6.86
+    },
+    {
+     "word": "But",
+     "start": 7.36,
+     "end": 7.38
+    },
+    {
+     "word": "round",
+     "start": 7.38,
+     "end": 7.54
+    },
+    {
+     "word": "two",
+     "start": 7.54,
+     "end": 7.78
+    },
+    {
+     "word": "flips",
+     "start": 7.78,
+     "end": 7.96
+    },
+    {
+     "word": "it.",
+     "start": 7.96,
+     "end": 8.18
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Whose population grows faster? India or Pakistan?",
+   "props": {
+    "question": "Population grows faster?",
+    "format": {
+     "suffix": "%",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 0.89
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 1.56
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 8.464,
+   "end": 12.207,
+   "words": [
+    {
+     "word": "Round",
+     "start": 8.52,
+     "end": 8.58
+    },
+    {
+     "word": "two.",
+     "start": 8.58,
+     "end": 8.94
+    },
+    {
+     "word": "Whose",
+     "start": 9.26,
+     "end": 9.42
+    },
+    {
+     "word": "population",
+     "start": 9.42,
+     "end": 9.78
+    },
+    {
+     "word": "grows",
+     "start": 9.78,
+     "end": 10.16
+    },
+    {
+     "word": "faster?",
+     "start": 10.16,
+     "end": 10.48
+    },
+    {
+     "word": "India",
+     "start": 11.02,
+     "end": 11.18
+    },
+    {
+     "word": "or",
+     "start": 11.18,
+     "end": 11.46
+    },
+    {
+     "word": "Pakistan?",
+     "start": 11.46,
+     "end": 11.72
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Pakistan. Almost twice as fast.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.867,
+   "end": 16.028,
+   "words": [
+    {
+     "word": "Pakistan.",
+     "start": 13.78,
+     "end": 14.06
+    },
+    {
+     "word": "Almost",
+     "start": 14.56,
+     "end": 14.9
+    },
+    {
+     "word": "twice",
+     "start": 14.9,
+     "end": 15.24
+    },
+    {
+     "word": "as",
+     "start": 15.24,
+     "end": 15.48
+    },
+    {
+     "word": "fast.",
+     "start": 15.48,
+     "end": 15.62
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who flies more people? India or Pakistan?",
+   "props": {
+    "question": "More air passengers?",
+    "format": {
+     "suffix": "M",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 180.4
+     },
+     {
+      "label": "Pakistan",
+      "flag": "pk",
+      "value": 7.2
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 16.088,
+   "end": 19.365,
+   "words": [
+    {
+     "word": "Final",
+     "start": 16.24,
+     "end": 16.24
+    },
+    {
+     "word": "round.",
+     "start": 16.24,
+     "end": 16.48
+    },
+    {
+     "word": "Who",
+     "start": 16.98,
+     "end": 17.12
+    },
+    {
+     "word": "flies",
+     "start": 17.12,
+     "end": 17.28
+    },
+    {
+     "word": "more",
+     "start": 17.28,
+     "end": 17.5
+    },
+    {
+     "word": "people?",
+     "start": 17.5,
+     "end": 17.68
+    },
+    {
+     "word": "India",
+     "start": 18.14,
+     "end": 18.3
+    },
+    {
+     "word": "or",
+     "start": 18.3,
+     "end": 18.62
+    },
+    {
+     "word": "Pakistan?",
+     "start": 18.62,
+     "end": 18.88
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Twenty-five times more passengers.",
+   "props": {
+    "reveal": true
+   },
+   "start": 21.225,
+   "end": 23.713,
+   "words": [
+    {
+     "word": "India.",
+     "start": 20.84,
+     "end": 21.4
+    },
+    {
+     "word": "Twenty-five",
+     "start": 21.4,
+     "end": 22.3
+    },
+    {
+     "word": "times",
+     "start": 22.3,
+     "end": 22.52
+    },
+    {
+     "word": "more",
+     "start": 22.52,
+     "end": 22.86
+    },
+    {
+     "word": "passengers.",
+     "start": 22.86,
+     "end": 23.22
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Pakistan? Comment your flag.",
+   "props": {},
+   "start": 23.773,
+   "end": 26.096,
+   "words": [
+    {
+     "word": "India",
+     "start": 23.82,
+     "end": 23.94
+    },
+    {
+     "word": "or",
+     "start": 23.94,
+     "end": 24.32
+    },
+    {
+     "word": "Pakistan?",
+     "start": 24.32,
+     "end": 24.6
+    },
+    {
+     "word": "Comment",
+     "start": 25.32,
+     "end": 25.4
+    },
+    {
+     "word": "your",
+     "start": 25.4,
+     "end": 25.64
+    },
+    {
+     "word": "flag.",
+     "start": 25.64,
+     "end": 25.82
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 803,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
