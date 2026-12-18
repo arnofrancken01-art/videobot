@@ -1,43 +1,64 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-18T14:42:12Z",
+ "fetched_at": "2026-12-18T17:42:29Z",
  "videos": [
+  {
+   "video_id": "bC3Ex0UdUZQ",
+   "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder? (Part 2) #shorts",
+   "views": 14,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "Z2nwAbzLAK0",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 fresh rounds #shorts",
-   "views": 4,
-   "question_posted": false,
+   "views": 244,
+   "question_posted": true,
    "question": "India or Pakistan?",
-   "comments": []
-  },
-  {
-   "video_id": "AmQR03eHrgI",
-   "title": "Europe fits inside India 🇮🇳. So does the Gulf. True size, real data",
-   "views": 0,
-   "question_posted": false,
-   "question": "Which country should we drop on India next?",
-   "comments": []
-  },
-  {
-   "video_id": "1A79LYoP7m8",
-   "title": "India 🇮🇳: only 6 countries are bigger #shorts",
-   "views": 1118,
-   "question_posted": false,
-   "question": "Is your country bigger than India?",
    "comments": [
     {
-     "id": "UgwVJT5ITqiDK7Cwc854AaABAg",
-     "author": "@SolomieGebrezgabher",
-     "text": "No😢😢😢😢",
+     "id": "Ugy21x5V-d3qWxcgED94AaABAg",
+     "author": "@Xyz5636-i2r",
+     "text": "7",
      "answered": false,
      "replies": []
     }
    ]
   },
   {
+   "video_id": "AmQR03eHrgI",
+   "title": "Europe fits inside India 🇮🇳. So does the Gulf. True size, real data",
+   "views": 0,
+   "question_posted": true,
+   "question": "Which country should we drop on India next?",
+   "comments": []
+  },
+  {
+   "video_id": "1A79LYoP7m8",
+   "title": "India 🇮🇳: only 6 countries are bigger #shorts",
+   "views": 1148,
+   "question_posted": true,
+   "question": "Is your country bigger than India?",
+   "comments": [
+    {
+     "id": "UgwVJT5ITqiDK7Cwc854AaABAg",
+     "author": "@SolomieGebrezgabher",
+     "text": "No😢😢😢😢",
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Don't be sad, you're in big company: only six countries on Earth are bigger than India 😄 Where are you watching from?"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "video_id": "9PSP8IlMhBk",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? (Part 2) #shorts",
-   "views": 1003,
+   "views": 1025,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -45,15 +66,20 @@
      "id": "UgyQuQ3XsKOP6mL7o6x4AaABAg",
      "author": "@Asfi-x9h",
      "text": "Bangladesh",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Team Bangladesh! Bridge piles 127 meters deep are a serious flex. Which round won you over?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "SCyU-mvIuUw",
    "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 3) #shorts",
-   "views": 919,
+   "views": 931,
    "question_posted": true,
    "question": "India or the UK?",
    "comments": [
@@ -61,15 +87,20 @@
      "id": "UgwpANl7_PwAhnuwCZZ4AaABAg",
      "author": "@Bananbashri25",
      "text": "Team UK🇬🇧 because that is were I live",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Home team loyalty! The UK took round two too: people there live about nine years longer. Did any round surprise you?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "okcpHF_QvIk",
    "title": "Indonesia 🇮🇩 is bigger than these 6 countries combined #shorts",
-   "views": 1134,
+   "views": 1155,
    "question_posted": true,
    "question": "Did you know Indonesia was this big?",
    "comments": [
@@ -77,15 +108,20 @@
      "id": "UgwQF6BgrHZ3pHpwZwd4AaABAg",
      "author": "@Zarlen3boyz",
      "text": "No I didn't 😅😅",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Most people don't! Six European countries fit inside, with room left for Austria. Which country should we try next?"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "OD4122dlruA",
    "title": "India 🇮🇳 vs Canada 🇨🇦: who wins? 3 rounds, real data #shorts",
-   "views": 991,
+   "views": 1004,
    "question_posted": true,
    "question": "India or Canada?",
    "comments": []
@@ -106,27 +142,6 @@
       {
        "author": "@Money_mapped1",
        "text": "Haha, fair point, the map gave it away 😅 Did you guess which one is #1? India, with about 3 million in its armed forces."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "LhRijpNjH3s",
-   "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle (Part 2) #shorts",
-   "views": 1289,
-   "question_posted": false,
-   "question": null,
-   "comments": [
-    {
-     "id": "UgwjmqOJK1hTrvhtx2V4AaABAg",
-     "author": "@subhashiniiyer1502",
-     "text": "INDIA INDIA INDIA INDIA",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Team India is loud today! 🇮🇳 Eight Olympic hockey golds is hard to beat. Which brag was your favourite?"
       }
      ]
     }
