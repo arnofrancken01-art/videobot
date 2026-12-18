@@ -1,35 +1,91 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-17T17:42:22Z",
+ "fetched_at": "2026-12-18T14:42:12Z",
  "videos": [
+  {
+   "video_id": "Z2nwAbzLAK0",
+   "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 fresh rounds #shorts",
+   "views": 4,
+   "question_posted": false,
+   "question": "India or Pakistan?",
+   "comments": []
+  },
+  {
+   "video_id": "AmQR03eHrgI",
+   "title": "Europe fits inside India 🇮🇳. So does the Gulf. True size, real data",
+   "views": 0,
+   "question_posted": false,
+   "question": "Which country should we drop on India next?",
+   "comments": []
+  },
+  {
+   "video_id": "1A79LYoP7m8",
+   "title": "India 🇮🇳: only 6 countries are bigger #shorts",
+   "views": 1118,
+   "question_posted": false,
+   "question": "Is your country bigger than India?",
+   "comments": [
+    {
+     "id": "UgwVJT5ITqiDK7Cwc854AaABAg",
+     "author": "@SolomieGebrezgabher",
+     "text": "No😢😢😢😢",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
   {
    "video_id": "9PSP8IlMhBk",
    "title": "Pakistan 🇵🇰 vs Bangladesh 🇧🇩: who flexes harder? (Part 2) #shorts",
-   "views": 0,
+   "views": 1003,
    "question_posted": false,
    "question": null,
-   "comments": []
+   "comments": [
+    {
+     "id": "UgyQuQ3XsKOP6mL7o6x4AaABAg",
+     "author": "@Asfi-x9h",
+     "text": "Bangladesh",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "SCyU-mvIuUw",
    "title": "India 🇮🇳 vs UK 🇬🇧: who wins? (Part 3) #shorts",
-   "views": 0,
+   "views": 919,
    "question_posted": true,
    "question": "India or the UK?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgwpANl7_PwAhnuwCZZ4AaABAg",
+     "author": "@Bananbashri25",
+     "text": "Team UK🇬🇧 because that is were I live",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "okcpHF_QvIk",
    "title": "Indonesia 🇮🇩 is bigger than these 6 countries combined #shorts",
-   "views": 1,
+   "views": 1134,
    "question_posted": true,
    "question": "Did you know Indonesia was this big?",
-   "comments": []
+   "comments": [
+    {
+     "id": "UgwQF6BgrHZ3pHpwZwd4AaABAg",
+     "author": "@Zarlen3boyz",
+     "text": "No I didn't 😅😅",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "OD4122dlruA",
    "title": "India 🇮🇳 vs Canada 🇨🇦: who wins? 3 rounds, real data #shorts",
-   "views": 558,
+   "views": 991,
    "question_posted": true,
    "question": "India or Canada?",
    "comments": []
@@ -37,7 +93,7 @@
   {
    "video_id": "k4t7QamEvbs",
    "title": "Indonesia 🇮🇩: only 8 countries have a bigger army #shorts",
-   "views": 986,
+   "views": 1023,
    "question_posted": true,
    "question": "Can you name all eight?",
    "comments": [
@@ -58,7 +114,7 @@
   {
    "video_id": "LhRijpNjH3s",
    "title": "India 🇮🇳 vs Pakistan 🇵🇰: the bragging battle (Part 2) #shorts",
-   "views": 1261,
+   "views": 1289,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -75,22 +131,6 @@
      ]
     }
    ]
-  },
-  {
-   "video_id": "qLO5fi1wP1k",
-   "title": "India 🇮🇳 vs Brazil 🇧🇷: who wins? 3 rounds, real data #shorts",
-   "views": 345,
-   "question_posted": true,
-   "question": "India or Brazil?",
-   "comments": []
-  },
-  {
-   "video_id": "mUvFNI1FIG0",
-   "title": "India 🇮🇳 is bigger than all 6 Gulf countries combined #shorts",
-   "views": 1313,
-   "question_posted": true,
-   "question": "Have you worked in one of these?",
-   "comments": []
   }
  ]
 }
