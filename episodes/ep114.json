@@ -1,0 +1,36 @@
+{
+ "id": "ep114",
+ "title": "India 🇮🇳 vs China 🇨🇳: who flexes harder? (Part 2)",
+ "topic": "India vs China bragging",
+ "headline": "*48,000 km* of fast trains",
+ "description": "China and India are back to out-brag each other, with real facts: the world's longest high-speed rail network, the first Asian mission to Mars orbit and the world's tallest statue. Every fact checked on Wikipedia. Who won? Comment 🇮🇳 or 🇨🇳.",
+ "tags": ["india vs china", "china vs india", "countryballs", "india", "china", "statue of unity", "mars orbiter mission", "china high speed rail", "funny facts"],
+ "source": "Wikipedia: High-speed rail in China (by far the longest in the world; 48,000 km by the end of 2024), Mars Orbiter Mission (made India the first Asian nation to reach Martian orbit), Statue of Unity (world's tallest statue, 182 metres)",
+ "voice": "am_puck",
+ "hashtags": ["indiavschina", "countryballs", "india", "china"],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {"badge": "PART 2", "flags": ["cn", "in"], "vs": true},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs चीन 🇨🇳: कौन ज़्यादा शेखी मारता है? (भाग 2)",
+   "description": "चीन और भारत फिर से एक-दूसरे से बढ़कर शेखी मारते हैं, असली तथ्यों के साथ। कौन जीता? 🇮🇳 या 🇨🇳 कमेंट करें।"
+  }
+ },
+ "cast": [
+  {"id": "cn", "flag": "cn", "name": "China", "voice": "am_eric", "speed": 1.27},
+  {"id": "in", "flag": "in", "name": "India", "voice": "am_puck", "speed": 1.3}
+ ],
+ "segments": [
+  {"scene": "chat", "text": "Hey India. My bullet trains? Longest network on Earth.", "props": {"who": "cn", "mood": "smug", "react": "shocked", "big": "*Longest* fast rail", "at": "longest", "prop": "trophy", "source": {"wiki": "High-speed rail in China", "check": ["longest", "world"]}}},
+  {"scene": "chat", "text": "Wait, what? Longer than Japan's?", "props": {"who": "in", "mood": "shocked", "react": "smug"}},
+  {"scene": "chat", "text": "Forty-eight thousand kilometers. Look it up.", "props": {"who": "cn", "mood": "smug", "react": "sad", "big": "*48,000* km", "at": "forty", "bubble": "48,000 km. Look it up.", "source": {"wiki": "High-speed rail in China", "check": ["48,000"]}}},
+  {"scene": "chat", "text": "Okay. But I reached Mars before you. First in Asia.", "props": {"who": "in", "mood": "smug", "react": "angry", "big": "Mars: *first* in Asia", "at": "mars", "source": {"wiki": "Mars Orbiter Mission", "check": ["first Asian nation"]}}},
+  {"scene": "chat", "text": "Ugh. Don't remind me.", "props": {"who": "cn", "mood": "sad", "react": "happy"}},
+  {"scene": "chat", "text": "Oh, and my statue? Tallest in the world. One hundred eighty-two meters.", "props": {"who": "in", "mood": "happy", "react": "shocked", "big": "*182 m* tall", "at": "tallest", "twist": true, "bubble": "Oh, and my statue? Tallest in the world. 182 m.", "source": {"wiki": "Statue of Unity", "check": ["tallest statue", "182"]}}},
+  {"scene": "chat", "text": "Okay. That one hurts.", "props": {"who": "cn", "mood": "angry", "react": "smug"}},
+  {"scene": "chat", "text": "So who won? India or China? Comment below!", "props": {"who": "in", "mood": "happy", "react": "angry", "big": "Who *won*?", "at": "who"}}
+ ],
+ "gap": 0.1
+}

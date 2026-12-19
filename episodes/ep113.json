@@ -1,0 +1,146 @@
+{
+ "id": "ep113",
+ "title": "India 🇮🇳 vs USA 🇺🇸: who wins? (Part 2)",
+ "topic": "India vs USA",
+ "headline": "India or the *USA*?",
+ "description": "India against the USA in three new rounds: saving money, railways and jobs. Real World Bank data (2021-2025). The last round is almost a tie. India or USA? Comment your flag.",
+ "tags": [
+  "india vs usa",
+  "usa vs india",
+  "india vs america",
+  "india vs usa comparison",
+  "india usa quiz",
+  "india savings rate",
+  "indian railways vs america",
+  "country comparison",
+  "india",
+  "usa"
+ ],
+ "source": "World Bank: gross savings 2024 (India 34.7%, USA 16.6% of GDP), rail lines 2021 (USA 148,553 km, India 68,103 km), unemployment 2025 (USA 4.198%, India 4.219% of the labour force), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "usa",
+  "indiavsusa",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "us"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs अमेरिका 🇺🇸: कौन जीतेगा? (भाग 2)",
+   "description": "भारत या अमेरिका: बचत, रेलवे और नौकरियां। असली वर्ल्ड बैंक आंकड़े। आखिरी राउंड लगभग बराबर। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or the USA. Who saves more money?",
+   "props": {
+    "question": "Who saves more?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 34.7
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 16.6
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Twice as much. But round two flips it.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. More railway track? India or the USA?",
+   "props": {
+    "question": "More railway track?",
+    "format": {
+     "suffix": "k km",
+     "decimals": 0
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 68.1
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 148.6
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "The USA. Over twice as much.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Fewer people jobless? India or the USA?",
+   "props": {
+    "question": "Fewer people jobless?",
+    "format": {
+     "suffix": "%",
+     "decimals": 2
+    },
+    "pick": "lower",
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 4.22
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 4.2
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "The USA. By two hundredths of a point.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or the USA? Comment your flag.",
+   "props": {}
+  }
+ ]
+}

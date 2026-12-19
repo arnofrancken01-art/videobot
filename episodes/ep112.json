@@ -1,0 +1,31 @@
+{
+ "id": "ep112",
+ "title": "Indonesia 🇮🇩 is bigger than Japan, Korea and 4 more combined",
+ "topic": "True size: Indonesia",
+ "headline": "Japan fits in *Indonesia*",
+ "description": "Thailand, Japan, Malaysia, the Philippines, Cambodia and South Korea, all inside Indonesia at true size, and there is still room left. Real World Bank land area data for 2024. Still think Japan is bigger? Comment your flag.",
+ "tags": ["indonesia true size", "how big is indonesia", "indonesia vs japan size", "indonesia vs southeast asia", "true size map", "country size comparison", "indonesia", "japan", "geography"],
+ "source": "World Bank, land area in square kilometers (2024): Indonesia 1,892,410; Thailand 510,890; Japan 364,500; Malaysia 328,550; Philippines 298,170; Cambodia 176,520; South Korea 97,600 (together 1,776,230, 94% of Indonesia; 116,180 left, more than another South Korea), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["indonesia", "japan", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["id"], "badge": "TRUE SIZE"},
+ "localizations": {
+  "id": {
+   "title": "Indonesia 🇮🇩 lebih luas dari Jepang, Korea dan 4 negara lain",
+   "description": "Thailand, Jepang, Malaysia, Filipina, Kamboja dan Korea Selatan, semua muat di Indonesia dalam ukuran asli, dan masih ada sisa. Data Bank Dunia 2024. Komen benderamu."
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Japan and Korea fit inside Indonesia. Watch.", "props": {"title": "True size: Indonesia", "base": {"flag": "id", "label": "Indonesia"}}},
+  {"scene": "truesize", "text": "Thailand.", "props": {"item": {"flag": "th", "label": "Thailand"}, "at": "thailand"}},
+  {"scene": "truesize", "text": "Japan.", "props": {"item": {"flag": "jp", "label": "Japan"}, "at": "japan"}},
+  {"scene": "truesize", "text": "Malaysia.", "props": {"item": {"flag": "my", "label": "Malaysia"}, "at": "malaysia"}},
+  {"scene": "truesize", "text": "The Philippines.", "props": {"item": {"flag": "ph", "label": "Philippines"}, "at": "philippines"}},
+  {"scene": "truesize", "text": "Cambodia.", "props": {"item": {"flag": "kh", "label": "Cambodia"}, "at": "cambodia"}},
+  {"scene": "truesize", "text": "And South Korea. There's still room for another Korea.", "props": {"item": {"flag": "kr", "label": "South Korea"}, "at": "korea"}},
+  {"scene": "outro", "text": "Still think Japan is bigger?", "props": {}}
+ ]
+}
