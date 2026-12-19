@@ -1,0 +1,458 @@
+{
+ "id": "ep113",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs USA \ud83c\uddfa\ud83c\uddf8: who wins? (Part 2)",
+ "topic": "India vs USA",
+ "headline": "India or the *USA*?",
+ "description": "India against the USA in three new rounds: saving money, railways and jobs. Real World Bank data (2021-2025). The last round is almost a tie. India or USA? Comment your flag.",
+ "tags": [
+  "india vs usa",
+  "usa vs india",
+  "india vs america",
+  "india vs usa comparison",
+  "india usa quiz",
+  "india savings rate",
+  "indian railways vs america",
+  "country comparison",
+  "india",
+  "usa"
+ ],
+ "source": "World Bank: gross savings 2024 (India 34.7%, USA 16.6% of GDP), rail lines 2021 (USA 148,553 km, India 68,103 km), unemployment 2025 (USA 4.198%, India 4.219% of the labour force), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "usa",
+  "indiavsusa",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "us"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u0905\u092e\u0947\u0930\u093f\u0915\u093e \ud83c\uddfa\ud83c\uddf8: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092d\u093e\u0917 2)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u0905\u092e\u0947\u0930\u093f\u0915\u093e: \u092c\u091a\u0924, \u0930\u0947\u0932\u0935\u0947 \u0914\u0930 \u0928\u094c\u0915\u0930\u093f\u092f\u093e\u0902\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0906\u0916\u093f\u0930\u0940 \u0930\u093e\u0909\u0902\u0921 \u0932\u0917\u092d\u0917 \u092c\u0930\u093e\u092c\u0930\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or the USA. Who saves more money?",
+   "props": {
+    "question": "Who saves more?",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 34.7
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 16.6
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.376,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "or",
+     "start": 0.28,
+     "end": 0.54
+    },
+    {
+     "word": "the",
+     "start": 0.54,
+     "end": 0.64
+    },
+    {
+     "word": "USA.",
+     "start": 0.64,
+     "end": 0.88
+    },
+    {
+     "word": "Who",
+     "start": 1.44,
+     "end": 1.5
+    },
+    {
+     "word": "saves",
+     "start": 1.5,
+     "end": 1.68
+    },
+    {
+     "word": "more",
+     "start": 1.68,
+     "end": 1.92
+    },
+    {
+     "word": "money?",
+     "start": 1.92,
+     "end": 2.18
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Twice as much. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 4.036,
+   "end": 6.754,
+   "words": [
+    {
+     "word": "India.",
+     "start": 3.88,
+     "end": 4.2
+    },
+    {
+     "word": "Twice",
+     "start": 4.52,
+     "end": 4.66
+    },
+    {
+     "word": "as",
+     "start": 4.66,
+     "end": 4.88
+    },
+    {
+     "word": "much.",
+     "start": 4.88,
+     "end": 5.04
+    },
+    {
+     "word": "But",
+     "start": 5.54,
+     "end": 5.62
+    },
+    {
+     "word": "round",
+     "start": 5.62,
+     "end": 5.82
+    },
+    {
+     "word": "two",
+     "start": 5.82,
+     "end": 6.1
+    },
+    {
+     "word": "flips",
+     "start": 6.1,
+     "end": 6.36
+    },
+    {
+     "word": "it.",
+     "start": 6.36,
+     "end": 6.58
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. More railway track? India or the USA?",
+   "props": {
+    "question": "More railway track?",
+    "format": {
+     "suffix": "k km",
+     "decimals": 0
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 68.1
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 148.6
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 6.814,
+   "end": 10.439,
+   "words": [
+    {
+     "word": "Round",
+     "start": 6.88,
+     "end": 6.92
+    },
+    {
+     "word": "two.",
+     "start": 6.92,
+     "end": 7.34
+    },
+    {
+     "word": "More",
+     "start": 7.98,
+     "end": 8.0
+    },
+    {
+     "word": "railway",
+     "start": 8.0,
+     "end": 8.22
+    },
+    {
+     "word": "track?",
+     "start": 8.22,
+     "end": 8.62
+    },
+    {
+     "word": "India",
+     "start": 9.12,
+     "end": 9.24
+    },
+    {
+     "word": "or",
+     "start": 9.24,
+     "end": 9.52
+    },
+    {
+     "word": "the",
+     "start": 9.52,
+     "end": 9.64
+    },
+    {
+     "word": "USA?",
+     "start": 9.64,
+     "end": 9.9
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "The USA. Over twice as much.",
+   "props": {
+    "reveal": true
+   },
+   "start": 12.099,
+   "end": 14.121,
+   "words": [
+    {
+     "word": "The",
+     "start": 11.7,
+     "end": 12.22
+    },
+    {
+     "word": "USA.",
+     "start": 12.22,
+     "end": 12.66
+    },
+    {
+     "word": "Over",
+     "start": 12.66,
+     "end": 13.22
+    },
+    {
+     "word": "twice",
+     "start": 13.22,
+     "end": 13.44
+    },
+    {
+     "word": "as",
+     "start": 13.44,
+     "end": 13.64
+    },
+    {
+     "word": "much.",
+     "start": 13.64,
+     "end": 13.8
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Fewer people jobless? India or the USA?",
+   "props": {
+    "question": "Fewer people jobless?",
+    "format": {
+     "suffix": "%",
+     "decimals": 2
+    },
+    "pick": "lower",
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 4.22
+     },
+     {
+      "label": "USA",
+      "flag": "us",
+      "value": 4.2
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 14.181,
+   "end": 17.474,
+   "words": [
+    {
+     "word": "Final",
+     "start": 14.34,
+     "end": 14.34
+    },
+    {
+     "word": "round.",
+     "start": 14.34,
+     "end": 14.6
+    },
+    {
+     "word": "Fewer",
+     "start": 15.16,
+     "end": 15.26
+    },
+    {
+     "word": "people",
+     "start": 15.26,
+     "end": 15.42
+    },
+    {
+     "word": "jobless?",
+     "start": 15.42,
+     "end": 15.84
+    },
+    {
+     "word": "India",
+     "start": 16.2,
+     "end": 16.36
+    },
+    {
+     "word": "or",
+     "start": 16.36,
+     "end": 16.68
+    },
+    {
+     "word": "the",
+     "start": 16.68,
+     "end": 16.8
+    },
+    {
+     "word": "USA?",
+     "start": 16.8,
+     "end": 17.04
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "The USA. By two hundredths of a point.",
+   "props": {
+    "reveal": true
+   },
+   "start": 19.334,
+   "end": 21.583,
+   "words": [
+    {
+     "word": "The",
+     "start": 18.92,
+     "end": 19.44
+    },
+    {
+     "word": "USA.",
+     "start": 19.44,
+     "end": 19.66
+    },
+    {
+     "word": "By",
+     "start": 19.66,
+     "end": 20.34
+    },
+    {
+     "word": "two",
+     "start": 20.34,
+     "end": 20.52
+    },
+    {
+     "word": "hundredths",
+     "start": 20.52,
+     "end": 20.98
+    },
+    {
+     "word": "of",
+     "start": 20.98,
+     "end": 21.08
+    },
+    {
+     "word": "a",
+     "start": 21.08,
+     "end": 21.14
+    },
+    {
+     "word": "point.",
+     "start": 21.14,
+     "end": 21.32
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or the USA? Comment your flag.",
+   "props": {},
+   "start": 21.643,
+   "end": 24.006,
+   "words": [
+    {
+     "word": "India",
+     "start": 21.84,
+     "end": 21.84
+    },
+    {
+     "word": "or",
+     "start": 21.84,
+     "end": 22.26
+    },
+    {
+     "word": "the",
+     "start": 22.26,
+     "end": 22.38
+    },
+    {
+     "word": "USA?",
+     "start": 22.38,
+     "end": 22.58
+    },
+    {
+     "word": "Comment",
+     "start": 22.58,
+     "end": 23.34
+    },
+    {
+     "word": "your",
+     "start": 23.34,
+     "end": 23.52
+    },
+    {
+     "word": "flag.",
+     "start": 23.52,
+     "end": 23.72
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 740,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
