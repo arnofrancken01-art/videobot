@@ -1,0 +1,296 @@
+{
+ "id": "ep112",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 is bigger than Japan, Korea and 4 more combined",
+ "topic": "True size: Indonesia",
+ "headline": "Japan fits in *Indonesia*",
+ "description": "Thailand, Japan, Malaysia, the Philippines, Cambodia and South Korea, all inside Indonesia at true size, and there is still room left. Real World Bank land area data for 2024. Still think Japan is bigger? Comment your flag.",
+ "tags": [
+  "indonesia true size",
+  "how big is indonesia",
+  "indonesia vs japan size",
+  "indonesia vs southeast asia",
+  "true size map",
+  "country size comparison",
+  "indonesia",
+  "japan",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024): Indonesia 1,892,410; Thailand 510,890; Japan 364,500; Malaysia 328,550; Philippines 298,170; Cambodia 176,520; South Korea 97,600 (together 1,776,230, 94% of Indonesia; 116,180 left, more than another South Korea), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "indonesia",
+  "japan",
+  "truesize",
+  "geography"
+ ],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "flags": [
+   "id"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 lebih luas dari Jepang, Korea dan 4 negara lain",
+   "description": "Thailand, Jepang, Malaysia, Filipina, Kamboja dan Korea Selatan, semua muat di Indonesia dalam ukuran asli, dan masih ada sisa. Data Bank Dunia 2024. Komen benderamu."
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "Japan and Korea fit inside Indonesia. Watch.",
+   "props": {
+    "title": "True size: Indonesia",
+    "base": {
+     "flag": "id",
+     "label": "Indonesia"
+    }
+   },
+   "start": 0.05,
+   "end": 2.846,
+   "words": [
+    {
+     "word": "Japan",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "and",
+     "start": 0.2,
+     "end": 0.56
+    },
+    {
+     "word": "Korea",
+     "start": 0.56,
+     "end": 0.76
+    },
+    {
+     "word": "fit",
+     "start": 0.76,
+     "end": 1.1
+    },
+    {
+     "word": "inside",
+     "start": 1.1,
+     "end": 1.38
+    },
+    {
+     "word": "Indonesia.",
+     "start": 1.38,
+     "end": 1.82
+    },
+    {
+     "word": "Watch.",
+     "start": 2.28,
+     "end": 2.44
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Thailand.",
+   "props": {
+    "item": {
+     "flag": "th",
+     "label": "Thailand"
+    },
+    "at": "thailand"
+   },
+   "start": 2.906,
+   "end": 3.449,
+   "words": [
+    {
+     "word": "Thailand.",
+     "start": 2.906,
+     "end": 3.52
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Japan.",
+   "props": {
+    "item": {
+     "flag": "jp",
+     "label": "Japan"
+    },
+    "at": "japan"
+   },
+   "start": 3.509,
+   "end": 4.157,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 3.52,
+     "end": 3.66
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Malaysia.",
+   "props": {
+    "item": {
+     "flag": "my",
+     "label": "Malaysia"
+    },
+    "at": "malaysia"
+   },
+   "start": 4.217,
+   "end": 4.879,
+   "words": [
+    {
+     "word": "Malaysia.",
+     "start": 4.22,
+     "end": 4.44
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "The Philippines.",
+   "props": {
+    "item": {
+     "flag": "ph",
+     "label": "Philippines"
+    },
+    "at": "philippines"
+   },
+   "start": 4.939,
+   "end": 5.9,
+   "words": [
+    {
+     "word": "The",
+     "start": 4.96,
+     "end": 5.06
+    },
+    {
+     "word": "Philippines.",
+     "start": 5.06,
+     "end": 5.44
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Cambodia.",
+   "props": {
+    "item": {
+     "flag": "kh",
+     "label": "Cambodia"
+    },
+    "at": "cambodia"
+   },
+   "start": 5.96,
+   "end": 6.725,
+   "words": [
+    {
+     "word": "Cambodia.",
+     "start": 5.9,
+     "end": 6.26
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And South Korea. There's still room for another Korea.",
+   "props": {
+    "item": {
+     "flag": "kr",
+     "label": "South Korea"
+    },
+    "at": "korea"
+   },
+   "start": 6.785,
+   "end": 9.592,
+   "words": [
+    {
+     "word": "And",
+     "start": 6.86,
+     "end": 7.0
+    },
+    {
+     "word": "South",
+     "start": 7.0,
+     "end": 7.22
+    },
+    {
+     "word": "Korea.",
+     "start": 7.22,
+     "end": 7.52
+    },
+    {
+     "word": "There's",
+     "start": 7.52,
+     "end": 8.16
+    },
+    {
+     "word": "still",
+     "start": 8.16,
+     "end": 8.32
+    },
+    {
+     "word": "room",
+     "start": 8.32,
+     "end": 8.58
+    },
+    {
+     "word": "for",
+     "start": 8.58,
+     "end": 8.76
+    },
+    {
+     "word": "another",
+     "start": 8.76,
+     "end": 8.9
+    },
+    {
+     "word": "Korea.",
+     "start": 8.9,
+     "end": 9.14
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Still think Japan is bigger?",
+   "props": {},
+   "start": 9.652,
+   "end": 11.023,
+   "words": [
+    {
+     "word": "Still",
+     "start": 9.66,
+     "end": 9.82
+    },
+    {
+     "word": "think",
+     "start": 9.82,
+     "end": 10.04
+    },
+    {
+     "word": "Japan",
+     "start": 10.04,
+     "end": 10.24
+    },
+    {
+     "word": "is",
+     "start": 10.24,
+     "end": 10.5
+    },
+    {
+     "word": "bigger?",
+     "start": 10.5,
+     "end": 10.7
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 351,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
