@@ -1,0 +1,500 @@
+{
+ "id": "ep114",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs China \ud83c\udde8\ud83c\uddf3: who flexes harder? (Part 2)",
+ "topic": "India vs China bragging",
+ "headline": "*48,000 km* of fast trains",
+ "description": "China and India are back to out-brag each other, with real facts: the world's longest high-speed rail network, the first Asian mission to Mars orbit and the world's tallest statue. Every fact checked on Wikipedia. Who won? Comment \ud83c\uddee\ud83c\uddf3 or \ud83c\udde8\ud83c\uddf3.",
+ "tags": [
+  "india vs china",
+  "china vs india",
+  "countryballs",
+  "india",
+  "china",
+  "statue of unity",
+  "mars orbiter mission",
+  "china high speed rail",
+  "funny facts"
+ ],
+ "source": "Wikipedia: High-speed rail in China (by far the longest in the world; 48,000 km by the end of 2024), Mars Orbiter Mission (made India the first Asian nation to reach Martian orbit), Statue of Unity (world's tallest statue, 182 metres)",
+ "voice": "am_puck",
+ "hashtags": [
+  "indiavschina",
+  "countryballs",
+  "india",
+  "china"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "PART 2",
+  "flags": [
+   "cn",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091a\u0940\u0928 \ud83c\udde8\ud83c\uddf3: \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u093e \u0939\u0948? (\u092d\u093e\u0917 2)",
+   "description": "\u091a\u0940\u0928 \u0914\u0930 \u092d\u093e\u0930\u0924 \u092b\u093f\u0930 \u0938\u0947 \u090f\u0915-\u0926\u0942\u0938\u0930\u0947 \u0938\u0947 \u092c\u0922\u093c\u0915\u0930 \u0936\u0947\u0916\u0940 \u092e\u093e\u0930\u0924\u0947 \u0939\u0948\u0902, \u0905\u0938\u0932\u0940 \u0924\u0925\u094d\u092f\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925\u0964 \u0915\u094c\u0928 \u091c\u0940\u0924\u093e? \ud83c\uddee\ud83c\uddf3 \u092f\u093e \ud83c\udde8\ud83c\uddf3 \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "cast": [
+  {
+   "id": "cn",
+   "flag": "cn",
+   "name": "China",
+   "voice": "am_eric",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.3
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. My bullet trains? Longest network on Earth.",
+   "props": {
+    "who": "cn",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Longest* fast rail",
+    "at": "longest",
+    "prop": "trophy",
+    "source": {
+     "wiki": "High-speed rail in China",
+     "check": [
+      "longest",
+      "world"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 3.292,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "India.",
+     "start": 0.2,
+     "end": 0.32
+    },
+    {
+     "word": "My",
+     "start": 0.9,
+     "end": 0.94
+    },
+    {
+     "word": "bullet",
+     "start": 0.94,
+     "end": 1.14
+    },
+    {
+     "word": "trains?",
+     "start": 1.14,
+     "end": 1.44
+    },
+    {
+     "word": "Longest",
+     "start": 1.84,
+     "end": 2.16
+    },
+    {
+     "word": "network",
+     "start": 2.16,
+     "end": 2.62
+    },
+    {
+     "word": "on",
+     "start": 2.62,
+     "end": 2.92
+    },
+    {
+     "word": "Earth.",
+     "start": 2.92,
+     "end": 3.16
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? Longer than Japan's?",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 3.392,
+   "end": 5.374,
+   "words": [
+    {
+     "word": "Wait,",
+     "start": 3.38,
+     "end": 3.48
+    },
+    {
+     "word": "what?",
+     "start": 3.64,
+     "end": 3.9
+    },
+    {
+     "word": "Longer",
+     "start": 4.38,
+     "end": 4.58
+    },
+    {
+     "word": "than",
+     "start": 4.58,
+     "end": 4.7
+    },
+    {
+     "word": "Japan's?",
+     "start": 4.7,
+     "end": 5.26
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Forty-eight thousand kilometers. Look it up.",
+   "props": {
+    "who": "cn",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*48,000* km",
+    "at": "forty",
+    "bubble": "48,000 km. Look it up.",
+    "source": {
+     "wiki": "High-speed rail in China",
+     "check": [
+      "48,000"
+     ]
+    }
+   },
+   "start": 5.474,
+   "end": 7.91,
+   "words": [
+    {
+     "word": "Forty-eight",
+     "start": 5.474,
+     "end": 5.947
+    },
+    {
+     "word": "thousand",
+     "start": 5.947,
+     "end": 6.42
+    },
+    {
+     "word": "kilometers.",
+     "start": 6.42,
+     "end": 6.68
+    },
+    {
+     "word": "Look",
+     "start": 7.46,
+     "end": 7.5
+    },
+    {
+     "word": "it",
+     "start": 7.5,
+     "end": 7.64
+    },
+    {
+     "word": "up.",
+     "start": 7.64,
+     "end": 7.78
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But I reached Mars before you. First in Asia.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "angry",
+    "big": "Mars: *first* in Asia",
+    "at": "mars",
+    "source": {
+     "wiki": "Mars Orbiter Mission",
+     "check": [
+      "first Asian nation"
+     ]
+    }
+   },
+   "start": 8.01,
+   "end": 10.957,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 8.02,
+     "end": 8.18
+    },
+    {
+     "word": "But",
+     "start": 8.52,
+     "end": 8.72
+    },
+    {
+     "word": "I",
+     "start": 8.72,
+     "end": 8.8
+    },
+    {
+     "word": "reached",
+     "start": 8.8,
+     "end": 9.0
+    },
+    {
+     "word": "Mars",
+     "start": 9.0,
+     "end": 9.22
+    },
+    {
+     "word": "before",
+     "start": 9.22,
+     "end": 9.6
+    },
+    {
+     "word": "you.",
+     "start": 9.6,
+     "end": 9.86
+    },
+    {
+     "word": "First",
+     "start": 10.12,
+     "end": 10.24
+    },
+    {
+     "word": "in",
+     "start": 10.24,
+     "end": 10.44
+    },
+    {
+     "word": "Asia.",
+     "start": 10.44,
+     "end": 10.68
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Don't remind me.",
+   "props": {
+    "who": "cn",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 11.057,
+   "end": 12.487,
+   "words": [
+    {
+     "word": "Ugh.",
+     "start": 11.06,
+     "end": 11.32
+    },
+    {
+     "word": "Don't",
+     "start": 11.52,
+     "end": 11.78
+    },
+    {
+     "word": "remind",
+     "start": 11.78,
+     "end": 12.02
+    },
+    {
+     "word": "me.",
+     "start": 12.02,
+     "end": 12.28
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and my statue? Tallest in the world. One hundred eighty-two meters.",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "shocked",
+    "big": "*182 m* tall",
+    "at": "tallest",
+    "twist": true,
+    "bubble": "Oh, and my statue? Tallest in the world. 182 m.",
+    "source": {
+     "wiki": "Statue of Unity",
+     "check": [
+      "tallest statue",
+      "182"
+     ]
+    }
+   },
+   "start": 12.587,
+   "end": 16.693,
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 12.58,
+     "end": 12.84
+    },
+    {
+     "word": "and",
+     "start": 12.96,
+     "end": 13.04
+    },
+    {
+     "word": "my",
+     "start": 13.04,
+     "end": 13.18
+    },
+    {
+     "word": "statue?",
+     "start": 13.18,
+     "end": 13.5
+    },
+    {
+     "word": "Tallest",
+     "start": 14.0,
+     "end": 14.3
+    },
+    {
+     "word": "in",
+     "start": 14.3,
+     "end": 14.42
+    },
+    {
+     "word": "the",
+     "start": 14.42,
+     "end": 14.5
+    },
+    {
+     "word": "world.",
+     "start": 14.5,
+     "end": 14.7
+    },
+    {
+     "word": "One",
+     "start": 14.7,
+     "end": 15.073
+    },
+    {
+     "word": "hundred",
+     "start": 15.073,
+     "end": 15.447
+    },
+    {
+     "word": "eighty-two",
+     "start": 15.447,
+     "end": 15.82
+    },
+    {
+     "word": "meters.",
+     "start": 15.82,
+     "end": 16.26
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. That one hurts.",
+   "props": {
+    "who": "cn",
+    "mood": "angry",
+    "react": "smug"
+   },
+   "start": 16.793,
+   "end": 18.729,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 16.78,
+     "end": 17.02
+    },
+    {
+     "word": "That",
+     "start": 17.56,
+     "end": 17.66
+    },
+    {
+     "word": "one",
+     "start": 17.66,
+     "end": 17.98
+    },
+    {
+     "word": "hurts.",
+     "start": 17.98,
+     "end": 18.32
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or China? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 19.129,
+   "end": 22.104,
+   "words": [
+    {
+     "word": "So",
+     "start": 19.18,
+     "end": 19.26
+    },
+    {
+     "word": "who",
+     "start": 19.26,
+     "end": 19.42
+    },
+    {
+     "word": "won?",
+     "start": 19.42,
+     "end": 19.64
+    },
+    {
+     "word": "India",
+     "start": 20.04,
+     "end": 20.26
+    },
+    {
+     "word": "or",
+     "start": 20.26,
+     "end": 20.5
+    },
+    {
+     "word": "China?",
+     "start": 20.5,
+     "end": 20.78
+    },
+    {
+     "word": "Comment",
+     "start": 21.24,
+     "end": 21.32
+    },
+    {
+     "word": "below!",
+     "start": 21.32,
+     "end": 21.82
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 685,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
