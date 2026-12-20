@@ -1,0 +1,381 @@
+{
+ "id": "ep115",
+ "title": "India \ud83c\uddee\ud83c\uddf3: only 5 countries have a bigger economy",
+ "topic": "Bigger economy than India?",
+ "headline": "Only *5* are bigger",
+ "description": "India's economy is $3.96 trillion. Only the USA, China, Germany, Japan and the UK are bigger, and the UK leads by just $47 billion (about 1%). In 2024 India was ahead of the UK. Real World Bank data (GDP, current US$, 2025). Will India pass the UK again? Comment your flag.",
+ "tags": [
+  "india economy",
+  "india gdp 2025",
+  "india vs uk economy",
+  "india vs world",
+  "biggest economies 2025",
+  "largest economies in the world",
+  "india 5th largest economy",
+  "world map",
+  "country comparison",
+  "india"
+ ],
+ "source": "World Bank, GDP in current US$ (2025): USA 30.77T, China 19.50T, Germany 5.05T, Japan 4.44T, UK 4.003T, India 3.956T (UK ahead by $46.5B, 1.2%); 2024: India 3.761T, UK 3.696T, data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "indiaeconomy",
+  "geography",
+  "countrycomparison"
+ ],
+ "format": "worldsplit",
+ "slot": "07:30",
+ "hook_type": "number",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3: \u0938\u093f\u0930\u094d\u092b 5 \u0926\u0947\u0936\u094b\u0902 \u0915\u0940 \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e \u092c\u0921\u093c\u0940 \u0939\u0948",
+   "description": "\u092d\u093e\u0930\u0924 \u0915\u0940 \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e 3.96 \u091f\u094d\u0930\u093f\u0932\u093f\u092f\u0928 \u0921\u0949\u0932\u0930\u0964 \u0938\u093f\u0930\u094d\u092b 5 \u0926\u0947\u0936 \u092c\u0921\u093c\u0947 \u0939\u0948\u0902, \u0914\u0930 \u092c\u094d\u0930\u093f\u091f\u0947\u0928 \u0938\u093f\u0930\u094d\u092b 1% \u0906\u0917\u0947 \u0939\u0948\u0964 2024 \u092e\u0947\u0902 \u092d\u093e\u0930\u0924 \u0906\u0917\u0947 \u0925\u093e\u0964 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 2025\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "worldsplit",
+   "text": "Only five countries have a bigger economy than India. And the UK leads by just one percent.",
+   "props": {
+    "title": "Bigger economy than India?",
+    "ref": {
+     "flag": "in",
+     "label": "India"
+    },
+    "legend": {
+     "above": "Bigger economy",
+     "below": "Smaller economy"
+    },
+    "above": [
+     "cn",
+     "de",
+     "gb",
+     "jp",
+     "us"
+    ],
+    "below": [
+     "ad",
+     "ag",
+     "al",
+     "am",
+     "ao",
+     "ar",
+     "at",
+     "au",
+     "az",
+     "ba",
+     "bb",
+     "bd",
+     "be",
+     "bf",
+     "bg",
+     "bh",
+     "bi",
+     "bj",
+     "bn",
+     "bo",
+     "br",
+     "bt",
+     "bw",
+     "by",
+     "bz",
+     "ca",
+     "cd",
+     "cf",
+     "cg",
+     "ch",
+     "ci",
+     "cl",
+     "cm",
+     "co",
+     "cr",
+     "cv",
+     "cy",
+     "cz",
+     "dj",
+     "dk",
+     "dm",
+     "do",
+     "dz",
+     "ec",
+     "ee",
+     "eg",
+     "es",
+     "et",
+     "fi",
+     "fj",
+     "fm",
+     "fr",
+     "ga",
+     "gd",
+     "ge",
+     "gh",
+     "gm",
+     "gn",
+     "gq",
+     "gr",
+     "gt",
+     "gw",
+     "gy",
+     "hk",
+     "hn",
+     "hr",
+     "ht",
+     "hu",
+     "id",
+     "ie",
+     "il",
+     "iq",
+     "ir",
+     "is",
+     "it",
+     "jm",
+     "jo",
+     "ke",
+     "kg",
+     "kh",
+     "ki",
+     "km",
+     "kn",
+     "kr",
+     "kw",
+     "kz",
+     "la",
+     "lc",
+     "lk",
+     "lr",
+     "ls",
+     "lt",
+     "lu",
+     "lv",
+     "ly",
+     "ma",
+     "md",
+     "me",
+     "mg",
+     "mh",
+     "mk",
+     "ml",
+     "mm",
+     "mn",
+     "mo",
+     "mr",
+     "mt",
+     "mu",
+     "mv",
+     "mw",
+     "mx",
+     "my",
+     "mz",
+     "na",
+     "ne",
+     "ng",
+     "ni",
+     "nl",
+     "no",
+     "np",
+     "nr",
+     "nz",
+     "om",
+     "pa",
+     "pe",
+     "pg",
+     "ph",
+     "pk",
+     "pl",
+     "pr",
+     "ps",
+     "pt",
+     "pw",
+     "py",
+     "qa",
+     "ro",
+     "rs",
+     "ru",
+     "rw",
+     "sa",
+     "sb",
+     "sc",
+     "sd",
+     "se",
+     "sg",
+     "si",
+     "sk",
+     "sl",
+     "sn",
+     "so",
+     "sr",
+     "st",
+     "sv",
+     "sx",
+     "sz",
+     "td",
+     "tg",
+     "th",
+     "tj",
+     "tl",
+     "tm",
+     "tn",
+     "to",
+     "tr",
+     "tt",
+     "tv",
+     "tz",
+     "ua",
+     "ug",
+     "uy",
+     "uz",
+     "vc",
+     "ve",
+     "vn",
+     "vu",
+     "ws",
+     "za",
+     "zm",
+     "zw"
+    ],
+    "at": "five"
+   },
+   "start": 0.05,
+   "end": 4.705,
+   "words": [
+    {
+     "word": "Only",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "five",
+     "start": 0.26,
+     "end": 0.52
+    },
+    {
+     "word": "countries",
+     "start": 0.52,
+     "end": 0.88
+    },
+    {
+     "word": "have",
+     "start": 0.88,
+     "end": 1.1
+    },
+    {
+     "word": "a",
+     "start": 1.1,
+     "end": 1.16
+    },
+    {
+     "word": "bigger",
+     "start": 1.16,
+     "end": 1.32
+    },
+    {
+     "word": "economy",
+     "start": 1.32,
+     "end": 1.68
+    },
+    {
+     "word": "than",
+     "start": 1.68,
+     "end": 1.96
+    },
+    {
+     "word": "India.",
+     "start": 1.96,
+     "end": 2.24
+    },
+    {
+     "word": "And",
+     "start": 2.74,
+     "end": 2.86
+    },
+    {
+     "word": "the",
+     "start": 2.86,
+     "end": 2.94
+    },
+    {
+     "word": "UK",
+     "start": 2.94,
+     "end": 3.14
+    },
+    {
+     "word": "leads",
+     "start": 3.14,
+     "end": 3.48
+    },
+    {
+     "word": "by",
+     "start": 3.48,
+     "end": 3.64
+    },
+    {
+     "word": "just",
+     "start": 3.64,
+     "end": 3.84
+    },
+    {
+     "word": "one",
+     "start": 3.84,
+     "end": 4.04
+    },
+    {
+     "word": "percent.",
+     "start": 4.04,
+     "end": 4.4
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Will India pass the UK again?",
+   "props": {},
+   "start": 4.765,
+   "end": 6.413,
+   "words": [
+    {
+     "word": "Will",
+     "start": 4.78,
+     "end": 4.86
+    },
+    {
+     "word": "India",
+     "start": 4.86,
+     "end": 5.18
+    },
+    {
+     "word": "pass",
+     "start": 5.18,
+     "end": 5.42
+    },
+    {
+     "word": "the",
+     "start": 5.42,
+     "end": 5.62
+    },
+    {
+     "word": "UK",
+     "start": 5.62,
+     "end": 5.8
+    },
+    {
+     "word": "again?",
+     "start": 5.8,
+     "end": 6.14
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 213,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
