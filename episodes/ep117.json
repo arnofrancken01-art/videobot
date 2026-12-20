@@ -1,0 +1,182 @@
+{
+ "id": "ep117",
+ "title": "Indonesia 🇮🇩 vs Philippines 🇵🇭: who flexes harder? (Part 2)",
+ "topic": "Indonesia vs Philippines bragging",
+ "headline": "*1,260* chocolate hills?",
+ "description": "The Philippines and Indonesia are back to out-brag each other, with real facts: the Chocolate Hills of Bohol, Indonesia's 13,000+ islands and the Komodo dragon. Every fact checked on Wikipedia. Who won? Comment 🇮🇩 or 🇵🇭.",
+ "tags": [
+  "indonesia vs philippines",
+  "philippines vs indonesia",
+  "countryballs",
+  "indonesia",
+  "philippines",
+  "chocolate hills",
+  "komodo dragon",
+  "indonesia islands",
+  "funny facts",
+  "country comparison"
+ ],
+ "source": "Wikipedia: Chocolate Hills (a minimum of 1,260 hills; grass turns chocolate-brown in the dry season), Indonesia (13,466 named islands to more than 17,500), Komodo dragon (largest extant lizard, up to 3 m)",
+ "voice": "am_adam",
+ "hashtags": [
+  "indonesiavsphilippines",
+  "countryballs",
+  "indonesia",
+  "philippines"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "PART 2",
+  "flags": [
+   "ph",
+   "id"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia 🇮🇩 vs Filipina 🇵🇭: siapa paling pamer? (Bagian 2)",
+   "description": "Filipina dan Indonesia saling pamer lagi, dengan fakta asli dari Wikipedia. Siapa yang menang? Komen 🇮🇩 atau 🇵🇭."
+  },
+  "fil": {
+   "title": "Indonesia 🇮🇩 vs Pilipinas 🇵🇭: sino ang mas mayabang? (Part 2)",
+   "description": "Nagpapayabangan ulit ang Pilipinas at Indonesia, gamit ang totoong facts mula sa Wikipedia. Sino ang nanalo? I-comment ang 🇮🇩 o 🇵🇭."
+  }
+ },
+ "cast": [
+  {
+   "id": "ph",
+   "flag": "ph",
+   "name": "Philippines",
+   "voice": "am_michael",
+   "speed": 1.27
+  },
+  {
+   "id": "id",
+   "flag": "id",
+   "name": "Indonesia",
+   "voice": "am_adam",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Indonesia. I have the Chocolate Hills. Over twelve hundred of them!",
+   "props": {
+    "who": "ph",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*1,260+* hills",
+    "at": "twelve",
+    "prop": "trophy",
+    "bubble": "Hey Indonesia. I have the Chocolate Hills. Over 1,260 of them!",
+    "source": {
+     "wiki": "Chocolate Hills",
+     "check": [
+      "1,260"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? Real chocolate? Can I eat one?",
+   "props": {
+    "who": "id",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "No, silly. The grass turns chocolate brown in the dry season.",
+   "props": {
+    "who": "ph",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*Chocolate* brown",
+    "at": "chocolate",
+    "source": {
+     "wiki": "Chocolate Hills",
+     "check": [
+      "chocolate-brown",
+      "dry season"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. I have over thirteen thousand islands. Go count them.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*13,000+* islands",
+    "at": "thirteen",
+    "prop": "coin",
+    "bubble": "Cute. I have over 13,000 islands. Go count them.",
+    "source": {
+     "wiki": "Indonesia",
+     "check": [
+      "13,466"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Thirteen thousand? Okay. That's a lot of beaches.",
+   "props": {
+    "who": "ph",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and I have real dragons. Three meters long.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*Real* dragons",
+    "at": "dragons",
+    "prop": "trophy",
+    "twist": true,
+    "bubble": "Oh, and I have real dragons. 3 m long.",
+    "source": {
+     "wiki": "Komodo dragon",
+     "check": [
+      "largest extant",
+      "3 m"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Dragons? Ugh. Fine. Your dragons win this one.",
+   "props": {
+    "who": "ph",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Indonesia or the Philippines? Comment below!",
+   "props": {
+    "who": "id",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}

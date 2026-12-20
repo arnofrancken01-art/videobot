@@ -1,0 +1,149 @@
+{
+ "id": "ep116",
+ "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? (Part 2)",
+ "topic": "India vs Russia",
+ "headline": "India or *Russia*?",
+ "description": "India against Russia in three new rounds: soldiers, railway track and how long people live. The last round is closer than you think. Real World Bank data (2020-2024). India or Russia? Comment your flag.",
+ "tags": [
+  "india vs russia",
+  "russia vs india",
+  "india vs russia army",
+  "india vs russia comparison",
+  "india russia quiz",
+  "life expectancy india",
+  "indian railways",
+  "country comparison",
+  "india",
+  "russia"
+ ],
+ "source": "World Bank: armed forces personnel 2020 (India 3,068,000, Russia 1,454,000), rail lines 2021 (Russia 85,544 km, India 68,103 km), life expectancy at birth 2024 (Russia 73.44, India 72.23 years), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "russia",
+  "indiavsrussia",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 2,
+ "cover": {
+  "flags": [
+   "in",
+   "ru"
+  ],
+  "vs": true,
+  "badge": "PART 2"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs रूस 🇷🇺: कौन जीतेगा? (भाग 2)",
+   "description": "भारत या रूस: सैनिक, रेलवे और उम्र। आखिरी राउंड बहुत करीब। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  },
+  "ru": {
+   "title": "Индия 🇮🇳 vs Россия 🇷🇺: кто победит? (Часть 2)",
+   "description": "Индия или Россия: солдаты, железные дороги и продолжительность жизни. Данные Всемирного банка. Пишите свой флаг в комментариях."
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Russia. Who has more soldiers?",
+   "props": {
+    "question": "Who has more soldiers?",
+    "format": {
+     "suffix": "M",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.07
+     },
+     {
+      "label": "Russia",
+      "flag": "ru",
+      "value": 1.45
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "India. More than twice as many. But round two flips it.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. More railway track? India or Russia?",
+   "props": {
+    "question": "More railway track?",
+    "format": {
+     "suffix": "k km",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 68.1
+     },
+     {
+      "label": "Russia",
+      "flag": "ru",
+      "value": 85.5
+     }
+    ],
+    "pause": 1.6
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Russia. Seventeen thousand kilometers more.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who lives longer? India or Russia?",
+   "props": {
+    "question": "Who lives longer?",
+    "format": {
+     "suffix": " yrs",
+     "decimals": 1
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 72.2
+     },
+     {
+      "label": "Russia",
+      "flag": "ru",
+      "value": 73.4
+     }
+    ],
+    "pause": 1.8
+   }
+  },
+  {
+   "scene": "quiz",
+   "text": "Russia. By just over one year.",
+   "props": {
+    "reveal": true
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "India or Russia? Comment your flag.",
+   "props": {}
+  }
+ ]
+}
