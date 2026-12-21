@@ -1,0 +1,35 @@
+{
+ "id": "ep119",
+ "title": "India 🇮🇳 vs Indonesia 🇮🇩: who wins? (Part 2)",
+ "topic": "India vs Indonesia",
+ "headline": "India or *Indonesia*?",
+ "description": "India against Indonesia, round two: soldiers, air travel and phones per person. Real World Bank data. India or Indonesia? Comment your flag.",
+ "tags": ["india vs indonesia", "indonesia vs india", "india vs indonesia comparison", "india vs indonesia military", "india indonesia quiz", "country comparison", "geography quiz", "india", "indonesia"],
+ "source": "World Bank: armed forces personnel 2020 (India 3,068,000, Indonesia 676,000), air passengers carried 2023 (India 180,415,784, Indonesia 97,045,785), mobile phone subscriptions per 100 people 2024 (Indonesia 122.5, India 79.4), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["india", "indonesia", "indiavsindonesia", "countrycomparison"],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {"flags": ["in", "id"], "vs": true, "badge": "PART 2"},
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs इंडोनेशिया 🇮🇩: कौन जीतेगा? (भाग 2)",
+   "description": "भारत या इंडोनेशिया: सैनिक, हवाई यात्री और प्रति व्यक्ति फ़ोन। असली वर्ल्ड बैंक आंकड़े। अपना झंडा कमेंट करें।"
+  },
+  "id": {
+   "title": "India 🇮🇳 vs Indonesia 🇮🇩: siapa menang? (Bagian 2)",
+   "description": "India atau Indonesia: tentara, penumpang pesawat dan ponsel per orang. Data asli Bank Dunia. Tulis benderamu di komentar."
+  }
+ },
+ "segments": [
+  {"scene": "quiz", "text": "India or Indonesia. Who has more soldiers?", "props": {"question": "Who has more soldiers?", "format": {"suffix": "M", "decimals": 2}, "options": [{"label": "India", "flag": "in", "value": 3.07}, {"label": "Indonesia", "flag": "id", "value": 0.68}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. Over four times more. But round three flips it.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Round two. Whose airlines fly more people? India or Indonesia?", "props": {"question": "Who flies more people?", "format": {"suffix": "M", "decimals": 0}, "options": [{"label": "India", "flag": "in", "value": 180}, {"label": "Indonesia", "flag": "id", "value": 97}], "pause": 1.6}},
+  {"scene": "quiz", "text": "India. Almost double.", "props": {"reveal": true}},
+  {"scene": "quiz", "text": "Final round. More phones per hundred people? India or Indonesia?", "props": {"question": "Phones per 100 people?", "format": {"decimals": 0}, "options": [{"label": "India", "flag": "in", "value": 79}, {"label": "Indonesia", "flag": "id", "value": 123}], "pause": 1.8}},
+  {"scene": "quiz", "text": "Indonesia. More phones than people.", "props": {"reveal": true}},
+  {"scene": "outro", "text": "India or Indonesia? Comment your flag.", "props": {}}
+ ]
+}

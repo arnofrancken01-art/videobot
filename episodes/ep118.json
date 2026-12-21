@@ -1,0 +1,29 @@
+{
+ "id": "ep118",
+ "title": "Pakistan 🇵🇰 is bigger than Japan, Italy and Korea combined",
+ "topic": "True size: Pakistan",
+ "headline": "Japan + Italy in *Pakistan*",
+ "description": "Japan, Italy, South Korea and Qatar, all inside Pakistan at true size, and it still fits. Real World Bank land area data for 2024. Did you think Pakistan was this big? Comment your flag.",
+ "tags": ["how big is pakistan", "pakistan true size", "pakistan vs japan", "pakistan vs italy", "pakistan land area", "true size map", "country size comparison", "pakistan", "geography"],
+ "source": "World Bank, land area in square kilometers (2024): Pakistan 770,880; Japan 364,500; Italy 295,720; South Korea 97,600; Qatar 11,490 (together 769,310, 1,570 less than Pakistan), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": ["pakistan", "japan", "truesize", "geography"],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {"flags": ["pk"], "badge": "TRUE SIZE"},
+ "localizations": {
+  "ur": {
+   "title": "پاکستان 🇵🇰 جاپان، اٹلی اور کوریا سے مل کر بھی بڑا ہے",
+   "description": "جاپان، اٹلی، جنوبی کوریا اور قطر، سب پاکستان کے اندر اصل سائز میں۔ ورلڈ بینک 2024۔ اپنا جھنڈا کمنٹ کریں۔"
+  }
+ },
+ "segments": [
+  {"scene": "truesize", "text": "Japan and Italy both fit inside Pakistan. Watch.", "props": {"title": "True size: Pakistan", "base": {"flag": "pk", "label": "Pakistan"}}},
+  {"scene": "truesize", "text": "Japan.", "props": {"item": {"flag": "jp", "label": "Japan"}, "at": "japan"}},
+  {"scene": "truesize", "text": "Italy.", "props": {"item": {"flag": "it", "label": "Italy"}, "at": "italy"}},
+  {"scene": "truesize", "text": "South Korea.", "props": {"item": {"flag": "kr", "label": "South Korea"}, "at": "korea"}},
+  {"scene": "truesize", "text": "And Qatar. It still fits.", "props": {"item": {"flag": "qa", "label": "Qatar"}, "at": "qatar"}},
+  {"scene": "outro", "text": "Bigger than you thought?", "props": {}}
+ ]
+}
