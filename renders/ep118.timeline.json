@@ -1,0 +1,236 @@
+{
+ "id": "ep118",
+ "title": "Pakistan \ud83c\uddf5\ud83c\uddf0 is bigger than Japan, Italy and Korea combined",
+ "topic": "True size: Pakistan",
+ "headline": "Japan + Italy in *Pakistan*",
+ "description": "Japan, Italy, South Korea and Qatar, all inside Pakistan at true size, and it still fits. Real World Bank land area data for 2024. Did you think Pakistan was this big? Comment your flag.",
+ "tags": [
+  "how big is pakistan",
+  "pakistan true size",
+  "pakistan vs japan",
+  "pakistan vs italy",
+  "pakistan land area",
+  "true size map",
+  "country size comparison",
+  "pakistan",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024): Pakistan 770,880; Japan 364,500; Italy 295,720; South Korea 97,600; Qatar 11,490 (together 769,310, 1,570 less than Pakistan), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "pakistan",
+  "japan",
+  "truesize",
+  "geography"
+ ],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "cover": {
+  "flags": [
+   "pk"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0 \u062c\u0627\u067e\u0627\u0646\u060c \u0627\u0679\u0644\u06cc \u0627\u0648\u0631 \u06a9\u0648\u0631\u06cc\u0627 \u0633\u06d2 \u0645\u0644 \u06a9\u0631 \u0628\u06be\u06cc \u0628\u0691\u0627 \u06c1\u06d2",
+   "description": "\u062c\u0627\u067e\u0627\u0646\u060c \u0627\u0679\u0644\u06cc\u060c \u062c\u0646\u0648\u0628\u06cc \u06a9\u0648\u0631\u06cc\u0627 \u0627\u0648\u0631 \u0642\u0637\u0631\u060c \u0633\u0628 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u06a9\u06d2 \u0627\u0646\u062f\u0631 \u0627\u0635\u0644 \u0633\u0627\u0626\u0632 \u0645\u06cc\u06ba\u06d4 \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 2024\u06d4 \u0627\u067e\u0646\u0627 \u062c\u06be\u0646\u0688\u0627 \u06a9\u0645\u0646\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "Japan and Italy both fit inside Pakistan. Watch.",
+   "props": {
+    "title": "True size: Pakistan",
+    "base": {
+     "flag": "pk",
+     "label": "Pakistan"
+    }
+   },
+   "start": 0.05,
+   "end": 3.486,
+   "words": [
+    {
+     "word": "Japan",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": "and",
+     "start": 0.34,
+     "end": 0.74
+    },
+    {
+     "word": "Italy",
+     "start": 0.74,
+     "end": 1.06
+    },
+    {
+     "word": "both",
+     "start": 1.06,
+     "end": 1.46
+    },
+    {
+     "word": "fit",
+     "start": 1.46,
+     "end": 1.72
+    },
+    {
+     "word": "inside",
+     "start": 1.72,
+     "end": 1.94
+    },
+    {
+     "word": "Pakistan.",
+     "start": 1.94,
+     "end": 2.46
+    },
+    {
+     "word": "Watch.",
+     "start": 2.88,
+     "end": 3.18
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Japan.",
+   "props": {
+    "item": {
+     "flag": "jp",
+     "label": "Japan"
+    },
+    "at": "japan"
+   },
+   "start": 3.546,
+   "end": 4.309,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 3.66,
+     "end": 3.98
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Italy.",
+   "props": {
+    "item": {
+     "flag": "it",
+     "label": "Italy"
+    },
+    "at": "italy"
+   },
+   "start": 4.369,
+   "end": 5.053,
+   "words": [
+    {
+     "word": "Italy.",
+     "start": 4.34,
+     "end": 4.64
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "South Korea.",
+   "props": {
+    "item": {
+     "flag": "kr",
+     "label": "South Korea"
+    },
+    "at": "korea"
+   },
+   "start": 5.113,
+   "end": 6.075,
+   "words": [
+    {
+     "word": "South",
+     "start": 5.06,
+     "end": 5.28
+    },
+    {
+     "word": "Korea.",
+     "start": 5.28,
+     "end": 5.7
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And Qatar. It still fits.",
+   "props": {
+    "item": {
+     "flag": "qa",
+     "label": "Qatar"
+    },
+    "at": "qatar"
+   },
+   "start": 6.135,
+   "end": 8.031,
+   "words": [
+    {
+     "word": "And",
+     "start": 5.7,
+     "end": 6.34
+    },
+    {
+     "word": "Qatar.",
+     "start": 6.34,
+     "end": 6.64
+    },
+    {
+     "word": "It",
+     "start": 7.18,
+     "end": 7.22
+    },
+    {
+     "word": "still",
+     "start": 7.22,
+     "end": 7.44
+    },
+    {
+     "word": "fits.",
+     "start": 7.44,
+     "end": 7.72
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Bigger than you thought?",
+   "props": {},
+   "start": 8.091,
+   "end": 9.113,
+   "words": [
+    {
+     "word": "Bigger",
+     "start": 8.14,
+     "end": 8.34
+    },
+    {
+     "word": "than",
+     "start": 8.34,
+     "end": 8.42
+    },
+    {
+     "word": "you",
+     "start": 8.42,
+     "end": 8.5
+    },
+    {
+     "word": "thought?",
+     "start": 8.5,
+     "end": 8.72
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 294,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
