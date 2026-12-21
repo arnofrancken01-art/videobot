@@ -1,11 +1,11 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-20T17:42:19Z",
+ "fetched_at": "2026-12-21T14:42:11Z",
  "videos": [
   {
    "video_id": "AGb7pFZAV64",
    "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? (Part 2) #shorts",
-   "views": 730,
+   "views": 905,
    "question_posted": true,
    "question": "India or Russia?",
    "comments": [
@@ -13,15 +13,24 @@
      "id": "Ugy_55CSTYhvT7l8fI54AaABAg",
      "author": "@Huntsman_spiderat",
      "text": "",
-     "answered": false,
-     "replies": []
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Thanks for stopping by! Did the last round surprise you? Russia lives just over a year longer than India, 73.4 vs 72.2 years. Where are you watching from?"
+      },
+      {
+       "author": "@Huntsman_spiderat",
+       "text": "@Money_mapped1 Yes and I am watching from Massachusetts"
+      }
+     ]
     }
    ]
   },
   {
    "video_id": "iEk83zUGwMk",
    "title": "India 🇮🇳: only 5 countries have a bigger economy #shorts",
-   "views": 963,
+   "views": 1029,
    "question_posted": true,
    "question": "Will India pass the UK again?",
    "comments": []
@@ -29,7 +38,7 @@
   {
    "video_id": "MwbVb_Xpbr0",
    "title": "India 🇮🇳 vs China 🇨🇳: who flexes harder? (Part 2) #shorts",
-   "views": 992,
+   "views": 1116,
    "question_posted": false,
    "question": null,
    "comments": []
@@ -37,7 +46,7 @@
   {
    "video_id": "uE4I_02poO0",
    "title": "India 🇮🇳 vs USA 🇺🇸: who wins? (Part 2) #shorts",
-   "views": 972,
+   "views": 1019,
    "question_posted": true,
    "question": "India or the USA?",
    "comments": [
@@ -58,7 +67,7 @@
   {
    "video_id": "dC8tG47AFTM",
    "title": "Indonesia 🇮🇩 is bigger than Japan, Korea and 4 more combined #shorts",
-   "views": 984,
+   "views": 1022,
    "question_posted": true,
    "question": "Still think Japan is bigger?",
    "comments": []
@@ -66,7 +75,7 @@
   {
    "video_id": "bC3Ex0UdUZQ",
    "title": "Indonesia 🇮🇩 vs Malaysia 🇲🇾: who flexes harder? (Part 2) #shorts",
-   "views": 1298,
+   "views": 1310,
    "question_posted": false,
    "question": null,
    "comments": [
@@ -119,56 +128,6 @@
       {
        "author": "@Money_mapped1",
        "text": "马来西亚 it is! Malaysia gets your vote 🇲🇾 Where are you watching from?"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "Z2nwAbzLAK0",
-   "title": "India 🇮🇳 vs Pakistan 🇵🇰: who wins? 3 fresh rounds #shorts",
-   "views": 943,
-   "question_posted": true,
-   "question": "India or Pakistan?",
-   "comments": [
-    {
-     "id": "Ugy21x5V-d3qWxcgED94AaABAg",
-     "author": "@Xyz5636-i2r",
-     "text": "7",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "A 7? Funny, Pakistan flew 7.2 million air passengers in 2023, India 180.4 million. Which side are you on? 😄"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "video_id": "AmQR03eHrgI",
-   "title": "Europe fits inside India 🇮🇳. So does the Gulf. True size, real data",
-   "views": 43,
-   "question_posted": true,
-   "question": "Which country should we drop on India next?",
-   "comments": []
-  },
-  {
-   "video_id": "1A79LYoP7m8",
-   "title": "India 🇮🇳: only 6 countries are bigger #shorts",
-   "views": 1236,
-   "question_posted": true,
-   "question": "Is your country bigger than India?",
-   "comments": [
-    {
-     "id": "UgwVJT5ITqiDK7Cwc854AaABAg",
-     "author": "@SolomieGebrezgabher",
-     "text": "No😢😢😢😢",
-     "answered": true,
-     "replies": [
-      {
-       "author": "@Money_mapped1",
-       "text": "Don't be sad, you're in big company: only six countries on Earth are bigger than India 😄 Where are you watching from?"
       }
      ]
     }
