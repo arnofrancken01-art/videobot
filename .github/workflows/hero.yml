@@ -1,12 +1,12 @@
 name: 3D-hero renderen (Blender)
 
-# Format stack3d. Drie stappen: stem en timing, dan de 3D-beelden op 12 servers tegelijk (Blender op de CPU,
+# Formats stack3d en story3d. Drie stappen: stem (Aiden) en timing, dan de 3D-beelden op 18 servers tegelijk (Blender op de CPU,
 # ca. 10 s per beeld), dan de montage in Remotion. Op main gaat de video naar Telegram; op een andere branch is het een test
 # en komt de video op de branch `herotest`.
 on:
   push:
     branches: [main, "claude/**"]
-    paths: ["episodes/*.json", "scripts/blender_stack.py", "src/Stack3D.tsx", ".github/workflows/hero.yml"]
+    paths: ["episodes/*.json", "scripts/blender_*.py", "src/Stack3D.tsx", "src/Story3D.tsx", ".github/workflows/hero.yml"]
   workflow_dispatch:
     inputs:
       episode:
@@ -27,14 +27,14 @@ jobs:
         id: ep
         run: |
           if [ -n "${{ inputs.episode }}" ]; then files="${{ inputs.episode }}"
-          elif [ "$GITHUB_REF_NAME" != main ]; then files=$(grep -l '"format": *"stack3d"' episodes/*.json | tail -1)
+          elif [ "$GITHUB_REF_NAME" != main ]; then files=$(grep -lE '"format": *"(stack|story)3d"' episodes/*.json | tail -1)
           else
             before="${{ github.event.before }}"
             git cat-file -e "$before" 2>/dev/null || before=HEAD~1
             files=$(git diff --name-only --diff-filter=AM "$before" HEAD -- 'episodes/*.json')
           fi
           file=""
-          for f in $files; do if grep -q '"format": *"stack3d"' "$f"; then file="$f"; fi; done
+          for f in $files; do if grep -qE '"format": *"(stack|story)3d"' "$f"; then file="$f"; fi; done
           echo "file=$file" >> "$GITHUB_OUTPUT"; echo "3D-aflevering: ${file:-geen}"
       - if: steps.ep.outputs.file
         run: python3 scripts/validate.py "${{ steps.ep.outputs.file }}"
@@ -52,16 +52,14 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: hf-chatterbox-v1
+          key: hf-qwen-v1
       - name: Stem en timing
         if: steps.ep.outputs.file
         env:
-          VOICE_ENGINE: chatterbox
+          VOICE_ENGINE: qwen  # Aiden, gekozen door Arno op 2026-12-22
         run: |
-          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install numpy setuptools wheel cython
-          pip install --no-build-isolation pkuseg==0.0.25 || pip install pkuseg
-          pip install -r requirements.txt chatterbox-tts faster-whisper==1.1.1 requests
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt qwen-tts faster-whisper==1.1.1
           test -f models/kokoro-v1.0.onnx || npm run models
           python scripts/tts.py "${{ steps.ep.outputs.file }}"
           python scripts/align.py
@@ -80,7 +78,7 @@ jobs:
     timeout-minutes: 40
     strategy:
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -91,8 +89,9 @@ jobs:
           name: stem
       - run: pip install bpy==4.2.0 resvg-py
       - run: |
-          if [ ${{ matrix.part }} = 0 ]; then python scripts/blender_stack.py layout; fi
-          python scripts/blender_stack.py frames ${{ matrix.part }} 12 | grep -v "^Fra:\|^Saved\|^ Time\|^$"
+          kind=$(python -c 'import json; print(json.load(open("src/timeline.json"))["format"][:5])')   # stack of story
+          if [ ${{ matrix.part }} = 0 ]; then python scripts/blender_$kind.py layout; fi
+          python scripts/blender_$kind.py frames ${{ matrix.part }} 18 | grep -v "^Fra:\|^Saved\|^ Time\|^$"
       - uses: actions/upload-artifact@v4
         with:
           name: plate-${{ matrix.part }}

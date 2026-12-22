@@ -106,6 +106,63 @@ if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRA
     print(f"OK (3D): {len(drops)} blokken, stapel {total / hero['value']:.1%} van {hero['label']}, {words} woorden")
     sys.exit(0)
 
+if ep.get("format") == "story3d":  # 3D-verhaal: eigen controle (regels in docs/BRAIN.md, "3D-verhaal")
+    import csv
+    root = Path(__file__).resolve().parent.parent
+    segs, cast = ep.get("segments", []), {c.get("id"): c for c in ep.get("cast", [])}
+    for key in ("id", "title", "headline", "description", "source", "sources", "hashtags", "hook_type", "slot", "music", "cast"):
+        if key not in ep:
+            errors.append(f"veld '{key}' ontbreekt")
+    if len(ep.get("headline", "").replace("*", "")) > 26:
+        errors.append("headline: max. 26 tekens")
+    if len([x for x in ep.get("sources", []) if "http" in x or "data/" in x]) < 2:
+        errors.append("sources: minstens 2 bronnen (link of data-bestand) die je zelf geopend hebt")
+    if len(cast) != 2 or any(c.get("flag") not in FLAGS or not c.get("voice") or not 0.8 <= c.get("size", 0) <= 2.4 or "at" not in c for c in cast.values()):
+        errors.append("cast: precies 2 personages, elk {id, flag, name, voice, size (0.8 tot 2.4), at}")
+    words = sum(len(s.get("text", "").split()) for s in segs)
+    if not 45 <= words <= 85 or not 7 <= len(segs) <= 13:
+        errors.append(f"{words} woorden in {len(segs)} shots; een verhaal heeft er 45 tot 85 (20 tot 32 seconden) in 7 tot 13 shots")
+    if segs and len(segs[0].get("text", "").split()) > 6:
+        errors.append("de eerste zin is max. 6 woorden: val midden in de ruzie binnen")
+    if sum(1 for s in segs if s.get("props", {}).get("who")) < 3:
+        errors.append("minstens 3 shots waarin een personage zelf praat (props.who)")
+    ACTS = {"kick": ("who", "target", "to"), "launch": ("who", "target"), "go": ("who", "to"), "cry": ("who",), "tv": ("who",), "shades": ("who",),
+            "coins": ("stacks",), "factories": (), "ships": (), "towers": ()}
+    SHOTS = {"duo", "follow", "tv", "close", "island", "city", "wide", "meet"}
+    iso = {v: k for k, v in json.loads((root / "data/iso3to2.json").read_text()).items()}
+    real = {}
+    for r in csv.DictReader((root / "data/worldbank/NY.GDP.PCAP.CD.csv").open()):
+        if r["value"]:
+            real[r["iso3"]] = float(r["value"])       # laatste jaar wint
+    for i, s in enumerate(segs):
+        p, where = s.get("props", {}), f"shot {i + 1}"
+        said = [norm(w) for w in s.get("text", "").split()]
+        kind, _, target = p.get("shot", "").partition(":")
+        if kind not in SHOTS or (kind in ("follow", "tv", "close") and target not in cast):
+            errors.append(f"{where}: shot is duo, island, city, wide, meet, of follow/tv/close met een personage (bv. 'close:sg')")
+        if p.get("who") and (p["who"] not in cast or len(said) > 8):
+            errors.append(f"{where}: who moet in cast staan en een personage zegt max. 8 woorden")
+        if len(said) > 18:
+            errors.append(f"{where}: max. 18 woorden per shot, splits de zin")
+        if re.search(r"\d", s.get("text", "")):
+            errors.append(f"{where}: schrijf getallen voluit in de gesproken tekst")
+        for cid, m in p.get("mood", {}).items():
+            if cid not in cast or m not in ("neutral", "happy", "angry", "smug", "shocked", "sad"):
+                errors.append(f"{where}: mood = {{personage: neutral, happy, angry, smug, shocked of sad}}")
+        for a in [*p.get("do", []), {"act": "big", "at": p.get("at")}]:
+            if a["act"] != "big" and (a["act"] not in ACTS or any(k not in a for k in ACTS[a["act"]])):
+                errors.append(f"{where}: actie {a} klopt niet; kies uit {ACTS}")
+            if a.get("at") and not any(w.startswith(norm(a["at"])) for w in said):
+                errors.append(f"{where}: woord '{a['at']}' staat niet in de tekst")
+            for q in a.get("stacks", []):
+                v = real.get(iso.get(cast.get(q.get("who"), {}).get("flag"), ""), 0)
+                if abs(v - q.get("value", 0)) > 1:
+                    errors.append(f"{where}: {q} klopt niet met data/worldbank/NY.GDP.PCAP.CD.csv ({v:.0f})")
+    if errors:
+        sys.exit("FOUT:\n- " + "\n- ".join(errors))
+    print(f"OK (3D-verhaal): {len(segs)} shots, {words} woorden, ca. {words / 2.6:.0f} s")
+    sys.exit(0)
+
 for key in ("id", "title", "source", "segments", "hashtags", "format"):
     if key not in ep:
         errors.append(f"veld '{key}' ontbreekt")

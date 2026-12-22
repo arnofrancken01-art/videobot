@@ -5,7 +5,10 @@ set -euo pipefail
 file="$1"; name=$(basename "$file" .json)
 echo "::group::$name"
 if [ -z "${SKIP_VOICE:-}" ]; then  # hero.yml maakte stem en timing al in een vorige stap
-  REQUIRE_EXACT_TIMING=${REQUIRE_EXACT_TIMING-1} python scripts/tts.py "$file"
+  # Verteller Aiden (Qwen, eigen Python-omgeving); chat houdt zijn Chatterbox-stemmen. Lukt Aiden niet, dan Chatterbox.
+  if [ -x ~/qwen/bin/python ] && ! grep -q '"format": *"chat"' "$file" && VOICE_ENGINE=qwen timeout 40m ~/qwen/bin/python scripts/tts.py "$file"; then :; else
+    REQUIRE_EXACT_TIMING=${REQUIRE_EXACT_TIMING-1} python scripts/tts.py "$file"
+  fi
   python scripts/align.py
   python scripts/fetch_images.py  # foto's voor scene photo + controle van de weetjes op Wikipedia
 fi

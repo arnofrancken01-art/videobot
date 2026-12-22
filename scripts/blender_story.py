@@ -1,0 +1,532 @@
+"""3D-verhaal voor format `story3d`: landen als personages (bollen met een vlag en ogen) in een speelgoedwereld.
+
+Alles komt uit de aflevering: wie waar staat, welke emotie, welk camerashot en welke actie op welk woord (regels in docs/BRAIN.md, "3D-verhaal").
+Leest src/timeline.json (na tts.py en align.py) en schrijft net als blender_stack.py public/plate/layout.json en de beelden:
+  python scripts/blender_story.py layout | frames 0 18 | still 0,40,200
+"""
+import json, math, random
+
+import bpy, bmesh, resvg_py
+from mathutils import Euler, Vector
+from blender_kit import OUT, ROOT, TEX, aim, box, clamp, cloud, flag_png, link, mat, mesh_object, mix, norm, puffs, run, smooth, studio, to_screen
+
+tl = json.loads((ROOT / "src/timeline.json").read_text())
+FPS, N = tl["fps"], tl["durationInFrames"]
+SEGS = tl["segments"]
+CAST = {c["id"]: c for c in tl["cast"]}
+HOME = tl["cast"][1]              # het tweede personage krijgt het eilandje
+FLY = 1.0                         # duur van een vlucht na een trap
+
+
+def word_time(s, at):
+    return s["start"] if at is None else next(w["start"] for w in s["words"] if norm(w["word"]).startswith(norm(at)))
+
+
+acts = [{**a, "t": word_time(s, a.get("at")), "seg": i} for i, s in enumerate(SEGS) for a in s["props"].get("do", [])]
+of = lambda kind: [a for a in acts if a["act"] == kind]
+first = lambda kind: next((a["t"] for a in acts if a["act"] == kind), 1e9)
+kicks = of("kick")
+ISLE = kicks[0]["to"] if kicks else HOME["at"]
+starts = [0.0] + [s["start"] - 0.04 for s in SEGS[1:]] + [N / FPS + 1]
+seg_at = lambda t: next(i for i in range(len(SEGS)) if t < starts[i + 1])
+
+
+def pop_in(u, d=0.45):
+    """0 naar 1 met een veer erin."""
+    return 0.0 if u <= 0 else 1 - math.exp(-u / d * 5) * math.cos(u / d * 7)
+
+
+# ---------- waar is elk personage, en in welke houding ----------
+def state(cid, t):
+    """(positie van het onderste punt, hoogteschaal, draaiing om de kijkas, kijkrichting -1..1)."""
+    c = CAST[cid]
+    r, i = c["size"], seg_at(t)
+    p, squash, roll = Vector((c["at"], 0, 0)), 1.0, 0.0
+    for s in SEGS[: i + 1]:
+        k = SEGS.index(s)
+        if cid in s["props"].get("place", {}):
+            p.x = s["props"]["place"][cid]
+        for a in (a for a in acts if a["seg"] == k):
+            u = t - a["t"]
+            if a["act"] == "go" and a["who"] == cid and t >= starts[k]:
+                q = clamp((t - starts[k]) / a.get("dur", 0.7))
+                p.x = mix(p.x, a["to"], smooth(q))
+                p.z = abs(math.sin(q * math.pi * 2)) * r * 0.45
+            if a["act"] in ("kick", "launch") and a["who"] == cid:
+                way = 1 if a["act"] == "kick" else -1
+                hit = -0.35 < u < 0.35
+                if hit:                    # uithalen en dan beuken
+                    p.x += way * r * (-0.35 * smooth((u + 0.35) / 0.2) + 1.0 * smooth((u + 0.12) / 0.12)) * (1 - smooth(u / 0.35))
+                    roll = way * 0.35 * smooth((u + 0.12) / 0.12) * (1 - smooth(u / 0.35))
+            if a.get("target") == cid and u > 0:
+                q = clamp(u / FLY)
+                if a["act"] == "kick":
+                    p.x, p.z = mix(p.x, a["to"], q), 4 * 3.4 * q * (1 - q)
+                    roll = math.tau * 2 * q if q < 1 else 0
+                    if u > FLY:
+                        squash = 1 - 0.4 * math.exp(-(u - FLY) * 7) * math.cos((u - FLY) * 19)
+                else:
+                    p.x, p.z, roll = p.x - 15 * u, 11 * u - 5 * u * u, -9 * u
+    s, sg = SEGS[i], SEGS[i]["props"]
+    u = t - s["start"]
+    if sg.get("who") == cid and t < s["end"]:      # wie praat, stuitert mee op zijn woorden
+        w = next((w for w in s["words"] if w["start"] <= t < w["end"] + 0.05), None)
+        if w:
+            q = clamp((t - w["start"]) / max(0.12, w["end"] - w["start"]))
+            squash *= 1 + 0.10 * math.sin(q * math.pi)
+            p.z += 0.10 * r * math.sin(q * math.pi)
+    mood = mood_of(cid, t)
+    if p.z < 0.01:
+        squash *= 1 + 0.018 * math.sin(t * 5 + r * 3)
+        if 0 <= u < 0.4:
+            squash *= 1 - 0.12 * math.exp(-u * 9) * math.cos(u * 24)
+    if mood == "sad":
+        p.x += 0.03 * r * math.sin(t * 34)
+    if mood == "angry":
+        p.x += 0.02 * r * math.sin(t * 60)
+    for a in of("coins"):                          # op zijn eigen stapel munten, op schaal
+        if a["seg"] == i:
+            for q in a["stacks"]:
+                if q["who"] == cid:
+                    p.z += stack_height(a, q, t)
+    others = [k for k in CAST if k != cid]
+    face = sg.get("look", {}).get(cid)
+    if face is None:
+        shot = sg["shot"].split(":")[0]
+        face = 0.0 if shot in ("close", "tv", "island", "city") else math.copysign(0.75, CAST_X(others[0], t) - p.x) if others else 0.0
+    return p, squash, roll, face
+
+
+def CAST_X(cid, t):
+    """Ruwe x van een ander personage (zonder zijn animatie), alleen om naar elkaar te kijken."""
+    x = CAST[cid]["at"]
+    for k, s in enumerate(SEGS[: seg_at(t) + 1]):
+        x = s["props"].get("place", {}).get(cid, x)
+        for a in (a for a in acts if a["seg"] == k and t >= a["t"]):
+            if a["act"] == "go" and a["who"] == cid or a["act"] == "kick" and a["target"] == cid:
+                x = a["to"]
+    return x
+
+
+def mood_of(cid, t):
+    m = "neutral"
+    for s in SEGS[: seg_at(t) + 1]:
+        m = s["props"].get("mood", {}).get(cid, m)
+    return m
+
+
+COIN = 13.0
+def stack_height(a, q, t):
+    top = max(x["value"] for x in a["stacks"])
+    return COIN * q["value"] / top * smooth((t - a["t"] + 0.15) / 0.9)
+
+
+# ---------- camera: elk segment is een eigen shot, met een harde knip en een trage beweging ----------
+def camera(t):
+    i = seg_at(t)
+    s = SEGS[i]
+    kind, _, who = s["props"]["shot"].partition(":")
+    q = clamp((t - starts[i]) / max(0.5, starts[i + 1] - starts[i]))
+    ids = list(CAST)
+    if kind == "duo":
+        a, b = (state(c, starts[i])[0] for c in ids[:2])
+        m = Vector(((a.x + b.x) / 2 + 0.3, 0, 1.9))
+        d, h = 19 - 1.5 * q, 1.6
+    elif kind == "follow":
+        p, r = state(who, t)[0], CAST[who]["size"]
+        m = Vector((p.x, 0, r + p.z * 0.75))
+        d, h = mix(16, 9.5, smooth((q - 0.12) / 0.8)), 1.8
+    elif kind == "tv":
+        m = Vector((CAST_X(who, t), 0, CAST[who]["size"] * 1.15))
+        d, h = 14 - 2 * q, 0.5
+    elif kind == "close":
+        r = CAST[who]["size"]
+        m = Vector((CAST_X(who, t), 0, r * 1.35))
+        d, h = r * (8.6 - 1.6 * q), 0.6
+    elif kind == "island":
+        m = Vector((ISLE, 0, 1.7))
+        d, h = 15.5 - 2.0 * q, 3.4
+    elif kind == "city":
+        m = Vector((ISLE, 0, 2.6))
+        d, h = 25 + 3 * q, 7.5
+    elif kind == "wide":
+        xs = [CAST_X(c, t) for c in ids]
+        k = max([smooth((t - a["t"] + 0.15) / 1.0) for a in of("coins") if a["seg"] == i] or [0])
+        m = Vector((sum(xs) / 2 + 0.2, 0, mix(3.0, 8.3, k)))
+        d, h = mix(25, 33, k), mix(3, 4, k)
+    else:                                          # meet
+        xs = [CAST_X(c, starts[i + 1] - 0.05) for c in ids]
+        m = Vector((sum(xs) / 2 - 0.35, 0, 2.2))
+        d, h = 18.5 - 1.5 * q, 1.6
+    side = 0.10 * math.sin(i * 2.3) + 0.05 * (q - 0.5)
+    pos = m + Vector((d * side, -d, h))
+    for a in acts:                                 # schok bij een klap of landing
+        for t0, size in ((a["t"], 0.3), (a["t"] + FLY, 0.2)) if a["act"] in ("kick", "launch") else ((a["t"] + 0.12, 0.08),) if a["act"] in ("towers", "factories") else ():
+            u = t - t0
+            if 0 <= u < 1:
+                m = m + Vector((0.5 * math.sin(u * 61), 0, math.sin(u * 47))) * size * math.exp(-u * 8)
+    return pos, m
+
+
+# ---------- scène ----------
+sc, cam = studio()
+rnd = random.Random(tl["id"])
+white = mat("wit", (1, 1, 1), rough=1.0, emit=0.25)
+
+# Ogen: per stemming een vorm (dezelfde als in src/scenes/Chat.tsx): ooglid boven en onder als schuine lijn, binnen en buiten.
+LIDS = {"neutral": (-1.3, -1.3, 1.3, 1.3), "happy": (-1.3, -1.3, 0.25, 0.25), "angry": (0.05, -0.95, 1.3, 1.3), "smug": (-0.2, -0.3, 1.3, 1.3),
+        "shocked": (-1.3, -1.3, 1.3, 1.3), "sad": (-0.95, 0.0, 1.3, 1.3), "blink": (0.0, 0.0, 0.12, 0.12)}
+eye_white = mat("oogwit", (1, 1, 1), rough=0.4, emit=0.35)
+eye_black = mat("oogrand", (0.01, 0.01, 0.015), rough=0.5)
+
+
+def eyes(mood, r):
+    """Beide ogen als dun velletje op de bol: wit met een zwarte rand."""
+    grow = 1.25 if mood == "shocked" else 1.0
+    rx, rz, cz, dx = 0.20 * grow, 0.27 * grow, 0.12, 0.29
+    bm = bmesh.new()
+    for layer, (edge, lift) in enumerate([(0.036, 1.008), (0.0, 1.018)]):
+        for side in (-1, 1):
+            ti, to, bi, bo = LIDS[mood]
+            a, b, e = rx + edge, rz + edge, edge / rz
+            rows, cols, grid = 10, 28, []
+            for j in range(cols + 1):
+                x = -math.cos(math.pi * j / cols)          # -1 .. 1, dichter bij de randen
+                k = (1 - side * x) / 2                     # 1 = binnenkant (bij de neus)
+                hi = min(math.sqrt(max(0, 1 - x * x)) * b / rz, -mix(to, ti, k) + e)
+                lo = max(-math.sqrt(max(0, 1 - x * x)) * b / rz, -mix(bo, bi, k) - e)
+                if hi < lo:
+                    hi = lo = (hi + lo) / 2
+                col = []
+                for n in range(rows + 1):
+                    px, pz = side * dx + x * a, cz + mix(lo, hi, n / rows) * rz
+                    v = Vector((px, -math.sqrt(max(0.05, 1 - px * px - pz * pz)), pz)).normalized() * r * lift
+                    col.append(bm.verts.new(v))
+                grid.append(col)
+            for j in range(cols):
+                for n in range(rows):
+                    f = bm.faces.new((grid[j][n], grid[j + 1][n], grid[j + 1][n + 1], grid[j][n + 1]))
+                    f.material_index = layer
+    return mesh_object("ogen-" + mood, bm, eye_black, eye_white, smooth_shade=True)
+
+
+tear_mat = mat("traan", (0.25, 0.65, 1.0), rough=0.05, coat=1.0, emit=0.25)
+black = mat("zwart", (0.01, 0.01, 0.012), rough=0.12, coat=1.0)
+balls = {}
+for cid, c in CAST.items():
+    r = c["size"]
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=72, v_segments=40, radius=r)
+    uv = bm.loops.layers.uv.new()
+    for f in bm.faces:
+        for l in f.loops:
+            q = l.vert.co / r
+            l[uv].uv = (0.5 + q.x * 0.485, 0.5 + q.z * 0.485)
+    ball = mesh_object(cid, bm, mat(cid, img=flag_png(c["flag"]), rough=0.28, coat=0.5), smooth_shade=True)
+    faces = {}
+    for m in LIDS:
+        faces[m] = eyes(m, r)
+        faces[m].parent = ball
+    shades = []
+    if any(a["act"] == "shades" and a["who"] == cid for a in acts):
+        for x, w, h in ((-0.33, 0.60, 0.60), (0.33, 0.60, 0.60), (0, 0.4, 0.10)):
+            g = box("bril", w * r, 0.10 * r, h * r, black, 0.07 * r)
+            g.parent = ball
+            shades.append((g, Vector((x * r, -1.04 * r, (-0.20 if h > 0.2 else 0.20) * r))))
+    tears = []
+    if any(a["act"] == "cry" and a["who"] == cid for a in acts):
+        for j in range(16):
+            bm = bmesh.new()
+            bmesh.ops.create_icosphere(bm, subdivisions=2, radius=0.10 * r)
+            tears.append(mesh_object("traan", bm, tear_mat, smooth_shade=True))
+    balls[cid] = {"ob": ball, "eyes": faces, "shades": shades, "tears": tears}
+
+# Vasteland links, eilandje rechts, zee eromheen.
+grass, sand = mat("gras", (0.17, 0.47, 0.10), rough=0.9), mat("zand", (0.86, 0.70, 0.42), rough=0.9)
+
+
+def disc(name, r, z0, z1, m):
+    """Ronde plak met zachte rand; oorsprong in het midden."""
+    bm = bmesh.new()
+    prof = [(0, z1), (r - 0.35, z1), (r - 0.1, z1 - 0.08), (r, z1 - 0.3), (r, z0)]
+    rings = [[bm.verts.new((q * math.cos(a / 96 * math.tau), q * math.sin(a / 96 * math.tau), z)) for a in range(96)] if q else [bm.verts.new((0, 0, z))] for q, z in prof]
+    for a, b in zip(rings, rings[1:]):
+        for j in range(96):
+            k = (j + 1) % 96
+            bm.faces.new((a[0], b[j], b[k]) if len(a) == 1 else (a[j], b[j], b[k], a[k]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    return mesh_object(name, bm, m, smooth_shade=True)
+
+
+LAND_X, LAND_R = -13.2, 13.4
+land = [disc("land", LAND_R, -1.4, 0, grass), disc("strand", LAND_R + 0.7, -1.4, -0.28, sand)]
+for o in land:
+    o.location = (LAND_X, 3, 0)
+isle = [disc("eiland", 2.0, -1.4, 0, grass), disc("eilandstrand", 2.6, -1.4, -0.28, sand)]
+for o in isle:
+    o.location = (ISLE, 0.4, 0)
+bpy.ops.mesh.primitive_plane_add(size=900, location=(0, 0, -0.62))
+bpy.context.object.data.materials.append(mat("zee", (0.02, 0.27, 0.52), rough=0.16))
+
+walls = [mat(f"huis{i}", c, rough=0.7) for i, c in enumerate([(0.85, 0.83, 0.78), (0.80, 0.42, 0.25), (0.90, 0.70, 0.35), (0.45, 0.60, 0.72)])]
+roof, leaf, bark = mat("dak", (0.62, 0.17, 0.10), rough=0.8), mat("blad", (0.05, 0.27, 0.06), rough=0.9), mat("stam", (0.33, 0.19, 0.09), rough=0.9)
+
+
+def prism(bm, x, y, z, w, d, h, tip=1.0):
+    for v in bmesh.ops.create_cube(bm, size=1)["verts"]:
+        k = tip if v.co.z > 0 else 1.0
+        v.co = Vector((x + v.co.x * w * k, y + v.co.y * d, z + (v.co.z + 0.5) * h))
+
+
+town, roofs, trees = {m.name: bmesh.new() for m in walls}, bmesh.new(), bmesh.new()
+for _ in range(330):
+    a, q = rnd.random() * math.tau, (LAND_R - 1.2) * math.sqrt(rnd.random())
+    x, y = LAND_X + q * math.cos(a), 3 + q * math.sin(a)
+    if y < 3.6 and x > -11:                       # speelveld vrij houden
+        continue
+    if rnd.random() < 0.4:
+        w, h = rnd.uniform(0.7, 1.1), rnd.uniform(0.6, 1.1)
+        prism(town[rnd.choice(walls).name], x, y, 0, w, w, h)
+        prism(roofs, x, y, h, w * 1.15, w * 1.15, 0.45, 0.05)
+    else:
+        k = rnd.uniform(0.35, 0.75)
+        for v in bmesh.ops.create_icosphere(trees, subdivisions=2, radius=k)["verts"]:
+            v.co += Vector((x, y, k * 0.95))
+for name, bm in town.items():
+    mesh_object(name, bm, bpy.data.materials[name])
+mesh_object("daken", roofs, roof)
+mesh_object("bomen", trees, leaf, smooth_shade=True)
+
+# Palmboom op het eilandje: klein, eenzaam.
+bm = bmesh.new()
+rings = [[bm.verts.new((0.6 * (j / 20) ** 2 + math.cos(k / 12 * math.tau) * (0.13 - j * 0.0025 + 0.018 * (j % 2)), math.sin(k / 12 * math.tau) * (0.13 - j * 0.0025 + 0.018 * (j % 2)), j * 0.131)) for k in range(12)] for j in range(21)]
+for a, b in zip(rings, rings[1:]):
+    for k in range(12):
+        bm.faces.new((a[k], a[(k + 1) % 12], b[(k + 1) % 12], b[k]))
+palm = [mesh_object("stam", bm, bark, smooth_shade=True)]
+bm = bmesh.new()
+for j in range(8):
+    a = j / 8 * math.tau
+    pts = []
+    for k in range(7):
+        q = k / 6
+        c = Vector((0.6 + math.cos(a) * 1.35 * q, math.sin(a) * 1.35 * q, 2.6 + 0.38 * math.sin(q * 2.6) - 0.75 * q * q))
+        w = Vector((-math.sin(a), math.cos(a), 0)) * 0.21 * math.sin(math.pi * (0.12 + 0.86 * q))
+        pts.append((bm.verts.new(c - w - Vector((0, 0, 0.06))), bm.verts.new(c), bm.verts.new(c + w - Vector((0, 0, 0.06)))))
+    for a1, b1 in zip(pts, pts[1:]):
+        bm.faces.new((a1[0], b1[0], b1[1], a1[1])); bm.faces.new((a1[1], b1[1], b1[2], a1[2]))
+palm.append(mesh_object("palmblad", bm, leaf))
+for o in palm:
+    o.location = (ISLE - 1.75, 1.0, 0)
+
+GROW = min(first("factories"), first("towers"), first("ships")) - 0.35
+
+
+def facade(name, wall, glass, cols, rows):
+    """Gevel met ramen als textuur."""
+    cells = "".join(f'<rect x="{6 + i * 20}" y="{5 + j * 16}" width="13" height="10" rx="1.5" fill="{rnd.choice(glass)}"/>' for i in range(cols) for j in range(rows))
+    p = TEX / f"{name}.png"
+    p.write_bytes(bytes(resvg_py.svg_to_bytes(svg_string=f'<svg xmlns="http://www.w3.org/2000/svg" width="{cols * 20 + 5}" height="{rows * 16 + 5}"><rect width="100%" height="100%" fill="{wall}"/>{cells}</svg>', width=(cols * 20 + 5) * 3)))
+    return mat(name, img=p, rough=0.3, coat=0.3)
+
+
+grown = []   # (object, starttijd): schiet uit de grond
+if of("towers"):
+    skins = [facade(f"gevel{i}", w, g, 5, 14) for i, (w, g) in enumerate([("#DDE8F2", ["#3E7FB8", "#5FA3D8", "#2F6699"]), ("#2F5F93", ["#A9DBFF", "#FFE59A", "#7FBDEB"]), ("#F3EBDD", ["#4C88B5", "#7DB1D6"]), ("#1F3B5C", ["#FFD978", "#8CCBF5", "#5C9CCB"])])]
+    t0 = first("towers")
+    spots = [(-3.6, 3.0, 4.6), (-2.4, 4.0, 7.4), (-1.0, 3.3, 5.6), (0.3, 4.6, 9.2), (-4.4, 4.6, 6.0), (1.5, 5.4, 6.8), (-3.1, 5.6, 8.2)]
+    for j, (x, y, h) in enumerate(spots):
+        b = box("toren", rnd.uniform(0.95, 1.25), 1.0, h, skins[j % 4], 0.05)
+        b.location = (ISLE + x, y, 0)
+        grown.append((b, t0 + 0.05 * j))
+    for j in range(3):                            # drie torens met een schip erop: de skyline die iedereen herkent
+        b = box("hotel", 0.8, 0.9, 5.0, skins[2], 0.05)
+        b.location = (ISLE + 2.1 + j * 1.15, 3.2, 0)
+        grown.append((b, t0 + 0.25))
+    deck = box("dek", 4.1, 1.1, 0.32, mat("dek", (0.92, 0.92, 0.9), rough=0.5), 0.14)
+    deck.location = (ISLE + 3.35, 3.2, 5.0)
+    grown.append((deck, t0 + 0.6))
+smoke = []
+if of("factories"):
+    brick, metal = mat("baksteen", (0.70, 0.27, 0.16), rough=0.8), mat("schouw", (0.88, 0.86, 0.82), rough=0.6)
+    for j, x in enumerate((-3.5, 2.9)):
+        b = box("fabriek", 1.9, 1.3, 1.15, brick, 0.05)
+        b.location = (ISLE + x, 1.5, 0)
+        parts = [b]
+        for k in (-0.55, 0.0, 0.55):
+            tooth = box("tand", 0.5, 1.2, 0.35, metal, 0.05)
+            tooth.location = (ISLE + x + k, 1.5, 1.12)
+            parts.append(tooth)
+        ch = box("schoorsteen", 0.3, 0.3, 2.2, metal, 0.04)
+        ch.location = (ISLE + x + 0.6, 2.2, 0)
+        for o in [*parts, ch]:
+            grown.append((o, first("factories") + 0.12 * j))
+        for o, a, k in puffs(rnd, white, 6):
+            smoke.append((o, Vector((ISLE + x + 0.6, 2.2, 2.25)), a, k))
+ships = []
+if of("ships"):
+    hull = [mat("romp0", (0.75, 0.10, 0.08), rough=0.4), mat("romp1", (0.05, 0.16, 0.40), rough=0.4)]
+    boxes = [mat(f"container{i}", c, rough=0.5) for i, c in enumerate([(0.95, 0.60, 0.05), (0.10, 0.45, 0.75), (0.80, 0.15, 0.12), (0.12, 0.55, 0.30), (0.9, 0.9, 0.88)])]
+    for j, (y, x1) in enumerate([(-6.0, -2.4), (-8.2, 1.4)]):
+        root = link(bpy.data.objects.new("schip", None))
+        h = box("romp", 3.6, 0.95, 0.62, hull[j], 0.16)
+        cab = box("brug", 0.45, 0.8, 1.15, boxes[4], 0.05)
+        cab.location = (1.4, 0, 0.6)
+        parts = [h, cab]
+        for a in range(5):
+            for b in range(2 + (a % 2)):
+                k = box("container", 0.5, 0.75, 0.30, rnd.choice(boxes), 0.02)
+                k.location = (-1.4 + a * 0.53, 0, 0.6 + b * 0.31)
+                parts.append(k)
+        for o in parts:
+            o.parent = root
+        ships.append((root, parts, y, ISLE + x1, first("ships") + 0.25 * j))
+
+# Muntstapels, op schaal.
+coins = []
+gold = mat("goud", (0.95, 0.60, 0.08), rough=0.28, metal=0.55, coat=0.3)
+CH = 0.26
+for a in of("coins"):
+    for q in a["stacks"]:
+        r = CAST[q["who"]]["size"] * 0.72
+        n = max(1, round(COIN * q["value"] / max(x["value"] for x in a["stacks"]) / CH))
+        bm = bmesh.new()
+        for j in range(n):
+            ox, oy = rnd.uniform(-0.05, 0.05), rnd.uniform(-0.05, 0.05)
+            for ring in (r,):
+                vs = bmesh.ops.create_cone(bm, cap_ends=True, segments=48, radius1=ring, radius2=ring, depth=CH * 0.86)["verts"]
+                for v in vs:
+                    v.co += Vector((ox, oy, -(j + 0.5) * CH))
+        o = mesh_object("munten", bm, gold)
+        o.modifiers.new("rand", "BEVEL").width = 0.035
+        coins.append((o, a, q, n * CH))
+
+# Televisie rond een personage.
+tvs = []
+for a in of("tv"):
+    r = CAST[a["who"]]["size"]
+    root = link(bpy.data.objects.new("tv", None))
+    case, scr = mat("kast", (0.42, 0.20, 0.08), rough=0.35, coat=0.6), mat("scherm", (0.05, 0.10, 0.26), rough=0.9, emit=0.12)
+    w, h, th = 4.0 * r, 3.0 * r, 0.32 * r
+    parts = [(box("k", w, 0.8 * r, th, case, 0.08), (0, -1.1 * r, -0.12 * r)), (box("k", w, 0.8 * r, th, case, 0.08), (0, -1.1 * r, h - th)),
+             (box("k", th, 0.76 * r, h - 0.1 * r, case, 0.08), (-w / 2 + th / 2 + 0.01, -1.1 * r, -0.02 * r)), (box("k", th * 1.9, 0.76 * r, h - 0.1 * r, case, 0.08), (w / 2 - th * 0.95 - 0.01, -1.1 * r, -0.02 * r)),
+             (box("k", w * 1.12, 0.1, h * 1.1, scr, 0.02), (0, 1.35 * r, 0))]
+    for k in (0.62, 0.42):
+        parts.append((box("knop", 0.3 * r, 0.14 * r, 0.3 * r, mat("knop", (0.9, 0.82, 0.62), rough=0.4), 0.06), (w / 2 - th * 0.95, -1.52 * r, h * k)))
+    for d in (-1, 1):
+        an = box("antenne", 0.05, 0.05, 1.25 * r, black, 0.01)
+        an.rotation_euler = (0, d * 0.5, 0)
+        parts.append((an, (0, -1.0 * r, h)))
+    for o, p in parts:
+        o.location, o.parent = p, root
+    tvs.append((root, [o for o, _ in parts], a))
+
+clouds = []
+for cx, cy, cz, cs in [(-15, 26, 9, 1.8), (-3, 32, 13, 2.2), (9, 28, 8, 1.7), (17, 34, 14, 2.3), (3, 36, 20, 2.0), (-10, 34, 21, 1.9)]:
+    clouds.append((cloud(rnd, white, cx, cy, cz, cs), cx, 0.25 if cx < 0 else -0.25))
+dust = puffs(rnd, white, 26)
+# Stof: bij de trap, bij de landing en als de gebouwen uit de grond schieten.
+bursts = []
+for a in acts:
+    if a["act"] in ("kick", "launch"):
+        s0 = state(a["target"], a["t"] - 0.02)[0]
+        bursts.append((a["t"], Vector((s0.x, -0.3, CAST[a["target"]]["size"] * 0.8)), 0.8))
+        if a["act"] == "kick":
+            bursts.append((a["t"] + FLY, Vector((a["to"], 0, 0.1)), 1.0))
+    if a["act"] == "towers":
+        bursts.append((a["t"] + 0.05, Vector((ISLE, 2.4, 0.2)), 2.2))
+
+
+def show(o, on):
+    o.hide_render = not on
+
+
+def pose(f):
+    t = f / FPS
+    i = seg_at(t)
+    for cid, b in balls.items():
+        p, sq, roll, face = state(cid, t)
+        r, o, mood = CAST[cid]["size"], b["ob"], mood_of(cid, t)
+        wide = 1 / math.sqrt(max(0.4, sq))
+        o.location = (p.x, p.y, p.z + r * sq)
+        o.scale = (wide, wide, sq)
+        o.rotation_euler = Euler((-0.06, roll, face * 0.55), "XYZ")
+        worn = [a["t"] for a in of("shades") if a["who"] == cid and t >= a["t"]]
+        blink = (t + r) % 2.7 < 0.11 and mood not in ("shocked", "angry")
+        for m, e in b["eyes"].items():
+            show(e, m == ("blink" if blink else mood))
+        for g, home in b["shades"]:
+            k = smooth((t - worn[0] - 0.1) / 0.35) if worn else 0
+            show(g, bool(worn) and mood != "angry")   # wie boos wordt, zet zijn bril af
+            g.location = home + Vector((0, 0, (1 - k) * 3 * r))
+        crying = any(a["act"] == "cry" and a["who"] == cid and a["seg"] == i for a in acts)
+        for j, d in enumerate(b["tears"]):
+            q = (t * 1.5 + j / len(b["tears"])) % 1
+            side = 1 if j % 2 else -1
+            show(d, crying)
+            d.location = o.location + Vector((side * r * (0.42 + 0.75 * q), -r * (0.98 + 0.25 * q), r * (0.05 + 0.75 * q - 2.0 * q * q)))
+            d.scale = (0.75 + 0.25 * q,) * 2 + (1.1,)
+    big = 1 + 1.35 * smooth((t - GROW) / 0.7)
+    for o in isle:
+        o.scale = (big, big, 1)
+    for o, t0 in grown:
+        k = pop_in(t - t0)
+        show(o, t >= t0)
+        if o.name.startswith(("dek", "tand")):
+            o.scale = (k, k, k) if k > 0 else (0.001,) * 3
+        else:
+            o.scale = (1, 1, max(0.001, k))
+    for j, (o, p, a, k) in enumerate(smoke):
+        q = (t * 0.55 + j / 6) % 1
+        show(o, t > first("factories") + 0.35)
+        o.location = p + Vector((0.5 * q + 0.1 * math.sin(a), 0, 1.9 * q))
+        o.scale = (0.12 + 0.34 * q * (1.3 - q) * k * 1.6,) * 3
+    for root, parts, y, x1, t0 in ships:
+        q = clamp((t - t0) / 1.5)
+        root.location = (mix(ISLE + 13, x1, 1 - (1 - q) ** 3) - 0.12 * max(0, t - t0), y, -0.78 + 0.05 * math.sin(t * 2.4 + y))
+        root.rotation_euler = (0.03 * math.sin(t * 2 + y), 0, 0)
+        for o in parts:
+            show(o, t >= t0 and SEGS[i]["props"]["shot"] in ("city", "wide"))
+    for o, a, q, full in coins:
+        show(o, a["seg"] == i and t > a["t"] - 0.1)
+        o.location = (CAST_X(q["who"], t), 0, stack_height(a, q, t))
+    for o in palm:
+        show(o, not any(a["seg"] == i for a in of("tv")))
+    for root, parts, a in tvs:
+        root.location = (CAST_X(a["who"], t), 0, 0)
+        for o in parts:
+            show(o, a["seg"] == i)
+    hit = next((b for b in reversed(bursts) if t >= b[0]), None)
+    u = (t - hit[0]) / 0.55 if hit else 9
+    for o, a, k in dust:
+        show(o, u < 1)
+        if u < 1:
+            e = 1 - (1 - u) ** 3
+            o.location = hit[1] + Vector((math.cos(a) * 1.9 * e * k, math.sin(a) * 1.4 * e * k, 0.7 * e * k)) * hit[2]
+            o.scale = (0.30 * k * (1 - u) ** 1.4 * hit[2] ** 0.5,) * 3
+    for o, x, v in clouds:
+        o.location.x = x + v * t
+    pos, look = camera(t)
+    aim(cam, pos, look)
+
+
+def layout():
+    rows = []
+    for f in range(N):
+        pose(f)
+        row = {}
+        for cid, b in balls.items():
+            c, r = b["ob"].location, CAST[cid]["size"]
+            x, y = to_screen(c)
+            row[cid] = [x, y, round(abs(to_screen(c + Vector((r, 0, 0)))[0] - x), 1)]   # midden en straal op het scherm
+        rows.append(row)
+    sounds = []
+    for a in acts:
+        add = {"kick": [("whoosh", -0.15, 0.6), ("boom", 0, 1), ("pop", FLY, 0.8)], "launch": [("whoosh", -0.15, 0.6), ("boom", 0, 1)], "factories": [("pop", 0, 0.7)],
+               "ships": [("whoosh", 0, 0.5)], "towers": [("boom", 0, 0.8), ("rise", -1.2, 0.35)], "coins": [("ding", 0.65, 0.7), ("whoosh", 0, 0.4)], "shades": [("pop", 0.4, 0.5)], "tv": [("pop", 0, 0.5)]}.get(a["act"], [])
+        sounds += [{"t": round(max(0, a["t"] + dt), 3), "sfx": s, "volume": v} for s, dt, v in add]
+    money = [{"t": a["t"], "seg": a["seg"], "stacks": a["stacks"]} for a in of("coins")]
+    return {"frames": rows, "sounds": sounds, "money": money, "cuts": starts[:-1]}
+
+
+run(N, pose, layout)

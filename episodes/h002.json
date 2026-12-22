@@ -1,0 +1,37 @@
+{
+ "id": "h002",
+ "format": "story3d",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "title": "Malaysia 🇲🇾 kicked Singapore 🇸🇬 out. Big mistake?",
+ "headline": "Kicked out of *Malaysia*",
+ "topic": "How Singapore got rich",
+ "description": "In 1965 Malaysia's parliament voted 126 to 0 to remove Singapore. Its leader cried on television. Sixty years later the roles are reversed. Was it a mistake?",
+ "tags": ["singapore history", "singapore malaysia", "why is singapore rich", "lee kuan yew", "country story", "countryballs", "3d animation"],
+ "hashtags": ["singapore", "malaysia", "history"],
+ "source": "National Library Board Singapore (separation, 9 August 1965), World Bank GDP per person 2025 (NY.GDP.PCAP.CD)",
+ "sources": [
+  "126-0 en tranen op tv: https://eresources.nlb.gov.sg/infopedia/articles/SIP_2020-08-03_151233.html",
+  "geen grondstoffen, belastingvrij voor investeerders: https://en.wikipedia.org/wiki/History_of_the_Republic_of_Singapore",
+  "98.814 tegen 13.139 dollar: data/worldbank/NY.GDP.PCAP.CD.csv, 2025"
+ ],
+ "music": "scheming-weasel-faster",
+ "gap": 0.08,
+ "cast": [
+  {"id": "my", "flag": "my", "name": "Malaysia", "voice": "Ryan", "size": 2.2, "at": -4.9},
+  {"id": "sg", "flag": "sg", "name": "Singapore", "voice": "Aiden+5", "size": 1.15, "at": -1.0}
+ ],
+ "segments": [
+  {"text": "Get out!", "props": {"who": "my", "shot": "duo", "mood": {"my": "angry", "sg": "shocked"}, "do": [{"act": "kick", "who": "my", "target": "sg", "to": 6.2, "at": "out"}]}},
+  {"text": "In nineteen sixty-five, Malaysia kicked Singapore out. A hundred and twenty-six votes to zero.", "props": {"shot": "follow:sg", "mood": {"my": "smug", "sg": "shocked"}, "big": "126 *to 0*", "at": "hundred"}},
+  {"text": "His leader cried on television.", "props": {"shot": "tv:sg", "mood": {"sg": "sad"}, "do": [{"act": "tv", "who": "sg"}, {"act": "cry", "who": "sg"}]}},
+  {"text": "I'm tiny. I have nothing!", "props": {"who": "sg", "shot": "island", "mood": {"sg": "sad"}, "do": [{"act": "cry", "who": "sg"}]}},
+  {"text": "No resources. Almost no land.", "props": {"shot": "close:sg", "mood": {"sg": "shocked"}}},
+  {"text": "So he made the world an offer.", "props": {"shot": "follow:sg", "mood": {"sg": "smug"}}},
+  {"text": "Build here! No taxes for years!", "props": {"who": "sg", "shot": "island", "mood": {"sg": "happy"}, "big": "*0%* tax", "at": "taxes"}},
+  {"text": "First came the factories. Then the ships. Then the skyscrapers.", "props": {"shot": "city", "mood": {"sg": "happy"}, "do": [{"act": "factories", "at": "factories"}, {"act": "ships", "at": "ships"}, {"act": "towers", "at": "skyscrapers"}]}},
+  {"text": "Today, Singapore makes over seven times as much per person as Malaysia.", "props": {"shot": "wide", "place": {"my": -1.2}, "mood": {"my": "shocked", "sg": "smug"}, "do": [{"act": "shades", "who": "sg"}, {"act": "coins", "at": "seven", "stacks": [{"who": "sg", "value": 98814}, {"who": "my", "value": 13139}]}]}},
+  {"text": "So, wanna come back?", "props": {"who": "my", "shot": "meet", "mood": {"my": "happy", "sg": "smug"}, "do": [{"act": "go", "who": "my", "to": 2.6, "dur": 0.4}]}},
+  {"text": "Get out!", "props": {"who": "sg", "shot": "meet", "mood": {"sg": "angry", "my": "shocked"}, "do": [{"act": "launch", "who": "sg", "target": "my", "at": "out"}]}}
+ ]
+}

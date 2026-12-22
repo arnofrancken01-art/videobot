@@ -8,22 +8,14 @@ Gebruik (Python 3.11 met `pip install bpy==4.2.0 resvg-py`, geen Blender-install
   python scripts/blender_stack.py frames 0 10      (deel 0 van 10; GitHub Actions draait de delen tegelijk)
   python scripts/blender_stack.py still 0,40,200   (losse beelden om te bekijken)
 """
-import json, math, random, re, sys
-from pathlib import Path
+import json, math, random, re
 
 import bpy, bmesh, resvg_py
-from bpy_extras.object_utils import world_to_camera_view
 from mathutils import Vector
-
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "public/plate"
-TEX = Path("/tmp/plate-tex")
-OUT.mkdir(parents=True, exist_ok=True)
-TEX.mkdir(exist_ok=True)
+from blender_kit import ROOT, TEX, aim, box, clamp, cloud, flag_png, flag_svg, link, mat, mix, norm, puffs, run, smooth, studio, to_screen
 
 tl = json.loads((ROOT / "src/timeline.json").read_text())
 FPS, N = tl["fps"], tl["durationInFrames"]
-norm = lambda w: "".join(c for c in w.lower() if c.isalnum())
 hero = tl["hero"]
 TOP = 24.0                       # hoogte van de grote toren
 UNIT = TOP / hero["value"]       # alle hoogtes op dezelfde schaal: de vergelijking klopt dus echt
@@ -45,9 +37,6 @@ T1 = drops[0]["t"]                # tot vlak voor het eerste blok blijft het ope
 END = N / FPS
 
 # ---------- wiskunde voor de beweging ----------
-clamp = lambda x: max(0.0, min(1.0, x))
-smooth = lambda x: (lambda c: c * c * c * (c * (6 * c - 15) + 10))(clamp(x))
-mix = lambda a, b, k: a + (b - a) * k
 FALL = 0.26
 
 
@@ -100,74 +89,22 @@ def camera(t):
 
 
 # ---------- scène ----------
-bpy.ops.wm.read_factory_settings(use_empty=True)
-sc = bpy.context.scene
-link = sc.collection.objects.link
+sc, cam = studio()
 
 
-def mat(name, rgb=None, img=None, rough=0.35, coat=0.0, emit=0.0):
-    m = bpy.data.materials.new(name)
-    m.use_nodes = True
-    nt, b = m.node_tree, m.node_tree.nodes["Principled BSDF"]
-    b.inputs["Roughness"].default_value = rough
-    b.inputs["Coat Weight"].default_value = coat
-    if img:
-        t = nt.nodes.new("ShaderNodeTexImage")
-        t.image = bpy.data.images.load(str(img))
-        nt.links.new(t.outputs["Color"], b.inputs["Base Color"])
-    else:
-        b.inputs["Base Color"].default_value = (*rgb, 1)
-        if emit:
-            b.inputs["Emission Color"].default_value = (*rgb, 1)
-            b.inputs["Emission Strength"].default_value = emit
-    return m
-
-
-def flag_png(code, tall=False):
-    """Vlag als textuur. Voor de hoge toren worden de banen uitgerekt, maar blijft het embleem in het midden rond."""
-    out = TEX / f"{code}{'-tall' if tall else ''}.png"
-    svg = (ROOT / f"public/flags/{code}.svg").read_text()
-    if tall:
-        inner = re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", svg, flags=re.S)
-        w, h = 640, round(640 * TOP / W)
-        # Achtergrond: smalle strook links van de vlag, uitgerekt. Midden: de echte vlag (4:3), alleen de middelste baan.
-        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}">'
-               f'<svg x="0" y="0" width="{w}" height="{h}" viewBox="4 0 40 480" preserveAspectRatio="none">{inner}</svg>'
-               f'<svg x="0" y="{h / 2 - 240}" width="{w}" height="480" viewBox="213 166 214 148" preserveAspectRatio="xMidYMid slice">{inner}</svg></svg>')
-    out.write_bytes(bytes(resvg_py.svg_to_bytes(svg_string=svg, width=640 if tall else 900)))
+def tall_flag(code):
+    """Vlag voor de hoge toren: de banen worden uitgerekt, maar het embleem in het midden blijft rond."""
+    inner = re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", flag_svg(code), flags=re.S)
+    w, h = 640, round(640 * TOP / W)
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}">'
+           f'<svg x="0" y="0" width="{w}" height="{h}" viewBox="4 0 40 480" preserveAspectRatio="none">{inner}</svg>'
+           f'<svg x="0" y="{h / 2 - 240}" width="{w}" height="480" viewBox="213 166 214 148" preserveAspectRatio="xMidYMid slice">{inner}</svg></svg>')
+    out = TEX / f"{code}-tall.png"
+    out.write_bytes(bytes(resvg_py.svg_to_bytes(svg_string=svg, width=w)))
     return out
 
 
-def box(name, w, d, h, m, bevel=0.10):
-    """Blok met de oorsprong onderaan; elke zijkant toont de hele vlag."""
-    bm = bmesh.new()
-    bmesh.ops.create_cube(bm, size=1)
-    for v in bm.verts:
-        v.co = Vector((v.co.x * w, v.co.y * d, (v.co.z + 0.5) * h))
-    uv = bm.loops.layers.uv.new()
-    for f in bm.faces:
-        n = f.normal
-        for l in f.loops:
-            c = l.vert.co
-            if abs(n.y) > 0.5: u, v = c.x / w + 0.5, c.z / h
-            elif abs(n.x) > 0.5: u, v = c.y / d + 0.5, c.z / h
-            else: u, v = c.x / w + 0.5, c.y / d + 0.5
-            l[uv].uv = (u, v)
-    me = bpy.data.meshes.new(name)
-    bm.to_mesh(me)
-    bm.free()
-    o = bpy.data.objects.new(name, me)
-    me.materials.append(m)
-    b = o.modifiers.new("bevel", "BEVEL")
-    b.width, b.segments = min(bevel, h * 0.3), 3
-    for p in me.polygons:
-        p.use_smooth = True
-    o.modifiers.new("wn", "WEIGHTED_NORMAL")
-    link(o)
-    return o
-
-
-tower = box("hero", W, D, TOP, mat("hero", img=flag_png(hero["flag"], tall=True), rough=0.3, coat=0.4), 0.16)
+tower = box("hero", W, D, TOP, mat("hero", img=tall_flag(hero["flag"]), rough=0.3, coat=0.4), 0.16)
 tower.location.x = -X
 for d in drops:
     d["ob"] = box(d["flag"], W, D, d["h"], mat(d["flag"], img=flag_png(d["flag"]), rough=0.3, coat=0.4))
@@ -212,68 +149,10 @@ for name, bm in [*houses.items(), ("boom", trees)]:
 cm = mat("wolk", (1, 1, 1), rough=1.0, emit=0.25)
 clouds = []
 for cx, cy, cz, cs in [(-11, 9, 15, 1.5), (11.5, 8, 19.5, 1.7), (-8.5, 12, 24, 1.3), (9.5, 11, 10, 1.2), (1, 16, 28, 1.6), (-12, 14, 7, 1.2)]:
-    bm = bmesh.new()
-    for j in range(7):
-        q = bmesh.ops.create_icosphere(bm, subdivisions=3, radius=cs * rnd.uniform(0.55, 1.0))["verts"]
-        off = Vector(((j - 3) * 0.75 * cs, rnd.uniform(-0.4, 0.4) * cs, rnd.uniform(-0.15, 0.45) * cs * (1 - abs(j - 3) / 4)))
-        for v in q:
-            v.co = Vector((v.co.x, v.co.y, v.co.z * 0.75)) + off
-    for f in bm.faces:
-        f.smooth = True
-    me = bpy.data.meshes.new("wolk")
-    bm.to_mesh(me)
-    me.materials.append(cm)
-    o = bpy.data.objects.new("wolk", me)
-    o.location = (cx, cy, cz)
-    link(o)
-    clouds.append((o, cx, 0.25 if cx < 0 else -0.25))
+    clouds.append((cloud(rnd, cm, cx, cy, cz, cs), cx, 0.25 if cx < 0 else -0.25))
 
 # Stofwolkjes bij een landing.
-dust = []
-for i in range(44):
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=1)
-    o = bpy.context.object
-    o.data.materials.append(cm)
-    o.visible_shadow = False
-    dust.append((o, i / 44 * math.tau, rnd.uniform(0.45, 1.35)))
-
-# Licht, lucht en camera.
-sun = bpy.data.objects.new("zon", bpy.data.lights.new("zon", "SUN"))
-sun.data.energy, sun.data.angle = 3.1, math.radians(3)
-sun.data.color = (1.0, 0.94, 0.84)
-sun.rotation_euler = (math.radians(48), 0, math.radians(38))
-link(sun)
-w = bpy.data.worlds.new("lucht")
-w.use_nodes = True
-nt = w.node_tree
-bg = nt.nodes["Background"]
-tc, sep, ramp = (nt.nodes.new(k) for k in ("ShaderNodeTexCoord", "ShaderNodeSeparateXYZ", "ShaderNodeValToRGB"))
-nt.links.new(tc.outputs["Generated"], sep.inputs[0])
-nt.links.new(sep.outputs["Z"], ramp.inputs[0])
-nt.links.new(ramp.outputs[0], bg.inputs["Color"])
-ramp.color_ramp.elements[0].color = (0.62, 0.85, 1.0, 1)
-ramp.color_ramp.elements[1].position = 0.45
-ramp.color_ramp.elements[1].color = (0.04, 0.27, 0.80, 1)
-bg.inputs["Strength"].default_value = 0.72
-sc.world = w
-cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam"))
-cam.data.lens, cam.data.sensor_fit, cam.data.sensor_height = 45, "VERTICAL", 36
-cam.data.clip_end = 2000
-link(cam)
-sc.camera = cam
-
-r = sc.render
-r.engine = "CYCLES"
-c = sc.cycles
-c.device, c.samples, c.use_denoising = "CPU", 14, True
-c.use_adaptive_sampling, c.adaptive_threshold = True, 0.05
-c.max_bounces, c.diffuse_bounces, c.glossy_bounces = 3, 2, 2
-c.caustics_reflective = c.caustics_refractive = False
-r.use_persistent_data = True
-r.resolution_x, r.resolution_y, r.resolution_percentage = 720, 1280, 100
-r.image_settings.file_format, r.image_settings.quality = "JPEG", 93
-sc.view_settings.view_transform = "Standard"
-sc.view_settings.look = "Medium High Contrast"
+dust = puffs(rnd, cm, 44)
 
 
 def pose(f):
@@ -305,18 +184,10 @@ def pose(f):
     for o, x, v in clouds:
         o.location.x = x + v * math.sin(math.tau * t / END)
     pos, look = camera(t)
-    cam.location = pos
-    cam.rotation_euler = (look - pos).to_track_quat("-Z", "Y").to_euler()
-    bpy.context.view_layer.update()
+    aim(cam, pos, look)
 
 
-def to_screen(p):
-    v = world_to_camera_view(sc, cam, Vector(p))
-    return [round(v.x * 1080, 1), round((1 - v.y) * 1920, 1)]
-
-
-mode = sys.argv[1]
-if mode == "layout":
+def layout():
     rows = []
     for f in range(N):
         pose(f)
@@ -325,17 +196,7 @@ if mode == "layout":
             s = block(d, f / FPS)
             row["blocks"].append(None if s is None else [to_screen((d["ob"].location.x, -D / 2, s[0])), to_screen((d["ob"].location.x, -D / 2, s[0] + d["h"] * s[1]))])
         rows.append(row)
-    meta = {"drops": [{k: d[k] for k in ("flag", "label", "value", "t")} for d in drops], "reveal": reveal, "frames": rows}
-    (OUT / "layout.json").write_text(json.dumps(meta))
-    print(f"layout: {N} frames, stapel {STACK:.2f} van {TOP}")
-else:
-    if mode == "still":
-        todo = [int(x) for x in sys.argv[2].split(",")]
-    else:
-        part, parts = int(sys.argv[2]), int(sys.argv[3])
-        todo = list(range(N))[N * part // parts: N * (part + 1) // parts]
-    for f in todo:
-        pose(f)
-        r.filepath = str(OUT / f"{f:05d}.jpg")
-        bpy.ops.render.render(write_still=True)
-        print("beeld", f, flush=True)
+    return {"drops": [{k: d[k] for k in ("flag", "label", "value", "t")} for d in drops], "reveal": reveal, "frames": rows}
+
+
+run(N, pose, layout)
