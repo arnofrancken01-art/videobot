@@ -1,27 +1,35 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-22T14:42:21Z",
+ "fetched_at": "2026-12-22T17:42:11Z",
  "videos": [
+  {
+   "video_id": "Nnd-tzFH_60",
+   "title": "Indonesia 🇮🇩 vs Australia 🇦🇺: who flexes harder? #shorts",
+   "views": 738,
+   "question_posted": false,
+   "question": null,
+   "comments": []
+  },
   {
    "video_id": "ebvX-1Krg8Q",
    "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 4) #shorts",
-   "views": 103,
-   "question_posted": false,
+   "views": 458,
+   "question_posted": true,
    "question": "India or Japan?",
    "comments": []
   },
   {
    "video_id": "Sjdget8Ygqo",
    "title": "India 🇮🇳: only 4 countries hold more cash and gold #shorts",
-   "views": 32,
-   "question_posted": false,
+   "views": 34,
+   "question_posted": true,
    "question": "Can you name all four?",
    "comments": []
   },
   {
    "video_id": "AGb7pFZAV64",
    "title": "India 🇮🇳 vs Russia 🇷🇺: who wins? (Part 2) #shorts",
-   "views": 1044,
+   "views": 1070,
    "question_posted": true,
    "question": "India or Russia?",
    "comments": [
@@ -46,17 +54,9 @@
   {
    "video_id": "iEk83zUGwMk",
    "title": "India 🇮🇳: only 5 countries have a bigger economy #shorts",
-   "views": 1044,
+   "views": 1043,
    "question_posted": true,
    "question": "Will India pass the UK again?",
-   "comments": []
-  },
-  {
-   "video_id": "MwbVb_Xpbr0",
-   "title": "India 🇮🇳 vs China 🇨🇳: who flexes harder? (Part 2) #shorts",
-   "views": 1131,
-   "question_posted": false,
-   "question": null,
    "comments": []
   }
  ]
