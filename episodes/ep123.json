@@ -1,0 +1,167 @@
+{
+ "id": "ep123",
+ "title": "Indonesia 🇮🇩 vs Australia 🇦🇺: who flexes harder?",
+ "topic": "Indonesia vs Australia bragging",
+ "headline": "*4x* bigger?",
+ "description": "Australia and Indonesia try to out-brag each other, with real facts. Checked on Wikipedia and World Bank data. Who won? Comment 🇮🇩 or 🇦🇺.",
+ "tags": [
+  "indonesia vs australia",
+  "australia vs indonesia",
+  "countryballs",
+  "indonesia",
+  "australia",
+  "komodo dragon",
+  "17000 islands",
+  "country comparison",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Indonesia, Komodo dragon; World Bank: land area 2024 (Australia 7,688,287 km², Indonesia 1,892,410 km²: 4.06x), GDP per person 2025 (Australia $65,369, Indonesia $5,060: 12.9x), population 2025 (Indonesia 285,721,236, Australia 27,611,026: 10.3x), data.worldbank.org",
+ "voice": "bm_lewis",
+ "hashtags": [
+  "indonesiavsaustralia",
+  "countryballs",
+  "indonesia",
+  "australia"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "au",
+   "id"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia 🇮🇩 vs Australia 🇦🇺: siapa paling pamer?",
+   "description": "Australia dan Indonesia saling pamer, dengan fakta asli. Siapa menang? Tulis 🇮🇩 atau 🇦🇺 di komentar."
+  }
+ },
+ "cast": [
+  {
+   "id": "au",
+   "flag": "au",
+   "name": "Australia",
+   "voice": "bm_lewis",
+   "speed": 1.27
+  },
+  {
+   "id": "id",
+   "flag": "id",
+   "name": "Indonesia",
+   "voice": "am_adam",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Indonesia. I'm four times bigger than you.",
+   "props": {
+    "who": "au",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*4x* bigger",
+    "at": "four",
+    "bubble": "Hey Indonesia. I'm 4x bigger than you."
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? Okay. But I'm made of over seventeen thousand islands.",
+   "props": {
+    "who": "id",
+    "mood": "shocked",
+    "react": "smug",
+    "big": "*17,000+* islands",
+    "at": "seventeen",
+    "bubble": "Wait, what? Okay. But I'm made of 17,000+ islands.",
+    "source": {
+     "wiki": "Indonesia",
+     "check": [
+      "17,000 islands"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. And my people are almost thirteen times richer.",
+   "props": {
+    "who": "au",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*12.9x* richer",
+    "at": "thirteen",
+    "prop": "coin",
+    "bubble": "Cute. And my people are almost 13x richer."
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But I have real dragons. Biggest lizards on Earth.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "Real *DRAGONS*",
+    "at": "dragons",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Komodo dragon",
+     "check": [
+      "largest",
+      "lizard"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Dragons? Mate, that's actually terrifying.",
+   "props": {
+    "who": "au",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and I have ten times more people than you.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*10x* more people",
+    "at": "ten",
+    "prop": "football",
+    "twist": true,
+    "bubble": "Oh, and I have 10x more people than you."
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. More beach for me, then.",
+   "props": {
+    "who": "au",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Indonesia or Australia? Comment below!",
+   "props": {
+    "who": "id",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}
