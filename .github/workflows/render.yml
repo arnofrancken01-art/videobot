@@ -40,9 +40,9 @@ jobs:
             git cat-file -e "$before" 2>/dev/null || before=HEAD~1
             files=$(git diff --name-only --diff-filter=AM "$before" HEAD -- 'episodes/*.json' 'long/*.json' | sort | tr '\n' ' ')
           fi
-          # 3D-video's (format stack3d) maakt hero.yml, met Blender op veel servers tegelijk.
+          # 3D-video's (formats stack3d en story3d) maakt hero.yml, met Blender op veel servers tegelijk.
           keep=""
-          for f in $files; do grep -q '"format": *"stack3d"' "$f" || keep="$keep $f"; done
+          for f in $files; do grep -qE '"format": *"(stack|story)3d"' "$f" || keep="$keep $f"; done
           files="$keep"
           echo "files=$files" >> "$GITHUB_OUTPUT"
           echo "Te maken: $files"
@@ -70,11 +70,14 @@ jobs:
           pip install numpy setuptools wheel cython
           pip install --no-build-isolation pkuseg==0.0.25 || pip install pkuseg
           pip install -r requirements.txt chatterbox-tts faster-whisper==1.1.1 requests
+          # Verteller Aiden (Qwen3-TTS, gekozen door Arno op 2026-12-22) in een eigen omgeving: hij wil een andere torch dan Chatterbox.
+          python -m venv ~/qwen && ~/qwen/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu \
+            && ~/qwen/bin/pip install -q -r requirements.txt qwen-tts || rm -rf ~/qwen
       - name: Stemmodel cachen
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: hf-chatterbox-v1
+          key: hf-stemmen-v2
       - name: Kokoro-model downloaden
         run: test -f models/kokoro-v1.0.onnx || npm run models
       - name: Video's maken en naar Telegram sturen

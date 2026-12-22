@@ -93,6 +93,8 @@ def engine_onnx(voice):
     k = Kokoro(str(ROOT / "models/kokoro-v1.0.onnx"), str(ROOT / "models/voices-v1.0.bin"))
 
     def say(text, v=None, speed=None):
+        if v and "_" not in v:  # een Qwen-stem ("Ryan", "Aiden+5") bestaat hier niet
+            v = "af_bella" if "+" in v else "am_onyx"
         samples, _ = k.create(text, voice=v or voice, speed=speed or SPEED, lang="en-us")
         words = text.split()
         weights = [len(norm(w)) + 2 for w in words]
@@ -151,20 +153,56 @@ def trim_and_guess(a, text):
     return a, toks
 
 
+def stretch(a, rate):
+    """Sneller praten zonder hogere stem (WSOLA): plak overlappende stukjes op de plek waar de golven het best passen."""
+    if abs(rate - 1) < 0.01:
+        return a
+    n, seek = 960, 240                     # vensters van 40 ms, 10 ms zoekruimte
+    hop, win = n // 2, np.hanning(n)
+    a = np.concatenate([np.zeros(seek), a, np.zeros(n + 2 * seek)])
+    steps = int((len(a) - n - 3 * seek) / (hop * rate))
+    out, pos = np.zeros(steps * hop + n), seek
+    for k in range(steps):
+        want = int(seek + k * hop * rate)
+        if k:
+            tail = a[pos + hop: pos + hop + n]
+            span = a[want - seek: want + seek + n]
+            pos = want - seek + int(np.argmax(np.correlate(span, tail, mode="valid")))
+        out[k * hop: k * hop + n] += a[pos: pos + n] * win
+    return out.astype(np.float32)
+
+
+# Hoe een personage een zin moet zeggen (Qwen3-TTS krijgt dit als regieaanwijzing).
+QWEN_MOOD = {
+    "neutral": "A cartoon character speaking naturally, playful and clear.",
+    "angry": "A furious cartoon character shouting, short and loud.",
+    "sad": "A tiny sad cartoon character, close to tears, small trembling voice.",
+    "happy": "An excited cartoon character with a big smile, bright and fast.",
+    "smug": "A very smug cartoon character, slow, teasing and overconfident.",
+    "shocked": "A shocked, nervous cartoon character, voice going up.",
+}
+
+
 def engine_qwen(ep):
-    """Qwen3-TTS (Apache 2.0): je zegt in gewone taal hoe de stem moet klinken (veld `voice_style` in de aflevering)."""
+    """Qwen3-TTS (Apache 2.0): je zegt in gewone taal hoe de stem moet klinken. Aiden is de vaste verteller (keuze van Arno, 2026-12-22).
+    `voice_style` = regie voor de verteller, `tempo` = snelheid. Stem van een personage: "Ryan", of "Aiden+4" voor 4 halve tonen hoger."""
     import os, torch
     from qwen_tts import Qwen3TTSModel
     m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map="cpu", dtype=torch.float32)
-    speaker = os.environ.get("QWEN_SPEAKER", "Ryan")
-    style = ep.get("voice_style", "Excited sports commentator talking to a friend. Fast, confident, full of energy, natural, never robotic.")
+    narrator = os.environ.get("QWEN_SPEAKER", "Aiden")
+    style = ep.get("voice_style", "Excited storyteller talking to a friend. Fast, confident, full of energy, natural, never robotic.")
+    tempo = float(ep.get("tempo", 1.18))
+    cast = {c.get("voice") for c in ep.get("cast", [])}
 
-    def say(text, v=None, speed=None):
-        wavs, sr = m.generate_custom_voice(text=text, language="English", speaker=speaker, instruct=style)
+    def say(text, v=None, speed=None, mood=None):
+        actor = v if v in cast else None
+        speaker, _, up = (actor or narrator).partition("+")
+        torch.manual_seed(7)
+        wavs, sr = m.generate_custom_voice(text=text, language="English", speaker=speaker, instruct=QWEN_MOOD.get(mood, QWEN_MOOD["neutral"]) if actor else style)
         a = np.asarray(wavs[0], dtype=np.float32)
-        if sr != SR:
-            a = np.interp(np.arange(0, len(a), sr / SR), np.arange(len(a)), a).astype(np.float32)
-        return trim_and_guess(a, text)
+        k = 2 ** (float(up or 0) / 12)     # hoger EN sneller, zoals een tekenfilmstem
+        a = np.interp(np.arange(0, len(a), k * sr / SR), np.arange(len(a)), a).astype(np.float32)
+        return trim_and_guess(stretch(a, 1.0 if actor else tempo), text)
     return say, False
 
 
@@ -207,8 +245,14 @@ def main():
     # Personages (format chat) hebben elk een eigen stem: dat kan alleen Kokoro.
     cast = {c["id"]: c for c in ep.get("cast", [])}
     if engine == "qwen":
+      try:
         say, aligned = engine_qwen(ep)
         print("motor: qwen3-tts (timing via Whisper)")
+      except Exception:  # noqa: BLE001  model niet te downloaden: liever de oude stem dan geen video
+        import traceback
+        traceback.print_exc()
+        say, aligned = engine_onnx("am_michael")
+        print("motor: kokoro-onnx (terugval; qwen lukte niet)")
     elif engine == "chatterbox":
       try:
         say, aligned = engine_chatterbox(cast)
@@ -236,6 +280,8 @@ def main():
     for s in ep["segments"]:
         who = cast.get((s.get("props") or {}).get("who"), {})
         mood = (s.get("props") or {}).get("mood") if cast else None
+        if isinstance(mood, dict):  # story3d: stemming per personage
+            mood = mood.get(who.get("id"))
         try:
             samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"), mood)
         except TypeError:  # Kokoro kent geen stemming
@@ -246,7 +292,7 @@ def main():
         wt = [{"word": w, "start": round(t + a, 3), "end": round(t + b, 3)} for w, (a, b) in zip(words, times)]
         segs.append({**s, "start": round(t, 3), "end": round(t + dur, 3), "words": wt})
         gap = float(ep.get("gap", GAP)) + float(s.get("props", {}).get("pause", 0))
-        if cast and s is ep["segments"][-2]:
+        if ep.get("format") == "chat" and s is ep["segments"][-2]:
             gap += 0.3  # even stilte voor de slotvraag, zodat die apart binnenkomt  # pause = denktijd (stilte) na dit segment
         audio += [samples, np.zeros(int(SR * gap), dtype=np.float32)]
         t += dur + gap

@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { Thumb } from "./Thumb";
 import { Video } from "./Video";
 import { Stack3D } from "./Stack3D";
+import { Story3D } from "./Story3D";
 import timeline from "./timeline.json";
 
 export const Root: React.FC = () => (
@@ -9,7 +10,7 @@ export const Root: React.FC = () => (
   <Still id="Thumb" component={Thumb} width={1280} height={720} />
   <Composition
     id="Short"
-    component={(timeline as { format?: string }).format === "stack3d" ? Stack3D : Video}
+    component={{ stack3d: Stack3D, story3d: Story3D }[(timeline as { format?: string }).format as "stack3d"] ?? Video}
     durationInFrames={timeline.durationInFrames}
     fps={timeline.fps}
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
