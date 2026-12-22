@@ -133,17 +133,38 @@ def engine_chatterbox(cast=None):
         wav = m.generate(text, exaggeration=e, cfg_weight=0.35 if mood else 0.4, **kw)
         if m.sr != SR:
             wav = torchaudio.functional.resample(wav, m.sr, SR)
-        a = wav.squeeze().numpy().astype(np.float32)
-        on = np.where(np.abs(a) > 0.02)[0]
-        if len(on):
-            a = a[max(0, on[0] - int(0.03 * SR)): on[-1] + int(0.08 * SR)]
-        words = text.split()
-        weights = [len(norm(w)) + 2 for w in words]
-        dur, acc, toks = len(a) / SR - 0.05, 0.02, []
-        for w, wg in zip(words, weights):
-            d = dur * wg / sum(weights)
-            toks.append((w, acc, acc + d)); acc += d
-        return a, toks
+        return trim_and_guess(wav.squeeze().numpy().astype(np.float32), text)
+    return say, False
+
+
+def trim_and_guess(a, text):
+    """Stilte voor en na de zin weg, plus een ruwe woordtiming (align.py maakt die daarna exact)."""
+    on = np.where(np.abs(a) > 0.02)[0]
+    if len(on):
+        a = a[max(0, on[0] - int(0.03 * SR)): on[-1] + int(0.08 * SR)]
+    words = text.split()
+    weights = [len(norm(w)) + 2 for w in words]
+    dur, acc, toks = len(a) / SR - 0.05, 0.02, []
+    for w, wg in zip(words, weights):
+        d = dur * wg / sum(weights)
+        toks.append((w, acc, acc + d)); acc += d
+    return a, toks
+
+
+def engine_qwen(ep):
+    """Qwen3-TTS (Apache 2.0): je zegt in gewone taal hoe de stem moet klinken (veld `voice_style` in de aflevering)."""
+    import os, torch
+    from qwen_tts import Qwen3TTSModel
+    m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map="cpu", dtype=torch.float32)
+    speaker = os.environ.get("QWEN_SPEAKER", "Ryan")
+    style = ep.get("voice_style", "Excited sports commentator talking to a friend. Fast, confident, full of energy, natural, never robotic.")
+
+    def say(text, v=None, speed=None):
+        wavs, sr = m.generate_custom_voice(text=text, language="English", speaker=speaker, instruct=style)
+        a = np.asarray(wavs[0], dtype=np.float32)
+        if sr != SR:
+            a = np.interp(np.arange(0, len(a), sr / SR), np.arange(len(a)), a).astype(np.float32)
+        return trim_and_guess(a, text)
     return say, False
 
 
@@ -185,7 +206,10 @@ def main():
     engine = os.environ.get("VOICE_ENGINE") or ep.get("voice_engine", "kokoro")
     # Personages (format chat) hebben elk een eigen stem: dat kan alleen Kokoro.
     cast = {c["id"]: c for c in ep.get("cast", [])}
-    if engine == "chatterbox":
+    if engine == "qwen":
+        say, aligned = engine_qwen(ep)
+        print("motor: qwen3-tts (timing via Whisper)")
+    elif engine == "chatterbox":
       try:
         say, aligned = engine_chatterbox(cast)
         print("motor: chatterbox (expressief; timing via Whisper)")

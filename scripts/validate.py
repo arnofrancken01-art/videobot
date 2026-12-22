@@ -21,6 +21,15 @@ if ep.get("long"):  # lange video: eigen, lichte controle (regels in docs/LONG.m
     for key in ("id", "title", "headline", "description", "source", "segments", "hashtags"):
         if key not in ep:
             errors.append(f"veld '{key}' ontbreekt")
+    th = ep.get("thumb")  # eigen thumbnail, verplicht vanaf lv007
+    if int(re.sub(r"\D", "", path.stem) or 0) >= 7 and not th:
+        errors.append("veld 'thumb' ontbreekt: {text, left {flag, mood, size}, right {flag, mood, size}} (zie docs/LONG.md)")
+    if th:
+        if not 1 <= len(th.get("text", "").replace("*", "").split()) <= 4 or len(th.get("text", "").replace("*", "")) > 22:
+            errors.append("thumb.text: 1 tot 4 woorden, max. 22 tekens")
+        for k in ("left", "right"):
+            if th.get(k, {}).get("flag") not in FLAGS:
+                errors.append(f"thumb.{k}: onbekende vlag")
     if not 330 <= words <= 1400:
         errors.append(f"{words} woorden; een lange video heeft er 330 tot 1400 (ca. 2 tot 9 minuten)")
     if segs and segs[-1].get("scene") != "outro":
@@ -50,6 +59,51 @@ if ep.get("long"):  # lange video: eigen, lichte controle (regels in docs/LONG.m
     if errors:
         sys.exit("FOUT:\n- " + "\n- ".join(errors))
     print(f"OK (lange video): {len(segs)} segmenten, {words} woorden, ca. {words / 2.7 / 60:.1f} min")
+    sys.exit(0)
+
+if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRAIN.md, "3D-hero")
+    import csv
+    root = Path(__file__).resolve().parent.parent
+    segs, hero = ep.get("segments", []), ep.get("hero", {})
+    for key in ("id", "title", "headline", "description", "source", "hashtags", "hook_type", "slot", "music", "hero", "indicator", "year"):
+        if key not in ep:
+            errors.append(f"veld '{key}' ontbreekt")
+    if len(ep.get("headline", "").replace("*", "")) > 24 or " vs " not in ep.get("headline", ""):
+        errors.append("headline: max. 24 tekens en met ' vs ' erin (bv. '10 countries vs *India*')")
+    drops = [d for s in segs for d in s.get("props", {}).get("drops", [])]
+    if not 5 <= len(drops) <= 10:
+        errors.append(f"5 tot 10 blokken (drops) nodig (nu {len(drops)})")
+    if [d["value"] for d in drops] != sorted(d["value"] for d in drops):
+        errors.append("drops van klein naar groot: de spanning stijgt tot het laatste blok")
+    if len(segs) < 4 or sum(1 for s in segs if s.get("props", {}).get("reveal")) != 1 or not segs[-2].get("props", {}).get("reveal"):
+        errors.append("het voorlaatste segment heeft props.reveal = true, het laatste is de slotvraag")
+    words = sum(len(s.get("text", "").split()) for s in segs)
+    if not 18 <= words <= 36:
+        errors.append(f"{words} woorden; 18 tot 36 (10 tot 14 seconden)")
+    for s in segs:
+        for d in s.get("props", {}).get("drops", []):
+            if not any(norm(w).startswith(norm(d["at"])) for w in s["text"].split()):
+                errors.append(f"woord '{d['at']}' staat niet in de tekst van zijn segment")
+        if re.search(r"\d", s.get("text", "")):
+            errors.append("schrijf getallen voluit in de gesproken tekst")
+    iso = {v: k for k, v in json.loads((root / "data/iso3to2.json").read_text()).items()}
+    src = root / f"data/worldbank/{ep.get('indicator')}.csv"
+    if not src.exists():
+        errors.append(f"onbekende indicator '{ep.get('indicator')}'")
+    else:
+        real = {r["iso3"]: float(r["value"]) for r in csv.DictReader(src.open()) if r["year"] == str(ep.get("year")) and r["value"]}
+        for d in [hero, *drops]:
+            if d.get("flag") not in FLAGS:
+                errors.append(f"onbekende vlag '{d.get('flag')}'")
+            v = real.get(iso.get(d.get("flag"), ""), 0) / 1e6
+            if abs(v - d.get("value", 0)) > max(0.06, v * 0.001):
+                errors.append(f"{d.get('label')}: {d.get('value')} klopt niet met de data ({v:.1f} miljoen)")
+    total = sum(d["value"] for d in drops)
+    if not 0.9 * hero.get("value", 1) <= total < 0.995 * hero.get("value", 1):
+        errors.append(f"de stapel is {total / hero.get('value', 1):.1%} van de toren; mik op 90 tot 99% (net niet, dat is de spanning)")
+    if errors:
+        sys.exit("FOUT:\n- " + "\n- ".join(errors))
+    print(f"OK (3D): {len(drops)} blokken, stapel {total / hero['value']:.1%} van {hero['label']}, {words} woorden")
     sys.exit(0)
 
 for key in ("id", "title", "source", "segments", "hashtags", "format"):

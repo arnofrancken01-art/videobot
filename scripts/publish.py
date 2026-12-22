@@ -143,6 +143,18 @@ def add_subtitles(token, vid, name, ep):
         raise RuntimeError(r.text[:200])
 
 
+def set_thumbnail(token, vid, name, ep):
+    """Eigen thumbnail voor een lange video. Lukt alleen als het kanaal geverifieerd is (telefoonnummer op youtube.com/verify)."""
+    if not ep.get("long"):
+        return
+    img = subprocess.run(["git", "show", f"origin/renders:renders/{name}.thumb.jpg"], check=True, capture_output=True, cwd=ROOT).stdout
+    r = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                      headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"}, data=img, timeout=60)
+    if r.status_code != 200:
+        telegram.send(f"De thumbnail van {ep['title']} kon niet op YouTube gezet worden. Is je kanaal geverifieerd? Dat doe je op https://www.youtube.com/verify")
+        raise RuntimeError(r.text[:200])
+
+
 def series_of(ep):
     """Afspeellijst waar de video in hoort: wie er één bekijkt, krijgt de volgende van dezelfde reeks."""
     title = ep["title"].lower()
@@ -220,7 +232,7 @@ def youtube(name, ep, privacy="private"):  # privé: Arno kijkt na en zet zelf o
     if up.status_code not in (200, 201):
         raise RuntimeError(f"YouTube upload: {up.text[:300]}")
     vid = up.json()["id"]
-    for extra in (add_subtitles, add_to_playlist):  # extraatjes: een fout hier mag de upload nooit breken
+    for extra in (add_subtitles, add_to_playlist, set_thumbnail):  # extraatjes: een fout hier mag de upload nooit breken
         try:
             extra(token, vid, name, ep)
         except Exception as e:  # noqa: BLE001
@@ -250,7 +262,10 @@ def main():
                 posts[platform] = {**fn(name, ep), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
                 if platform == "youtube":
                     vid = posts[platform]["id"]
-                    telegram.send(f"<b>Staat (privé) op YouTube:</b> {ep['title']}\n{posts[platform]['url']}\n\nBekijk en zet openbaar in YouTube Studio: https://studio.youtube.com/video/{vid}/edit")
+                    # Short die reclame maakt voor een lange video: de API kan "Gerelateerde video" niet invullen, Arno wel.
+                    long_post = queue.get(ep.get("related", ""), {}).get("posts", {}).get("youtube")
+                    extra = f"\n\n<b>Kies daar ook bij \"Gerelateerde video\":</b> {json.loads(ep_path(ep['related']).read_text())['title']}\n{long_post['url']}" if long_post else ""
+                    telegram.send(f"<b>Staat (privé) op YouTube:</b> {ep['title']}\n{posts[platform]['url']}\n\nBekijk en zet openbaar in YouTube Studio: https://studio.youtube.com/video/{vid}/edit{extra}")
                 else:
                     telegram.send(f"Gepost op {platform}: {posts[platform]['url']}")
             except Exception as e:  # één platform mag de andere niet blokkeren

@@ -4,22 +4,26 @@
 set -euo pipefail
 file="$1"; name=$(basename "$file" .json)
 echo "::group::$name"
-REQUIRE_EXACT_TIMING=${REQUIRE_EXACT_TIMING-1} python scripts/tts.py "$file"
-python scripts/align.py
-python scripts/fetch_images.py  # foto's voor scene photo + controle van de weetjes op Wikipedia
+if [ -z "${SKIP_VOICE:-}" ]; then  # hero.yml maakte stem en timing al in een vorige stap
+  REQUIRE_EXACT_TIMING=${REQUIRE_EXACT_TIMING-1} python scripts/tts.py "$file"
+  python scripts/align.py
+  python scripts/fetch_images.py  # foto's voor scene photo + controle van de weetjes op Wikipedia
+fi
 if [[ "$file" == long/* ]]; then
   # lange video (16:9): sterker samengedrukt zodat het bestand onder de 100 MB van GitHub blijft
   npx remotion render src/index.ts Short out/video.mp4 --concurrency=4 --crf=28
+  npx remotion still src/index.ts Thumb "/tmp/$name.thumb.jpg" --image-format=jpeg --jpeg-quality=92
 else
   npx remotion render src/index.ts Short out/video.mp4 --concurrency=2
 fi
 cp out/video.mp4 "/tmp/$name.mp4" && cp src/timeline.json "/tmp/$name.timeline.json"
-if [ -n "${NO_SEND:-}" ]; then cp "/tmp/$name.mp4" "out/$name.mp4"; cp "/tmp/$name.timeline.json" "out/$name.timeline.json"; echo "::endgroup::"; exit 0; fi  # lab: niet bewaren of versturen
+if [ -n "${NO_SEND:-}" ]; then cp "/tmp/$name.mp4" "out/$name.mp4"; cp "/tmp/$name.timeline.json" "out/$name.timeline.json"; [ ! -f "/tmp/$name.thumb.jpg" ] || cp "/tmp/$name.thumb.jpg" out/; echo "::endgroup::"; exit 0; fi  # lab: niet bewaren of versturen
 here=$(git rev-parse HEAD)
 git fetch -q origin renders:refs/remotes/origin/renders || true
 git checkout -q -f -B renders origin/renders || git checkout -q -f --orphan renders
 git rm -rfq --cached . >/dev/null 2>&1 || true
 mkdir -p renders && cp "/tmp/$name.mp4" "/tmp/$name.timeline.json" renders/
+[ ! -f "/tmp/$name.thumb.jpg" ] || cp "/tmp/$name.thumb.jpg" renders/
 git add renders && git commit -qm "Render $name"
 for i in 1 2 3; do git push -q origin renders && break || { sleep 5; git pull -q --rebase origin renders || true; }; done
 git checkout -q -f "$here"

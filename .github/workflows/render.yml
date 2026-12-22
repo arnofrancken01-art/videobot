@@ -40,6 +40,10 @@ jobs:
             git cat-file -e "$before" 2>/dev/null || before=HEAD~1
             files=$(git diff --name-only --diff-filter=AM "$before" HEAD -- 'episodes/*.json' 'long/*.json' | sort | tr '\n' ' ')
           fi
+          # 3D-video's (format stack3d) maakt hero.yml, met Blender op veel servers tegelijk.
+          keep=""
+          for f in $files; do grep -q '"format": *"stack3d"' "$f" || keep="$keep $f"; done
+          files="$keep"
           echo "files=$files" >> "$GITHUB_OUTPUT"
           echo "Te maken: $files"
       - uses: actions/setup-node@v4

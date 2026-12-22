@@ -109,7 +109,7 @@ const MapBackdrop: React.FC<{ cast: Cast[] }> = ({ cast }) => {
   );
 };
 
-const Ball: React.FC<{
+export const Ball: React.FC<{
   c: Cast; x: number; y: number; d: number; face: number; talking: number; bump: number; lean: number;
   mood: string; moodP: number; prevMood: string; look: number; blink: boolean; shake: number; hop: number; dim: number; tag: number;
 }> = ({ c, x, y, d, face, talking, bump, lean, mood, moodP, prevMood, look, blink, shake, hop, dim, tag }) => {

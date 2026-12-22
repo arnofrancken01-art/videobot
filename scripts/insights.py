@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 s = json.loads((ROOT / "state/stats.json").read_text())
 eps = {}
-for p in list((ROOT / "episodes").glob("ep*.json")):
+for p in list((ROOT / "episodes").glob("*.json")):
     try:
         e = json.loads(p.read_text()); eps[e["id"]] = e
     except Exception:  # noqa: BLE001

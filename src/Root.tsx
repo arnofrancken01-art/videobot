@@ -1,11 +1,15 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
+import { Thumb } from "./Thumb";
 import { Video } from "./Video";
+import { Stack3D } from "./Stack3D";
 import timeline from "./timeline.json";
 
 export const Root: React.FC = () => (
+  <>
+  <Still id="Thumb" component={Thumb} width={1280} height={720} />
   <Composition
     id="Short"
-    component={Video}
+    component={(timeline as { format?: string }).format === "stack3d" ? Stack3D : Video}
     durationInFrames={timeline.durationInFrames}
     fps={timeline.fps}
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -13,4 +17,5 @@ export const Root: React.FC = () => (
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     height={(timeline as any).long ? 1080 : 1920}
   />
+  </>
 );

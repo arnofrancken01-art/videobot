@@ -38,7 +38,7 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 | slot | waarom dit uur | wat erin hoort |
 |---|---|---|
 | `"07:30"` | 12:00 in India, 11:30 Pakistan, 13:30 Indonesië: middagpauze in Zuid-Azië | een **`facts`-video** met echte foto's over **één land: India of Indonesia** om de beurt (stand 2026-12-03: India 1.018 en Indonesia 1.027 views, Pakistan 667/243, Bangladesh 487, Brazil 91). Headline = het eerste weetje. |
-| `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | **altijd India vs een bekend land als `quiz`** ("India 🇮🇳 vs Japan 🇯🇵: who wins?"): ons betrouwbaarste format (1.000 tot 1.700 views, de meeste blijvers en reacties). Kies telkens een andere rivaal (Japan, China, USA, UK, Germany, Russia, Brazil...). |
+| `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | **om de andere dag een 3D-hero (`stack3d`, zie "3D-hero")**, op de andere dagen India vs een bekend land als `quiz` ("India 🇮🇳 vs Japan 🇯🇵: who wins?"): ons betrouwbaarste format (1.000 tot 1.700 views, de meeste blijvers en reacties). Kies telkens een andere rivaal (Japan, China, USA, UK, Germany, Russia, Brazil...). |
 | `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | **altijd een `chat`-video** (landen als personages, zie "Landen als personages"; Arno 2026-12-06: "elke dag om 17u30"). India tegen een rivaal of twee andere trotse landen; wissel de duo's af. |
 
 - De drie afleveringen hebben drie verschillende onderwerpen, minstens twee verschillende landen in de hoofdrol (India mag om 07:30 én 14:30) en minstens twee
@@ -46,6 +46,32 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 - Elke aflevering haalt zelf de score van 28. Liever twee sterke video's dan drie met één zwakke: lukt de derde echt niet,
   schrijf dan maar twee en zeg dat.
 - Verwijder nooit een video om hem opnieuw te posten: YouTube ziet dat als spam.
+
+## 3D-hero: format `stack3d` (sinds 2026-12-22, Arno: "naar een hoger niveau, doel 1 miljoen views")
+
+Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige toren, alles op schaal, gemaakt met Blender. Het is de
+3D-versie van ons sterkste idee ("bigger than these 7 countries combined"). Voorbeeld: `episodes/h001.json`.
+- **Bestand** `episodes/hNNN.json` (eigen nummering h001, h002...; `id` gelijk). Telt als één van de drie video's van de dag, slot 14:30,
+  om de andere dag. Staat er vandaag een hero, schrijf dan geen quiz voor 14:30. Hoogstens één hero per push.
+- **De spanning is dat het nét niet lukt.** Kies 5 tot 10 landen die samen 90 tot 99% van de toren halen, van klein naar groot, met
+  het bekendste land als laatste klap. Reken met Python alle combinaties uit; validate.py controleert elk getal met `data/worldbank`.
+- **Velden**: `hero` {flag, label, value}, `indicator` en `year` (het CSV-bestand), `value` in miljoenen, `drops` [{flag, label, value, at}]
+  in `props`; `at` is het woord waarop het blok landt. `headline` max. 24 tekens met " vs " ("10 countries vs *India*").
+- **Tekst** 18 tot 36 woorden: (1) uitdaging van max. 6 woorden, (2) namen snel na elkaar, (3) het laatste land apart ("And now, all of
+  America!"), (4) `reveal`: de uitslag, (5) een vraag die terugloopt naar zin 1 ("So who could beat it?").
+- **Wissel de toren af**: India, Indonesia, Pakistan, USA, China, Nigeria, Brazil. Maatstaven waar optellen eerlijk is: bevolking,
+  oppervlakte, leger. Nooit gemiddelden of percentages stapelen. De labels tonen "M" (miljoen): voorlopig dus alleen bevolking
+  (`SP.POP.TOTL`), tot Stack3D.tsx andere eenheden kent.
+- De render is hero.yml (niet render.yml): ca. 25 minuten, daarna vanzelf in Telegram.
+- **Meet het**: na 6 hero's moet de mediaan van `stack3d` in `state/insights.md` boven die van `quiz` liggen. Zo niet: pas het idee aan
+  (andere toren, ander laatste land), en meld het in de slotzin van de run.
+
+## Shorts als trailer voor de lange video
+
+Lange video's leveren het geld op. Is er een lange video over hetzelfde land of dezelfde rivaal, zet dan in de Short het veld
+`"related": "lvNNN"`. Arno krijgt dan in Telegram de link om die video in Studio bij "Gerelateerde video" te kiezen (kijkers zien hem
+als knop in de Short). In de week van een nieuwe lange video verwijzen minstens 3 Shorts ernaar. Zeg in de Short zelf nooit
+"watch the full video": dat is het sein om weg te vegen.
 
 ## Wat de cijfers zeggen (stand 2026-11-16)
 
