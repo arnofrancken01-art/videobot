@@ -1,0 +1,480 @@
+{
+ "id": "ep122",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs Japan \ud83c\uddef\ud83c\uddf5: who wins? (Part 4)",
+ "topic": "India vs Japan",
+ "headline": "India or *Japan*?",
+ "description": "India against Japan, round four: soldiers, people online and people over 65. Real World Bank data. India or Japan? Comment your flag.",
+ "tags": [
+  "india vs japan",
+  "japan vs india",
+  "india vs japan comparison",
+  "india vs japan military",
+  "india japan quiz",
+  "country comparison",
+  "geography quiz",
+  "india",
+  "japan"
+ ],
+ "source": "World Bank: armed forces personnel 2020 (India 3,068,000, Japan 261,000), internet users % of population 2024 (Japan 85.5, India 64.9), population 65+ 2025 (India 7.38% of 1,463,865,525 = 108.0M; Japan 29.99% of 123,366,734 = 37.0M), data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "japan",
+  "indiavsjapan",
+  "countrycomparison"
+ ],
+ "format": "quiz",
+ "slot": "14:30",
+ "hook_type": "question",
+ "music": 4,
+ "cover": {
+  "flags": [
+   "in",
+   "jp"
+  ],
+  "vs": true,
+  "badge": "PART 4"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs \u091c\u093e\u092a\u093e\u0928 \ud83c\uddef\ud83c\uddf5: \u0915\u094c\u0928 \u091c\u0940\u0924\u0947\u0917\u093e? (\u092d\u093e\u0917 4)",
+   "description": "\u092d\u093e\u0930\u0924 \u092f\u093e \u091c\u093e\u092a\u093e\u0928: \u0938\u0948\u0928\u093f\u0915, \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u092a\u0930 \u0932\u094b\u0917 \u0914\u0930 65 \u0938\u0947 \u090a\u092a\u0930 \u0915\u0947 \u0932\u094b\u0917\u0964 \u0905\u0938\u0932\u0940 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "quiz",
+   "text": "India or Japan. Who has more soldiers?",
+   "props": {
+    "question": "Who has more soldiers?",
+    "format": {
+     "suffix": "M",
+     "decimals": 2
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 3.07
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 0.26
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 0.05,
+   "end": 2.198,
+   "words": [
+    {
+     "word": "India",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "or",
+     "start": 0.28,
+     "end": 0.6
+    },
+    {
+     "word": "Japan.",
+     "start": 0.6,
+     "end": 0.76
+    },
+    {
+     "word": "Who",
+     "start": 1.28,
+     "end": 1.3
+    },
+    {
+     "word": "has",
+     "start": 1.3,
+     "end": 1.42
+    },
+    {
+     "word": "more",
+     "start": 1.42,
+     "end": 1.56
+    },
+    {
+     "word": "soldiers?",
+     "start": 1.56,
+     "end": 1.82
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Almost twelve times more. But round two flips it.",
+   "props": {
+    "reveal": true
+   },
+   "start": 3.858,
+   "end": 7.533,
+   "words": [
+    {
+     "word": "India.",
+     "start": 4.18,
+     "end": 4.38
+    },
+    {
+     "word": "Almost",
+     "start": 4.66,
+     "end": 4.88
+    },
+    {
+     "word": "twelve",
+     "start": 4.88,
+     "end": 5.2
+    },
+    {
+     "word": "times",
+     "start": 5.2,
+     "end": 5.42
+    },
+    {
+     "word": "more.",
+     "start": 5.42,
+     "end": 5.72
+    },
+    {
+     "word": "But",
+     "start": 6.28,
+     "end": 6.28
+    },
+    {
+     "word": "round",
+     "start": 6.28,
+     "end": 6.44
+    },
+    {
+     "word": "two",
+     "start": 6.44,
+     "end": 6.72
+    },
+    {
+     "word": "flips",
+     "start": 6.72,
+     "end": 7.16
+    },
+    {
+     "word": "it.",
+     "start": 7.16,
+     "end": 7.42
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Round two. Who has more people online, per hundred? India or Japan?",
+   "props": {
+    "question": "Online, per 100 people?",
+    "format": {
+     "decimals": 0
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 65
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 86
+     }
+    ],
+    "pause": 1.6
+   },
+   "start": 7.593,
+   "end": 11.423,
+   "words": [
+    {
+     "word": "Round",
+     "start": 7.66,
+     "end": 7.7
+    },
+    {
+     "word": "two.",
+     "start": 7.7,
+     "end": 8.02
+    },
+    {
+     "word": "Who",
+     "start": 8.52,
+     "end": 8.52
+    },
+    {
+     "word": "has",
+     "start": 8.52,
+     "end": 8.68
+    },
+    {
+     "word": "more",
+     "start": 8.68,
+     "end": 8.84
+    },
+    {
+     "word": "people",
+     "start": 8.84,
+     "end": 9.08
+    },
+    {
+     "word": "online,",
+     "start": 9.08,
+     "end": 9.32
+    },
+    {
+     "word": "per",
+     "start": 9.32,
+     "end": 9.78
+    },
+    {
+     "word": "hundred?",
+     "start": 9.78,
+     "end": 10.32
+    },
+    {
+     "word": "India",
+     "start": 10.32,
+     "end": 10.58
+    },
+    {
+     "word": "or",
+     "start": 10.58,
+     "end": 10.86
+    },
+    {
+     "word": "Japan?",
+     "start": 10.86,
+     "end": 11.04
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Japan. Eighty-six out of a hundred.",
+   "props": {
+    "reveal": true
+   },
+   "start": 13.083,
+   "end": 15.071,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 12.72,
+     "end": 13.24
+    },
+    {
+     "word": "Eighty-six",
+     "start": 13.24,
+     "end": 14.1
+    },
+    {
+     "word": "out",
+     "start": 14.1,
+     "end": 14.48
+    },
+    {
+     "word": "of",
+     "start": 14.48,
+     "end": 14.58
+    },
+    {
+     "word": "a",
+     "start": 14.58,
+     "end": 14.87
+    },
+    {
+     "word": "hundred.",
+     "start": 14.87,
+     "end": 15.16
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "Final round. Who has more people over sixty-five? India or Japan?",
+   "props": {
+    "question": "More people over 65?",
+    "format": {
+     "suffix": "M",
+     "decimals": 0
+    },
+    "options": [
+     {
+      "label": "India",
+      "flag": "in",
+      "value": 108
+     },
+     {
+      "label": "Japan",
+      "flag": "jp",
+      "value": 37
+     }
+    ],
+    "pause": 1.8
+   },
+   "start": 15.131,
+   "end": 18.706,
+   "words": [
+    {
+     "word": "Final",
+     "start": 15.16,
+     "end": 15.24
+    },
+    {
+     "word": "round.",
+     "start": 15.24,
+     "end": 15.48
+    },
+    {
+     "word": "Who",
+     "start": 15.98,
+     "end": 16.0
+    },
+    {
+     "word": "has",
+     "start": 16.0,
+     "end": 16.12
+    },
+    {
+     "word": "more",
+     "start": 16.12,
+     "end": 16.28
+    },
+    {
+     "word": "people",
+     "start": 16.28,
+     "end": 16.48
+    },
+    {
+     "word": "over",
+     "start": 16.48,
+     "end": 16.7
+    },
+    {
+     "word": "sixty-five?",
+     "start": 16.7,
+     "end": 17.6
+    },
+    {
+     "word": "India",
+     "start": 17.6,
+     "end": 17.74
+    },
+    {
+     "word": "or",
+     "start": 17.74,
+     "end": 18.1
+    },
+    {
+     "word": "Japan?",
+     "start": 18.1,
+     "end": 18.26
+    }
+   ]
+  },
+  {
+   "scene": "quiz",
+   "text": "India. Almost three times more. Bet you guessed Japan.",
+   "props": {
+    "reveal": true
+   },
+   "start": 20.566,
+   "end": 23.802,
+   "words": [
+    {
+     "word": "India.",
+     "start": 20.32,
+     "end": 20.84
+    },
+    {
+     "word": "Almost",
+     "start": 21.22,
+     "end": 21.54
+    },
+    {
+     "word": "three",
+     "start": 21.54,
+     "end": 21.78
+    },
+    {
+     "word": "times",
+     "start": 21.78,
+     "end": 22.02
+    },
+    {
+     "word": "more.",
+     "start": 22.02,
+     "end": 22.32
+    },
+    {
+     "word": "Bet",
+     "start": 22.32,
+     "end": 22.8
+    },
+    {
+     "word": "you",
+     "start": 22.8,
+     "end": 22.96
+    },
+    {
+     "word": "guessed",
+     "start": 22.96,
+     "end": 23.1
+    },
+    {
+     "word": "Japan.",
+     "start": 23.1,
+     "end": 23.36
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "India or Japan? Comment your flag.",
+   "props": {},
+   "start": 23.861,
+   "end": 25.986,
+   "words": [
+    {
+     "word": "India",
+     "start": 23.86,
+     "end": 24.06
+    },
+    {
+     "word": "or",
+     "start": 24.06,
+     "end": 24.5
+    },
+    {
+     "word": "Japan?",
+     "start": 24.5,
+     "end": 24.82
+    },
+    {
+     "word": "Comment",
+     "start": 25.36,
+     "end": 25.36
+    },
+    {
+     "word": "your",
+     "start": 25.36,
+     "end": 25.56
+    },
+    {
+     "word": "flag.",
+     "start": 25.56,
+     "end": 25.76
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 800,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
