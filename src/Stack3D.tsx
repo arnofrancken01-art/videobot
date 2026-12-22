@@ -62,7 +62,9 @@ export const Stack3D: React.FC = () => {
   const gap = tl.hero.value - layout.drops.reduce((n, d) => n + d.value, 0);
   const close = !!topPt && Math.abs(topPt[1] - hy) < 150; // tags naast elkaar: namen weg, anders overlappen ze
   const gapIn = spring({ frame: f - Math.round((layout.reveal + 1.55) * fps), fps, config: { damping: 11, stiffness: 190 } });
-  const big = interpolate(t, [0.8, 1.15], [1, 0], clamp) + interpolate(t, [END - 0.35, END - 0.1], [0, 1], clamp);
+  const apart = topPt ? Math.max(0, 400 - (topPt[0] - hx)) / 2 : 0; // in het totaalbeeld staan de torens dicht bij elkaar
+  const t1 = layout.drops[0].t;
+  const big = interpolate(t, [t1 - 0.8, t1 - 0.45], [1, 0], clamp) + interpolate(t, [END - 0.35, END - 0.1], [0, 1], clamp);
 
   return (
     <AbsoluteFill style={{ fontFamily: theme.font, background: "#5AA9F0" }}>
@@ -78,7 +80,7 @@ export const Stack3D: React.FC = () => {
         const pop = spring({ frame: f - Math.round(d.t * fps), fps, config: { damping: 10, stiffness: 260, mass: 0.5 } });
         const size = fresh ? 92 : Math.min(54, h * 0.62);
         const y = (b[0][1] + b[1][1]) / 2;
-        if (size < 22 || y < 330 || y > 1560) return null;
+        if (size < 22 || y < 330 || y > 1560 || (talking && !fresh && y > 1270 && y < 1470)) return null; // niet door de ondertitel heen
         return (
           <div key={d.flag} style={{ position: "absolute", left: b[0][0], top: y, transform: `translate(-50%, -50%) scale(${fresh ? 1.5 - 0.5 * pop : 1})`, color: "#FFF", fontSize: size, fontWeight: 900, letterSpacing: -1.5, whiteSpace: "nowrap", textShadow: shadow(size / 13), zIndex: fresh ? 3 : 1 }}>
             {d.label.toUpperCase()}
@@ -94,8 +96,8 @@ export const Stack3D: React.FC = () => {
         </>
       )}
 
-      {t > 1.0 && !ending && <Tag x={Math.max(250, Math.min(420, hx))} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
-      {active && topPt && gapIn <= 0.01 && <Tag x={topPt[0]} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
+      {t > t1 - 0.4 && !ending && <Tag x={Math.max(265, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
+      {active && topPt && gapIn <= 0.01 && <Tag x={topPt[0] + apart} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
 
       {/* Kop: vult het openingsbeeld en blijft daarna klein bovenaan staan */}
       <div style={{ position: "absolute", top: interpolate(big, [0, 1], [150, 170]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: -4, lineHeight: 0.98, fontSize: interpolate(big, [0, 1], [70, 142]), textShadow: shadow(interpolate(big, [0, 1], [6, 11])), textTransform: "uppercase", whiteSpace: "pre-line" }}>
@@ -110,7 +112,7 @@ export const Stack3D: React.FC = () => {
       <Audio src={staticFile("voice.wav")} />
       <Audio src={staticFile(`music/${tl.music}.mp3`)} volume={(fr) => 0.2 * Math.min(1, (fr + 3) / 6)} />
       <Sequence durationInFrames={60}><Audio src={staticFile("sfx/boom.wav")} volume={0.5} /></Sequence>
-      <Sequence from={Math.round(0.75 * fps)} durationInFrames={60}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.55} /></Sequence>
+      <Sequence from={Math.max(0, Math.round((t1 - 0.85) * fps))} durationInFrames={60}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.55} /></Sequence>
       {layout.drops.map((d, i) => (
         <Sequence key={d.flag} from={Math.round(d.t * fps)} durationInFrames={60}>
           <Audio src={staticFile(d.value > 100 ? "sfx/boom.wav" : "sfx/pop.wav")} volume={d.value > 300 ? 1 : 0.45 + i * 0.04} />

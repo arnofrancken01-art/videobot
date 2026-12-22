@@ -41,6 +41,7 @@ for d in drops:
     d["z"], d["h"] = z, d["value"] * UNIT
     z += d["h"]
 STACK = z
+T1 = drops[0]["t"]                # tot vlak voor het eerste blok blijft het openingsbeeld staan: nooit een leeg moment
 END = N / FPS
 
 # ---------- wiskunde voor de beweging ----------
@@ -63,7 +64,7 @@ def block(d, t):
 def drift(i, d, t):
     """Openingsbeeld: de blokken zweven verkleind naast de toren. Ze schieten weg en vallen daarna een voor een.
     Op het einde springt de stapel terug in deze stand, zodat de lus naadloos is. Geeft (positie, schaal, draai, aandeel)."""
-    gone = smooth((t - 0.75) / 0.4)
+    gone = smooth((t - T1 + 0.85) / 0.45)
     back = smooth((t - END + 0.6) / 0.5)
     k = back if t > END / 2 else 1.0
     base = 1.3 + sum(q["h"] * 0.6 + 1.0 for q in drops[:i])
@@ -82,7 +83,7 @@ def camera(t):
     wide = (Vector((4.5, -47, 9.0)), Vector((0, 0, 14.2)))
     top = stack_top(t)
     near = (Vector((mix(7.0, 3.0, top / TOP), -21 - 0.30 * top, top + 4.2)), Vector((0.7, 0, top + 0.6)))
-    k_in = smooth((t - 0.55) / 0.8)
+    k_in = smooth((t - T1 + 0.85) / 0.75)
     k_out = smooth((t - reveal + 0.1) / 0.9)
     k = k_in * (1 - k_out)
     pos, look = wide[0].lerp(near[0], k), wide[1].lerp(near[1], k)
@@ -279,7 +280,7 @@ def pose(f):
     t = f / FPS
     for i, d in enumerate(drops):
         s, o = block(d, t), d["ob"]
-        o.hide_render = s is None and t > 1.2
+        o.hide_render = s is None and t > T1 - 0.35
         if s:
             o.location = (X, 0, s[0])
             o.scale = (1 + (1 - s[1]) * 0.35, 1 + (1 - s[1]) * 0.35, s[1])

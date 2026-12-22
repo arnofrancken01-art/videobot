@@ -139,7 +139,7 @@ jobs:
       - name: Test bewaren op branch herotest
         if: github.ref_name != 'main'
         run: |
-          mkdir /tmp/t && cp out/*.mp4 /tmp/t/ && cd /tmp/t && rm -f video.mp4
+          mkdir /tmp/t && cp out/*.mp4 /tmp/t/ && cd /tmp/t && rm -f video.mp4 && cp "$GITHUB_WORKSPACE"/out/*.json . 
           git init -q -b herotest && git add . 
           git -c user.name=videobot -c user.email=videobot@users.noreply.github.com commit -qm "Test 3D-hero"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" herotest
