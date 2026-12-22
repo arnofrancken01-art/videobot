@@ -1,0 +1,650 @@
+{
+ "id": "h002",
+ "format": "story3d",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "title": "Malaysia \ud83c\uddf2\ud83c\uddfe kicked Singapore \ud83c\uddf8\ud83c\uddec out. Big mistake?",
+ "headline": "Kicked out of *Malaysia*",
+ "topic": "How Singapore got rich",
+ "description": "In 1965 Malaysia's parliament voted 126 to 0 to remove Singapore. Its leader cried on television. Sixty years later the roles are reversed. Was it a mistake?",
+ "tags": [
+  "singapore history",
+  "singapore malaysia",
+  "why is singapore rich",
+  "lee kuan yew",
+  "country story",
+  "countryballs",
+  "3d animation"
+ ],
+ "hashtags": [
+  "singapore",
+  "malaysia",
+  "history"
+ ],
+ "source": "National Library Board Singapore (separation, 9 August 1965), World Bank GDP per person 2025 (NY.GDP.PCAP.CD)",
+ "sources": [
+  "126-0 en tranen op tv: https://eresources.nlb.gov.sg/infopedia/articles/SIP_2020-08-03_151233.html",
+  "geen grondstoffen, belastingvrij voor investeerders: https://en.wikipedia.org/wiki/History_of_the_Republic_of_Singapore",
+  "98.814 tegen 13.139 dollar: data/worldbank/NY.GDP.PCAP.CD.csv, 2025"
+ ],
+ "music": "scheming-weasel-faster",
+ "gap": 0.08,
+ "cast": [
+  {
+   "id": "my",
+   "flag": "my",
+   "name": "Malaysia",
+   "voice": "Ryan",
+   "size": 2.2,
+   "at": -4.9
+  },
+  {
+   "id": "sg",
+   "flag": "sg",
+   "name": "Singapore",
+   "voice": "Aiden+5",
+   "size": 1.15,
+   "at": -1.0
+  }
+ ],
+ "segments": [
+  {
+   "text": "Get out!",
+   "props": {
+    "who": "my",
+    "shot": "duo",
+    "mood": {
+     "my": "angry",
+     "sg": "shocked"
+    },
+    "do": [
+     {
+      "act": "kick",
+      "who": "my",
+      "target": "sg",
+      "to": 6.2,
+      "at": "out"
+     }
+    ]
+   },
+   "start": 0.05,
+   "end": 0.637,
+   "words": [
+    {
+     "word": "Get",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "out!",
+     "start": 0.18,
+     "end": 0.4
+    }
+   ]
+  },
+  {
+   "text": "In nineteen sixty-five, Malaysia kicked Singapore out. A hundred and twenty-six votes to zero.",
+   "props": {
+    "shot": "follow:sg",
+    "mood": {
+     "my": "smug",
+     "sg": "shocked"
+    },
+    "big": "126 *to 0*",
+    "at": "hundred"
+   },
+   "start": 0.717,
+   "end": 5.332,
+   "words": [
+    {
+     "word": "In",
+     "start": 0.7,
+     "end": 0.78
+    },
+    {
+     "word": "nineteen",
+     "start": 0.78,
+     "end": 1.43
+    },
+    {
+     "word": "sixty-five,",
+     "start": 1.43,
+     "end": 2.08
+    },
+    {
+     "word": "Malaysia",
+     "start": 2.08,
+     "end": 2.2
+    },
+    {
+     "word": "kicked",
+     "start": 2.2,
+     "end": 2.66
+    },
+    {
+     "word": "Singapore",
+     "start": 2.66,
+     "end": 2.9
+    },
+    {
+     "word": "out.",
+     "start": 2.9,
+     "end": 3.36
+    },
+    {
+     "word": "A",
+     "start": 3.36,
+     "end": 3.515
+    },
+    {
+     "word": "hundred",
+     "start": 3.515,
+     "end": 3.67
+    },
+    {
+     "word": "and",
+     "start": 3.67,
+     "end": 3.825
+    },
+    {
+     "word": "twenty-six",
+     "start": 3.825,
+     "end": 3.98
+    },
+    {
+     "word": "votes",
+     "start": 3.98,
+     "end": 4.7
+    },
+    {
+     "word": "to",
+     "start": 4.7,
+     "end": 4.92
+    },
+    {
+     "word": "zero.",
+     "start": 4.92,
+     "end": 5.14
+    }
+   ]
+  },
+  {
+   "text": "His leader cried on television.",
+   "props": {
+    "shot": "tv:sg",
+    "mood": {
+     "sg": "sad"
+    },
+    "do": [
+     {
+      "act": "tv",
+      "who": "sg"
+     },
+     {
+      "act": "cry",
+      "who": "sg"
+     }
+    ]
+   },
+   "start": 5.412,
+   "end": 6.943,
+   "words": [
+    {
+     "word": "His",
+     "start": 5.46,
+     "end": 5.48
+    },
+    {
+     "word": "leader",
+     "start": 5.48,
+     "end": 5.7
+    },
+    {
+     "word": "cried",
+     "start": 5.7,
+     "end": 5.98
+    },
+    {
+     "word": "on",
+     "start": 5.98,
+     "end": 6.26
+    },
+    {
+     "word": "television.",
+     "start": 6.26,
+     "end": 6.62
+    }
+   ]
+  },
+  {
+   "text": "I'm tiny. I have nothing!",
+   "props": {
+    "who": "sg",
+    "shot": "island",
+    "mood": {
+     "sg": "sad"
+    },
+    "do": [
+     {
+      "act": "cry",
+      "who": "sg"
+     }
+    ]
+   },
+   "start": 7.023,
+   "end": 9.229,
+   "words": [
+    {
+     "word": "I'm",
+     "start": 7.04,
+     "end": 7.22
+    },
+    {
+     "word": "tiny.",
+     "start": 7.22,
+     "end": 7.42
+    },
+    {
+     "word": "I",
+     "start": 8.24,
+     "end": 8.34
+    },
+    {
+     "word": "have",
+     "start": 8.34,
+     "end": 8.5
+    },
+    {
+     "word": "nothing!",
+     "start": 8.5,
+     "end": 8.74
+    }
+   ]
+  },
+  {
+   "text": "No resources. Almost no land.",
+   "props": {
+    "shot": "close:sg",
+    "mood": {
+     "sg": "shocked"
+    }
+   },
+   "start": 9.309,
+   "end": 11.266,
+   "words": [
+    {
+     "word": "No",
+     "start": 9.34,
+     "end": 9.44
+    },
+    {
+     "word": "resources.",
+     "start": 9.44,
+     "end": 9.78
+    },
+    {
+     "word": "Almost",
+     "start": 10.38,
+     "end": 10.52
+    },
+    {
+     "word": "no",
+     "start": 10.52,
+     "end": 10.74
+    },
+    {
+     "word": "land.",
+     "start": 10.74,
+     "end": 11.0
+    }
+   ]
+  },
+  {
+   "text": "So he made the world an offer.",
+   "props": {
+    "shot": "follow:sg",
+    "mood": {
+     "sg": "smug"
+    }
+   },
+   "start": 11.346,
+   "end": 12.479,
+   "words": [
+    {
+     "word": "So",
+     "start": 11.38,
+     "end": 11.44
+    },
+    {
+     "word": "he",
+     "start": 11.44,
+     "end": 11.52
+    },
+    {
+     "word": "made",
+     "start": 11.52,
+     "end": 11.64
+    },
+    {
+     "word": "the",
+     "start": 11.64,
+     "end": 11.78
+    },
+    {
+     "word": "world",
+     "start": 11.78,
+     "end": 11.94
+    },
+    {
+     "word": "an",
+     "start": 11.94,
+     "end": 12.1
+    },
+    {
+     "word": "offer.",
+     "start": 12.1,
+     "end": 12.3
+    }
+   ]
+  },
+  {
+   "text": "Build here! No taxes for years!",
+   "props": {
+    "who": "sg",
+    "shot": "island",
+    "mood": {
+     "sg": "happy"
+    },
+    "big": "*0%* tax",
+    "at": "taxes"
+   },
+   "start": 12.559,
+   "end": 14.271,
+   "words": [
+    {
+     "word": "Build",
+     "start": 12.64,
+     "end": 12.66
+    },
+    {
+     "word": "here!",
+     "start": 12.66,
+     "end": 12.86
+    },
+    {
+     "word": "No",
+     "start": 13.24,
+     "end": 13.34
+    },
+    {
+     "word": "taxes",
+     "start": 13.34,
+     "end": 13.56
+    },
+    {
+     "word": "for",
+     "start": 13.56,
+     "end": 13.82
+    },
+    {
+     "word": "years!",
+     "start": 13.82,
+     "end": 13.98
+    }
+   ]
+  },
+  {
+   "text": "First came the factories. Then the ships. Then the skyscrapers.",
+   "props": {
+    "shot": "city",
+    "mood": {
+     "sg": "happy"
+    },
+    "do": [
+     {
+      "act": "factories",
+      "at": "factories"
+     },
+     {
+      "act": "ships",
+      "at": "ships"
+     },
+     {
+      "act": "towers",
+      "at": "skyscrapers"
+     }
+    ]
+   },
+   "start": 14.351,
+   "end": 17.268,
+   "words": [
+    {
+     "word": "First",
+     "start": 14.48,
+     "end": 14.48
+    },
+    {
+     "word": "came",
+     "start": 14.48,
+     "end": 14.7
+    },
+    {
+     "word": "the",
+     "start": 14.7,
+     "end": 14.84
+    },
+    {
+     "word": "factories.",
+     "start": 14.84,
+     "end": 15.04
+    },
+    {
+     "word": "Then",
+     "start": 15.62,
+     "end": 15.64
+    },
+    {
+     "word": "the",
+     "start": 15.64,
+     "end": 15.78
+    },
+    {
+     "word": "ships.",
+     "start": 15.78,
+     "end": 15.92
+    },
+    {
+     "word": "Then",
+     "start": 16.34,
+     "end": 16.42
+    },
+    {
+     "word": "the",
+     "start": 16.42,
+     "end": 16.54
+    },
+    {
+     "word": "skyscrapers.",
+     "start": 16.54,
+     "end": 17.1
+    }
+   ]
+  },
+  {
+   "text": "Today, Singapore makes over seven times as much per person as Malaysia.",
+   "props": {
+    "shot": "wide",
+    "place": {
+     "my": -1.2
+    },
+    "mood": {
+     "my": "shocked",
+     "sg": "smug"
+    },
+    "do": [
+     {
+      "act": "shades",
+      "who": "sg"
+     },
+     {
+      "act": "coins",
+      "at": "seven",
+      "stacks": [
+       {
+        "who": "sg",
+        "value": 98814
+       },
+       {
+        "who": "my",
+        "value": 13139
+       }
+      ]
+     }
+    ]
+   },
+   "start": 17.348,
+   "end": 21.544,
+   "words": [
+    {
+     "word": "Today,",
+     "start": 17.38,
+     "end": 17.54
+    },
+    {
+     "word": "Singapore",
+     "start": 17.72,
+     "end": 17.98
+    },
+    {
+     "word": "makes",
+     "start": 17.98,
+     "end": 18.4
+    },
+    {
+     "word": "over",
+     "start": 18.4,
+     "end": 18.72
+    },
+    {
+     "word": "seven",
+     "start": 18.72,
+     "end": 19.28
+    },
+    {
+     "word": "times",
+     "start": 19.28,
+     "end": 19.66
+    },
+    {
+     "word": "as",
+     "start": 19.66,
+     "end": 19.94
+    },
+    {
+     "word": "much",
+     "start": 19.94,
+     "end": 20.14
+    },
+    {
+     "word": "per",
+     "start": 20.14,
+     "end": 20.34
+    },
+    {
+     "word": "person",
+     "start": 20.34,
+     "end": 20.7
+    },
+    {
+     "word": "as",
+     "start": 20.7,
+     "end": 20.86
+    },
+    {
+     "word": "Malaysia.",
+     "start": 20.86,
+     "end": 21.14
+    }
+   ]
+  },
+  {
+   "text": "So, wanna come back?",
+   "props": {
+    "who": "my",
+    "shot": "meet",
+    "mood": {
+     "my": "happy",
+     "sg": "smug"
+    },
+    "do": [
+     {
+      "act": "go",
+      "who": "my",
+      "to": 2.6,
+      "dur": 0.4
+     }
+    ]
+   },
+   "start": 21.624,
+   "end": 23.127,
+   "words": [
+    {
+     "word": "So,",
+     "start": 21.66,
+     "end": 21.88
+    },
+    {
+     "word": "wanna",
+     "start": 21.88,
+     "end": 22.48
+    },
+    {
+     "word": "come",
+     "start": 22.48,
+     "end": 22.62
+    },
+    {
+     "word": "back?",
+     "start": 22.62,
+     "end": 22.86
+    }
+   ]
+  },
+  {
+   "text": "Get out!",
+   "props": {
+    "who": "sg",
+    "shot": "meet",
+    "mood": {
+     "sg": "angry",
+     "my": "shocked"
+    },
+    "do": [
+     {
+      "act": "launch",
+      "who": "sg",
+      "target": "my",
+      "at": "out"
+     }
+    ]
+   },
+   "start": 23.207,
+   "end": 23.653,
+   "words": [
+    {
+     "word": "Get",
+     "start": 23.26,
+     "end": 23.3
+    },
+    {
+     "word": "out!",
+     "start": 23.3,
+     "end": 23.5
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 730,
+ "fps": 30,
+ "aligned": true
+}
