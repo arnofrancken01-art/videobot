@@ -1,0 +1,39 @@
+name: Stemtest (Qwen3-TTS, post niets)
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/voicetest.yml", "scripts/tts.py"]
+  workflow_dispatch:
+
+jobs:
+  stem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        speaker: [Ryan, Aiden]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install qwen-tts soundfile faster-whisper==1.1.1
+      - name: Inspreken
+        env:
+          VOICE_ENGINE: qwen
+          QWEN_SPEAKER: ${{ matrix.speaker }}
+        run: |
+          start=$(date +%s)
+          python scripts/tts.py episodes/h001.json
+          python scripts/align.py
+          echo "$(( $(date +%s) - start )) s"
+          mkdir -p /tmp/t && cp public/voice.wav "/tmp/t/${{ matrix.speaker }}.wav" && cp src/timeline.json "/tmp/t/${{ matrix.speaker }}.json"
+          cd /tmp/t && git init -q -b "voicetest-${{ matrix.speaker }}" && git add .
+          git -c user.name=videobot -c user.email=videobot@users.noreply.github.com commit -qm "Stemtest"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "voicetest-${{ matrix.speaker }}"
