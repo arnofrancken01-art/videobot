@@ -1,0 +1,157 @@
+name: 3D-hero renderen (Blender)
+
+# Format stack3d. Drie stappen: stem en timing, dan de 3D-beelden op 12 servers tegelijk (Blender op de CPU,
+# ca. 10 s per beeld), dan de montage in Remotion. Op main gaat de video naar Telegram; op een andere branch is het een test
+# en komt de video op de branch `herotest`.
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["episodes/*.json", "scripts/blender_stack.py", "src/Stack3D.tsx", ".github/workflows/hero.yml"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Pad naar het episode-bestand"
+        default: "episodes/h001.json"
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      file: ${{ steps.ep.outputs.file }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - name: Welke aflevering?
+        id: ep
+        run: |
+          if [ -n "${{ inputs.episode }}" ]; then files="${{ inputs.episode }}"
+          elif [ "$GITHUB_REF_NAME" != main ]; then files=$(grep -l '"format": *"stack3d"' episodes/*.json | tail -1)
+          else
+            before="${{ github.event.before }}"
+            git cat-file -e "$before" 2>/dev/null || before=HEAD~1
+            files=$(git diff --name-only --diff-filter=AM "$before" HEAD -- 'episodes/*.json')
+          fi
+          file=""
+          for f in $files; do if grep -q '"format": *"stack3d"' "$f"; then file="$f"; fi; done
+          echo "file=$file" >> "$GITHUB_OUTPUT"; echo "3D-aflevering: ${file:-geen}"
+      - if: steps.ep.outputs.file
+        run: python3 scripts/validate.py "${{ steps.ep.outputs.file }}"
+      - if: steps.ep.outputs.file
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - if: steps.ep.outputs.file
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+      - if: steps.ep.outputs.file
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chatterbox-v1
+      - name: Stem en timing
+        if: steps.ep.outputs.file
+        env:
+          VOICE_ENGINE: chatterbox
+        run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install numpy setuptools wheel cython
+          pip install --no-build-isolation pkuseg==0.0.25 || pip install pkuseg
+          pip install -r requirements.txt chatterbox-tts faster-whisper==1.1.1 requests
+          test -f models/kokoro-v1.0.onnx || npm run models
+          python scripts/tts.py "${{ steps.ep.outputs.file }}"
+          python scripts/align.py
+      - if: steps.ep.outputs.file
+        uses: actions/upload-artifact@v4
+        with:
+          name: stem
+          path: |
+            public/voice.wav
+            src/timeline.json
+
+  frames:
+    needs: voice
+    if: needs.voice.outputs.file
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          name: stem
+      - run: pip install bpy==4.2.0 resvg-py
+      - run: |
+          if [ ${{ matrix.part }} = 0 ]; then python scripts/blender_stack.py layout; fi
+          python scripts/blender_stack.py frames ${{ matrix.part }} 12 | grep -v "^Fra:\|^Saved\|^ Time\|^$"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plate-${{ matrix.part }}
+          path: public/plate
+
+  finish:
+    needs: [voice, frames]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ github.ref_name == 'main' && secrets.TELEGRAM_BOT_TOKEN || '' }}
+      FILE: ${{ needs.voice.outputs.file }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          name: stem
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: plate-*
+          path: public/plate
+          merge-multiple: true
+      - env:
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+        run: npm ci || (sleep 20 && npm ci)
+      - run: pip install requests
+      - name: Montage
+        env:
+          SKIP_VOICE: "1"
+          NO_SEND: ${{ github.ref_name != 'main' && '1' || '' }}
+        run: |
+          git config user.name "videobot"; git config user.email "videobot@users.noreply.github.com"
+          mkdir -p out
+          bash scripts/render_one.sh "$FILE"
+      - name: Test bewaren op branch herotest
+        if: github.ref_name != 'main'
+        run: |
+          mkdir /tmp/t && cp out/*.mp4 /tmp/t/ && cd /tmp/t && rm -f video.mp4
+          git init -q -b herotest && git add . 
+          git -c user.name=videobot -c user.email=videobot@users.noreply.github.com commit -qm "Test 3D-hero"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" herotest
+
+  alarm:
+    needs: [voice, frames, finish]
+    if: failure() && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install requests
+          python scripts/telegram.py send "3D-render mislukt voor ${{ needs.voice.outputs.file }}. Bekijk: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

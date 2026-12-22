@@ -5,3 +5,4 @@ public/voice.wav
 __pycache__/
 .env
 public/img/
+public/plate

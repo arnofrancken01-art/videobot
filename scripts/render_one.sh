@@ -4,9 +4,11 @@
 set -euo pipefail
 file="$1"; name=$(basename "$file" .json)
 echo "::group::$name"
-REQUIRE_EXACT_TIMING=${REQUIRE_EXACT_TIMING-1} python scripts/tts.py "$file"
-python scripts/align.py
-python scripts/fetch_images.py  # foto's voor scene photo + controle van de weetjes op Wikipedia
+if [ -z "${SKIP_VOICE:-}" ]; then  # hero.yml maakte stem en timing al in een vorige stap
+  REQUIRE_EXACT_TIMING=${REQUIRE_EXACT_TIMING-1} python scripts/tts.py "$file"
+  python scripts/align.py
+  python scripts/fetch_images.py  # foto's voor scene photo + controle van de weetjes op Wikipedia
+fi
 if [[ "$file" == long/* ]]; then
   # lange video (16:9): sterker samengedrukt zodat het bestand onder de 100 MB van GitHub blijft
   npx remotion render src/index.ts Short out/video.mp4 --concurrency=4 --crf=28
