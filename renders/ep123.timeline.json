@@ -1,0 +1,543 @@
+{
+ "id": "ep123",
+ "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs Australia \ud83c\udde6\ud83c\uddfa: who flexes harder?",
+ "topic": "Indonesia vs Australia bragging",
+ "headline": "*4x* bigger?",
+ "description": "Australia and Indonesia try to out-brag each other, with real facts. Checked on Wikipedia and World Bank data. Who won? Comment \ud83c\uddee\ud83c\udde9 or \ud83c\udde6\ud83c\uddfa.",
+ "tags": [
+  "indonesia vs australia",
+  "australia vs indonesia",
+  "countryballs",
+  "indonesia",
+  "australia",
+  "komodo dragon",
+  "17000 islands",
+  "country comparison",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Indonesia, Komodo dragon; World Bank: land area 2024 (Australia 7,688,287 km\u00b2, Indonesia 1,892,410 km\u00b2: 4.06x), GDP per person 2025 (Australia $65,369, Indonesia $5,060: 12.9x), population 2025 (Indonesia 285,721,236, Australia 27,611,026: 10.3x), data.worldbank.org",
+ "voice": "bm_lewis",
+ "hashtags": [
+  "indonesiavsaustralia",
+  "countryballs",
+  "indonesia",
+  "australia"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "au",
+   "id"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "id": {
+   "title": "Indonesia \ud83c\uddee\ud83c\udde9 vs Australia \ud83c\udde6\ud83c\uddfa: siapa paling pamer?",
+   "description": "Australia dan Indonesia saling pamer, dengan fakta asli. Siapa menang? Tulis \ud83c\uddee\ud83c\udde9 atau \ud83c\udde6\ud83c\uddfa di komentar."
+  }
+ },
+ "cast": [
+  {
+   "id": "au",
+   "flag": "au",
+   "name": "Australia",
+   "voice": "bm_lewis",
+   "speed": 1.27
+  },
+  {
+   "id": "id",
+   "flag": "id",
+   "name": "Indonesia",
+   "voice": "am_adam",
+   "speed": 1.27
+  }
+ ],
+ "gap": 0.1,
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey Indonesia. I'm four times bigger than you.",
+   "props": {
+    "who": "au",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*4x* bigger",
+    "at": "four",
+    "bubble": "Hey Indonesia. I'm 4x bigger than you."
+   },
+   "start": 0.05,
+   "end": 2.753,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "Indonesia.",
+     "start": 0.16,
+     "end": 0.46
+    },
+    {
+     "word": "I'm",
+     "start": 1.3,
+     "end": 1.36
+    },
+    {
+     "word": "four",
+     "start": 1.36,
+     "end": 1.58
+    },
+    {
+     "word": "times",
+     "start": 1.58,
+     "end": 1.86
+    },
+    {
+     "word": "bigger",
+     "start": 1.86,
+     "end": 2.18
+    },
+    {
+     "word": "than",
+     "start": 2.18,
+     "end": 2.42
+    },
+    {
+     "word": "you.",
+     "start": 2.42,
+     "end": 2.56
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? Okay. But I'm made of over seventeen thousand islands.",
+   "props": {
+    "who": "id",
+    "mood": "shocked",
+    "react": "smug",
+    "big": "*17,000+* islands",
+    "at": "seventeen",
+    "bubble": "Wait, what? Okay. But I'm made of 17,000+ islands.",
+    "source": {
+     "wiki": "Indonesia",
+     "check": [
+      "17,000 islands"
+     ]
+    }
+   },
+   "start": 2.853,
+   "end": 6.528,
+   "words": [
+    {
+     "word": "Wait,",
+     "start": 2.82,
+     "end": 2.94
+    },
+    {
+     "word": "what?",
+     "start": 3.1,
+     "end": 3.3
+    },
+    {
+     "word": "Okay.",
+     "start": 3.7,
+     "end": 4.0
+    },
+    {
+     "word": "But",
+     "start": 4.24,
+     "end": 4.44
+    },
+    {
+     "word": "I'm",
+     "start": 4.44,
+     "end": 4.58
+    },
+    {
+     "word": "made",
+     "start": 4.58,
+     "end": 4.64
+    },
+    {
+     "word": "of",
+     "start": 4.64,
+     "end": 4.78
+    },
+    {
+     "word": "over",
+     "start": 4.78,
+     "end": 4.94
+    },
+    {
+     "word": "seventeen",
+     "start": 4.94,
+     "end": 5.36
+    },
+    {
+     "word": "thousand",
+     "start": 5.36,
+     "end": 5.78
+    },
+    {
+     "word": "islands.",
+     "start": 5.78,
+     "end": 6.14
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Cute. And my people are almost thirteen times richer.",
+   "props": {
+    "who": "au",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*12.9x* richer",
+    "at": "thirteen",
+    "prop": "coin",
+    "bubble": "Cute. And my people are almost 13x richer."
+   },
+   "start": 6.628,
+   "end": 10.369,
+   "words": [
+    {
+     "word": "Cute.",
+     "start": 6.66,
+     "end": 6.84
+    },
+    {
+     "word": "And",
+     "start": 7.62,
+     "end": 7.64
+    },
+    {
+     "word": "my",
+     "start": 7.64,
+     "end": 7.8
+    },
+    {
+     "word": "people",
+     "start": 7.8,
+     "end": 8.14
+    },
+    {
+     "word": "are",
+     "start": 8.14,
+     "end": 8.42
+    },
+    {
+     "word": "almost",
+     "start": 8.42,
+     "end": 8.7
+    },
+    {
+     "word": "thirteen",
+     "start": 8.7,
+     "end": 9.14
+    },
+    {
+     "word": "times",
+     "start": 9.14,
+     "end": 9.66
+    },
+    {
+     "word": "richer.",
+     "start": 9.66,
+     "end": 10.1
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But I have real dragons. Biggest lizards on Earth.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "Real *DRAGONS*",
+    "at": "dragons",
+    "prop": "trophy",
+    "source": {
+     "wiki": "Komodo dragon",
+     "check": [
+      "largest",
+      "lizard"
+     ]
+    }
+   },
+   "start": 10.469,
+   "end": 13.656,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 10.56,
+     "end": 10.68
+    },
+    {
+     "word": "But",
+     "start": 11.04,
+     "end": 11.28
+    },
+    {
+     "word": "I",
+     "start": 11.28,
+     "end": 11.36
+    },
+    {
+     "word": "have",
+     "start": 11.36,
+     "end": 11.48
+    },
+    {
+     "word": "real",
+     "start": 11.48,
+     "end": 11.62
+    },
+    {
+     "word": "dragons.",
+     "start": 11.62,
+     "end": 11.94
+    },
+    {
+     "word": "Biggest",
+     "start": 12.72,
+     "end": 12.9
+    },
+    {
+     "word": "lizards",
+     "start": 12.9,
+     "end": 13.14
+    },
+    {
+     "word": "on",
+     "start": 13.14,
+     "end": 13.38
+    },
+    {
+     "word": "Earth.",
+     "start": 13.38,
+     "end": 13.5
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Dragons? Mate, that's actually terrifying.",
+   "props": {
+    "who": "au",
+    "mood": "shocked",
+    "react": "smug"
+   },
+   "start": 13.756,
+   "end": 16.609,
+   "words": [
+    {
+     "word": "Dragons?",
+     "start": 13.86,
+     "end": 13.94
+    },
+    {
+     "word": "Mate,",
+     "start": 14.94,
+     "end": 15.04
+    },
+    {
+     "word": "that's",
+     "start": 15.2,
+     "end": 15.38
+    },
+    {
+     "word": "actually",
+     "start": 15.38,
+     "end": 15.62
+    },
+    {
+     "word": "terrifying.",
+     "start": 15.62,
+     "end": 16.1
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and I have ten times more people than you.",
+   "props": {
+    "who": "id",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*10x* more people",
+    "at": "ten",
+    "prop": "football",
+    "twist": true,
+    "bubble": "Oh, and I have 10x more people than you."
+   },
+   "start": 16.709,
+   "end": 19.11,
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 16.78,
+     "end": 16.86
+    },
+    {
+     "word": "and",
+     "start": 17.06,
+     "end": 17.22
+    },
+    {
+     "word": "I",
+     "start": 17.22,
+     "end": 17.32
+    },
+    {
+     "word": "have",
+     "start": 17.32,
+     "end": 17.46
+    },
+    {
+     "word": "ten",
+     "start": 17.46,
+     "end": 17.72
+    },
+    {
+     "word": "times",
+     "start": 17.72,
+     "end": 18.08
+    },
+    {
+     "word": "more",
+     "start": 18.08,
+     "end": 18.38
+    },
+    {
+     "word": "people",
+     "start": 18.38,
+     "end": 18.58
+    },
+    {
+     "word": "than",
+     "start": 18.58,
+     "end": 18.82
+    },
+    {
+     "word": "you.",
+     "start": 18.82,
+     "end": 18.98
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. More beach for me, then.",
+   "props": {
+    "who": "au",
+    "mood": "sad",
+    "react": "happy"
+   },
+   "start": 19.21,
+   "end": 21.569,
+   "words": [
+    {
+     "word": "Ugh.",
+     "start": 19.24,
+     "end": 19.48
+    },
+    {
+     "word": "Fine.",
+     "start": 20.0,
+     "end": 20.0
+    },
+    {
+     "word": "More",
+     "start": 20.56,
+     "end": 20.56
+    },
+    {
+     "word": "beach",
+     "start": 20.56,
+     "end": 20.76
+    },
+    {
+     "word": "for",
+     "start": 20.76,
+     "end": 21.04
+    },
+    {
+     "word": "me,",
+     "start": 21.04,
+     "end": 21.16
+    },
+    {
+     "word": "then.",
+     "start": 21.16,
+     "end": 21.42
+    }
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? Indonesia or Australia? Comment below!",
+   "props": {
+    "who": "id",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   },
+   "start": 21.969,
+   "end": 25.147,
+   "words": [
+    {
+     "word": "So",
+     "start": 22.08,
+     "end": 22.1
+    },
+    {
+     "word": "who",
+     "start": 22.1,
+     "end": 22.22
+    },
+    {
+     "word": "won?",
+     "start": 22.22,
+     "end": 22.44
+    },
+    {
+     "word": "Indonesia",
+     "start": 22.92,
+     "end": 23.2
+    },
+    {
+     "word": "or",
+     "start": 23.2,
+     "end": 23.62
+    },
+    {
+     "word": "Australia?",
+     "start": 23.62,
+     "end": 24.0
+    },
+    {
+     "word": "Comment",
+     "start": 24.0,
+     "end": 24.6
+    },
+    {
+     "word": "below!",
+     "start": 24.6,
+     "end": 24.96
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 776,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
