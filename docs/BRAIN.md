@@ -39,7 +39,7 @@ Actions maakt ze dan alle drie en ze staan voor 6:30 in Telegram. Arno zet ze ze
 |---|---|---|
 | `"07:30"` | 12:00 in India, 11:30 Pakistan, 13:30 Indonesië: middagpauze in Zuid-Azië | een **`facts`-video** met echte foto's over **één land: India of Indonesia** om de beurt (stand 2026-12-03: India 1.018 en Indonesia 1.027 views, Pakistan 667/243, Bangladesh 487, Brazil 91). Headline = het eerste weetje. |
 | `"14:30"` | 19:00 in India: het drukste avonduur op mobiel | **om de andere dag een 3D-hero (`stack3d`, zie "3D-hero")**, op de andere dagen India vs een bekend land als `quiz` ("India 🇮🇳 vs Japan 🇯🇵: who wins?"): ons betrouwbaarste format (1.000 tot 1.700 views, de meeste blijvers en reacties). Kies telkens een andere rivaal (Japan, China, USA, UK, Germany, Russia, Brazil...). |
-| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | **altijd een `chat`-video** (landen als personages, zie "Landen als personages"; Arno 2026-12-06: "elke dag om 17u30"). India tegen een rivaal of twee andere trotse landen; wissel de duo's af. |
+| `"17:30"` | 22:00 India, 21:30 Pakistan, 11:30 New York | **landen als personages**: op dagen zonder `stack3d` een **3D-verhaal (`story3d`, zie "3D-verhaal")**, op de andere dagen een `chat`-video (zie "Landen als personages"). India tegen een rivaal of twee andere trotse landen; wissel de duo's af. |
 
 - De drie afleveringen hebben drie verschillende onderwerpen, minstens twee verschillende landen in de hoofdrol (India mag om 07:30 én 14:30) en minstens twee
   verschillende formats en twee verschillende `hook_type`s. validate.py kijkt naar de vorige aflevering, dus schrijf ze in volgorde.
@@ -65,6 +65,41 @@ Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige to
 - De render is hero.yml (niet render.yml): ca. 25 minuten, daarna vanzelf in Telegram.
 - **Meet het**: na 6 hero's moet de mediaan van `stack3d` in `state/insights.md` boven die van `quiz` liggen. Zo niet: pas het idee aan
   (andere toren, ander laatste land), en meld het in de slotzin van de run.
+
+## 3D-verhaal: format `story3d` (sinds 2026-12-22, Arno: "van de landen personages maken en een verhaaltje vertellen, zodat mensen blijven kijken")
+
+Een waargebeurd verhaal van 20 tot 32 seconden met twee landen als bollen met ogen in een 3D-wereld. Aiden vertelt, de landen praten zelf.
+Voorbeeld: `episodes/h002.json` (Maleisië zet Singapore buiten). Waarom: `chat` met personages houdt 44 tot 57% van de kijkers, foto's met een
+vertelstem maar 31 tot 35%.
+- **Bestand** `episodes/hNNN.json`, zelfde nummering als `stack3d`. Slot 17:30, op de dagen zonder `stack3d`. Hoogstens één h-bestand per push.
+- **Kies het verhaal streng.** Goed is: een echte gebeurtenis tussen twee landen, met een onrecht of vreemde wending en een omkering
+  ("de kleine wint"). Je kan het in één zin navertellen aan een vriend. Geen politiek van vandaag, religie, oorlogsslachtoffers of spot met een volk.
+- **Elk feit controleren.** Open zelf minstens twee bronnen met WebFetch (Wikipedia of een officiële site) en zet ze in `sources`. Staat een
+  detail er niet letterlijk, dan komt het niet in de tekst. Een grapje van een personage mag, zolang het geen onwaar feit beweert.
+- **Opbouw (7 tot 13 shots)**: (1) val midden in de ruzie binnen, max. 6 woorden, een personage roept; (2) wat er gebeurde, met één straf getal;
+  (3) het dieptepunt, de underdog praat; (4) het plan; (5) de ommekeer in drie snelle stappen; (6) de vergelijking in geld of cijfers;
+  (7) een grap waarin de rollen omgekeerd zijn en die bijna dezelfde woorden gebruikt als shot 1, zodat de lus klopt. Geen slotvraag nodig.
+- **Elk shot verandert het beeld.** Nooit twee keer na elkaar hetzelfde `shot`. Zinnen van max. 18 woorden, personages max. 8.
+- **Velden per shot** (`props`): `shot` = `duo`, `follow:id`, `tv:id`, `close:id`, `island`, `city`, `wide`, `meet`; `mood` {id: neutral, happy,
+  angry, smug, shocked, sad} (blijft gelden tot de volgende); `who` = personage dat praat (krijgt een tekstballon); `big` + `at` = reuzentekst
+  op een woord; `place` {id: x} = meteen ergens anders; `do` = acties op een woord (`at`): `kick` (who, target, to), `launch`, `go` (who, to, dur),
+  `cry`, `tv`, `shades`, `factories`, `ships`, `towers`, `coins` (stacks met bbp per persoon, `NY.GDP.PCAP.CD`; validate.py controleert ze).
+- **Cast**: precies twee. Het eerste staat op het vasteland links (x rond -5, `size` rond 2.2), het tweede op de rand (x rond -1, `size` rond 1.15)
+  en krijgt na een `kick` het eilandje op x = 6.2. Stemmen: `Ryan` voor de grote, `Aiden+5` (hoger) voor de kleine.
+- **Woordkeuze**: "makes ... per person" bij bbp per persoon, nooit "earns" of "salary".
+- **Meet het**: na 6 verhalen moet de mediaan van `story3d` (views en blijvers) boven die van `chat` liggen. Zo niet: ander soort verhaal.
+- **Een verhaal dat minstens 1,3 keer de mediaan haalt** krijgt binnen een week een deel 2 met een van dezelfde landen.
+
+**Verhalen op voorraad** (kern al nagekeken op Wikipedia, 2026-12-22; open de bron opnieuw voor je schrijft):
+1. **Canada 🇨🇦 en Denemarken 🇩🇰: de whiskyoorlog** ([Whisky War](https://en.wikipedia.org/wiki/Whisky_War)). Om een kale rots van 1,3 km² planten ze
+   om de beurt hun vlag en laten ze een fles achter (Canada in 1984 als eerste met whisky). In 2022 delen ze het eiland gewoon door twee.
+2. **Rusland 🇷🇺 en Amerika 🇺🇸: Alaska** ([Alaska Purchase](https://en.wikipedia.org/wiki/Alaska_Purchase)). Verkocht voor 7,2 miljoen dollar, twee cent per
+   acre. Kranten lachen met "Seward's icebox" en een "polar bear garden". Daarna de goudkoorts.
+3. **India 🇮🇳 en het Verenigd Koninkrijk 🇬🇧: de leerling haalt de meester in** (`NY.GDP.MKTP.CD`: zoek zelf het jaar waarin India groter werd). Beste
+   kans bij ons publiek: India eerst. Hou het bij de economie, geen koloniale gruwel als grap.
+4. **Liechtenstein 🇱🇮 en Oostenrijk 🇦🇹: tachtig soldaten vertrekken, eenentachtig komen terug**
+   ([Military of Liechtenstein](https://en.wikipedia.org/wiki/Military_of_Liechtenstein)). Wikipedia noemt dat een legende: zeg dus "legend says".
+
 
 ## Shorts als trailer voor de lange video
 
@@ -92,7 +127,7 @@ als knop in de Short). In de week van een nieuwe lange video verwijzen minstens 
 
 ## India eerst (geldt tot de cijfers iets anders zeggen)
 
-- **De video van 14:30 heeft India in de hoofdrol**, die van 17:30 is een `chat` met landen als personages, die van 07:30 test een
+- **De video van 14:30 heeft India in de hoofdrol**, die van 17:30 is een `story3d` of `chat` met landen als personages, die van 07:30 test een
   ander trots land met een groot publiek (Philippines, Indonesia, Nigeria, Brazil, Mexico, Turkey, Egypt) of de reeks "Your money there".
 - Tegenstanders voor India, wissel ze af: Pakistan, China, Bangladesh, USA, UK (de oude kolonisator), Japan, Russia, Germany,
   "all of Europe", "these 5 countries combined". Nooit twee dagen na elkaar dezelfde tegenstander met dezelfde maatstaf.
@@ -198,7 +233,7 @@ omdat maar een derde blijft kijken, gaat de video daarna niet verder. **Daarom i
   the rules", "Pakistan 🇵🇰 facts that sound fake", "India 🇮🇳 records the world doesn't know". Altijd een land of geld erin.
 - Slot: een vraag die mensen laat reageren ("Which one did you know? Comment the number.").
 
-## Landen als personages: format `chat` (elke dag om 17:30 sinds 2026-12-07)
+## Landen als personages: format `chat` (om 17:30, op dagen zonder 3D-verhaal)
 
 Countryballs: landen als ballen met hun vlag die ruziën en elkaar aftroeven, op een kaart van hun streek (grote kanalen halen
 10 tot 70 mln views met 13 tot 35 s). Velden: `cast` = [{id, flag, name, voice (Kokoro, bv. bm_george, am_puck), speed ~1.27}],
