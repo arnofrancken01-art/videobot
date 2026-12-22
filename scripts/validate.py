@@ -21,6 +21,15 @@ if ep.get("long"):  # lange video: eigen, lichte controle (regels in docs/LONG.m
     for key in ("id", "title", "headline", "description", "source", "segments", "hashtags"):
         if key not in ep:
             errors.append(f"veld '{key}' ontbreekt")
+    th = ep.get("thumb")  # eigen thumbnail, verplicht vanaf lv007
+    if int(re.sub(r"\D", "", path.stem) or 0) >= 7 and not th:
+        errors.append("veld 'thumb' ontbreekt: {text, left {flag, mood, size}, right {flag, mood, size}} (zie docs/LONG.md)")
+    if th:
+        if not 1 <= len(th.get("text", "").replace("*", "").split()) <= 4 or len(th.get("text", "").replace("*", "")) > 22:
+            errors.append("thumb.text: 1 tot 4 woorden, max. 22 tekens")
+        for k in ("left", "right"):
+            if th.get(k, {}).get("flag") not in FLAGS:
+                errors.append(f"thumb.{k}: onbekende vlag")
     if not 330 <= words <= 1400:
         errors.append(f"{words} woorden; een lange video heeft er 330 tot 1400 (ca. 2 tot 9 minuten)")
     if segs and segs[-1].get("scene") != "outro":
