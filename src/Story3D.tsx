@@ -22,7 +22,6 @@ const tl = timelineJson as any;
 const fps: number = tl.fps;
 const segs = tl.segments as Seg[];
 const props = (s: Seg) => s.props as Props;
-const narrated = segs.filter((s) => !props(s).who);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const shadow = (w: number) => `${outline(w)}, 0 10px 26px rgba(0,0,0,0.5)`;
 const norm = (w: string) => w.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -89,7 +88,7 @@ export const Story3D: React.FC = () => {
         {yellow(tl.headline)}
       </div>
 
-      {!p.who && <AbsoluteFill style={{ transform: money ? "translateY(250px)" : undefined }}><Captions segments={narrated} fps={fps} /></AbsoluteFill>}
+      {!p.who && <AbsoluteFill style={{ transform: money ? "translateY(250px)" : undefined }}><Captions segments={[seg]} fps={fps} /></AbsoluteFill>}
       <div style={{ position: "absolute", bottom: 40, width: "100%", textAlign: "center", color: "rgba(255,255,255,0.85)", fontSize: 24, fontWeight: 700, textShadow: "0 2px 6px #000" }}>
         Money, Mapped{money ? " · GDP per person, World Bank" : ""}
       </div>
