@@ -153,6 +153,27 @@ def trim_and_guess(a, text):
     return a, toks
 
 
+def tighten(a, keep=0.2):
+    """Qwen laat soms een seconde stilte vallen binnen een zin: elke stilte wordt hoogstens `keep` seconden (tempo houdt kijkers vast)."""
+    hop = SR // 100
+    n = len(a) // hop
+    level = np.sqrt(np.mean(a[: n * hop].reshape(n, hop) ** 2, axis=1))
+    quiet = level < 0.05 * np.percentile(level, 95)
+    out, i = [], 0
+    while i < n:
+        j = i
+        while j < n and quiet[j] == quiet[i]:
+            j += 1
+        part = a[i * hop: j * hop]
+        half = int(keep * SR / 2)
+        if quiet[i] and len(part) > 2 * half:   # begin en einde van de stilte blijven, met een zachte overgang ertussen
+            f = np.linspace(1, 0, half)
+            part = np.concatenate([part[:half] * f, part[-half:] * f[::-1]])
+        out.append(part)
+        i = j
+    return np.concatenate([*out, a[n * hop:]]).astype(np.float32)
+
+
 def stretch(a, rate):
     """Sneller praten zonder hogere stem (WSOLA): plak overlappende stukjes op de plek waar de golven het best passen."""
     if abs(rate - 1) < 0.01:
@@ -202,7 +223,7 @@ def engine_qwen(ep):
         a = np.asarray(wavs[0], dtype=np.float32)
         k = 2 ** (float(up or 0) / 12)     # hoger EN sneller, zoals een tekenfilmstem
         a = np.interp(np.arange(0, len(a), k * sr / SR), np.arange(len(a)), a).astype(np.float32)
-        return trim_and_guess(stretch(a, 1.0 if actor else tempo), text)
+        return trim_and_guess(tighten(stretch(a, 1.0 if actor else tempo)), text)
     return say, False
 
 

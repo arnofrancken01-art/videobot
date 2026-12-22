@@ -85,7 +85,7 @@ export const Story3D: React.FC = () => {
 
       {p.who && t >= seg.start - 0.05 && !(i === segs.length - 1 && row[p.who][1] < -200) && <Bubble text={seg.text} at={row[p.who]} pop={popAt(seg.start - 0.05)} />}
 
-      <div style={{ position: "absolute", top: interpolate(dock, [0, 1], [140, 150]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: interpolate(dock, [0, 1], [-2, -5]), lineHeight: 0.96, fontSize: interpolate(dock, [0, 1], [64, 146]), textShadow: shadow(interpolate(dock, [0, 1], [5, 11])), textTransform: "uppercase", padding: "0 40px", boxSizing: "border-box" }}>
+      <div style={{ position: "absolute", top: interpolate(dock, [0, 1], [140, 118]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: interpolate(dock, [0, 1], [-2, -5]), lineHeight: 0.96, fontSize: interpolate(dock, [0, 1], [64, 134]), textShadow: shadow(interpolate(dock, [0, 1], [5, 11])), textTransform: "uppercase", padding: "0 40px", boxSizing: "border-box" }}>
         {yellow(tl.headline)}
       </div>
 

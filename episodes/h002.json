@@ -26,11 +26,12 @@
   {"text": "In nineteen sixty-five, Malaysia kicked Singapore out. A hundred and twenty-six votes to zero.", "props": {"shot": "follow:sg", "mood": {"my": "smug", "sg": "shocked"}, "big": "126 *to 0*", "at": "hundred"}},
   {"text": "His leader cried on television.", "props": {"shot": "tv:sg", "mood": {"sg": "sad"}, "do": [{"act": "tv", "who": "sg"}, {"act": "cry", "who": "sg"}]}},
   {"text": "I'm tiny. I have nothing!", "props": {"who": "sg", "shot": "island", "mood": {"sg": "sad"}, "do": [{"act": "cry", "who": "sg"}]}},
-  {"text": "No resources. Almost no land. So he made the world an offer.", "props": {"shot": "close:sg", "mood": {"sg": "neutral"}}},
+  {"text": "No resources. Almost no land.", "props": {"shot": "close:sg", "mood": {"sg": "shocked"}}},
+  {"text": "So he made the world an offer.", "props": {"shot": "follow:sg", "mood": {"sg": "smug"}}},
   {"text": "Build here! No taxes for years!", "props": {"who": "sg", "shot": "island", "mood": {"sg": "happy"}, "big": "*0%* tax", "at": "taxes"}},
   {"text": "First came the factories. Then the ships. Then the skyscrapers.", "props": {"shot": "city", "mood": {"sg": "happy"}, "do": [{"act": "factories", "at": "factories"}, {"act": "ships", "at": "ships"}, {"act": "towers", "at": "skyscrapers"}]}},
   {"text": "Today, Singapore makes over seven times as much per person as Malaysia.", "props": {"shot": "wide", "place": {"my": -1.2}, "mood": {"my": "shocked", "sg": "smug"}, "do": [{"act": "shades", "who": "sg"}, {"act": "coins", "at": "seven", "stacks": [{"who": "sg", "value": 98814}, {"who": "my", "value": 13139}]}]}},
-  {"text": "So... wanna come back?", "props": {"who": "my", "shot": "meet", "mood": {"my": "happy", "sg": "smug"}, "do": [{"act": "go", "who": "my", "to": 2.6, "dur": 0.4}]}},
+  {"text": "So, wanna come back?", "props": {"who": "my", "shot": "meet", "mood": {"my": "happy", "sg": "smug"}, "do": [{"act": "go", "who": "my", "to": 2.6, "dur": 0.4}]}},
   {"text": "Get out!", "props": {"who": "sg", "shot": "meet", "mood": {"sg": "angry", "my": "shocked"}, "do": [{"act": "launch", "who": "sg", "target": "my", "at": "out"}]}}
  ]
 }
