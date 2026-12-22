@@ -1,0 +1,328 @@
+{
+ "id": "h001",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs 10 countries stacked: who is taller?",
+ "headline": "10 countries vs *India*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of ten big countries on top of each other. India is still taller. All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "india population",
+  "india vs world",
+  "population comparison",
+  "3d comparison",
+  "india vs usa",
+  "country comparison",
+  "india 2025"
+ ],
+ "hashtags": [
+  "india",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "volatile-reaction",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "in"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "in",
+  "label": "India",
+  "value": 1463.9
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs 10 \u0926\u0947\u0936 \u090f\u0915 \u0938\u093e\u0925: \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u090a\u0902\u091a\u093e?",
+   "description": "\u0926\u0938 \u092c\u0921\u093c\u0947 \u0926\u0947\u0936\u094b\u0902 \u0915\u0940 \u0906\u092c\u093e\u0926\u0940 \u090f\u0915 \u0915\u0947 \u090a\u092a\u0930 \u090f\u0915\u0964 \u092b\u093f\u0930 \u092d\u0940 \u092d\u093e\u0930\u0924 \u0938\u092c\u0938\u0947 \u090a\u0902\u091a\u093e\u0964 \u0905\u0938\u0932\u0940 \u0935\u093f\u0936\u094d\u0935 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947 2025\u0964 \u0905\u0917\u0932\u093e \u0926\u0947\u0936 \u0915\u094c\u0928 \u0938\u093e?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Ten countries against India.",
+   "props": {},
+   "start": 0.05,
+   "end": 1.587,
+   "words": [
+    {
+     "word": "Ten",
+     "start": 0.05,
+     "end": 0.18
+    },
+    {
+     "word": "countries",
+     "start": 0.18,
+     "end": 0.56
+    },
+    {
+     "word": "against",
+     "start": 0.56,
+     "end": 0.88
+    },
+    {
+     "word": "India.",
+     "start": 0.88,
+     "end": 1.32
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Australia. Canada. France. Britain. Germany.",
+   "props": {
+    "drops": [
+     {
+      "flag": "au",
+      "label": "Australia",
+      "value": 27.6,
+      "at": "Australia"
+     },
+     {
+      "flag": "ca",
+      "label": "Canada",
+      "value": 41.7,
+      "at": "Canada"
+     },
+     {
+      "flag": "fr",
+      "label": "France",
+      "value": 69.0,
+      "at": "France"
+     },
+     {
+      "flag": "gb",
+      "label": "UK",
+      "value": 69.5,
+      "at": "Britain"
+     },
+     {
+      "flag": "de",
+      "label": "Germany",
+      "value": 83.5,
+      "at": "Germany"
+     }
+    ]
+   },
+   "start": 1.627,
+   "end": 4.575,
+   "words": [
+    {
+     "word": "Australia.",
+     "start": 1.64,
+     "end": 1.98
+    },
+    {
+     "word": "Canada.",
+     "start": 2.42,
+     "end": 2.7
+    },
+    {
+     "word": "France.",
+     "start": 3.04,
+     "end": 3.22
+    },
+    {
+     "word": "Britain.",
+     "start": 3.58,
+     "end": 3.7
+    },
+    {
+     "word": "Germany.",
+     "start": 4.06,
+     "end": 4.32
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Japan. Russia. Pakistan. Indonesia.",
+   "props": {
+    "drops": [
+     {
+      "flag": "jp",
+      "label": "Japan",
+      "value": 123.4,
+      "at": "Japan"
+     },
+     {
+      "flag": "ru",
+      "label": "Russia",
+      "value": 143.5,
+      "at": "Russia"
+     },
+     {
+      "flag": "pk",
+      "label": "Pakistan",
+      "value": 255.2,
+      "at": "Pakistan"
+     },
+     {
+      "flag": "id",
+      "label": "Indonesia",
+      "value": 285.7,
+      "at": "Indonesia"
+     }
+    ]
+   },
+   "start": 4.615,
+   "end": 7.274,
+   "words": [
+    {
+     "word": "Japan.",
+     "start": 4.64,
+     "end": 4.78
+    },
+    {
+     "word": "Russia.",
+     "start": 5.28,
+     "end": 5.46
+    },
+    {
+     "word": "Pakistan.",
+     "start": 5.92,
+     "end": 6.18
+    },
+    {
+     "word": "Indonesia.",
+     "start": 6.6,
+     "end": 6.96
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of America!",
+   "props": {
+    "drops": [
+     {
+      "flag": "us",
+      "label": "USA",
+      "value": 341.8,
+      "at": "America"
+     }
+    ]
+   },
+   "start": 7.314,
+   "end": 9.222,
+   "words": [
+    {
+     "word": "And",
+     "start": 7.38,
+     "end": 7.48
+    },
+    {
+     "word": "now,",
+     "start": 7.48,
+     "end": 7.82
+    },
+    {
+     "word": "all",
+     "start": 7.82,
+     "end": 8.3
+    },
+    {
+     "word": "of",
+     "start": 8.3,
+     "end": 8.54
+    },
+    {
+     "word": "America!",
+     "start": 8.54,
+     "end": 8.82
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Ten countries. And India is still taller.",
+   "props": {
+    "reveal": true
+   },
+   "start": 9.262,
+   "end": 11.772,
+   "words": [
+    {
+     "word": "Ten",
+     "start": 9.262,
+     "end": 9.42
+    },
+    {
+     "word": "countries.",
+     "start": 9.42,
+     "end": 9.88
+    },
+    {
+     "word": "And",
+     "start": 10.28,
+     "end": 10.36
+    },
+    {
+     "word": "India",
+     "start": 10.36,
+     "end": 10.64
+    },
+    {
+     "word": "is",
+     "start": 10.64,
+     "end": 10.92
+    },
+    {
+     "word": "still",
+     "start": 10.92,
+     "end": 11.14
+    },
+    {
+     "word": "taller.",
+     "start": 11.14,
+     "end": 11.54
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {
+    "outro": true
+   },
+   "start": 11.812,
+   "end": 13.21,
+   "words": [
+    {
+     "word": "So",
+     "start": 11.86,
+     "end": 12.12
+    },
+    {
+     "word": "who",
+     "start": 12.12,
+     "end": 12.52
+    },
+    {
+     "word": "could",
+     "start": 12.52,
+     "end": 12.68
+    },
+    {
+     "word": "beat",
+     "start": 12.68,
+     "end": 12.82
+    },
+    {
+     "word": "it?",
+     "start": 12.82,
+     "end": 13.0
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 416,
+ "fps": 30,
+ "aligned": true
+}
