@@ -1,0 +1,338 @@
+{
+ "id": "ep121",
+ "title": "India \ud83c\uddee\ud83c\uddf3: only 4 countries hold more cash and gold",
+ "topic": "More reserves than India?",
+ "headline": "Only *4* hold more cash",
+ "description": "India holds $643 billion in reserves (cash and gold). Only China, Japan, the USA and Switzerland hold more. Russia ($608B), Saudi Arabia ($464B) and Germany ($378B) are behind. Real World Bank data (total reserves including gold, 2024). Can you name all four? Comment your flag.",
+ "tags": [
+  "india reserves",
+  "india forex reserves",
+  "india gold reserves",
+  "india foreign exchange reserves 2024",
+  "countries with most reserves",
+  "india vs world",
+  "world map",
+  "country comparison",
+  "india"
+ ],
+ "source": "World Bank, total reserves including gold, current US$ (2024): China 3,456B, Japan 1,231B, USA 910B, Switzerland 909B, India 643.0B, Russia 608.4B, Saudi Arabia 463.9B, Germany 377.9B, data.worldbank.org",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "indiaeconomy",
+  "geography",
+  "countrycomparison"
+ ],
+ "format": "worldsplit",
+ "slot": "07:30",
+ "hook_type": "number",
+ "music": 3,
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "REAL DATA"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3: \u0938\u093f\u0930\u094d\u092b 4 \u0926\u0947\u0936\u094b\u0902 \u0915\u0947 \u092a\u093e\u0938 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0928\u0915\u0926\u0940 \u0914\u0930 \u0938\u094b\u0928\u093e",
+   "description": "\u092d\u093e\u0930\u0924 \u0915\u0947 \u092a\u093e\u0938 643 \u0905\u0930\u092c \u0921\u0949\u0932\u0930 \u0915\u093e \u092d\u0902\u0921\u093e\u0930 (\u0928\u0915\u0926\u0940 \u0914\u0930 \u0938\u094b\u0928\u093e)\u0964 \u0938\u093f\u0930\u094d\u092b \u091a\u0940\u0928, \u091c\u093e\u092a\u093e\u0928, \u0905\u092e\u0947\u0930\u093f\u0915\u093e \u0914\u0930 \u0938\u094d\u0935\u093f\u091f\u094d\u091c\u093c\u0930\u0932\u0948\u0902\u0921 \u0906\u0917\u0947 \u0939\u0948\u0902\u0964 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 2024\u0964 \u091a\u093e\u0930\u094b\u0902 \u0915\u0947 \u0928\u093e\u092e \u092c\u0924\u093e\u0907\u090f!"
+  }
+ },
+ "segments": [
+  {
+   "scene": "worldsplit",
+   "text": "Only four countries hold more cash and gold than India. Not Russia. Not Germany.",
+   "props": {
+    "title": "More cash & gold than India?",
+    "ref": {
+     "flag": "in",
+     "label": "India"
+    },
+    "legend": {
+     "above": "More than India",
+     "below": "Less than India"
+    },
+    "above": [
+     "ch",
+     "cn",
+     "jp",
+     "us"
+    ],
+    "below": [
+     "ae",
+     "ag",
+     "al",
+     "am",
+     "ao",
+     "ar",
+     "at",
+     "au",
+     "aw",
+     "az",
+     "ba",
+     "bb",
+     "bd",
+     "be",
+     "bg",
+     "bh",
+     "bn",
+     "bo",
+     "br",
+     "bs",
+     "bt",
+     "bw",
+     "by",
+     "bz",
+     "ca",
+     "cf",
+     "cg",
+     "cl",
+     "cm",
+     "co",
+     "cr",
+     "cv",
+     "cy",
+     "cz",
+     "de",
+     "dj",
+     "dk",
+     "dm",
+     "do",
+     "dz",
+     "ec",
+     "ee",
+     "eg",
+     "es",
+     "et",
+     "fi",
+     "fj",
+     "fr",
+     "ga",
+     "gb",
+     "gd",
+     "ge",
+     "gh",
+     "gm",
+     "gn",
+     "gq",
+     "gr",
+     "gt",
+     "gy",
+     "hn",
+     "hr",
+     "ht",
+     "hu",
+     "id",
+     "ie",
+     "il",
+     "iq",
+     "is",
+     "it",
+     "jm",
+     "jo",
+     "ke",
+     "kg",
+     "kh",
+     "km",
+     "kn",
+     "kr",
+     "kw",
+     "ky",
+     "kz",
+     "la",
+     "lb",
+     "lc",
+     "lk",
+     "lr",
+     "ls",
+     "lt",
+     "lu",
+     "lv",
+     "ly",
+     "ma",
+     "md",
+     "me",
+     "mg",
+     "mk",
+     "mn",
+     "mo",
+     "mt",
+     "mu",
+     "mv",
+     "mx",
+     "my",
+     "mz",
+     "na",
+     "ng",
+     "ni",
+     "nl",
+     "no",
+     "np",
+     "nz",
+     "om",
+     "pa",
+     "pe",
+     "pg",
+     "ph",
+     "pk",
+     "pl",
+     "ps",
+     "pt",
+     "py",
+     "qa",
+     "ro",
+     "rs",
+     "ru",
+     "rw",
+     "sa",
+     "sb",
+     "sc",
+     "se",
+     "sg",
+     "si",
+     "sk",
+     "sl",
+     "sm",
+     "sr",
+     "ss",
+     "st",
+     "sv",
+     "sz",
+     "td",
+     "th",
+     "tj",
+     "tl",
+     "tn",
+     "to",
+     "tr",
+     "tt",
+     "ua",
+     "ug",
+     "uy",
+     "uz",
+     "vc",
+     "vn",
+     "vu",
+     "ws",
+     "za",
+     "zm",
+     "zw"
+    ],
+    "at": "four"
+   },
+   "start": 0.05,
+   "end": 4.133,
+   "words": [
+    {
+     "word": "Only",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "four",
+     "start": 0.26,
+     "end": 0.48
+    },
+    {
+     "word": "countries",
+     "start": 0.48,
+     "end": 0.8
+    },
+    {
+     "word": "hold",
+     "start": 0.8,
+     "end": 1.06
+    },
+    {
+     "word": "more",
+     "start": 1.06,
+     "end": 1.24
+    },
+    {
+     "word": "cash",
+     "start": 1.24,
+     "end": 1.46
+    },
+    {
+     "word": "and",
+     "start": 1.46,
+     "end": 1.66
+    },
+    {
+     "word": "gold",
+     "start": 1.66,
+     "end": 1.8
+    },
+    {
+     "word": "than",
+     "start": 1.8,
+     "end": 1.98
+    },
+    {
+     "word": "India.",
+     "start": 1.98,
+     "end": 2.26
+    },
+    {
+     "word": "Not",
+     "start": 2.6,
+     "end": 2.72
+    },
+    {
+     "word": "Russia.",
+     "start": 2.72,
+     "end": 2.94
+    },
+    {
+     "word": "Not",
+     "start": 3.3,
+     "end": 3.42
+    },
+    {
+     "word": "Germany.",
+     "start": 3.42,
+     "end": 3.8
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Can you name all four?",
+   "props": {},
+   "start": 4.193,
+   "end": 5.459,
+   "words": [
+    {
+     "word": "Can",
+     "start": 4.2,
+     "end": 4.3
+    },
+    {
+     "word": "you",
+     "start": 4.3,
+     "end": 4.44
+    },
+    {
+     "word": "name",
+     "start": 4.44,
+     "end": 4.64
+    },
+    {
+     "word": "all",
+     "start": 4.64,
+     "end": 4.9
+    },
+    {
+     "word": "four?",
+     "start": 4.9,
+     "end": 5.2
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 184,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
