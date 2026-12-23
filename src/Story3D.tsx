@@ -79,7 +79,8 @@ export const Story3D: React.FC = () => {
       })}
 
       {p.big && t >= bigAt && (
-        <div style={{ position: "absolute", top: 300, width: "100%", textAlign: "center", color: "#FFF", fontSize: 210, fontWeight: 900, letterSpacing: -9, textShadow: shadow(13), transform: `scale(${1.6 - 0.6 * popAt(bigAt)}) rotate(-3deg)` }}>{yellow(p.big)}</div>
+        <div style={{ position: "absolute", top: p.who ? 215 : 300, width: "100%", textAlign: "center", color: "#FFF", fontSize: p.who ? 180 : 210, 
+           fontWeight: 900, letterSpacing: -9, textShadow: shadow(13), transform: `scale(${1.6 - 0.6 * popAt(bigAt)}) rotate(-3deg)` }}>{yellow(p.big)}</div>
       )}
 
       {p.who && t >= seg.start - 0.05 && !(i === segs.length - 1 && row[p.who][1] < -200) && <Bubble text={seg.text} at={row[p.who]} pop={popAt(seg.start - 0.05)} />}

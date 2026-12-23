@@ -82,7 +82,8 @@ vertelstem maar 31 tot 35%.
 - **Opbouw (7 tot 13 shots)**: (1) val midden in de ruzie binnen, max. 6 woorden, een personage roept; (2) wat er gebeurde, met één straf getal;
   (3) het dieptepunt, de underdog praat; (4) het plan; (5) de ommekeer in drie snelle stappen; (6) de vergelijking in geld of cijfers;
   (7) een grap waarin de rollen omgekeerd zijn en die bijna dezelfde woorden gebruikt als shot 1, zodat de lus klopt. Geen slotvraag nodig.
-- **Elk shot verandert het beeld.** Nooit twee keer na elkaar hetzelfde `shot`. Zinnen van max. 18 woorden, personages max. 8.
+- **Elk shot verandert het beeld.** Nooit twee keer na elkaar hetzelfde `shot`. Geen shot langer dan 4 seconden: staan er twee cijfers of twee
+  zinnen in, maak er dan twee shots van met elk een eigen `big` (zie `h004`, "461" en "~2,000"). Zinnen van max. 18 woorden, personages max. 8.
 - **Velden per shot** (`props`): `shot` = `duo`, `follow:id`, `tv:id`, `close:id`, `island`, `city`, `wide`, `meet`; `mood` {id: neutral, happy,
   angry, smug, shocked, sad} (blijft gelden tot de volgende); `who` = personage dat praat (krijgt een tekstballon); `big` + `at` = reuzentekst
   op een woord; `place` {id: x} = meteen ergens anders; `do` = acties op een woord (`at`): `kick` (who, target, to), `launch`, `go` (who, to, dur),

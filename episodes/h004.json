@@ -23,15 +23,17 @@
   {"id": "us", "size": 1.8, "at": 3.0}
  ],
  "segments": [
-  {"text": "You shot my pig!", "props": {"who": "gb", "shot": "duo", "mood": {"gb": "angry", "us": "shocked"}, "do": [{"act": "prop", "kind": "pig", "x": 0, "y": -1.2, "lying": true, "shots": 8}]}},
+  {"text": "You shot my pig!", "props": {"who": "gb", "shot": "duo", "mood": {"gb": "angry", "us": "shocked"}, "do": [{"act": "prop", "kind": "pig", "x": 0, "y": -1.2, "lying": true, "shots": 10}]}},
   {"text": "Eighteen fifty-nine. An American shoots a British pig, in his garden.", "props": {"shot": "prop:pig", "tone": "Deadpan, like the start of a crime documentary.", "mood": {"gb": "angry", "us": "neutral"}}},
   {"text": "One hundred dollars. Now!", "props": {"who": "gb", "shot": "close:gb", "mood": {"gb": "angry"}, "big": "*$100*", "at": "one"}},
   {"text": "For a pig? No way!", "props": {"who": "us", "shot": "close:us", "mood": {"us": "smug"}}},
   {"text": "So America sent soldiers. And Britain sent warships.", "props": {"shot": "island", "tone": "Building tension, faster and more excited.", "mood": {"us": "angry", "gb": "angry"}, "do": [{"act": "prop", "kind": "tents", "x": 5.6, "y": 1.6, "at": "soldiers"}, {"act": "warships", "at": "Britain"}]}},
-  {"text": "Over four hundred Americans. Nearly two thousand British.", "props": {"shot": "wide", "tone": "Dramatic, like a war movie trailer."}},
+  {"text": "Over four hundred Americans.", "props": {"shot": "prop:tents", "tone": "Dramatic, like a war movie trailer.", "big": "*461*", "at": "four"}},
+  {"text": "Nearly two thousand British.", "props": {"shot": "wide", "tone": "Even more dramatic, a war movie trailer at full volume.", "big": "~2,000", "at": "two"}},
   {"text": "And one dead pig.", "props": {"shot": "prop:pig", "tone": "Very dry and flat, almost whispering.", "big": "1 dead *pig*", "at": "one"}},
   {"text": "Are we really doing this?", "props": {"who": "us", "shot": "meet", "mood": {"us": "shocked", "gb": "sad"}, "do": [{"act": "go", "who": "us", "to": 2.4}]}},
-  {"text": "No. The pig was the only casualty. They shared the island for twelve years.", "props": {"shot": "island", "tone": "Relieved, warm, smiling.", "mood": {"us": "happy", "gb": "happy"}, "big": "12 *years*", "at": "twelve"}},
+  {"text": "No. The pig was the only casualty.", "props": {"shot": "duo", "tone": "Relieved, almost laughing.", "mood": {"us": "happy", "gb": "happy"}}},
+  {"text": "They shared the island for twelve years.", "props": {"shot": "city", "tone": "Warm and amused, like the end of a fairy tale.", "big": "12 *years*", "at": "twelve"}},
   {"text": "Then a German emperor picked the winner.", "props": {"shot": "duo", "tone": "Whispering, sharing a secret.", "mood": {"us": "smug", "gb": "shocked"}, "do": [{"act": "prop", "kind": "flag", "flag": "us", "x": -0.4, "y": 0.2, "at": "picked"}, {"act": "shades", "who": "us", "at": "picked"}]}},
   {"text": "You still owe me a pig!", "props": {"who": "gb", "shot": "close:gb", "mood": {"gb": "angry", "us": "smug"}}}
  ]
