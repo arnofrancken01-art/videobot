@@ -87,6 +87,8 @@ if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRA
         if re.search(r"\d", s.get("text", "")):
             errors.append("schrijf getallen voluit in de gesproken tekst")
     iso = {v: k for k, v in json.loads((root / "data/iso3to2.json").read_text()).items()}
+    if ep.get("indicator") not in ("SP.POP.TOTL", "AG.LND.TOTL.K2"):
+        errors.append("indicator: SP.POP.TOTL (inwoners) of AG.LND.TOTL.K2 (oppervlakte), beide in miljoenen; andere cijfers mag je niet optellen")
     src = root / f"data/worldbank/{ep.get('indicator')}.csv"
     if not src.exists():
         errors.append(f"onbekende indicator '{ep.get('indicator')}'")
@@ -96,8 +98,8 @@ if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRA
             if d.get("flag") not in FLAGS:
                 errors.append(f"onbekende vlag '{d.get('flag')}'")
             v = real.get(iso.get(d.get("flag"), ""), 0) / 1e6
-            if abs(v - d.get("value", 0)) > max(0.06, v * 0.001):
-                errors.append(f"{d.get('label')}: {d.get('value')} klopt niet met de data ({v:.1f} miljoen)")
+            if abs(v - d.get("value", 0)) > (0.0006 if str(ep.get("indicator")).startswith("AG.LND") else max(0.06, v * 0.001)):
+                errors.append(f"{d.get('label')}: {d.get('value')} klopt niet met de data ({v:.4g} miljoen)")
     total = sum(d["value"] for d in drops)
     if not 0.9 * hero.get("value", 1) <= total < 0.995 * hero.get("value", 1):
         errors.append(f"de stapel is {total / hero.get('value', 1):.1%} van de toren; mik op 90 tot 99% (net niet, dat is de spanning)")
@@ -109,8 +111,9 @@ if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRA
 if ep.get("format") == "story3d":  # 3D-verhaal: eigen controle (regels in docs/BRAIN.md, "3D-verhaal")
     import csv
     root = Path(__file__).resolve().parent.parent
-    segs, cast = ep.get("segments", []), {c.get("id"): c for c in ep.get("cast", [])}
-    for key in ("id", "title", "headline", "description", "source", "sources", "hashtags", "hook_type", "slot", "music", "cast"):
+    fixed = json.loads((root / "data/cast.json").read_text())  # de vaste groep van zes
+    segs, cast = ep.get("segments", []), {c.get("id"): {**fixed.get(c.get("id"), {}), **c} for c in ep.get("cast", [])}
+    for key in ("id", "title", "headline", "description", "source", "sources", "hashtags", "hook_type", "slot", "music", "cast") + (("kind",) if path.stem > "h002" else ()):
         if key not in ep:
             errors.append(f"veld '{key}' ontbreekt")
     if len(ep.get("headline", "").replace("*", "")) > 26:
@@ -118,7 +121,14 @@ if ep.get("format") == "story3d":  # 3D-verhaal: eigen controle (regels in docs/
     if len([x for x in ep.get("sources", []) if "http" in x or "data/" in x]) < 2:
         errors.append("sources: minstens 2 bronnen (link of data-bestand) die je zelf geopend hebt")
     if len(cast) != 2 or any(c.get("flag") not in FLAGS or not c.get("voice") or not 0.8 <= c.get("size", 0) <= 2.4 or "at" not in c for c in cast.values()):
-        errors.append("cast: precies 2 personages, elk {id, flag, name, voice, size (0.8 tot 2.4), at}")
+        errors.append("cast: precies 2 personages, elk {id, size (0.8 tot 2.4), at}; buiten de vaste groep (data/cast.json) ook flag, name en voice")
+    if path.stem > "h002":
+        if not set(cast) & set(fixed):
+            errors.append(f"cast: minstens 1 land uit de vaste groep ({', '.join(k for k in fixed if k != '_uitleg')})")
+        if ep.get("kind") not in ("funny", "underdog", "history"):
+            errors.append("kind: funny (grappige ruzie), underdog (van niets naar rijk) of history (vreemde geschiedenis)")
+    if ep.get("stage", "isle") not in ("isle", "land", "split") or ep.get("ground", "grass") not in ("grass", "snow", "sand") or ep.get("decor", "town") not in ("town", "forest", "none"):
+        errors.append("stage = isle, land of split; ground = grass, snow of sand; decor = town, forest of none")
     words = sum(len(s.get("text", "").split()) for s in segs)
     if not 45 <= words <= 85 or not 7 <= len(segs) <= 13:
         errors.append(f"{words} woorden in {len(segs)} shots; een verhaal heeft er 45 tot 85 (20 tot 32 seconden) in 7 tot 13 shots")
@@ -127,18 +137,28 @@ if ep.get("format") == "story3d":  # 3D-verhaal: eigen controle (regels in docs/
     if sum(1 for s in segs if s.get("props", {}).get("who")) < 3:
         errors.append("minstens 3 shots waarin een personage zelf praat (props.who)")
     ACTS = {"kick": ("who", "target", "to"), "launch": ("who", "target"), "go": ("who", "to"), "cry": ("who",), "tv": ("who",), "shades": ("who",),
-            "coins": ("stacks",), "factories": (), "ships": (), "towers": ()}
+            "coins": ("stacks",), "factories": (), "ships": (), "towers": (), "warships": (),
+            "grow": ("who", "to"), "prop": ("kind",), "pass": ("kind", "who", "target")}
+    KINDS = {"pig", "panda", "flag", "tents", "gold", "moneybag", "bottle", "teapot", "plant", "crate", "island"}
+    props_used = {a.get("kind") for s in segs for a in s.get("props", {}).get("do", []) if a.get("act") == "prop"}
     SHOTS = {"duo", "follow", "tv", "close", "island", "city", "wide", "meet"}
     iso = {v: k for k, v in json.loads((root / "data/iso3to2.json").read_text()).items()}
-    real = {}
-    for r in csv.DictReader((root / "data/worldbank/NY.GDP.PCAP.CD.csv").open()):
-        if r["value"]:
-            real[r["iso3"]] = float(r["value"])       # laatste jaar wint
+
+    def latest(indicator):
+        """Laatste cijfer per land voor een indicator van de Wereldbank."""
+        f = root / f"data/worldbank/{indicator}.csv"
+        if not f.exists():
+            errors.append(f"onbekende indicator '{indicator}'")
+            return {}
+        return {r["iso3"]: float(r["value"]) for r in csv.DictReader(f.open()) if r["value"]}
     for i, s in enumerate(segs):
         p, where = s.get("props", {}), f"shot {i + 1}"
         said = [norm(w) for w in s.get("text", "").split()]
         kind, _, target = p.get("shot", "").partition(":")
-        if kind not in SHOTS or (kind in ("follow", "tv", "close") and target not in cast):
+        if kind == "prop":
+            if target not in props_used:
+                errors.append(f"{where}: 'prop:{target}' toont een voorwerp dat met do/prop in beeld kwam")
+        elif kind not in SHOTS or (kind in ("follow", "tv", "close") and target not in cast):
             errors.append(f"{where}: shot is duo, island, city, wide, meet, of follow/tv/close met een personage (bv. 'close:sg')")
         if p.get("who") and (p["who"] not in cast or len(said) > 8):
             errors.append(f"{where}: who moet in cast staan en een personage zegt max. 8 woorden")
@@ -154,10 +174,15 @@ if ep.get("format") == "story3d":  # 3D-verhaal: eigen controle (regels in docs/
                 errors.append(f"{where}: actie {a} klopt niet; kies uit {ACTS}")
             if a.get("at") and not any(w.startswith(norm(a["at"])) for w in said):
                 errors.append(f"{where}: woord '{a['at']}' staat niet in de tekst")
+            if a["act"] in ("prop", "pass") and (a.get("kind") not in KINDS or (a.get("kind") == "flag" and a.get("flag") not in FLAGS)):
+                errors.append(f"{where}: kind is een van {sorted(KINDS)}; bij flag ook een vlagcode in 'flag'")
+            if a["act"] == "coins" and a.get("indicator") and not a.get("label"):
+                errors.append(f"{where}: coins met een eigen indicator heeft ook 'label' nodig (staat onderaan in beeld)")
+            real = latest(a.get("indicator", "NY.GDP.PCAP.CD")) if a.get("stacks") else {}
             for q in a.get("stacks", []):
-                v = real.get(iso.get(cast.get(q.get("who"), {}).get("flag"), ""), 0)
-                if abs(v - q.get("value", 0)) > 1:
-                    errors.append(f"{where}: {q} klopt niet met data/worldbank/NY.GDP.PCAP.CD.csv ({v:.0f})")
+                v = real.get(iso.get(cast.get(q.get("who"), {}).get("flag"), ""), 0) / a.get("scale", 1)
+                if abs(v - q.get("value", 0)) > max(0.6 * 10 ** -a.get("digits", 0), 1 if not a.get("indicator") else 0):
+                    errors.append(f"{where}: {q} klopt niet met data/worldbank/{a.get('indicator', 'NY.GDP.PCAP.CD')}.csv ({v:.4g})")
     if errors:
         sys.exit("FOUT:\n- " + "\n- ".join(errors))
     print(f"OK (3D-verhaal): {len(segs)} shots, {words} woorden, ca. {words / 2.6:.0f} s")

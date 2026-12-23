@@ -172,7 +172,7 @@ def run(n, pose, layout):
         todo = [int(x) for x in sys.argv[2].split(",")]
     else:
         part, parts = int(sys.argv[2]), int(sys.argv[3])
-        todo = list(range(n))[n * part // parts: n * (part + 1) // parts]
+        todo = list(range(part, n, parts))  # om en om, zodat elke server even veel zware beelden krijgt
     for f in todo:
         pose(f)
         bpy.context.scene.render.filepath = str(OUT / f"{f:05d}.jpg")

@@ -23,7 +23,9 @@ const END: number = tl.durationInFrames / fps;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 // Tijdens het stapelen staat de naam al op het blok; dan geen ondertitel eronder.
 const spoken = (tl.segments as Seg[]).filter((s) => ((s.props as { drops?: unknown[] }).drops?.length ?? 0) < 2);
-const mln = (v: number) => `${Math.round(v).toLocaleString("en-US")}M`;
+// Bevolking in miljoenen ("1,464M"), oppervlakte in miljoen km² ("9.15M km²").
+const area = String(tl.indicator).startsWith("AG.LND");
+const mln = (v: number) => (area ? `${v.toFixed(2)}M km²` : `${Math.round(v).toLocaleString("en-US")}M`);
 const shadow = (w: number) => `${outline(w)}, 0 10px 26px rgba(0,0,0,0.55)`;
 
 const Tag: React.FC<{ x: number; y: number; flag?: string; name: string; value: string; color: string; up?: boolean }> = ({ x, y, flag, name, value, color, up }) => (
@@ -31,7 +33,7 @@ const Tag: React.FC<{ x: number; y: number; flag?: string; name: string; value: 
     <div style={{ display: "inline-flex", alignItems: "center", gap: 14, padding: "10px 24px 12px", borderRadius: 24, background: color, boxShadow: "0 14px 34px rgba(0,0,0,0.4)", color: "#0A0F1E", fontWeight: 900 }}>
       {flag && <Img src={staticFile(`flags/${flag}.svg`)} style={{ height: 44, borderRadius: 7 }} />}
       <span style={{ fontSize: 40 }}>{name}</span>
-      <span style={{ fontSize: 58, letterSpacing: -2, fontVariantNumeric: "tabular-nums" }}>{value}</span>
+      <span style={{ fontSize: area ? 46 : 58, letterSpacing: -2, fontVariantNumeric: "tabular-nums" }}>{value}</span>
       {up && <span style={{ fontSize: 40 }}>▲</span>}
     </div>
   </div>
@@ -79,8 +81,11 @@ export const Stack3D: React.FC = () => {
         const fresh = i === last && t - d.t < 0.9 && t < layout.reveal;
         const pop = spring({ frame: f - Math.round(d.t * fps), fps, config: { damping: 10, stiffness: 260, mass: 0.5 } });
         const size = fresh ? 92 : Math.min(54, h * 0.62);
-        const y = (b[0][1] + b[1][1]) / 2;
-        if (size < 22 || y < 330 || y > 1560 || (talking && !fresh && y > 1270 && y < 1470)) return null; // niet door de ondertitel heen
+        const mid = (b[0][1] + b[1][1]) / 2;
+        const under = talking && mid > 1215 && mid < 1480; // hier staat de ondertitel
+        const climax = fresh && i === layout.drops.length - 1 && b[1][1] < 1140;
+        const y = under && climax ? 1200 : mid;
+        if (size < 22 || y < 330 || y > 1560 || (under && !climax)) return null; // niet door de ondertitel heen
         return (
           <div key={d.flag} style={{ position: "absolute", left: b[0][0], top: y, transform: `translate(-50%, -50%) scale(${fresh ? 1.5 - 0.5 * pop : 1})`, color: "#FFF", fontSize: size, fontWeight: 900, letterSpacing: -1.5, whiteSpace: "nowrap", textShadow: shadow(size / 13), zIndex: fresh ? 3 : 1 }}>
             {d.label.toUpperCase()}
@@ -92,16 +97,21 @@ export const Stack3D: React.FC = () => {
       {active && topPt && gapIn > 0.01 && (
         <>
           <div style={{ position: "absolute", left: hx, top: hy - 3, width: (topPt[0] - hx + 260) * gapIn, height: 7, background: theme.pop, boxShadow: "0 0 18px rgba(0,0,0,0.6)" }} />
-          <div style={{ position: "absolute", left: topPt[0], top: hy - 34, transform: `translate(-50%, -100%) scale(${gapIn})`, color: theme.pop, fontSize: 88, fontWeight: 900, letterSpacing: -3, whiteSpace: "nowrap", textShadow: shadow(8) }}>{mln(gap)} SHORT</div>
+          <div style={{ position: "absolute", left: area ? 540 : topPt[0], top: hy - (area ? 125 : 34), transform: `translate(-50%, -100%) scale(${gapIn})`, color: theme.pop, fontSize: 88, fontWeight: 900, letterSpacing: -3, whiteSpace: "nowrap", textShadow: shadow(8) }}>{area ? `${(Math.round(gap * 100) * 10000).toLocaleString("en-US")} km²` : mln(gap)} SHORT</div>
         </>
       )}
 
-      {t > t1 - 0.4 && !ending && <Tag x={Math.max(265, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
+      {t > t1 - 0.4 && !ending && <Tag x={Math.max(area ? 335 : 280, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
       {active && topPt && gapIn <= 0.01 && <Tag x={topPt[0] + apart} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
 
       {/* Kop: vult het openingsbeeld en blijft daarna klein bovenaan staan */}
       <div style={{ position: "absolute", top: interpolate(big, [0, 1], [150, 170]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: -4, lineHeight: 0.98, fontSize: interpolate(big, [0, 1], [70, 142]), textShadow: shadow(interpolate(big, [0, 1], [6, 11])), textTransform: "uppercase", whiteSpace: "pre-line" }}>
         {(big > 0.02 ? (tl.headline as string).replace(" vs ", "\nvs ") : (tl.headline as string)).split(/(\*[^*]+\*)/).filter(Boolean).map((p, i) => p.startsWith("*") ? <span key={i} style={{ color: theme.pop }}>{p.slice(1, -1)}</span> : <span key={i}>{p}</span>)}
+      </div>
+
+      {/* Waarover gaat de vergelijking? Alleen in het openingsbeeld */}
+      <div style={{ position: "absolute", top: 92, width: "100%", textAlign: "center", opacity: big }}>
+        <span style={{ display: "inline-block", padding: "8px 26px 10px", borderRadius: 40, background: theme.pop, color: "#0A0F1E", fontSize: 44, fontWeight: 900 }}>{area ? "BY LAND SIZE" : "BY POPULATION"}</span>
       </div>
 
       {talking && <Captions segments={spoken} fps={fps} />}
@@ -115,7 +125,7 @@ export const Stack3D: React.FC = () => {
       <Sequence from={Math.max(0, Math.round((t1 - 0.85) * fps))} durationInFrames={60}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.55} /></Sequence>
       {layout.drops.map((d, i) => (
         <Sequence key={d.flag} from={Math.round(d.t * fps)} durationInFrames={60}>
-          <Audio src={staticFile(d.value > 100 ? "sfx/boom.wav" : "sfx/pop.wav")} volume={d.value > 300 ? 1 : 0.45 + i * 0.04} />
+          <Audio src={staticFile(d.value > tl.hero.value * 0.07 ? "sfx/boom.wav" : "sfx/pop.wav")} volume={d.value > tl.hero.value * 0.2 ? 1 : 0.45 + i * 0.04} />
         </Sequence>
       ))}
       <Sequence from={Math.max(0, Math.round((layout.drops[layout.drops.length - 1].t - 1) * fps))} durationInFrames={60}><Audio src={staticFile("sfx/rise.wav")} volume={0.6} /></Sequence>
