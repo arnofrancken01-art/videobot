@@ -1,0 +1,292 @@
+{
+ "id": "ep124",
+ "title": "India \ud83c\uddee\ud83c\uddf3 is bigger than 5 countries that had colonies there",
+ "topic": "True size: India",
+ "headline": "5 colonizers fit in *India*",
+ "description": "France, the UK, Portugal, Denmark and the Netherlands all once had colonies in India. Put them inside India at true size and they fill less than a third of it. Real World Bank land area data for 2024. Did you know all five? Comment your flag.",
+ "tags": [
+  "how big is india",
+  "india true size",
+  "india vs uk size",
+  "india vs france",
+  "colonial india",
+  "true size map",
+  "country size comparison",
+  "india",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024): India 2,973,190; France 538,950; UK 241,930; Portugal 91,606; Denmark 40,000; Netherlands 33,670 (together 946,156, 31.8% of India), data.worldbank.org. Colonies: Wikipedia, Colonial India",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "truesize",
+  "geography",
+  "countrycomparison"
+ ],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "related": "lv006",
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 \u0909\u0928 5 \u0926\u0947\u0936\u094b\u0902 \u0938\u0947 \u092c\u0921\u093c\u093e \u0939\u0948 \u091c\u093f\u0928\u0915\u0947 \u092f\u0939\u093e\u0901 \u0909\u092a\u0928\u093f\u0935\u0947\u0936 \u0925\u0947",
+   "description": "\u092b\u094d\u0930\u093e\u0902\u0938, \u092c\u094d\u0930\u093f\u091f\u0947\u0928, \u092a\u0941\u0930\u094d\u0924\u0917\u093e\u0932, \u0921\u0947\u0928\u092e\u093e\u0930\u094d\u0915 \u0914\u0930 \u0928\u0940\u0926\u0930\u0932\u0948\u0902\u0921, \u0938\u092c \u092d\u093e\u0930\u0924 \u0915\u0947 \u0905\u0902\u0926\u0930 \u0905\u0938\u0932\u0940 \u0906\u0915\u093e\u0930 \u092e\u0947\u0902\u0964 \u092a\u093e\u0902\u091a\u094b\u0902 \u092e\u093f\u0932\u0915\u0930 \u092d\u0940 \u092d\u093e\u0930\u0924 \u0915\u0947 \u090f\u0915 \u0924\u093f\u0939\u093e\u0908 \u0938\u0947 \u0915\u092e\u0964 \u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u0948\u0902\u0915 2024\u0964 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u0915\u092e\u0947\u0902\u091f \u0915\u0930\u0947\u0902\u0964"
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "These five countries had colonies in India. Watch.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    }
+   },
+   "start": 0.05,
+   "end": 2.569,
+   "words": [
+    {
+     "word": "These",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "five",
+     "start": 0.14,
+     "end": 0.4
+    },
+    {
+     "word": "countries",
+     "start": 0.4,
+     "end": 0.72
+    },
+    {
+     "word": "had",
+     "start": 0.72,
+     "end": 1.06
+    },
+    {
+     "word": "colonies",
+     "start": 1.06,
+     "end": 1.36
+    },
+    {
+     "word": "in",
+     "start": 1.36,
+     "end": 1.62
+    },
+    {
+     "word": "India.",
+     "start": 1.62,
+     "end": 1.88
+    },
+    {
+     "word": "Watch.",
+     "start": 2.24,
+     "end": 2.34
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "France.",
+   "props": {
+    "item": {
+     "flag": "fr",
+     "label": "France"
+    },
+    "at": "france"
+   },
+   "start": 2.629,
+   "end": 3.088,
+   "words": [
+    {
+     "word": "France.",
+     "start": 2.34,
+     "end": 2.84
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "The UK.",
+   "props": {
+    "item": {
+     "flag": "gb",
+     "label": "UK"
+    },
+    "at": "uk"
+   },
+   "start": 3.148,
+   "end": 3.807,
+   "words": [
+    {
+     "word": "The",
+     "start": 3.16,
+     "end": 3.24
+    },
+    {
+     "word": "UK.",
+     "start": 3.24,
+     "end": 3.5
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Portugal.",
+   "props": {
+    "item": {
+     "flag": "pt",
+     "label": "Portugal"
+    },
+    "at": "portugal"
+   },
+   "start": 3.867,
+   "end": 4.406,
+   "words": [
+    {
+     "word": "Portugal.",
+     "start": 3.84,
+     "end": 4.16
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "Denmark.",
+   "props": {
+    "item": {
+     "flag": "dk",
+     "label": "Denmark"
+    },
+    "at": "denmark"
+   },
+   "start": 4.466,
+   "end": 4.909,
+   "words": [
+    {
+     "word": "Denmark.",
+     "start": 4.4,
+     "end": 4.6
+    }
+   ]
+  },
+  {
+   "scene": "truesize",
+   "text": "And the Netherlands. All five? Less than a third of India.",
+   "props": {
+    "item": {
+     "flag": "nl",
+     "label": "Netherlands"
+    },
+    "at": "netherlands"
+   },
+   "start": 4.969,
+   "end": 8.066,
+   "words": [
+    {
+     "word": "And",
+     "start": 5.0,
+     "end": 5.08
+    },
+    {
+     "word": "the",
+     "start": 5.08,
+     "end": 5.2
+    },
+    {
+     "word": "Netherlands.",
+     "start": 5.2,
+     "end": 5.52
+    },
+    {
+     "word": "All",
+     "start": 5.96,
+     "end": 6.06
+    },
+    {
+     "word": "five?",
+     "start": 6.06,
+     "end": 6.34
+    },
+    {
+     "word": "Less",
+     "start": 6.58,
+     "end": 6.74
+    },
+    {
+     "word": "than",
+     "start": 6.74,
+     "end": 6.96
+    },
+    {
+     "word": "a",
+     "start": 6.96,
+     "end": 7.14
+    },
+    {
+     "word": "third",
+     "start": 7.14,
+     "end": 7.34
+    },
+    {
+     "word": "of",
+     "start": 7.34,
+     "end": 7.6
+    },
+    {
+     "word": "India.",
+     "start": 7.6,
+     "end": 7.84
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Did you know all five?",
+   "props": {},
+   "start": 8.126,
+   "end": 9.383,
+   "words": [
+    {
+     "word": "Did",
+     "start": 8.14,
+     "end": 8.22
+    },
+    {
+     "word": "you",
+     "start": 8.22,
+     "end": 8.32
+    },
+    {
+     "word": "know",
+     "start": 8.32,
+     "end": 8.52
+    },
+    {
+     "word": "all",
+     "start": 8.52,
+     "end": 8.82
+    },
+    {
+     "word": "five?",
+     "start": 8.82,
+     "end": 9.18
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 302,
+ "fps": 30,
+ "aligned": true,
+ "credits": []
+}
