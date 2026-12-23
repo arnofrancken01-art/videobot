@@ -48,7 +48,7 @@ for v in s["videos"]:
     # Deel door de views van Analytics zelf (zelfde periode); de gewone teller loopt dagen voor.
     base = v.get("an_views") or v["views"]
     stay = v["engaged_views"] / base if v.get("engaged_views") and base >= 50 and (v.get("an_views") or (now - pub).days >= 3) else None
-    rows.append({"id": e["id"], "fmt": e.get("format", "countdown"), "lead": lead(e), "hook": e.get("hook_type", "?"), "words": words,
+    rows.append({"id": e["id"], "fmt": e.get("format", "countdown"), "kind": e.get("kind"), "lead": lead(e), "hook": e.get("hook_type", "?"), "words": words,
                  "slot": (pub + timedelta(hours=1)).strftime("%H"), "views": v["views"], "stay": stay, "avd": v.get("avg_view_sec"),
                  "likes": v.get("likes", 0), "age": (now - pub).days, "title": v["title"]})
 
@@ -81,6 +81,11 @@ rows = recent
 lines[-1] = table("fmt", "format")
 lines += ["", "## Per hoofdland", table("lead", "land"), "", "## Per soort opening (`hook_type`)", table("hook", "hook"),
           "", "## Per uur dat Arno hem openbaar zette (Belgische tijd)", table("slot", "uur")]
+stories = [r for r in recent if r["fmt"] == "story3d" and r["kind"]]
+if stories:  # test van twee weken: welke soort 3D-verhaal houdt het best vast?
+    rows = stories
+    lines += ["", "## 3D-verhalen per soort (`kind`)", table("kind", "soort")]
+    rows = recent
 top = sorted(recent, key=lambda r: -r["views"])[:5]
 low = sorted([r for r in recent if r["age"] >= 2], key=lambda r: r["views"])[:3]
 lines += ["", "## Beste 5", *[f"- {r['views']} views, blijft {f'{100 * r['stay']:.0f}%' if r['stay'] else '-'}: {r['title']} ({r['fmt']}, {r['hook']})" for r in top],
