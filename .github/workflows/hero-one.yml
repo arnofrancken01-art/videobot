@@ -1,6 +1,6 @@
 name: 3D-video renderen (één aflevering)
 
-# Wordt door hero.yml gestart, één keer per 3D-aflevering. Drie stappen: stem (Aiden) en timing, dan de 3D-beelden op 10 servers tegelijk
+# Wordt door hero.yml gestart, één keer per 3D-aflevering. Drie stappen: stem (Aiden) en timing, dan de 3D-beelden op 7 (vergelijking) of 13 (verhaal) servers tegelijk
 # (Blender op de CPU), dan de montage in Remotion. Op main gaat de video naar Telegram; op een andere branch komt hij op `herotest-<id>`.
 on:
   workflow_call:
@@ -12,9 +12,15 @@ jobs:
   voice:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    outputs:
+      parts: ${{ steps.split.outputs.parts }}
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/validate.py "${{ inputs.file }}"
+      - name: Servers verdelen (GitHub geeft er 20; een verhaal is dubbel zoveel rekenwerk als een vergelijking)
+        id: split
+        run: |
+          python3 -c 'import json, sys; n = 7 if json.load(open(sys.argv[1]))["format"] == "stack3d" else 13; print("parts=" + json.dumps(list(range(n))))' "${{ inputs.file }}" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -46,10 +52,10 @@ jobs:
   frames:
     needs: voice
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     strategy:
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        part: ${{ fromJSON(needs.voice.outputs.parts) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -62,7 +68,7 @@ jobs:
       - run: |
           kind=$(python -c 'import json; print(json.load(open("src/timeline.json"))["format"][:5])')   # stack of story
           if [ ${{ matrix.part }} = 0 ]; then python scripts/blender_$kind.py layout; fi
-          python scripts/blender_$kind.py frames ${{ matrix.part }} 10 | grep -v "^Fra:\|^Saved\|^ Time\|^$"
+          python scripts/blender_$kind.py frames ${{ matrix.part }} ${{ strategy.job-total }} | grep -v "^Fra:\|^Saved\|^ Time\|^$"
       - uses: actions/upload-artifact@v4
         with:
           name: plate-${{ inputs.id }}-${{ matrix.part }}
