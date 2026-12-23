@@ -59,7 +59,7 @@ Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige to
   het bekendste land als laatste klap. Reken met Python alle combinaties uit; validate.py controleert elk getal met `data/worldbank`.
 - **Velden**: `hero` {flag, label, value}, `indicator` en `year` (het CSV-bestand), `value` in miljoenen, `drops` [{flag, label, value, at}]
   in `props`; `at` is het woord waarop het blok landt. `headline` max. 24 tekens met " vs " ("10 countries vs *India*").
-- **Tekst** 18 tot 36 woorden: (1) uitdaging van max. 6 woorden, (2) namen snel na elkaar, (3) het laatste land apart ("And now, all of
+- **Tekst** 18 tot 36 woorden: (1) uitdaging van max. 6 woorden die meteen zegt waarover het gaat ("Are seven countries bigger than America?"), (2) namen snel na elkaar, (3) het laatste land apart ("And now, all of
   America!"), (4) `reveal`: de uitslag, (5) een vraag die terugloopt naar zin 1 ("So who could beat it?").
 - **Wissel de toren af**: America, India, China, Indonesia, Pakistan, daarna ook Brazil en Nigeria. Nooit twee keer dezelfde toren binnen vier dagen.
 - **Wissel de maatstaf af**: inwoners (`SP.POP.TOTL`, 2025) of oppervlakte (`AG.LND.TOTL.K2`, 2024), beide in miljoenen. "Groter dan deze landen

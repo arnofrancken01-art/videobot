@@ -81,8 +81,11 @@ export const Stack3D: React.FC = () => {
         const fresh = i === last && t - d.t < 0.9 && t < layout.reveal;
         const pop = spring({ frame: f - Math.round(d.t * fps), fps, config: { damping: 10, stiffness: 260, mass: 0.5 } });
         const size = fresh ? 92 : Math.min(54, h * 0.62);
-        const y = (b[0][1] + b[1][1]) / 2;
-        if (size < 22 || y < 330 || y > 1560 || (talking && !fresh && y > 1270 && y < 1470)) return null; // niet door de ondertitel heen
+        const mid = (b[0][1] + b[1][1]) / 2;
+        const under = talking && mid > 1215 && mid < 1480; // hier staat de ondertitel
+        const climax = fresh && i === layout.drops.length - 1 && b[1][1] < 1140;
+        const y = under && climax ? 1200 : mid;
+        if (size < 22 || y < 330 || y > 1560 || (under && !climax)) return null; // niet door de ondertitel heen
         return (
           <div key={d.flag} style={{ position: "absolute", left: b[0][0], top: y, transform: `translate(-50%, -50%) scale(${fresh ? 1.5 - 0.5 * pop : 1})`, color: "#FFF", fontSize: size, fontWeight: 900, letterSpacing: -1.5, whiteSpace: "nowrap", textShadow: shadow(size / 13), zIndex: fresh ? 3 : 1 }}>
             {d.label.toUpperCase()}
@@ -98,12 +101,17 @@ export const Stack3D: React.FC = () => {
         </>
       )}
 
-      {t > t1 - 0.4 && !ending && <Tag x={Math.max(area ? 315 : 265, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
+      {t > t1 - 0.4 && !ending && <Tag x={Math.max(area ? 335 : 280, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
       {active && topPt && gapIn <= 0.01 && <Tag x={topPt[0] + apart} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
 
       {/* Kop: vult het openingsbeeld en blijft daarna klein bovenaan staan */}
       <div style={{ position: "absolute", top: interpolate(big, [0, 1], [150, 170]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: -4, lineHeight: 0.98, fontSize: interpolate(big, [0, 1], [70, 142]), textShadow: shadow(interpolate(big, [0, 1], [6, 11])), textTransform: "uppercase", whiteSpace: "pre-line" }}>
         {(big > 0.02 ? (tl.headline as string).replace(" vs ", "\nvs ") : (tl.headline as string)).split(/(\*[^*]+\*)/).filter(Boolean).map((p, i) => p.startsWith("*") ? <span key={i} style={{ color: theme.pop }}>{p.slice(1, -1)}</span> : <span key={i}>{p}</span>)}
+      </div>
+
+      {/* Waarover gaat de vergelijking? Alleen in het openingsbeeld */}
+      <div style={{ position: "absolute", top: 92, width: "100%", textAlign: "center", opacity: big }}>
+        <span style={{ display: "inline-block", padding: "8px 26px 10px", borderRadius: 40, background: theme.pop, color: "#0A0F1E", fontSize: 44, fontWeight: 900 }}>{area ? "BY LAND SIZE" : "BY POPULATION"}</span>
       </div>
 
       {talking && <Captions segments={spoken} fps={fps} />}
