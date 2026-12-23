@@ -23,7 +23,9 @@ const END: number = tl.durationInFrames / fps;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 // Tijdens het stapelen staat de naam al op het blok; dan geen ondertitel eronder.
 const spoken = (tl.segments as Seg[]).filter((s) => ((s.props as { drops?: unknown[] }).drops?.length ?? 0) < 2);
-const mln = (v: number) => `${Math.round(v).toLocaleString("en-US")}M`;
+// Bevolking in miljoenen ("1,464M"), oppervlakte in miljoen km² ("9.15M km²").
+const area = String(tl.indicator).startsWith("AG.LND");
+const mln = (v: number) => (area ? `${v.toFixed(2)}M km²` : `${Math.round(v).toLocaleString("en-US")}M`);
 const shadow = (w: number) => `${outline(w)}, 0 10px 26px rgba(0,0,0,0.55)`;
 
 const Tag: React.FC<{ x: number; y: number; flag?: string; name: string; value: string; color: string; up?: boolean }> = ({ x, y, flag, name, value, color, up }) => (
@@ -31,7 +33,7 @@ const Tag: React.FC<{ x: number; y: number; flag?: string; name: string; value: 
     <div style={{ display: "inline-flex", alignItems: "center", gap: 14, padding: "10px 24px 12px", borderRadius: 24, background: color, boxShadow: "0 14px 34px rgba(0,0,0,0.4)", color: "#0A0F1E", fontWeight: 900 }}>
       {flag && <Img src={staticFile(`flags/${flag}.svg`)} style={{ height: 44, borderRadius: 7 }} />}
       <span style={{ fontSize: 40 }}>{name}</span>
-      <span style={{ fontSize: 58, letterSpacing: -2, fontVariantNumeric: "tabular-nums" }}>{value}</span>
+      <span style={{ fontSize: area ? 46 : 58, letterSpacing: -2, fontVariantNumeric: "tabular-nums" }}>{value}</span>
       {up && <span style={{ fontSize: 40 }}>▲</span>}
     </div>
   </div>
@@ -115,7 +117,7 @@ export const Stack3D: React.FC = () => {
       <Sequence from={Math.max(0, Math.round((t1 - 0.85) * fps))} durationInFrames={60}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.55} /></Sequence>
       {layout.drops.map((d, i) => (
         <Sequence key={d.flag} from={Math.round(d.t * fps)} durationInFrames={60}>
-          <Audio src={staticFile(d.value > 100 ? "sfx/boom.wav" : "sfx/pop.wav")} volume={d.value > 300 ? 1 : 0.45 + i * 0.04} />
+          <Audio src={staticFile(d.value > tl.hero.value * 0.07 ? "sfx/boom.wav" : "sfx/pop.wav")} volume={d.value > tl.hero.value * 0.2 ? 1 : 0.45 + i * 0.04} />
         </Sequence>
       ))}
       <Sequence from={Math.max(0, Math.round((layout.drops[layout.drops.length - 1].t - 1) * fps))} durationInFrames={60}><Audio src={staticFile("sfx/rise.wav")} volume={0.6} /></Sequence>

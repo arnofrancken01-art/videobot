@@ -104,7 +104,18 @@ def tall_flag(code):
     return out
 
 
-tower = box("hero", W, D, TOP, mat("hero", img=tall_flag(hero["flag"]), rough=0.3, coat=0.4), 0.16)
+def flag_tower(code):
+    """Toren voor de andere landen: de vlag telkens opnieuw boven elkaar."""
+    inner = re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", flag_svg(code), flags=re.S)
+    n = round(TOP / (W * 0.75))
+    rows = "".join(f'<svg x="0" y="{k * 480}" width="640" height="480" viewBox="0 0 640 480">{inner}</svg>' for k in range(n))
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="{n * 480}">{rows}</svg>'
+    out = TEX / f"{code}-tower.png"
+    out.write_bytes(bytes(resvg_py.svg_to_bytes(svg_string=svg, width=640)))
+    return out
+
+
+tower = box("hero", W, D, TOP, mat("hero", img=(tall_flag if hero["flag"] == "in" else flag_tower)(hero["flag"]), rough=0.3, coat=0.4), 0.16)
 tower.location.x = -X
 for d in drops:
     d["ob"] = box(d["flag"], W, D, d["h"], mat(d["flag"], img=flag_png(d["flag"]), rough=0.3, coat=0.4))

@@ -1,0 +1,9 @@
+{
+ "_uitleg": "De vaste groep (keuze van Arno, 2026-12-23): elk land heeft altijd dezelfde stem, hetzelfde kenmerk en hetzelfde karakter. In een aflevering volstaat cast: [{id, size, at}].",
+ "in": {"flag": "in", "name": "India", "voice": "Aiden+3", "item": "cricketcap", "character": "enthousiast en trots, wil altijd winnen, telt alles"},
+ "us": {"flag": "us", "name": "America", "voice": "Ryan", "item": "cowboyhat", "character": "luid en zelfzeker, koopt liever dan te praten"},
+ "cn": {"flag": "cn", "name": "China", "voice": "Ryan-3", "item": "hardhat", "character": "kalm en geduldig, bouwt terwijl de anderen ruziemaken"},
+ "gb": {"flag": "gb", "name": "Britain", "voice": "Aiden-2", "item": "tophat", "character": "deftig en beledigd, denkt dat alles nog van hem is"},
+ "id": {"flag": "id", "name": "Indonesia", "voice": "Aiden+5", "item": "flower", "character": "vrolijk en ontspannen, wordt altijd onderschat"},
+ "pk": {"flag": "pk", "name": "Pakistan", "voice": "Ryan+3", "item": "beanie", "character": "koppig en grappig, geeft nooit op"}
+}

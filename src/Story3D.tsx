@@ -13,7 +13,7 @@ import type { Seg } from "./Video";
 type Layout = {
   frames: Record<string, [number, number, number]>[]; // per personage: midden x, y en straal op het scherm
   sounds: { t: number; sfx: string; volume: number }[];
-  money: { t: number; seg: number; stacks: { who: string; value: number }[] }[];
+  money: { t: number; seg: number; stacks: { who: string; value: number }[]; prefix: string; suffix: string; digits: number; label: string }[];
   cuts: number[];
 };
 type Props = { who?: string; big?: string; at?: string };
@@ -73,7 +73,7 @@ export const Story3D: React.FC = () => {
         const k = interpolate(t, [money.t - 0.1, money.t + 0.75], [0, 1], clamp);
         return k > 0 && (
           <div key={s.who} style={{ position: "absolute", left: Math.max(200, Math.min(880, x)), top: y - r - 24, transform: "translate(-50%, -100%)", color: s.value === Math.max(...money.stacks.map((q) => q.value)) ? theme.pop : "#FFF", fontSize: 92, fontWeight: 900, letterSpacing: -4, fontVariantNumeric: "tabular-nums", textShadow: shadow(8) }}>
-            ${Math.round(s.value * k).toLocaleString("en-US")}
+            {money.prefix}{(s.value * k).toLocaleString("en-US", { minimumFractionDigits: money.digits, maximumFractionDigits: money.digits })}{money.suffix}
           </div>
         );
       })}
@@ -90,7 +90,7 @@ export const Story3D: React.FC = () => {
 
       {!p.who && <AbsoluteFill style={{ transform: money ? "translateY(250px)" : undefined }}><Captions segments={[seg]} fps={fps} /></AbsoluteFill>}
       <div style={{ position: "absolute", bottom: 40, width: "100%", textAlign: "center", color: "rgba(255,255,255,0.85)", fontSize: 24, fontWeight: 700, textShadow: "0 2px 6px #000" }}>
-        Money, Mapped{money ? " · GDP per person, World Bank" : ""}
+        Money, Mapped{money ? ` · ${money.label}, World Bank` : ""}
       </div>
 
       <Audio src={staticFile("voice.wav")} />

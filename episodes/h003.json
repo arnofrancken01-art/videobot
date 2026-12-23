@@ -1,0 +1,33 @@
+{
+ "id": "h003",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "7 countries vs America 🇺🇸: can India 🇮🇳 beat the USA in size?",
+ "headline": "7 countries vs *America*",
+ "topic": "Land area in 3D",
+ "description": "We stacked the land of seven big countries on top of each other. America is still taller, by less than one Costa Rica. All heights are to scale. Which country should go on the stack next?",
+ "tags": ["how big is america", "usa size comparison", "india vs usa size", "country size comparison", "biggest countries", "3d comparison", "indonesia size"],
+ "hashtags": ["geography", "usa", "india"],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "volatile-reaction",
+ "gap": 0.04,
+ "cover": {"flags": ["us"]},
+ "indicator": "AG.LND.TOTL.K2",
+ "year": 2024,
+ "hero": {"flag": "us", "label": "America", "value": 9.1474},
+ "segments": [
+  {"scene": "stack3d", "text": "Seven countries against America.", "props": {}},
+  {"scene": "stack3d", "text": "Britain. Japan. Pakistan. Nigeria. Indonesia. Mexico.", "props": {"tone": "Counting up fast, each name bigger than the last.", "drops": [
+   {"flag": "gb", "label": "Britain", "value": 0.2419, "at": "Britain"},
+   {"flag": "jp", "label": "Japan", "value": 0.3645, "at": "Japan"},
+   {"flag": "pk", "label": "Pakistan", "value": 0.7709, "at": "Pakistan"},
+   {"flag": "ng", "label": "Nigeria", "value": 0.9108, "at": "Nigeria"},
+   {"flag": "id", "label": "Indonesia", "value": 1.8924, "at": "Indonesia"},
+   {"flag": "mx", "label": "Mexico", "value": 1.944, "at": "Mexico"}]}},
+  {"scene": "stack3d", "text": "And now, all of India!", "props": {"tone": "Huge build-up, almost shouting.", "drops": [{"flag": "in", "label": "India", "value": 2.9732, "at": "India"}]}},
+  {"scene": "stack3d", "text": "So close! Short by less than one Costa Rica.", "props": {"reveal": true, "tone": "Disbelief, laughing."}},
+  {"scene": "stack3d", "text": "So who could beat it?", "props": {}}
+ ]
+}
