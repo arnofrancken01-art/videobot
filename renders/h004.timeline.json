@@ -1,0 +1,672 @@
+{
+ "id": "h004",
+ "format": "story3d",
+ "kind": "history",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "stage": "land",
+ "title": "America \ud83c\uddfa\ud83c\uddf8 and Britain \ud83c\uddec\ud83c\udde7 almost went to war over a pig",
+ "headline": "A war over a *pig*",
+ "topic": "The Pig War of 1859",
+ "description": "In 1859 an American shot a British pig on San Juan Island. Weeks later, soldiers and warships faced each other. The only casualty was the pig. A true story.",
+ "tags": [
+  "pig war",
+  "usa vs uk",
+  "weird history",
+  "true story",
+  "countryballs",
+  "3d animation",
+  "san juan island"
+ ],
+ "hashtags": [
+  "history",
+  "usa",
+  "uk"
+ ],
+ "source": "US National Park Service (The Pig War), Smithsonian Magazine (Boar War)",
+ "sources": [
+  "15 juni 1859, 461 Amerikanen, HMS Tribune en andere schepen, 12 jaar samen, enige slachtoffer het varken, uitspraak van de Duitse keizer: https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+  "100 dollar gevraagd, bijna 2.000 Britten: https://www.smithsonianmag.com/history/boar-war-75236932/"
+ ],
+ "music": "sneaky-snitch",
+ "gap": 0.08,
+ "cast": [
+  {
+   "flag": "gb",
+   "name": "Britain",
+   "voice": "Aiden-2",
+   "item": "tophat",
+   "character": "deftig en beledigd, denkt dat alles nog van hem is",
+   "id": "gb",
+   "size": 1.8,
+   "at": -3.0
+  },
+  {
+   "flag": "us",
+   "name": "America",
+   "voice": "Ryan",
+   "item": "cowboyhat",
+   "character": "luid en zelfzeker, koopt liever dan te praten",
+   "id": "us",
+   "size": 1.8,
+   "at": 3.0
+  }
+ ],
+ "segments": [
+  {
+   "text": "You shot my pig!",
+   "props": {
+    "who": "gb",
+    "shot": "duo",
+    "mood": {
+     "gb": "angry",
+     "us": "shocked"
+    },
+    "do": [
+     {
+      "act": "prop",
+      "kind": "pig",
+      "x": 0,
+      "y": -1.2,
+      "lying": true,
+      "shots": 10
+     }
+    ]
+   },
+   "start": 0.05,
+   "end": 1.872,
+   "words": [
+    {
+     "word": "You",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "shot",
+     "start": 0.22,
+     "end": 0.58
+    },
+    {
+     "word": "my",
+     "start": 0.58,
+     "end": 0.96
+    },
+    {
+     "word": "pig!",
+     "start": 0.96,
+     "end": 1.46
+    }
+   ]
+  },
+  {
+   "text": "Eighteen fifty-nine. An American shoots a British pig, in his garden.",
+   "props": {
+    "shot": "prop:pig",
+    "tone": "Deadpan, like the start of a crime documentary.",
+    "mood": {
+     "gb": "angry",
+     "us": "neutral"
+    }
+   },
+   "start": 1.952,
+   "end": 5.66,
+   "words": [
+    {
+     "word": "Eighteen",
+     "start": 1.952,
+     "end": 2.486
+    },
+    {
+     "word": "fifty-nine.",
+     "start": 2.486,
+     "end": 3.02
+    },
+    {
+     "word": "An",
+     "start": 3.02,
+     "end": 3.2
+    },
+    {
+     "word": "American",
+     "start": 3.2,
+     "end": 3.4
+    },
+    {
+     "word": "shoots",
+     "start": 3.4,
+     "end": 3.8
+    },
+    {
+     "word": "a",
+     "start": 3.8,
+     "end": 4.08
+    },
+    {
+     "word": "British",
+     "start": 4.08,
+     "end": 4.36
+    },
+    {
+     "word": "pig,",
+     "start": 4.36,
+     "end": 4.66
+    },
+    {
+     "word": "in",
+     "start": 4.66,
+     "end": 4.96
+    },
+    {
+     "word": "his",
+     "start": 4.96,
+     "end": 5.12
+    },
+    {
+     "word": "garden.",
+     "start": 5.12,
+     "end": 5.38
+    }
+   ]
+  },
+  {
+   "text": "One hundred dollars. Now!",
+   "props": {
+    "who": "gb",
+    "shot": "close:gb",
+    "mood": {
+     "gb": "angry"
+    },
+    "big": "*$100*",
+    "at": "one"
+   },
+   "start": 5.74,
+   "end": 7.819,
+   "words": [
+    {
+     "word": "One",
+     "start": 5.72,
+     "end": 5.9
+    },
+    {
+     "word": "hundred",
+     "start": 5.9,
+     "end": 6.24
+    },
+    {
+     "word": "dollars.",
+     "start": 6.24,
+     "end": 6.68
+    },
+    {
+     "word": "Now!",
+     "start": 7.2,
+     "end": 7.32
+    }
+   ]
+  },
+  {
+   "text": "For a pig? No way!",
+   "props": {
+    "who": "us",
+    "shot": "close:us",
+    "mood": {
+     "us": "smug"
+    }
+   },
+   "start": 7.899,
+   "end": 9.839,
+   "words": [
+    {
+     "word": "For",
+     "start": 7.94,
+     "end": 8.0
+    },
+    {
+     "word": "a",
+     "start": 8.0,
+     "end": 8.16
+    },
+    {
+     "word": "pig?",
+     "start": 8.16,
+     "end": 8.48
+    },
+    {
+     "word": "No",
+     "start": 9.08,
+     "end": 9.2
+    },
+    {
+     "word": "way!",
+     "start": 9.2,
+     "end": 9.64
+    }
+   ]
+  },
+  {
+   "text": "So America sent soldiers. And Britain sent warships.",
+   "props": {
+    "shot": "island",
+    "tone": "Building tension, faster and more excited.",
+    "mood": {
+     "us": "angry",
+     "gb": "angry"
+    },
+    "do": [
+     {
+      "act": "prop",
+      "kind": "tents",
+      "x": 5.6,
+      "y": 1.6,
+      "at": "soldiers"
+     },
+     {
+      "act": "warships",
+      "at": "Britain"
+     }
+    ]
+   },
+   "start": 9.919,
+   "end": 13.258,
+   "words": [
+    {
+     "word": "So",
+     "start": 9.919,
+     "end": 10.0
+    },
+    {
+     "word": "America",
+     "start": 10.0,
+     "end": 10.32
+    },
+    {
+     "word": "sent",
+     "start": 10.78,
+     "end": 11.0
+    },
+    {
+     "word": "soldiers.",
+     "start": 11.0,
+     "end": 11.36
+    },
+    {
+     "word": "And",
+     "start": 11.86,
+     "end": 11.92
+    },
+    {
+     "word": "Britain",
+     "start": 11.92,
+     "end": 12.14
+    },
+    {
+     "word": "sent",
+     "start": 12.14,
+     "end": 12.56
+    },
+    {
+     "word": "warships.",
+     "start": 12.56,
+     "end": 12.74
+    }
+   ]
+  },
+  {
+   "text": "Over four hundred Americans.",
+   "props": {
+    "shot": "prop:tents",
+    "tone": "Dramatic, like a war movie trailer.",
+    "big": "*461*",
+    "at": "four"
+   },
+   "start": 13.338,
+   "end": 14.864,
+   "words": [
+    {
+     "word": "Over",
+     "start": 13.48,
+     "end": 13.48
+    },
+    {
+     "word": "four",
+     "start": 13.48,
+     "end": 13.64
+    },
+    {
+     "word": "hundred",
+     "start": 13.64,
+     "end": 13.8
+    },
+    {
+     "word": "Americans.",
+     "start": 13.8,
+     "end": 14.5
+    }
+   ]
+  },
+  {
+   "text": "Nearly two thousand British.",
+   "props": {
+    "shot": "wide",
+    "tone": "Even more dramatic, a war movie trailer at full volume.",
+    "big": "~2,000",
+    "at": "two"
+   },
+   "start": 14.944,
+   "end": 16.696,
+   "words": [
+    {
+     "word": "Nearly",
+     "start": 15.02,
+     "end": 15.16
+    },
+    {
+     "word": "two",
+     "start": 15.16,
+     "end": 15.6
+    },
+    {
+     "word": "thousand",
+     "start": 15.6,
+     "end": 16.04
+    },
+    {
+     "word": "British.",
+     "start": 16.04,
+     "end": 16.34
+    }
+   ]
+  },
+  {
+   "text": "And one dead pig.",
+   "props": {
+    "shot": "prop:pig",
+    "tone": "Very dry and flat, almost whispering.",
+    "big": "1 dead *pig*",
+    "at": "one"
+   },
+   "start": 16.776,
+   "end": 18.499,
+   "words": [
+    {
+     "word": "And",
+     "start": 16.7,
+     "end": 16.94
+    },
+    {
+     "word": "one",
+     "start": 16.94,
+     "end": 17.22
+    },
+    {
+     "word": "dead",
+     "start": 17.22,
+     "end": 17.7
+    },
+    {
+     "word": "pig.",
+     "start": 17.7,
+     "end": 18.16
+    }
+   ]
+  },
+  {
+   "text": "Are we really doing this?",
+   "props": {
+    "who": "us",
+    "shot": "meet",
+    "mood": {
+     "us": "shocked",
+     "gb": "sad"
+    },
+    "do": [
+     {
+      "act": "go",
+      "who": "us",
+      "to": 2.4
+     }
+    ]
+   },
+   "start": 18.579,
+   "end": 21.085,
+   "words": [
+    {
+     "word": "Are",
+     "start": 18.58,
+     "end": 18.82
+    },
+    {
+     "word": "we",
+     "start": 18.82,
+     "end": 19.14
+    },
+    {
+     "word": "really",
+     "start": 19.14,
+     "end": 19.88
+    },
+    {
+     "word": "doing",
+     "start": 19.88,
+     "end": 20.48
+    },
+    {
+     "word": "this?",
+     "start": 20.48,
+     "end": 20.76
+    }
+   ]
+  },
+  {
+   "text": "No. The pig was the only casualty.",
+   "props": {
+    "shot": "duo",
+    "tone": "Relieved, almost laughing.",
+    "mood": {
+     "us": "happy",
+     "gb": "happy"
+    }
+   },
+   "start": 21.165,
+   "end": 23.273,
+   "words": [
+    {
+     "word": "No.",
+     "start": 21.1,
+     "end": 21.38
+    },
+    {
+     "word": "The",
+     "start": 21.64,
+     "end": 21.76
+    },
+    {
+     "word": "pig",
+     "start": 21.76,
+     "end": 21.92
+    },
+    {
+     "word": "was",
+     "start": 21.92,
+     "end": 22.12
+    },
+    {
+     "word": "the",
+     "start": 22.12,
+     "end": 22.28
+    },
+    {
+     "word": "only",
+     "start": 22.28,
+     "end": 22.46
+    },
+    {
+     "word": "casualty.",
+     "start": 22.46,
+     "end": 22.78
+    }
+   ]
+  },
+  {
+   "text": "They shared the island for twelve years.",
+   "props": {
+    "shot": "city",
+    "tone": "Warm and amused, like the end of a fairy tale.",
+    "big": "12 *years*",
+    "at": "twelve"
+   },
+   "start": 23.353,
+   "end": 25.142,
+   "words": [
+    {
+     "word": "They",
+     "start": 23.38,
+     "end": 23.46
+    },
+    {
+     "word": "shared",
+     "start": 23.46,
+     "end": 23.66
+    },
+    {
+     "word": "the",
+     "start": 23.66,
+     "end": 23.86
+    },
+    {
+     "word": "island",
+     "start": 23.86,
+     "end": 24.06
+    },
+    {
+     "word": "for",
+     "start": 24.06,
+     "end": 24.32
+    },
+    {
+     "word": "twelve",
+     "start": 24.32,
+     "end": 24.58
+    },
+    {
+     "word": "years.",
+     "start": 24.58,
+     "end": 24.84
+    }
+   ]
+  },
+  {
+   "text": "Then a German emperor picked the winner.",
+   "props": {
+    "shot": "duo",
+    "tone": "Whispering, sharing a secret.",
+    "mood": {
+     "us": "smug",
+     "gb": "shocked"
+    },
+    "do": [
+     {
+      "act": "prop",
+      "kind": "flag",
+      "flag": "us",
+      "x": -0.4,
+      "y": 0.2,
+      "at": "picked"
+     },
+     {
+      "act": "shades",
+      "who": "us",
+      "at": "picked"
+     }
+    ]
+   },
+   "start": 25.222,
+   "end": 26.835,
+   "words": [
+    {
+     "word": "Then",
+     "start": 25.3,
+     "end": 25.34
+    },
+    {
+     "word": "a",
+     "start": 25.34,
+     "end": 25.46
+    },
+    {
+     "word": "German",
+     "start": 25.46,
+     "end": 25.68
+    },
+    {
+     "word": "emperor",
+     "start": 25.68,
+     "end": 25.98
+    },
+    {
+     "word": "picked",
+     "start": 25.98,
+     "end": 26.24
+    },
+    {
+     "word": "the",
+     "start": 26.24,
+     "end": 26.44
+    },
+    {
+     "word": "winner.",
+     "start": 26.44,
+     "end": 26.58
+    }
+   ]
+  },
+  {
+   "text": "You still owe me a pig!",
+   "props": {
+    "who": "gb",
+    "shot": "close:gb",
+    "mood": {
+     "gb": "angry",
+     "us": "smug"
+    }
+   },
+   "start": 26.915,
+   "end": 29.276,
+   "words": [
+    {
+     "word": "You",
+     "start": 26.94,
+     "end": 27.1
+    },
+    {
+     "word": "still",
+     "start": 27.1,
+     "end": 27.54
+    },
+    {
+     "word": "owe",
+     "start": 27.54,
+     "end": 27.88
+    },
+    {
+     "word": "me",
+     "start": 27.88,
+     "end": 28.12
+    },
+    {
+     "word": "a",
+     "start": 28.12,
+     "end": 28.28
+    },
+    {
+     "word": "pig!",
+     "start": 28.28,
+     "end": 28.72
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 899,
+ "fps": 30,
+ "aligned": true
+}
