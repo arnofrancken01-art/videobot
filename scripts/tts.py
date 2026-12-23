@@ -212,7 +212,7 @@ def engine_qwen(ep):
     from qwen_tts import Qwen3TTSModel
     m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map="cpu", dtype=torch.float32)
     narrator = os.environ.get("QWEN_SPEAKER", "Aiden")
-    style = os.environ.get("QWEN_STYLE") or ep.get("voice_style", "Excited storyteller talking to a friend. Fast, confident, full of energy, natural, never robotic.")
+    style = os.environ.get("QWEN_STYLE") or ep.get("voice_style", "A funny best friend telling a crazy true story at a bar. Casual, amused, big ups and downs in pitch, almost laughing at the absurd parts.")
     tempo = float(ep.get("tempo", 1.18))
     cast = {c.get("voice") for c in ep.get("cast", [])}
 
