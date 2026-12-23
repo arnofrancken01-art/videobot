@@ -94,11 +94,11 @@ export const Stack3D: React.FC = () => {
       {active && topPt && gapIn > 0.01 && (
         <>
           <div style={{ position: "absolute", left: hx, top: hy - 3, width: (topPt[0] - hx + 260) * gapIn, height: 7, background: theme.pop, boxShadow: "0 0 18px rgba(0,0,0,0.6)" }} />
-          <div style={{ position: "absolute", left: topPt[0], top: hy - 34, transform: `translate(-50%, -100%) scale(${gapIn})`, color: theme.pop, fontSize: 88, fontWeight: 900, letterSpacing: -3, whiteSpace: "nowrap", textShadow: shadow(8) }}>{mln(gap)} SHORT</div>
+          <div style={{ position: "absolute", left: area ? 540 : topPt[0], top: hy - (area ? 125 : 34), transform: `translate(-50%, -100%) scale(${gapIn})`, color: theme.pop, fontSize: 88, fontWeight: 900, letterSpacing: -3, whiteSpace: "nowrap", textShadow: shadow(8) }}>{area ? `${(Math.round(gap * 100) * 10000).toLocaleString("en-US")} km²` : mln(gap)} SHORT</div>
         </>
       )}
 
-      {t > t1 - 0.4 && !ending && <Tag x={Math.max(265, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
+      {t > t1 - 0.4 && !ending && <Tag x={Math.max(area ? 315 : 265, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
       {active && topPt && gapIn <= 0.01 && <Tag x={topPt[0] + apart} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
 
       {/* Kop: vult het openingsbeeld en blijft daarna klein bovenaan staan */}
