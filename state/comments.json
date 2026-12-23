@@ -1,29 +1,77 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-23T14:42:47Z",
+ "fetched_at": "2026-12-23T17:43:21Z",
  "videos": [
+  {
+   "video_id": "iy-4ahpWlYo",
+   "title": "India 🇮🇳 vs Japan 🇯🇵: who flexes harder? #shorts",
+   "views": 176,
+   "question_posted": false,
+   "question": "So who won? India or Japan?",
+   "comments": []
+  },
+  {
+   "video_id": "RHjL-bfAwEI",
+   "title": "Malaysia 🇲🇾 kicked Singapore 🇸🇬 out. Big mistake? #shorts",
+   "views": 42,
+   "question_posted": false,
+   "question": "Was it a mistake?",
+   "comments": [
+    {
+     "id": "UgyGGkFYxEWET2Coms94AaABAg",
+     "author": "@palashbaiddya9960",
+     "text": "Where are you from bro making the best videos",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "video_id": "44TTe5BSErM",
+   "title": "India 🇮🇳 vs 10 countries stacked: who is taller? #shorts",
+   "views": 762,
+   "question_posted": false,
+   "question": "So who could beat it?",
+   "comments": [
+    {
+     "id": "UgxEhRtfMj5Cs75MvRh4AaABAg",
+     "author": "@palashbaiddya9960",
+     "text": "But russia is not against India bro",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
   {
    "video_id": "AVXKTCK3dPo",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 4) #shorts",
-   "views": 79,
-   "question_posted": false,
+   "views": 711,
+   "question_posted": true,
    "question": "India or China?",
-   "comments": []
+   "comments": [
+    {
+     "id": "Ugzb96FATu2W3DiUHA14AaABAg",
+     "author": "@palashbaiddya9960",
+     "text": "🇮🇳🇮🇳🇮🇳🇮🇳🇮🇳",
+     "answered": false,
+     "replies": []
+    }
+   ]
   },
   {
    "video_id": "mqNP5sHU46E",
    "title": "India 🇮🇳 is bigger than 5 countries that had colonies there #shorts",
-   "views": 908,
-   "question_posted": false,
+   "views": 987,
+   "question_posted": true,
    "question": "Did you know all five?",
    "comments": []
   },
   {
    "video_id": "Nnd-tzFH_60",
    "title": "Indonesia 🇮🇩 vs Australia 🇦🇺: who flexes harder? #shorts",
-   "views": 934,
+   "views": 935,
    "question_posted": true,
-   "question": null,
+   "question": "So who won? Indonesia or Australia?",
    "comments": []
   },
   {
