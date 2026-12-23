@@ -1,0 +1,172 @@
+{
+ "id": "ep126",
+ "title": "India 🇮🇳 vs Japan 🇯🇵: who flexes harder?",
+ "topic": "India vs Japan bragging",
+ "headline": "*24 seconds* late?",
+ "description": "Japan and India try to out-brag each other, with real facts. The bullet train average is from 2016. Checked on Wikipedia and World Bank data. Who won? Comment 🇮🇳 or 🇯🇵.",
+ "tags": [
+  "india vs japan",
+  "japan vs india",
+  "countryballs",
+  "india",
+  "japan",
+  "shinkansen",
+  "bullet train",
+  "chenab bridge",
+  "country comparison",
+  "funny facts"
+ ],
+ "source": "Wikipedia: Shinkansen (average delay 24 seconds, JR Central, 2016), Chenab Rail Bridge (deck 359 m), Dairy in India (over 300 million bovines); World Bank: life expectancy 2024 (Japan 84.0, India 72.2), population 2025 (Japan 123,366,734), data.worldbank.org",
+ "voice": "bm_george",
+ "hashtags": [
+  "indiavsjapan",
+  "countryballs",
+  "india",
+  "japan"
+ ],
+ "format": "chat",
+ "slot": "17:30",
+ "hook_type": "challenge",
+ "related": "lv005",
+ "backdrop": "sky",
+ "cover": {
+  "badge": "ALL TRUE",
+  "flags": [
+   "jp",
+   "in"
+  ],
+  "vs": true
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs जापान 🇯🇵: कौन ज़्यादा शेखी मारता है?",
+   "description": "जापान और भारत एक-दूसरे से बढ़कर शेखी मारते हैं, असली तथ्यों के साथ। कौन जीता? 🇮🇳 या 🇯🇵 कमेंट करें।"
+  }
+ },
+ "cast": [
+  {
+   "id": "jp",
+   "flag": "jp",
+   "name": "Japan",
+   "voice": "bm_george",
+   "speed": 1.27
+  },
+  {
+   "id": "in",
+   "flag": "in",
+   "name": "India",
+   "voice": "am_puck",
+   "speed": 1.27
+  }
+ ],
+ "segments": [
+  {
+   "scene": "chat",
+   "text": "Hey India. My bullet trains? Twenty-four seconds late. On average.",
+   "props": {
+    "who": "jp",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*24 s* late",
+    "at": "twenty",
+    "bubble": "Hey India. My bullet trains? 24 seconds late. On average.",
+    "source": {
+     "wiki": "Shinkansen",
+     "check": [
+      "average delay",
+      "24 seconds"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Wait, what? Seconds?! Not hours?",
+   "props": {
+    "who": "in",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Seconds. Oh, and my people live to eighty-four. On average.",
+   "props": {
+    "who": "jp",
+    "mood": "smug",
+    "react": "sad",
+    "big": "*84* years",
+    "at": "eighty",
+    "prop": "trophy",
+    "bubble": "Seconds. Oh, and my people live to 84. On average."
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Okay. But my train bridge is taller than the Eiffel Tower.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*359 m* high",
+    "at": "taller",
+    "source": {
+     "wiki": "Chenab Rail Bridge",
+     "check": [
+      "359",
+      "highest rail bridge"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "A train. Higher than the Eiffel Tower? That's insane!",
+   "props": {
+    "who": "jp",
+    "mood": "shocked",
+    "react": "smug"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Oh, and I have more cows and buffaloes than you have people.",
+   "props": {
+    "who": "in",
+    "mood": "smug",
+    "react": "shocked",
+    "big": "*300 million* of them",
+    "at": "cows",
+    "twist": true,
+    "source": {
+     "wiki": "Dairy in India",
+     "check": [
+      "largest dairy herd",
+      "300 million"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "Ugh. Fine. But do your cows arrive on time?",
+   "props": {
+    "who": "jp",
+    "mood": "sad",
+    "react": "happy"
+   }
+  },
+  {
+   "scene": "chat",
+   "text": "So who won? India or Japan? Comment below!",
+   "props": {
+    "who": "in",
+    "mood": "happy",
+    "react": "angry",
+    "big": "Who *won*?",
+    "at": "who"
+   }
+  }
+ ],
+ "gap": 0.1
+}

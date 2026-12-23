@@ -1,0 +1,115 @@
+{
+ "id": "ep124",
+ "title": "India 🇮🇳 is bigger than 5 countries that had colonies there",
+ "topic": "True size: India",
+ "headline": "5 colonizers fit in *India*",
+ "description": "France, the UK, Portugal, Denmark and the Netherlands all once had colonies in India. Put them inside India at true size and they fill less than a third of it. Real World Bank land area data for 2024. Did you know all five? Comment your flag.",
+ "tags": [
+  "how big is india",
+  "india true size",
+  "india vs uk size",
+  "india vs france",
+  "colonial india",
+  "true size map",
+  "country size comparison",
+  "india",
+  "geography"
+ ],
+ "source": "World Bank, land area in square kilometers (2024): India 2,973,190; France 538,950; UK 241,930; Portugal 91,606; Denmark 40,000; Netherlands 33,670 (together 946,156, 31.8% of India), data.worldbank.org. Colonies: Wikipedia, Colonial India",
+ "voice": "af_heart",
+ "hashtags": [
+  "india",
+  "truesize",
+  "geography",
+  "countrycomparison"
+ ],
+ "format": "truesize",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "related": "lv006",
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "TRUE SIZE"
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 उन 5 देशों से बड़ा है जिनके यहाँ उपनिवेश थे",
+   "description": "फ्रांस, ब्रिटेन, पुर्तगाल, डेनमार्क और नीदरलैंड, सब भारत के अंदर असली आकार में। पांचों मिलकर भी भारत के एक तिहाई से कम। वर्ल्ड बैंक 2024। अपना झंडा कमेंट करें।"
+  }
+ },
+ "segments": [
+  {
+   "scene": "truesize",
+   "text": "These five countries had colonies in India. Watch.",
+   "props": {
+    "title": "True size: India",
+    "base": {
+     "flag": "in",
+     "label": "India"
+    }
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "France.",
+   "props": {
+    "item": {
+     "flag": "fr",
+     "label": "France"
+    },
+    "at": "france"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "The UK.",
+   "props": {
+    "item": {
+     "flag": "gb",
+     "label": "UK"
+    },
+    "at": "uk"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Portugal.",
+   "props": {
+    "item": {
+     "flag": "pt",
+     "label": "Portugal"
+    },
+    "at": "portugal"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "Denmark.",
+   "props": {
+    "item": {
+     "flag": "dk",
+     "label": "Denmark"
+    },
+    "at": "denmark"
+   }
+  },
+  {
+   "scene": "truesize",
+   "text": "And the Netherlands. All five? Less than a third of India.",
+   "props": {
+    "item": {
+     "flag": "nl",
+     "label": "Netherlands"
+    },
+    "at": "netherlands"
+   }
+  },
+  {
+   "scene": "outro",
+   "text": "Did you know all five?",
+   "props": {}
+  }
+ ]
+}
