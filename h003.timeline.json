@@ -1,0 +1,288 @@
+{
+ "id": "h003",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "7 countries vs America \ud83c\uddfa\ud83c\uddf8: can India \ud83c\uddee\ud83c\uddf3 beat the USA in size?",
+ "headline": "7 countries vs *America*",
+ "topic": "Land area in 3D",
+ "description": "We stacked the land of seven big countries on top of each other. America is still taller, by less than one Costa Rica. All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "how big is america",
+  "usa size comparison",
+  "india vs usa size",
+  "country size comparison",
+  "biggest countries",
+  "3d comparison",
+  "indonesia size"
+ ],
+ "hashtags": [
+  "geography",
+  "usa",
+  "india"
+ ],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "volatile-reaction",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "us"
+  ]
+ },
+ "indicator": "AG.LND.TOTL.K2",
+ "year": 2024,
+ "hero": {
+  "flag": "us",
+  "label": "America",
+  "value": 9.1474
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Seven countries against America.",
+   "props": {},
+   "start": 0.05,
+   "end": 1.468,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "countries",
+     "start": 0.3,
+     "end": 0.5
+    },
+    {
+     "word": "against",
+     "start": 0.5,
+     "end": 0.86
+    },
+    {
+     "word": "America.",
+     "start": 0.86,
+     "end": 1.22
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Britain. Japan. Pakistan. Nigeria. Indonesia. Mexico.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "gb",
+      "label": "Britain",
+      "value": 0.2419,
+      "at": "Britain"
+     },
+     {
+      "flag": "jp",
+      "label": "Japan",
+      "value": 0.3645,
+      "at": "Japan"
+     },
+     {
+      "flag": "pk",
+      "label": "Pakistan",
+      "value": 0.7709,
+      "at": "Pakistan"
+     },
+     {
+      "flag": "ng",
+      "label": "Nigeria",
+      "value": 0.9108,
+      "at": "Nigeria"
+     },
+     {
+      "flag": "id",
+      "label": "Indonesia",
+      "value": 1.8924,
+      "at": "Indonesia"
+     },
+     {
+      "flag": "mx",
+      "label": "Mexico",
+      "value": 1.944,
+      "at": "Mexico"
+     }
+    ]
+   },
+   "start": 1.508,
+   "end": 5.935,
+   "words": [
+    {
+     "word": "Britain.",
+     "start": 1.6,
+     "end": 1.66
+    },
+    {
+     "word": "Japan.",
+     "start": 2.34,
+     "end": 2.34
+    },
+    {
+     "word": "Pakistan.",
+     "start": 3.06,
+     "end": 3.06
+    },
+    {
+     "word": "Nigeria.",
+     "start": 3.5,
+     "end": 3.92
+    },
+    {
+     "word": "Indonesia.",
+     "start": 4.44,
+     "end": 4.66
+    },
+    {
+     "word": "Mexico.",
+     "start": 5.28,
+     "end": 5.64
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of India!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "in",
+      "label": "India",
+      "value": 2.9732,
+      "at": "India"
+     }
+    ]
+   },
+   "start": 5.975,
+   "end": 7.743,
+   "words": [
+    {
+     "word": "And",
+     "start": 6.0,
+     "end": 6.1
+    },
+    {
+     "word": "now,",
+     "start": 6.1,
+     "end": 6.34
+    },
+    {
+     "word": "all",
+     "start": 6.34,
+     "end": 6.9
+    },
+    {
+     "word": "of",
+     "start": 6.9,
+     "end": 7.12
+    },
+    {
+     "word": "India!",
+     "start": 7.12,
+     "end": 7.4
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Costa Rica.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   },
+   "start": 7.783,
+   "end": 10.753,
+   "words": [
+    {
+     "word": "So",
+     "start": 7.94,
+     "end": 7.96
+    },
+    {
+     "word": "close!",
+     "start": 7.96,
+     "end": 8.26
+    },
+    {
+     "word": "Short",
+     "start": 8.74,
+     "end": 8.94
+    },
+    {
+     "word": "by",
+     "start": 8.94,
+     "end": 9.18
+    },
+    {
+     "word": "less",
+     "start": 9.18,
+     "end": 9.36
+    },
+    {
+     "word": "than",
+     "start": 9.36,
+     "end": 9.54
+    },
+    {
+     "word": "one",
+     "start": 9.54,
+     "end": 9.78
+    },
+    {
+     "word": "Costa",
+     "start": 9.78,
+     "end": 10.04
+    },
+    {
+     "word": "Rica.",
+     "start": 10.04,
+     "end": 10.48
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {},
+   "start": 10.793,
+   "end": 11.534,
+   "words": [
+    {
+     "word": "So",
+     "start": 10.78,
+     "end": 10.9
+    },
+    {
+     "word": "who",
+     "start": 10.9,
+     "end": 11.0
+    },
+    {
+     "word": "could",
+     "start": 11.0,
+     "end": 11.14
+    },
+    {
+     "word": "beat",
+     "start": 11.14,
+     "end": 11.28
+    },
+    {
+     "word": "it?",
+     "start": 11.28,
+     "end": 11.44
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 366,
+ "fps": 30,
+ "aligned": true
+}
