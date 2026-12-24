@@ -1,35 +1,113 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-23T14:42:47Z",
+ "fetched_at": "2026-12-24T14:42:07Z",
  "videos": [
+  {
+   "video_id": "iy-4ahpWlYo",
+   "title": "India 🇮🇳 vs Japan 🇯🇵: who flexes harder? #shorts",
+   "views": 914,
+   "question_posted": true,
+   "question": "So who won? India or Japan?",
+   "comments": [
+    {
+     "id": "UgwKR9qHjiJDIBxyq5h4AaABAg",
+     "author": "@Navya-m8z",
+     "text": "India wins because I am from India",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "UgxjPZpdVrs1GpkrNjt4AaABAg",
+     "author": "@palashbaiddya9960",
+     "text": "India 🇮🇳🇮🇳🇮🇳🇮🇳🇮🇳",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "video_id": "RHjL-bfAwEI",
+   "title": "Malaysia 🇲🇾 kicked Singapore 🇸🇬 out. Big mistake? #shorts",
+   "views": 1015,
+   "question_posted": true,
+   "question": "Was it a mistake?",
+   "comments": [
+    {
+     "id": "UgyGGkFYxEWET2Coms94AaABAg",
+     "author": "@palashbaiddya9960",
+     "text": "Where are you from bro making the best videos",
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Thank you, that made our day! We live somewhere between all the maps and charts 😄 Which country should we make a story about next?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video_id": "44TTe5BSErM",
+   "title": "India 🇮🇳 vs 10 countries stacked: who is taller? #shorts",
+   "views": 2660,
+   "question_posted": true,
+   "question": "So who could beat it?",
+   "comments": [
+    {
+     "id": "UgxEhRtfMj5Cs75MvRh4AaABAg",
+     "author": "@palashbaiddya9960",
+     "text": "But russia is not against India bro",
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Fair point! It's only a height contest, nothing political. Russia brought 143.5 million people to the stack. Which country should we add next?"
+      }
+     ]
+    }
+   ]
+  },
   {
    "video_id": "AVXKTCK3dPo",
    "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 4) #shorts",
-   "views": 79,
-   "question_posted": false,
+   "views": 1024,
+   "question_posted": true,
    "question": "India or China?",
-   "comments": []
+   "comments": [
+    {
+     "id": "Ugzb96FATu2W3DiUHA14AaABAg",
+     "author": "@palashbaiddya9960",
+     "text": "🇮🇳🇮🇳🇮🇳🇮🇳🇮🇳",
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "India it is! It took two of the three rounds here, babies and school spending. Did you guess the schools one right?"
+      }
+     ]
+    }
+   ]
   },
   {
    "video_id": "mqNP5sHU46E",
    "title": "India 🇮🇳 is bigger than 5 countries that had colonies there #shorts",
-   "views": 908,
-   "question_posted": false,
+   "views": 1216,
+   "question_posted": true,
    "question": "Did you know all five?",
    "comments": []
   },
   {
    "video_id": "Nnd-tzFH_60",
    "title": "Indonesia 🇮🇩 vs Australia 🇦🇺: who flexes harder? #shorts",
-   "views": 934,
+   "views": 1078,
    "question_posted": true,
-   "question": null,
+   "question": "So who won? Indonesia or Australia?",
    "comments": []
   },
   {
    "video_id": "ebvX-1Krg8Q",
    "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 4) #shorts",
-   "views": 798,
+   "views": 1010,
    "question_posted": true,
    "question": "India or Japan?",
    "comments": []
@@ -37,7 +115,7 @@
   {
    "video_id": "Sjdget8Ygqo",
    "title": "India 🇮🇳: only 4 countries hold more cash and gold #shorts",
-   "views": 85,
+   "views": 161,
    "question_posted": true,
    "question": "Can you name all four?",
    "comments": []
