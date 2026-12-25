@@ -64,6 +64,8 @@ Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige to
 - **Wissel de toren af**: America, India, China, Indonesia, Pakistan, daarna ook Brazil en Nigeria. Nooit twee keer dezelfde toren binnen vier dagen.
 - **Wissel de maatstaf af**: inwoners (`SP.POP.TOTL`, 2025) of oppervlakte (`AG.LND.TOTL.K2`, 2024), beide in miljoenen. "Groter dan deze landen
   samen" is ons best bekeken idee (2.078 views). Andere cijfers tel je niet op. Bij oppervlakte vier cijfers na de komma (9.1474).
+- **Eerste bewijs (25 december 2026):** `h001` (10 landen tegen India, inwoners) haalde in twee dagen 3.294 views, drie keer de mediaan en het record
+  van het kanaal. Maak daarom vóór 31 december een deel 2 met India als toren en andere landen, met "(Part 2)" in de titel.
 - **Maak het gaatje tastbaar** bij `reveal`: zoek met Python een land dat net iets groter is dan het tekort ("Short by less than one Costa Rica").
 - De render is hero.yml (niet render.yml): ca. 35 minuten voor twee afleveringen tegelijk, daarna vanzelf in Telegram.
 - **Meet het**: na 6 hero's moet de mediaan van `stack3d` in `state/insights.md` boven die van `quiz` liggen. Zo niet: pas het idee aan
@@ -86,7 +88,7 @@ vertelstem maar 31 tot 35%.
   zinnen in, maak er dan twee shots van met elk een eigen `big` (zie `h004`, "461" en "~2,000"). Zinnen van max. 18 woorden, personages max. 8.
 - **Velden per shot** (`props`): `shot` = `duo`, `follow:id`, `tv:id`, `close:id`, `island`, `city`, `wide`, `meet`; `mood` {id: neutral, happy,
   angry, smug, shocked, sad} (blijft gelden tot de volgende); `who` = personage dat praat (krijgt een tekstballon); `big` + `at` = reuzentekst
-  op een woord; `place` {id: x} = meteen ergens anders; `do` = acties op een woord (`at`): `kick` (who, target, to), `launch`, `go` (who, to, dur),
+  op een woord (max. 12 tekens, dan blijft het groot); `place` {id: x} = meteen ergens anders; `do` = acties op een woord (`at`): `kick` (who, target, to), `launch`, `go` (who, to, dur),
   `cry`, `tv`, `shades`, `factories`, `ships`, `towers`, `coins` (stacks; standaard bbp per persoon, of met `indicator`,
   `label`, `scale`, `digits`, `prefix` en `suffix`, bv. `NY.GDP.MKTP.CD`, "GDP", 1e12, 2, "$", "T"; validate.py controleert ze), `grow` (who, to: wordt groter
   of kleiner), `warships`, `prop` (kind, x, y, `lying`, `turn`, `scale`, `shots` = hoeveel shots hij blijft) en `pass` (kind, who, target: vliegt van de een

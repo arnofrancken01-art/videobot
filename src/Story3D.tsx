@@ -44,6 +44,9 @@ const Bubble: React.FC<{ text: string; at: [number, number, number]; pop: number
   );
 };
 
+// Aantal tekens zonder de gele sterretjes: lange teksten krijgen kleinere letters, zodat ze op één regel (kop: twee) passen.
+const plain = (s: string) => s.replace(/\*/g, "").length;
+
 export const Story3D: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / fps;
@@ -79,13 +82,13 @@ export const Story3D: React.FC = () => {
       })}
 
       {p.big && t >= bigAt && (
-        <div style={{ position: "absolute", top: p.who ? 215 : 300, width: "100%", textAlign: "center", color: "#FFF", fontSize: p.who ? 180 : 210, 
-           fontWeight: 900, letterSpacing: -9, textShadow: shadow(13), transform: `scale(${1.6 - 0.6 * popAt(bigAt)}) rotate(-3deg)` }}>{yellow(p.big)}</div>
+        <div style={{ position: "absolute", top: p.who ? 215 : 300, width: "100%", textAlign: "center", color: "#FFF", fontSize: Math.min(p.who ? 180 : 210, 1840 / plain(p.big)), whiteSpace: "nowrap",
+          fontWeight: 900, letterSpacing: -9, textShadow: shadow(13), transform: `scale(${1.25 - 0.25 * popAt(bigAt)}) rotate(-3deg)` }}>{yellow(p.big)}</div>
       )}
 
       {p.who && t >= seg.start - 0.05 && !(i === segs.length - 1 && row[p.who][1] < -200) && <Bubble text={seg.text} at={row[p.who]} pop={popAt(seg.start - 0.05)} />}
 
-      <div style={{ position: "absolute", top: interpolate(dock, [0, 1], [140, 118]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: interpolate(dock, [0, 1], [-2, -5]), lineHeight: 0.96, fontSize: interpolate(dock, [0, 1], [64, 134]), textShadow: shadow(interpolate(dock, [0, 1], [5, 11])), textTransform: "uppercase", padding: "0 40px", boxSizing: "border-box" }}>
+      <div style={{ position: "absolute", top: interpolate(dock, [0, 1], [140, 118]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: interpolate(dock, [0, 1], [-2, -5]), lineHeight: 0.96, fontSize: interpolate(dock, [0, 1], [64, plain(tl.headline) > 20 ? 114 : 134]), textShadow: shadow(interpolate(dock, [0, 1], [5, 11])), textTransform: "uppercase", padding: "0 40px", boxSizing: "border-box" }}>
         {yellow(tl.headline)}
       </div>
 
