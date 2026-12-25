@@ -1,0 +1,42 @@
+{
+ "id": "h006",
+ "format": "story3d",
+ "kind": "funny",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "stage": "land",
+ "ground": "grass",
+ "decor": "forest",
+ "title": "America 🇺🇸 pays China 🇨🇳 $1 million a year for pandas",
+ "headline": "America *rents* its pandas",
+ "topic": "Pandas for rent",
+ "description": "In 1972 China gave America two pandas. Now they are on loan, for up to $1 million a year, and every cub belongs to China too. Good deal or not?",
+ "tags": ["panda diplomacy", "usa vs china", "who owns pandas", "national zoo pandas", "countryballs", "3d animation", "true story"],
+ "hashtags": ["panda", "china", "usa"],
+ "source": "Wikipedia (Panda diplomacy), CBS News, ABC13 (National Zoo pandas)",
+ "sources": [
+  "twee panda's in 1972, twee muskusossen terug, tot 1 miljoen dollar per jaar, elk jong is van China: https://en.wikipedia.org/wiki/Panda_diplomacy",
+  "drie panda's vertrekken op 8 november 2023 met de FedEx Panda Express: https://www.cbsnews.com/amp/news/pandas-returned-to-china-national-zoo-washington-when-why-how-many-left",
+  "twee nieuwe op 15 oktober 2024, 10 jaar, 1 miljoen dollar per jaar: https://abc13.com/amp/post/pandas-qing-bao-li-land-dc-national-zoo-after-being-flown-fedex-panda-express/15431870/"
+ ],
+ "music": "monkeys-spinning-monkeys",
+ "gap": 0.08,
+ "cast": [
+  {"id": "cn", "size": 1.8, "at": -3.0},
+  {"id": "us", "size": 1.8, "at": 3.0}
+ ],
+ "segments": [
+  {"text": "Give me back my pandas!", "props": {"shot": "duo", "who": "cn", "mood": {"cn": "angry", "us": "shocked"}, "do": [{"act": "prop", "kind": "panda", "x": 0.5, "y": -1.6, "shots": 1}, {"act": "prop", "kind": "panda", "x": 2.6, "y": -2.6, "scale": 0.8, "shots": 1}]}},
+  {"text": "In nineteen seventy-two, China gave America two pandas.", "props": {"shot": "meet", "tone": "Warm and cosy, like the start of a fairy tale.", "mood": {"cn": "happy", "us": "happy"}, "big": "1972", "at": "nineteen", "do": [{"act": "prop", "kind": "panda", "x": 0.1, "y": -1.6, "shots": 1, "at": "gave"}, {"act": "prop", "kind": "panda", "x": 1.7, "y": -2.4, "shots": 1, "scale": 0.85, "at": "two"}]}},
+  {"text": "America sent back two musk oxen.", "props": {"shot": "duo", "tone": "Deadpan, trying not to laugh.", "mood": {"cn": "shocked", "us": "smug"}, "big": "2 *musk oxen*", "at": "two", "do": [{"act": "prop", "kind": "crate", "x": -0.7, "y": -2.0, "shots": 1, "at": "two"}, {"act": "prop", "kind": "crate", "x": 0.8, "y": -1.7, "shots": 1, "turn": 0.5, "at": "musk"}]}},
+  {"text": "Then China had a better idea. Rent them out.", "props": {"shot": "close:cn", "tone": "Whispering, sharing a sneaky secret.", "mood": {"cn": "smug"}, "do": [{"act": "shades", "who": "cn", "at": "rent"}]}},
+  {"text": "Up to one million dollars. Every year.", "props": {"shot": "meet", "tone": "Amazed, stressing every word.", "mood": {"us": "shocked"}, "big": "*$1M* a year", "at": "million", "do": [{"act": "prop", "kind": "moneybag", "x": -1.0, "y": -1.8, "shots": 1, "scale": 1.2, "at": "one"}, {"act": "prop", "kind": "moneybag", "x": 0.3, "y": -2.2, "shots": 1, "scale": 1.2, "at": "million"}, {"act": "prop", "kind": "moneybag", "x": 1.4, "y": -1.7, "shots": 1, "scale": 1.2, "at": "every"}]}},
+  {"text": "But the baby is mine!", "props": {"shot": "duo", "who": "us", "mood": {"us": "happy"}, "do": [{"act": "prop", "kind": "panda", "x": 0.5, "y": -1.6, "shots": 2, "scale": 0.7, "at": "baby"}]}},
+  {"text": "Nope. Every cub belongs to China too.", "props": {"shot": "prop:panda", "tone": "Dry and flat, like reading the small print.", "mood": {"us": "shocked"}, "big": "also *China's*", "at": "belongs"}},
+  {"text": "In twenty twenty-three, three pandas flew back. By FedEx.", "props": {"shot": "duo", "tone": "Breaking news, fast and dramatic.", "mood": {"us": "sad", "cn": "smug"}, "big": "3 *pandas*", "at": "three", "do": [{"act": "prop", "kind": "panda", "x": -1.7, "y": -2.6, "shots": 1, "scale": 0.85, "at": "three"}, {"act": "prop", "kind": "panda", "x": -0.2, "y": -1.7, "shots": 1, "scale": 0.85, "at": "pandas"}, {"act": "prop", "kind": "panda", "x": 1.0, "y": -2.9, "shots": 1, "scale": 0.85, "at": "flew"}]}},
+  {"text": "I miss them already!", "props": {"shot": "close:us", "who": "us", "mood": {"us": "sad"}, "do": [{"act": "cry", "who": "us"}]}},
+  {"text": "The next year, China sent two new ones.", "props": {"shot": "meet", "tone": "Hopeful, music swelling.", "mood": {"us": "happy", "cn": "happy"}, "big": "2 new *pandas*", "at": "two", "do": [{"act": "prop", "kind": "panda", "x": 0.1, "y": -1.6, "shots": 2, "at": "sent"}, {"act": "prop", "kind": "panda", "x": 1.7, "y": -2.4, "shots": 2, "scale": 0.85, "at": "two"}]}},
+  {"text": "Take my money!", "props": {"shot": "duo", "who": "us", "mood": {"us": "happy", "cn": "smug"}, "do": [{"act": "go", "who": "us", "to": 2.5, "dur": 0.4}, {"act": "prop", "kind": "moneybag", "x": -1.3, "y": -2.2, "shots": 1, "scale": 1.3, "at": "money"}]}},
+  {"text": "See you in ten years.", "props": {"shot": "close:cn", "who": "cn", "mood": {"cn": "smug"}, "big": "10 *years*", "at": "ten"}}
+ ]
+}
