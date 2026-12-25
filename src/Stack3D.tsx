@@ -101,7 +101,7 @@ export const Stack3D: React.FC = () => {
         </>
       )}
 
-      {t > t1 - 0.4 && !ending && <Tag x={Math.max(area ? 335 : 280, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
+      {t > t1 - 0.4 && !ending && <Tag x={Math.max((area ? 250 : 215) + 12 * tl.hero.label.length, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
       {active && topPt && gapIn <= 0.01 && <Tag x={topPt[0] + apart} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
 
       {/* Kop: vult het openingsbeeld en blijft daarna klein bovenaan staan */}
