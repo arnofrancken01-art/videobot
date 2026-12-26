@@ -70,7 +70,7 @@ def state(cid, t):
                 if hit:                    # uithalen en dan beuken
                     p.x += way * r * (-0.35 * smooth((u + 0.35) / 0.2) + 1.0 * smooth((u + 0.12) / 0.12)) * (1 - smooth(u / 0.35))
                     roll = way * 0.35 * smooth((u + 0.12) / 0.12) * (1 - smooth(u / 0.35))
-            if a.get("target") == cid and u > 0:
+            if a["act"] in ("kick", "launch") and a.get("target") == cid and u > 0:  # `pass` heeft ook een target, maar daar vliegt alleen het voorwerp
                 q = clamp(u / FLY)
                 if a["act"] == "kick":
                     p.x, p.z = mix(p.x, a["to"], q), 4 * 3.4 * q * (1 - q)
