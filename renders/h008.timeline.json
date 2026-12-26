@@ -1,0 +1,782 @@
+{
+ "id": "h008",
+ "format": "story3d",
+ "kind": "underdog",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "related": "lv001",
+ "stage": "land",
+ "ground": "sand",
+ "decor": "town",
+ "title": "A British \ud83c\uddec\ud83c\udde7 company ruled India \ud83c\uddee\ud83c\uddf3. Guess who bought it?",
+ "headline": "He bought India's *old boss*",
+ "topic": "The East India Company",
+ "description": "The East India Company once had an army of about 260,000 soldiers. In 2005 a businessman born in Mumbai bought the rights to its name and coat of arms, and opened a luxury shop in London. In 2025 that shop company went into liquidation. A true story.",
+ "tags": [
+  "east india company",
+  "india vs uk",
+  "india history",
+  "who owns the east india company",
+  "countryballs",
+  "3d animation",
+  "true story"
+ ],
+ "hashtags": [
+  "india",
+  "uk",
+  "history"
+ ],
+ "source": "Wikipedia (East India Company, Sanjiv Mehta), inkl, NewsGram, World Bank GDP 2025 (NY.GDP.MKTP.CD)",
+ "sources": [
+  "ongeveer 260.000 soldaten, op bepaalde momenten twee keer het Britse leger, grote delen van India, opgeheven in 1874: https://en.wikipedia.org/wiki/East_India_Company",
+  "geboren in Mumbai, nieuwe start in 2010, vereffenaars in oktober 2025: https://en.wikipedia.org/wiki/Sanjiv_Mehta_(British_businessman)",
+  "rechten en wapenschild gekocht in 2005, winkel in Mayfair in 2010, vrijwillige vereffening met 1 miljoen pond schuld: https://www.inkl.com/news/east-india-company-is-wound-up-for-a-second-time-in-london",
+  "thee en chocolade, eigenaar zegt dat de holding en het merk blijven bestaan: https://www.newsgram.com/uk/2026/03/01/eic-liquidation-mehta-denies-shutdown",
+  "bbp 4,01 tegen 3,91 biljoen dollar: data/worldbank/NY.GDP.MKTP.CD.csv, 2025"
+ ],
+ "localizations": {
+  "hi": {
+   "title": "\u091c\u093f\u0938 \u0915\u0902\u092a\u0928\u0940 \u0928\u0947 \u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 \u092a\u0930 \u0930\u093e\u091c \u0915\u093f\u092f\u093e, \u0909\u0938\u0947 \u0915\u093f\u0938\u0928\u0947 \u0916\u0930\u0940\u0926\u093e?",
+   "description": "\u0908\u0938\u094d\u091f \u0907\u0902\u0921\u093f\u092f\u093e \u0915\u0902\u092a\u0928\u0940 \u0915\u0947 \u092a\u093e\u0938 \u0915\u0930\u0940\u092c 2,60,000 \u0938\u0948\u0928\u093f\u0915 \u0925\u0947\u0964 2005 \u092e\u0947\u0902 \u092e\u0941\u0902\u092c\u0908 \u092e\u0947\u0902 \u091c\u0928\u094d\u092e\u0947 \u090f\u0915 \u0915\u093e\u0930\u094b\u092c\u093e\u0930\u0940 \u0928\u0947 \u0909\u0938\u0915\u0947 \u0928\u093e\u092e \u0915\u0947 \u0905\u0927\u093f\u0915\u093e\u0930 \u0916\u0930\u0940\u0926 \u0932\u093f\u090f\u0964 \u090f\u0915 \u0938\u091a\u094d\u091a\u0940 \u0915\u0939\u093e\u0928\u0940\u0964"
+  }
+ },
+ "music": "scheming-weasel-faster",
+ "gap": 0.08,
+ "cast": [
+  {
+   "flag": "gb",
+   "name": "Britain",
+   "voice": "Aiden-2",
+   "item": "tophat",
+   "character": "deftig en beledigd, denkt dat alles nog van hem is",
+   "id": "gb",
+   "size": 2.0,
+   "at": -2.6
+  },
+  {
+   "flag": "in",
+   "name": "India",
+   "voice": "Aiden+3",
+   "item": "cricketcap",
+   "character": "enthousiast en trots, wil altijd winnen, telt alles",
+   "id": "in",
+   "size": 1.2,
+   "at": 3.0
+  }
+ ],
+ "segments": [
+  {
+   "text": "My company rules your country!",
+   "props": {
+    "who": "gb",
+    "shot": "duo",
+    "mood": {
+     "gb": "smug",
+     "in": "shocked"
+    },
+    "do": [
+     {
+      "act": "prop",
+      "kind": "flag",
+      "flag": "gb",
+      "x": 0.7,
+      "y": 0.4,
+      "shots": 5
+     }
+    ]
+   },
+   "start": 0.05,
+   "end": 1.954,
+   "words": [
+    {
+     "word": "My",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "company",
+     "start": 0.18,
+     "end": 0.5
+    },
+    {
+     "word": "rules",
+     "start": 0.5,
+     "end": 0.88
+    },
+    {
+     "word": "your",
+     "start": 0.88,
+     "end": 1.22
+    },
+    {
+     "word": "country!",
+     "start": 1.22,
+     "end": 1.68
+    }
+   ]
+  },
+  {
+   "text": "The East India Company. Two hundred and sixty thousand private soldiers.",
+   "props": {
+    "shot": "island",
+    "tone": "Low and dramatic, like a war movie trailer.",
+    "big": "*260,000*",
+    "at": "two",
+    "do": [
+     {
+      "act": "prop",
+      "kind": "tents",
+      "x": 0.4,
+      "y": -2.0,
+      "shots": 2,
+      "at": "thousand"
+     },
+     {
+      "act": "warships",
+      "at": "East"
+     }
+    ]
+   },
+   "start": 2.034,
+   "end": 6.395,
+   "words": [
+    {
+     "word": "The",
+     "start": 2.06,
+     "end": 2.16
+    },
+    {
+     "word": "East",
+     "start": 2.16,
+     "end": 2.48
+    },
+    {
+     "word": "India",
+     "start": 2.48,
+     "end": 2.82
+    },
+    {
+     "word": "Company.",
+     "start": 2.82,
+     "end": 3.3
+    },
+    {
+     "word": "Two",
+     "start": 3.3,
+     "end": 3.716
+    },
+    {
+     "word": "hundred",
+     "start": 3.716,
+     "end": 4.132
+    },
+    {
+     "word": "and",
+     "start": 4.132,
+     "end": 4.548
+    },
+    {
+     "word": "sixty",
+     "start": 4.548,
+     "end": 4.964
+    },
+    {
+     "word": "thousand",
+     "start": 4.964,
+     "end": 5.38
+    },
+    {
+     "word": "private",
+     "start": 5.38,
+     "end": 5.6
+    },
+    {
+     "word": "soldiers.",
+     "start": 5.6,
+     "end": 6.08
+    }
+   ]
+  },
+  {
+   "text": "At times, twice the size of Britain's own.",
+   "props": {
+    "shot": "close:gb",
+    "tone": "Stunned, slowly stressing every word.",
+    "mood": {
+     "gb": "smug"
+    },
+    "big": "*2x* the army",
+    "at": "twice"
+   },
+   "start": 6.475,
+   "end": 8.813,
+   "words": [
+    {
+     "word": "At",
+     "start": 6.5,
+     "end": 6.56
+    },
+    {
+     "word": "times,",
+     "start": 6.56,
+     "end": 6.84
+    },
+    {
+     "word": "twice",
+     "start": 7.18,
+     "end": 7.28
+    },
+    {
+     "word": "the",
+     "start": 7.28,
+     "end": 7.56
+    },
+    {
+     "word": "size",
+     "start": 7.56,
+     "end": 7.78
+    },
+    {
+     "word": "of",
+     "start": 7.78,
+     "end": 7.96
+    },
+    {
+     "word": "Britain's",
+     "start": 7.96,
+     "end": 8.4
+    },
+    {
+     "word": "own.",
+     "start": 8.4,
+     "end": 8.56
+    }
+   ]
+  },
+  {
+   "text": "I thought you came for spices!",
+   "props": {
+    "who": "in",
+    "shot": "close:in",
+    "mood": {
+     "in": "sad"
+    },
+    "do": [
+     {
+      "act": "cry",
+      "who": "in"
+     }
+    ]
+   },
+   "start": 8.893,
+   "end": 10.804,
+   "words": [
+    {
+     "word": "I",
+     "start": 8.9,
+     "end": 9.02
+    },
+    {
+     "word": "thought",
+     "start": 9.02,
+     "end": 9.2
+    },
+    {
+     "word": "you",
+     "start": 9.2,
+     "end": 9.42
+    },
+    {
+     "word": "came",
+     "start": 9.42,
+     "end": 9.68
+    },
+    {
+     "word": "for",
+     "start": 9.68,
+     "end": 9.94
+    },
+    {
+     "word": "spices!",
+     "start": 9.94,
+     "end": 10.22
+    }
+   ]
+  },
+  {
+   "text": "But in eighteen seventy-four, it was dissolved.",
+   "props": {
+    "shot": "duo",
+    "tone": "Deadpan, like reading an obituary.",
+    "mood": {
+     "gb": "sad",
+     "in": "shocked"
+    },
+    "big": "1874",
+    "at": "eighteen",
+    "do": [
+     {
+      "act": "grow",
+      "who": "gb",
+      "to": 1.6,
+      "at": "dissolved"
+     }
+    ]
+   },
+   "start": 10.884,
+   "end": 13.663,
+   "words": [
+    {
+     "word": "But",
+     "start": 10.86,
+     "end": 11.02
+    },
+    {
+     "word": "in",
+     "start": 11.02,
+     "end": 11.36
+    },
+    {
+     "word": "eighteen",
+     "start": 11.36,
+     "end": 12.04
+    },
+    {
+     "word": "seventy-four,",
+     "start": 12.04,
+     "end": 12.72
+    },
+    {
+     "word": "it",
+     "start": 12.72,
+     "end": 12.9
+    },
+    {
+     "word": "was",
+     "start": 12.9,
+     "end": 13.02
+    },
+    {
+     "word": "dissolved.",
+     "start": 13.02,
+     "end": 13.38
+    }
+   ]
+  },
+  {
+   "text": "Then a man born in Mumbai had an idea.",
+   "props": {
+    "shot": "close:in",
+    "tone": "Whispering, sharing a sneaky secret.",
+    "mood": {
+     "in": "smug"
+    },
+    "do": [
+     {
+      "act": "shades",
+      "who": "in",
+      "at": "born"
+     }
+    ]
+   },
+   "start": 13.743,
+   "end": 15.954,
+   "words": [
+    {
+     "word": "Then",
+     "start": 13.743,
+     "end": 13.86
+    },
+    {
+     "word": "a",
+     "start": 13.86,
+     "end": 13.94
+    },
+    {
+     "word": "man",
+     "start": 13.94,
+     "end": 14.14
+    },
+    {
+     "word": "born",
+     "start": 14.14,
+     "end": 14.42
+    },
+    {
+     "word": "in",
+     "start": 14.42,
+     "end": 14.6
+    },
+    {
+     "word": "Mumbai",
+     "start": 14.6,
+     "end": 14.76
+    },
+    {
+     "word": "had",
+     "start": 14.76,
+     "end": 15.28
+    },
+    {
+     "word": "an",
+     "start": 15.28,
+     "end": 15.38
+    },
+    {
+     "word": "idea.",
+     "start": 15.38,
+     "end": 15.68
+    }
+   ]
+  },
+  {
+   "text": "In two thousand five, he bought its name.",
+   "props": {
+    "shot": "duo",
+    "tone": "Triumphant, like announcing a lottery winner.",
+    "mood": {
+     "gb": "shocked",
+     "in": "smug"
+    },
+    "big": "*Bought!*",
+    "at": "bought",
+    "do": [
+     {
+      "act": "prop",
+      "kind": "flag",
+      "flag": "in",
+      "x": 0.7,
+      "y": 0.4,
+      "at": "bought"
+     },
+     {
+      "act": "grow",
+      "who": "in",
+      "to": 1.9,
+      "at": "bought"
+     }
+    ]
+   },
+   "start": 16.034,
+   "end": 18.167,
+   "words": [
+    {
+     "word": "In",
+     "start": 16.06,
+     "end": 16.12
+    },
+    {
+     "word": "two",
+     "start": 16.12,
+     "end": 16.367
+    },
+    {
+     "word": "thousand",
+     "start": 16.367,
+     "end": 16.613
+    },
+    {
+     "word": "five,",
+     "start": 16.613,
+     "end": 16.86
+    },
+    {
+     "word": "he",
+     "start": 16.86,
+     "end": 17.32
+    },
+    {
+     "word": "bought",
+     "start": 17.32,
+     "end": 17.5
+    },
+    {
+     "word": "its",
+     "start": 17.5,
+     "end": 17.64
+    },
+    {
+     "word": "name.",
+     "start": 17.64,
+     "end": 17.94
+    }
+   ]
+  },
+  {
+   "text": "And opened a fancy shop. In London!",
+   "props": {
+    "shot": "prop:teapot",
+    "tone": "Giggling, barely believing it.",
+    "big": "In *London*",
+    "at": "London",
+    "do": [
+     {
+      "act": "prop",
+      "kind": "teapot",
+      "x": -0.4,
+      "y": -2.0,
+      "shots": 3,
+      "scale": 1.2
+     },
+     {
+      "act": "prop",
+      "kind": "gold",
+      "x": 1.3,
+      "y": -1.8,
+      "shots": 3,
+      "at": "fancy"
+     }
+    ]
+   },
+   "start": 18.247,
+   "end": 20.481,
+   "words": [
+    {
+     "word": "And",
+     "start": 17.94,
+     "end": 18.34
+    },
+    {
+     "word": "opened",
+     "start": 18.34,
+     "end": 18.68
+    },
+    {
+     "word": "a",
+     "start": 18.68,
+     "end": 18.84
+    },
+    {
+     "word": "fancy",
+     "start": 18.84,
+     "end": 19.02
+    },
+    {
+     "word": "shop.",
+     "start": 19.02,
+     "end": 19.5
+    },
+    {
+     "word": "In",
+     "start": 19.5,
+     "end": 19.82
+    },
+    {
+     "word": "London!",
+     "start": 19.82,
+     "end": 20.1
+    }
+   ]
+  },
+  {
+   "text": "Some tea, sir?",
+   "props": {
+    "who": "in",
+    "shot": "meet",
+    "mood": {
+     "in": "happy",
+     "gb": "angry"
+    },
+    "do": [
+     {
+      "act": "go",
+      "who": "in",
+      "to": 1.8,
+      "dur": 0.4
+     }
+    ]
+   },
+   "start": 20.561,
+   "end": 21.194,
+   "words": [
+    {
+     "word": "Some",
+     "start": 20.58,
+     "end": 20.68
+    },
+    {
+     "word": "tea,",
+     "start": 20.68,
+     "end": 20.84
+    },
+    {
+     "word": "sir?",
+     "start": 20.92,
+     "end": 21.06
+    }
+   ]
+  },
+  {
+   "text": "Today, their economies are almost the same size.",
+   "props": {
+    "shot": "wide",
+    "tone": "Impressed, building up to a big finish.",
+    "mood": {
+     "in": "happy",
+     "gb": "shocked"
+    },
+    "do": [
+     {
+      "act": "coins",
+      "at": "economies",
+      "indicator": "NY.GDP.MKTP.CD",
+      "label": "GDP 2025",
+      "scale": 1000000000000,
+      "digits": 2,
+      "prefix": "$",
+      "suffix": "T",
+      "stacks": [
+       {
+        "who": "gb",
+        "value": 4.01
+       },
+       {
+        "who": "in",
+        "value": 3.91
+       }
+      ]
+     }
+    ]
+   },
+   "start": 21.274,
+   "end": 23.732,
+   "words": [
+    {
+     "word": "Today,",
+     "start": 21.28,
+     "end": 21.44
+    },
+    {
+     "word": "their",
+     "start": 21.62,
+     "end": 21.74
+    },
+    {
+     "word": "economies",
+     "start": 21.74,
+     "end": 22.1
+    },
+    {
+     "word": "are",
+     "start": 22.1,
+     "end": 22.38
+    },
+    {
+     "word": "almost",
+     "start": 22.38,
+     "end": 22.68
+    },
+    {
+     "word": "the",
+     "start": 22.68,
+     "end": 22.92
+    },
+    {
+     "word": "same",
+     "start": 22.92,
+     "end": 23.12
+    },
+    {
+     "word": "size.",
+     "start": 23.12,
+     "end": 23.4
+    }
+   ]
+  },
+  {
+   "text": "But in twenty twenty-five, the shop went bust.",
+   "props": {
+    "shot": "duo",
+    "tone": "Dry and flat, the joke is over.",
+    "mood": {
+     "in": "shocked",
+     "gb": "happy"
+    },
+    "big": "\u00a31M *debt*",
+    "at": "bust"
+   },
+   "start": 23.812,
+   "end": 26.545,
+   "words": [
+    {
+     "word": "But",
+     "start": 23.82,
+     "end": 23.94
+    },
+    {
+     "word": "in",
+     "start": 23.94,
+     "end": 24.34
+    },
+    {
+     "word": "twenty",
+     "start": 24.34,
+     "end": 24.87
+    },
+    {
+     "word": "twenty-five,",
+     "start": 24.87,
+     "end": 25.4
+    },
+    {
+     "word": "the",
+     "start": 25.4,
+     "end": 25.42
+    },
+    {
+     "word": "shop",
+     "start": 25.42,
+     "end": 25.66
+    },
+    {
+     "word": "went",
+     "start": 25.66,
+     "end": 25.9
+    },
+    {
+     "word": "bust.",
+     "start": 25.9,
+     "end": 26.62
+    }
+   ]
+  },
+  {
+   "text": "Want your company back?",
+   "props": {
+    "who": "in",
+    "shot": "close:in",
+    "mood": {
+     "in": "smug",
+     "gb": "shocked"
+    }
+   },
+   "start": 26.625,
+   "end": 27.979,
+   "words": [
+    {
+     "word": "Want",
+     "start": 26.62,
+     "end": 26.72
+    },
+    {
+     "word": "your",
+     "start": 26.72,
+     "end": 26.9
+    },
+    {
+     "word": "company",
+     "start": 26.9,
+     "end": 27.44
+    },
+    {
+     "word": "back?",
+     "start": 27.44,
+     "end": 27.7
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 860,
+ "fps": 30,
+ "aligned": true
+}
