@@ -30,15 +30,24 @@ def get(token, path, **params):
     return r.json()
 
 
+def questions(text):
+    """Alle zinnen uit de tekst die op een vraagteken eindigen."""
+    return re.findall(r"[^.!?\s][^.!?]*\?", text or "")
+
+
 def question_for(title):
-    """De slotvraag uit de aflevering met dezelfde titel."""
+    """De slotvraag uit de aflevering met dezelfde titel: uit de outro, anders uit het laatste segment
+    (chat, stack3d), anders de laatste vraag uit de beschrijving (tale, story3d hebben geen gesproken slotvraag)."""
     for p in sorted((ROOT / "episodes").glob("*.json")) + sorted((ROOT / "long").glob("lv*.json")):
         ep = json.loads(p.read_text())
         if title.startswith(ep["title"][:40]):
-            out = [s for s in ep["segments"] if s["scene"] == "outro"]
+            # story3d-segmenten hebben geen "scene"
+            out = [s for s in ep["segments"] if s.get("scene") == "outro"]
             if out:
                 q = re.split(r"(?<=\?)", out[0]["text"])[0].strip()
                 return q if q.endswith("?") else None
+            asked = questions(ep["segments"][-1].get("text")) or questions(ep.get("description"))[-1:]
+            return " ".join(asked) or None
     return None
 
 
