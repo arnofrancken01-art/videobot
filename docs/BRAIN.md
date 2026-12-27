@@ -73,6 +73,21 @@ niet. Elke dag dus precies **twee** afleveringen, allebei 3D, in **één** commi
 - Verwijder nooit een video om hem opnieuw te posten: YouTube ziet dat als spam.
 - **24 december 2026: h003 en h004 zijn al gemaakt voor die dag. Schrijf dan niets en eindig met één zin.**
 
+### Extra controle voor 3D-video's en nieuwe reeksen (27 december 2026)
+
+Niet voor de 10 klaargezette `fit`-afleveringen: die blijven ongewijzigd, anders is de test met en zonder stem niet eerlijk.
+Bron: Arno's overzicht van twee andere kanalen (Body Fact, Oddly Genius), niet nagerekend. Daar hing de hook het duidelijkst samen met views.
+Bij ons minder: we zitten rond 45% blijvers en toch op ongeveer 1.000 views. Kijk dus eerst naar **idee, titel en doorsturen**, dan pas naar de hook.
+
+- **Doorsturen**: schrijf voor jezelf in één zin wie dit naar wie stuurt en waarom ("een Pakistaan naar zijn Indiase collega"). Lukt dat niet, neem
+  een ander idee.
+- **Vraag alleen als de uitslag onzeker is.** Geen vraag waarvan de kijker het antwoord al weet. Titel, `headline` en beschrijving verklappen het nooit.
+- **Zin 1**: iets bekends dat iets geks doet, max. 10 woorden voor een kind van 10 (de strengere grens van het format gaat voor). Geen los getal, geen
+  vakwoord. **Zin 2** is licht: max. 12 woorden, geen uitleg.
+- **Conflict toon je in beeld**, niet als discussie tussen twee stemmen.
+- **Eigen verrassing en afloop** per aflevering. Alleen een andere vlag is een sjabloon.
+- **Beoordeel een video pas na 48 uur**, en laat minstens 3 uur tussen twee video's (14:30 en 17:30 is precies 3 uur).
+
 ## 3D-hero: format `stack3d` (sinds 2026-12-22, Arno: "naar een hoger niveau, doel 1 miljoen views")
 
 Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige toren, alles op schaal, gemaakt met Blender. Het is de
