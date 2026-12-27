@@ -131,6 +131,8 @@ def youtube_token():
 
 def add_subtitles(token, vid, name, ep):
     """Echte ondertitels (Engels) bij de video: YouTube kan ze automatisch vertalen (Hindi, Spaans...) en doorzoekt de tekst."""
+    if ep.get("voiceless"):  # niemand praat, dus er is niets te ondertitelen
+        return
     tl = json.loads(subprocess.run(["git", "show", f"origin/renders:renders/{name}.timeline.json"], check=True, capture_output=True, cwd=ROOT).stdout)
     stamp = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(t * 1000 % 1000):03d}"
     srt = "\n".join(f"{i + 1}\n{stamp(s['start'])} --> {stamp(s['end'])}\n{s['text']}\n" for i, s in enumerate(tl["segments"]))

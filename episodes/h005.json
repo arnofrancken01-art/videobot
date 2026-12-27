@@ -1,0 +1,28 @@
+{
+ "id": "h005",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "6 countries vs Pakistan 🇵🇰: who has more people?",
+ "headline": "6 countries vs *Pakistan*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of six countries on top of each other. Pakistan is still taller, by less than one Jamaica. All heights are to scale. Which country should go on the stack next?",
+ "tags": ["pakistan population", "pakistan vs world", "pakistan vs uk", "population comparison", "country comparison", "3d comparison", "how many people live in pakistan"],
+ "hashtags": ["pakistan", "population", "countrycomparison"],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "run-amok",
+ "gap": 0.04,
+ "cover": {"flags": ["pk"]},
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {"flag": "pk", "label": "Pakistan", "value": 255.2},
+ "localizations": {"ur": {"title": "پاکستان 🇵🇰 بمقابلہ 6 ممالک: کس کی آبادی زیادہ ہے؟", "description": "چھ ممالک کی آبادی ایک کے اوپر ایک۔ پھر بھی پاکستان سب سے اونچا۔ ورلڈ بینک کے اصل اعداد و شمار 2025۔ اگلا ملک کون سا؟"}},
+ "segments": [
+  {"scene": "stack3d", "text": "Do six countries outnumber Pakistan?", "props": {}},
+  {"scene": "stack3d", "text": "New Zealand. Australia. Canada. Spain. Italy.", "props": {"tone": "Counting up fast, each name bigger than the last.", "drops": [{"flag": "nz", "label": "New Zealand", "value": 5.3, "at": "New"}, {"flag": "au", "label": "Australia", "value": 27.6, "at": "Australia"}, {"flag": "ca", "label": "Canada", "value": 41.7, "at": "Canada"}, {"flag": "es", "label": "Spain", "value": 49.4, "at": "Spain"}, {"flag": "it", "label": "Italy", "value": 58.9, "at": "Italy"}]}},
+  {"scene": "stack3d", "text": "And now, all of Britain!", "props": {"tone": "Huge build-up, almost shouting.", "drops": [{"flag": "gb", "label": "Britain", "value": 69.5, "at": "Britain"}]}},
+  {"scene": "stack3d", "text": "So close! Short by less than one Jamaica.", "props": {"reveal": true, "tone": "Disbelief, laughing."}},
+  {"scene": "stack3d", "text": "So who could beat it?", "props": {}}
+ ]
+}

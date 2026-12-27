@@ -1,0 +1,46 @@
+{
+ "id": "h008",
+ "format": "story3d",
+ "kind": "underdog",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "related": "lv001",
+ "stage": "land",
+ "ground": "sand",
+ "decor": "town",
+ "title": "A British 🇬🇧 company ruled India 🇮🇳. Guess who bought it?",
+ "headline": "He bought India's *old boss*",
+ "topic": "The East India Company",
+ "description": "The East India Company once had an army of about 260,000 soldiers. In 2005 a businessman born in Mumbai bought the rights to its name and coat of arms, and opened a luxury shop in London. In 2025 that shop company went into liquidation. A true story.",
+ "tags": ["east india company", "india vs uk", "india history", "who owns the east india company", "countryballs", "3d animation", "true story"],
+ "hashtags": ["india", "uk", "history"],
+ "source": "Wikipedia (East India Company, Sanjiv Mehta), inkl, NewsGram, World Bank GDP 2025 (NY.GDP.MKTP.CD)",
+ "sources": [
+  "ongeveer 260.000 soldaten, op bepaalde momenten twee keer het Britse leger, grote delen van India, opgeheven in 1874: https://en.wikipedia.org/wiki/East_India_Company",
+  "geboren in Mumbai, nieuwe start in 2010, vereffenaars in oktober 2025: https://en.wikipedia.org/wiki/Sanjiv_Mehta_(British_businessman)",
+  "rechten en wapenschild gekocht in 2005, winkel in Mayfair in 2010, vrijwillige vereffening met 1 miljoen pond schuld: https://www.inkl.com/news/east-india-company-is-wound-up-for-a-second-time-in-london",
+  "thee en chocolade, eigenaar zegt dat de holding en het merk blijven bestaan: https://www.newsgram.com/uk/2026/03/01/eic-liquidation-mehta-denies-shutdown",
+  "bbp 4,01 tegen 3,91 biljoen dollar: data/worldbank/NY.GDP.MKTP.CD.csv, 2025"
+ ],
+ "localizations": {"hi": {"title": "जिस कंपनी ने भारत 🇮🇳 पर राज किया, उसे किसने खरीदा?", "description": "ईस्ट इंडिया कंपनी के पास करीब 2,60,000 सैनिक थे। 2005 में मुंबई में जन्मे एक कारोबारी ने उसके नाम के अधिकार खरीद लिए। एक सच्ची कहानी।"}},
+ "music": "scheming-weasel-faster",
+ "gap": 0.08,
+ "cast": [
+  {"id": "gb", "size": 2.0, "at": -2.6},
+  {"id": "in", "size": 1.2, "at": 3.0}
+ ],
+ "segments": [
+  {"text": "My company rules your country!", "props": {"who": "gb", "shot": "duo", "mood": {"gb": "smug", "in": "shocked"}, "do": [{"act": "prop", "kind": "flag", "flag": "gb", "x": 0.7, "y": 0.4, "shots": 5}]}},
+  {"text": "The East India Company. Two hundred and sixty thousand private soldiers.", "props": {"shot": "island", "tone": "Low and dramatic, like a war movie trailer.", "big": "*260,000*", "at": "two", "do": [{"act": "prop", "kind": "tents", "x": 0.4, "y": -2.0, "shots": 2, "at": "thousand"}, {"act": "warships", "at": "East"}]}},
+  {"text": "At times, twice the size of Britain's own.", "props": {"shot": "close:gb", "tone": "Stunned, slowly stressing every word.", "mood": {"gb": "smug"}, "big": "*2x* the army", "at": "twice"}},
+  {"text": "I thought you came for spices!", "props": {"who": "in", "shot": "close:in", "mood": {"in": "sad"}, "do": [{"act": "cry", "who": "in"}]}},
+  {"text": "But in eighteen seventy-four, it was dissolved.", "props": {"shot": "duo", "tone": "Deadpan, like reading an obituary.", "mood": {"gb": "sad", "in": "shocked"}, "big": "1874", "at": "eighteen", "do": [{"act": "grow", "who": "gb", "to": 1.6, "at": "dissolved"}]}},
+  {"text": "Then a man born in Mumbai had an idea.", "props": {"shot": "close:in", "tone": "Whispering, sharing a sneaky secret.", "mood": {"in": "smug"}, "do": [{"act": "shades", "who": "in", "at": "born"}]}},
+  {"text": "In two thousand five, he bought its name.", "props": {"shot": "duo", "tone": "Triumphant, like announcing a lottery winner.", "mood": {"gb": "shocked", "in": "smug"}, "big": "*Bought!*", "at": "bought", "do": [{"act": "prop", "kind": "flag", "flag": "in", "x": 0.7, "y": 0.4, "at": "bought"}, {"act": "grow", "who": "in", "to": 1.9, "at": "bought"}]}},
+  {"text": "And opened a fancy shop. In London!", "props": {"shot": "prop:teapot", "tone": "Giggling, barely believing it.", "big": "In *London*", "at": "London", "do": [{"act": "prop", "kind": "teapot", "x": -0.4, "y": -2.0, "shots": 3, "scale": 1.2}, {"act": "prop", "kind": "gold", "x": 1.3, "y": -1.8, "shots": 3, "at": "fancy"}]}},
+  {"text": "Some tea, sir?", "props": {"who": "in", "shot": "meet", "mood": {"in": "happy", "gb": "angry"}, "do": [{"act": "go", "who": "in", "to": 1.8, "dur": 0.4}]}},
+  {"text": "Today, their economies are almost the same size.", "props": {"shot": "wide", "tone": "Impressed, building up to a big finish.", "mood": {"in": "happy", "gb": "shocked"}, "do": [{"act": "coins", "at": "economies", "indicator": "NY.GDP.MKTP.CD", "label": "GDP 2025", "scale": 1000000000000, "digits": 2, "prefix": "$", "suffix": "T", "stacks": [{"who": "gb", "value": 4.01}, {"who": "in", "value": 3.91}]}]}},
+  {"text": "But in twenty twenty-five, the shop went bust.", "props": {"shot": "duo", "tone": "Dry and flat, the joke is over.", "mood": {"in": "shocked", "gb": "happy"}, "big": "£1M *debt*", "at": "bust"}},
+  {"text": "Want your company back?", "props": {"who": "in", "shot": "close:in", "mood": {"in": "smug", "gb": "shocked"}}}
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "h010",
+ "format": "story3d",
+ "kind": "history",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "stage": "land",
+ "ground": "snow",
+ "decor": "forest",
+ "title": "Russia 🇷🇺 sold Alaska to America 🇺🇸 for 2 cents an acre",
+ "headline": "Alaska: *2 cents* an acre",
+ "topic": "How America got Alaska",
+ "description": "In 1867 Russia sold Alaska to America for $7.2 million. Critics called it an icebox. Since 1977 more than 18 billion barrels of Alaskan oil have gone down the pipeline. Best deal ever? A true story.",
+ "tags": ["alaska purchase", "why did russia sell alaska", "russia vs usa", "seward's folly", "alaska history", "countryballs", "3d animation"],
+ "hashtags": ["alaska", "usa", "history"],
+ "source": "Wikipedia (Alaska Purchase), US National Archives, Library of Congress, Petroleum News",
+ "sources": [
+  "7,2 miljoen dollar, ongeveer 2 cent per acre, Rusland had geld nodig en vreesde de Britten, getekend om 4 uur 's nachts, 'polar bear garden' en 'Seward's icebox', pas de derde soldaat kreeg de Russische adelaar naar beneden: https://en.wikipedia.org/wiki/Alaska_Purchase",
+  "minder dan 2 cent per acre, 'Seward's Icebox': https://archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+  "goud eind jaren 1890 maakte Alaska meer waard: https://www.loc.gov/item/today-in-history/march-30/",
+  "18 miljardste vat olie door de pijpleiding sinds 20 juni 1977: https://www.petroleumnews.com/pnarchpop/40521483.shtml",
+  "2.500 vaten per betaalde dollar: 18 miljard gedeeld door 7,2 miljoen (dollars van 1867)"
+ ],
+ "music": "quirky-dog",
+ "gap": 0.08,
+ "cast": [
+  {"id": "ru", "flag": "ru", "name": "Russia", "voice": "Ryan-4", "size": 2.0, "at": -2.6},
+  {"id": "us", "size": 1.6, "at": 3.0}
+ ],
+ "segments": [
+  {"text": "Alaska! Two cents an acre!", "props": {"who": "ru", "shot": "duo", "mood": {"ru": "happy", "us": "shocked"}, "do": [{"act": "prop", "kind": "flag", "flag": "ru", "x": -0.5, "y": -1.5, "shots": 5}]}},
+  {"text": "Eighteen sixty-seven. Russia needs money. And fears Britain will grab Alaska.", "props": {"shot": "close:ru", "tone": "Whispering, sharing a secret.", "mood": {"ru": "sad"}, "big": "1867", "at": "eighteen"}},
+  {"text": "I'll take it!", "props": {"who": "us", "shot": "meet", "mood": {"us": "happy", "ru": "happy"}, "do": [{"act": "go", "who": "us", "to": 2.2, "dur": 0.4}]}},
+  {"text": "Seven point two million dollars. Signed at four in the morning.", "props": {"shot": "prop:moneybag", "tone": "Fast and excited, like an auctioneer closing a sale.", "big": "*$7.2M*", "at": "seven", "do": [{"act": "prop", "kind": "moneybag", "x": -0.6, "y": -2.2, "shots": 1, "scale": 1.2}, {"act": "prop", "kind": "moneybag", "x": 0.6, "y": -2.0, "shots": 1, "scale": 1.2, "at": "million"}]}},
+  {"text": "Then Russia's flag got stuck. The third soldier freed it.", "props": {"shot": "prop:flag", "tone": "Deadpan, trying not to laugh.", "mood": {"ru": "shocked", "us": "neutral"}, "big": "*Stuck!*", "at": "stuck"}},
+  {"text": "Critics called it an icebox. A polar bear garden.", "props": {"shot": "wide", "tone": "Mocking, like a snobby newspaper critic.", "mood": {"us": "sad", "ru": "smug"}, "big": "an *icebox*", "at": "icebox", "do": [{"act": "prop", "kind": "flag", "flag": "us", "x": -0.5, "y": -1.5, "shots": 3}]}},
+  {"text": "Did I just buy a freezer?", "props": {"who": "us", "shot": "close:us", "mood": {"us": "sad"}, "do": [{"act": "cry", "who": "us"}]}},
+  {"text": "Then came the gold.", "props": {"shot": "prop:gold", "tone": "Slow and mysterious, building up.", "mood": {"us": "shocked"}, "big": "*Gold!*", "at": "gold", "do": [{"act": "prop", "kind": "gold", "x": 0.3, "y": -2.8, "scale": 1.2, "shots": 1, "at": "came"}]}},
+  {"text": "Then the oil. Over eighteen billion barrels!", "props": {"shot": "city", "tone": "Exploding with excitement, like a jackpot.", "mood": {"us": "happy", "ru": "shocked"}, "big": "18 *billion*", "at": "eighteen", "place": {"us": 0.7}, "do": [{"act": "factories", "at": "oil"}, {"act": "prop", "kind": "crate", "x": -1.6, "y": -2.8, "at": "over"}, {"act": "prop", "kind": "crate", "x": 0.0, "y": -3.2, "turn": 0.4, "at": "eighteen"}, {"act": "prop", "kind": "crate", "x": 1.6, "y": -2.8, "turn": -0.2, "at": "billion"}]}},
+  {"text": "Twenty-five hundred barrels for every dollar.", "props": {"shot": "duo", "tone": "Stunned, slowly stressing every word.", "mood": {"us": "smug", "ru": "sad"}, "big": "*2,500* : $1", "at": "twenty", "place": {"us": 2.6}, "do": [{"act": "grow", "who": "us", "to": 1.9, "at": "barrels"}]}},
+  {"text": "Best freezer ever.", "props": {"who": "us", "shot": "close:us", "mood": {"us": "smug"}, "do": [{"act": "shades", "who": "us", "at": "best"}]}},
+  {"text": "I'll give you three cents!", "props": {"who": "ru", "shot": "meet", "mood": {"ru": "happy", "us": "smug"}, "do": [{"act": "go", "who": "ru", "to": -1.9, "dur": 0.4}]}}
+ ]
+}

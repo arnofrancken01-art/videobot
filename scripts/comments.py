@@ -41,6 +41,8 @@ def question_for(title):
     for p in sorted((ROOT / "episodes").glob("*.json")) + sorted((ROOT / "long").glob("lv*.json")):
         ep = json.loads(p.read_text())
         if title.startswith(ep["title"][:40]):
+            if ep.get("question"):  # format fit: de vraag staat niet in de video zelf
+                return ep["question"]
             # story3d-segmenten hebben geen "scene"
             out = [s for s in ep["segments"] if s.get("scene") == "outro"]
             if out:

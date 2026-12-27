@@ -94,7 +94,7 @@ def engine_onnx(voice):
 
     def say(text, v=None, speed=None):
         if v and "_" not in v:  # een Qwen-stem ("Ryan", "Aiden+5") bestaat hier niet
-            v = "af_bella" if "+" in v else "am_onyx"
+            v = "af_bella" if "+" in v else "bm_george" if "-" in v else "am_onyx"
         samples, _ = k.create(text, voice=v or voice, speed=speed or SPEED, lang="en-us")
         words = text.split()
         weights = [len(norm(w)) + 2 for w in words]
@@ -206,20 +206,21 @@ QWEN_MOOD = {
 
 def engine_qwen(ep):
     """Qwen3-TTS (Apache 2.0): je zegt in gewone taal hoe de stem moet klinken. Aiden is de vaste verteller (keuze van Arno, 2026-12-22).
-    `voice_style` = regie voor de verteller, `tempo` = snelheid. Stem van een personage: "Ryan", of "Aiden+4" voor 4 halve tonen hoger."""
+    `voice_style` = regie voor de verteller, `tempo` = snelheid. Stem van een personage: "Ryan", of "Aiden+4" voor 4 halve tonen hoger.
+    `tone` in props = regie voor precies die zin ("whispers, as if sharing a secret")."""
     import os, torch
     from qwen_tts import Qwen3TTSModel
     m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map="cpu", dtype=torch.float32)
     narrator = os.environ.get("QWEN_SPEAKER", "Aiden")
-    style = ep.get("voice_style", "Excited storyteller talking to a friend. Fast, confident, full of energy, natural, never robotic.")
+    style = os.environ.get("QWEN_STYLE") or ep.get("voice_style", "A funny best friend telling a crazy true story at a bar. Casual, amused, big ups and downs in pitch, almost laughing at the absurd parts.")
     tempo = float(ep.get("tempo", 1.18))
     cast = {c.get("voice") for c in ep.get("cast", [])}
 
-    def say(text, v=None, speed=None, mood=None):
+    def say(text, v=None, speed=None, mood=None, tone=None):
         actor = v if v in cast else None
-        speaker, _, up = (actor or narrator).partition("+")
+        speaker, up = re.fullmatch(r"([A-Za-z_]+)([+-]\d+)?", actor or narrator).groups()
         torch.manual_seed(7)
-        wavs, sr = m.generate_custom_voice(text=text, language="English", speaker=speaker, instruct=QWEN_MOOD.get(mood, QWEN_MOOD["neutral"]) if actor else style)
+        wavs, sr = m.generate_custom_voice(text=text, language="English", speaker=speaker, instruct=" ".join(filter(None, [QWEN_MOOD.get(mood, QWEN_MOOD["neutral"]) if actor else style, tone])))
         a = np.asarray(wavs[0], dtype=np.float32)
         k = 2 ** (float(up or 0) / 12)     # hoger EN sneller, zoals een tekenfilmstem
         a = np.interp(np.arange(0, len(a), k * sr / SR), np.arange(len(a)), a).astype(np.float32)
@@ -258,9 +259,43 @@ def loud(x, target=0.2, ceiling=0.72):
     return np.clip(y * gain, -ceiling, ceiling).astype(np.float32)
 
 
+FIT_SECONDS = 15.0
+
+
+def place_fixed(ep, say):
+    """Format fit: het beeld bepaalt de timing. Elke zin begint op zijn eigen seconde (`start`), of zodra de vorige klaar is.
+    Zo is de versie zonder stem (`say` is None) verder precies gelijk aan die met stem."""
+    parts, segs, end = [], [], 0.0
+    for s in ep["segments"]:
+        words = s["text"].split()
+        samples, toks = say(s) if say else (np.zeros(int(SR * 0.35 * len(words)), dtype=np.float32), [])
+        t, dur = max(float(s["start"]), end + 0.08), len(samples) / SR
+        times = fill_gaps(map_words(words, toks), 0.0, dur)
+        segs.append({**s, "start": round(t, 3), "end": round(t + dur, 3), "words": [{"word": w, "start": round(t + a, 3), "end": round(t + b, 3)} for w, (a, b) in zip(words, times)]})
+        parts.append((t, samples)); end = t + dur
+    total = max(FIT_SECONDS, end + 0.3)
+    audio = np.zeros(int(SR * total), dtype=np.float32)
+    for t, samples in parts:
+        audio[int(t * SR): int(t * SR) + len(samples)] += samples
+    (ROOT / "public").mkdir(exist_ok=True)
+    sf.write(ROOT / "public/voice.wav", loud(audio), SR)
+    timeline = {**ep, "segments": segs, "durationInFrames": int(total * FPS), "fps": FPS, "aligned": False if say else "tts"}
+    (ROOT / "src/timeline.json").write_text(json.dumps(timeline, indent=1))
+    print(f"{len(segs)} zinnen, {total:.1f} s, {'met' if say else 'zonder'} stem")
+
+
 def main():
     ep = json.loads(Path(sys.argv[1]).read_text())
+    if ep.get("format") == "story3d":  # vaste groep: stem, vlag en kenmerk komen uit data/cast.json
+        fixed = json.loads((ROOT / "data/cast.json").read_text())
+        ep["cast"] = [{**fixed.get(c["id"], {}), **c} for c in ep["cast"]]
+    if ep.get("voiceless"):  # format fit zonder stem: alleen muziek en geluidseffecten, dus geen stemmodel laden
+        return place_fixed(ep, None)
     voice = ep.get("voice", "af_heart")
+    if ep.get("format") == "fit":  # de reeks heeft een vaste stem: Fenrir (Kokoro, keuze van Arno, 2026-12-27), wat VOICE_ENGINE ook zegt
+        say, _ = engine_onnx(voice)
+        print(f"motor: kokoro-onnx ({voice})")
+        return place_fixed(ep, lambda s: say(speak(s["text"])))
     import os
     engine = os.environ.get("VOICE_ENGINE") or ep.get("voice_engine", "kokoro")
     # Personages (format chat) hebben elk een eigen stem: dat kan alleen Kokoro.
@@ -304,7 +339,8 @@ def main():
         if isinstance(mood, dict):  # story3d: stemming per personage
             mood = mood.get(who.get("id"))
         try:
-            samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"), mood)
+            tone = {"tone": s["props"]["tone"]} if engine == "qwen" and (s.get("props") or {}).get("tone") else {}
+            samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"), mood, **tone)
         except TypeError:  # Kokoro kent geen stemming
             samples, toks = say(speak(s["text"]), who.get("voice"), who.get("speed"))
         dur = len(samples) / SR

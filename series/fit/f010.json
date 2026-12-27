@@ -1,0 +1,320 @@
+{
+ "id": "f010",
+ "format": "fit",
+ "hook_type": "question",
+ "slot": "17:30",
+ "measure": "area",
+ "voiceless": false,
+ "title": "How many countries fit inside Vietnam 🇻🇳?",
+ "headline": "How many fit in *Vietnam*?",
+ "topic": "Fit: Vietnam, area",
+ "description": "Smallest first: we pour the world's countries into Vietnam until the next one no longer fits. By land area, everything to scale, 192 UN countries with data. Which country should we fill next?",
+ "tags": [
+  "how big is vietnam",
+  "how many countries fit in vietnam",
+  "vietnam size comparison",
+  "true size",
+  "country comparison",
+  "geography"
+ ],
+ "hashtags": [
+  "vietnam",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area in square kilometers 2023 (AG.LND.TOTL.K2), data.worldbank.org",
+ "music": "scheming-weasel-faster",
+ "voice": "am_fenrir",
+ "question": "Which country should we fill next?",
+ "fit": {
+  "flag": "vn",
+  "label": "Vietnam",
+  "tag": "BY LAND AREA",
+  "indicator": "AG.LND.TOTL.K2",
+  "year": 2023,
+  "size": 313429.0,
+  "items": [
+   [
+    "mc",
+    "Monaco",
+    2.084
+   ],
+   [
+    "nr",
+    "Nauru",
+    21.0
+   ],
+   [
+    "tv",
+    "Tuvalu",
+    26.0
+   ],
+   [
+    "sm",
+    "San Marino",
+    61.2
+   ],
+   [
+    "li",
+    "Liechtenstein",
+    160.0
+   ],
+   [
+    "mh",
+    "Marshall Islands",
+    181.0
+   ],
+   [
+    "kn",
+    "St. Kitts",
+    261.0
+   ],
+   [
+    "mv",
+    "Maldives",
+    298.0
+   ],
+   [
+    "mt",
+    "Malta",
+    315.15
+   ],
+   [
+    "gd",
+    "Grenada",
+    344.0
+   ],
+   [
+    "vc",
+    "St. Vincent",
+    389.0
+   ],
+   [
+    "bb",
+    "Barbados",
+    430.0
+   ],
+   [
+    "ag",
+    "Antigua",
+    440.298
+   ],
+   [
+    "sc",
+    "Seychelles",
+    457.0
+   ],
+   [
+    "pw",
+    "Palau",
+    459.0
+   ],
+   [
+    "ad",
+    "Andorra",
+    468.0
+   ],
+   [
+    "lc",
+    "St. Lucia",
+    610.0
+   ],
+   [
+    "fm",
+    "Micronesia",
+    701.0
+   ],
+   [
+    "to",
+    "Tonga",
+    720.0
+   ],
+   [
+    "sg",
+    "Singapore",
+    723.6
+   ],
+   [
+    "dm",
+    "Dominica",
+    751.0
+   ],
+   [
+    "bh",
+    "Bahrain",
+    800.0
+   ],
+   [
+    "ki",
+    "Kiribati",
+    811.0
+   ],
+   [
+    "st",
+    "Sao Tome",
+    960.0
+   ],
+   [
+    "km",
+    "Comoros",
+    1861.0
+   ],
+   [
+    "mu",
+    "Mauritius",
+    2000.0
+   ],
+   [
+    "lu",
+    "Luxembourg",
+    2574.46
+   ],
+   [
+    "ws",
+    "Samoa",
+    2780.0
+   ],
+   [
+    "cv",
+    "Cape Verde",
+    4030.0
+   ],
+   [
+    "tt",
+    "Trinidad",
+    5128.0
+   ],
+   [
+    "bn",
+    "Brunei",
+    5270.0
+   ],
+   [
+    "cy",
+    "Cyprus",
+    9240.0
+   ],
+   [
+    "bs",
+    "Bahamas",
+    10010.0
+   ],
+   [
+    "gm",
+    "Gambia",
+    10120.0
+   ],
+   [
+    "lb",
+    "Lebanon",
+    10230.0
+   ],
+   [
+    "jm",
+    "Jamaica",
+    10830.0
+   ],
+   [
+    "qa",
+    "Qatar",
+    11490.0
+   ],
+   [
+    "vu",
+    "Vanuatu",
+    12189.0
+   ],
+   [
+    "me",
+    "Montenegro",
+    13450.0
+   ],
+   [
+    "tl",
+    "Timor-Leste",
+    14870.0
+   ],
+   [
+    "sz",
+    "Eswatini",
+    17200.0
+   ],
+   [
+    "kw",
+    "Kuwait",
+    17820.0
+   ],
+   [
+    "fj",
+    "Fiji",
+    18270.0
+   ],
+   [
+    "si",
+    "Slovenia",
+    20134.5
+   ],
+   [
+    "sv",
+    "El Salvador",
+    20720.0
+   ],
+   [
+    "il",
+    "Israel",
+    21640.0
+   ],
+   [
+    "bz",
+    "Belize",
+    22810.0
+   ],
+   [
+    "dj",
+    "Djibouti",
+    23180.0
+   ]
+  ],
+  "total": 298236.292,
+  "next": [
+   "rw",
+   "Rwanda",
+   23770.0
+  ],
+  "universe": 192
+ },
+ "segments": [
+  {
+   "scene": "fit",
+   "text": "How many countries fit inside Vietnam?",
+   "start": 0.05,
+   "props": {
+    "tone": "Curious, a real question, starting instantly."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "Smallest first.",
+   "start": 3.4,
+   "props": {
+    "tone": "Quick and casual."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "It's getting tight!",
+   "start": 9.0,
+   "props": {
+    "tone": "Nervous and excited."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "Rwanda doesn't fit!",
+   "start": 12.2,
+   "props": {
+    "tone": "Disbelief, laughing."
+   }
+  }
+ ]
+}
