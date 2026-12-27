@@ -24,6 +24,8 @@ jobs:
       - run: pip install requests
       - name: Live luisteren naar de knoppen en meteen posten
         env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          KANALEN: ${{ secrets.KANALEN }}  # bots van de andere kanalen, zie scripts/kanalen.py
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -31,7 +33,9 @@ jobs:
         run: |
           git config user.name "videobot"
           git config user.email "videobot@users.noreply.github.com"
+          python scripts/kanalen.py 19800 &
           python scripts/telegram.py watch 19800
+          wait
       - name: Goedgekeurde video's posten
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
