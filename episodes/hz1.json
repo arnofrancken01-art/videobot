@@ -1,0 +1,107 @@
+{
+ "id": "hz1",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "Philippines 🇵🇭 + 4 countries vs America 🇺🇸: who has more people?",
+ "headline": "5 countries vs *USA*",
+ "topic": "Population in 3D",
+ "description": "Australia, Canada, Britain, Vietnam and the Philippines, stacked on top of each other next to America. Every height is to scale. Guess before the last block lands. Which country should we stack next?",
+ "tags": [
+  "philippines population",
+  "usa population",
+  "population comparison",
+  "country comparison",
+  "vietnam population",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "philippines",
+  "usa",
+  "population"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "us"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "us",
+  "label": "America",
+  "value": 341.8
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can five countries outnumber America?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Australia. Canada. Britain. Vietnam.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "au",
+      "label": "Australia",
+      "value": 27.6,
+      "at": "Australia"
+     },
+     {
+      "flag": "ca",
+      "label": "Canada",
+      "value": 41.7,
+      "at": "Canada"
+     },
+     {
+      "flag": "gb",
+      "label": "Britain",
+      "value": 69.5,
+      "at": "Britain"
+     },
+     {
+      "flag": "vn",
+      "label": "Vietnam",
+      "value": 101.6,
+      "at": "Vietnam"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of the Philippines!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "ph",
+      "label": "Philippines",
+      "value": 116.8,
+      "at": "Philippines"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "They did it! By less than one Netherlands.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat them?",
+   "props": {}
+  }
+ ]
+}

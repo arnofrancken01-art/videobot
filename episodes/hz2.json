@@ -1,0 +1,154 @@
+{
+ "id": "hz2",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "related": "lv001",
+ "title": "India 🇮🇳 vs 10 new countries: who is taller? (Part 2)",
+ "headline": "10 more vs *India*",
+ "topic": "Population in 3D",
+ "description": "Part 2: ten new countries, stacked on top of each other. Nigeria, Brazil and Bangladesh included. India is still taller, by less than one Nepal. All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "india population",
+  "india vs world",
+  "india vs nigeria",
+  "india vs brazil",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "india",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "in"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "in",
+  "label": "India",
+  "value": 1463.9
+ },
+ "localizations": {
+  "hi": {
+   "title": "भारत 🇮🇳 vs 10 नए देश: कौन ज़्यादा ऊंचा? (भाग 2)",
+   "description": "दस नए देशों की आबादी एक के ऊपर एक। फिर भी भारत सबसे ऊंचा, एक नेपाल से भी कम के अंतर से। असली विश्व बैंक आंकड़े 2025। अगला देश कौन सा?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can ten more countries outnumber India?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Iran. Vietnam. Congo. Philippines. Egypt.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "ir",
+      "label": "Iran",
+      "value": 92.4,
+      "at": "Iran"
+     },
+     {
+      "flag": "vn",
+      "label": "Vietnam",
+      "value": 101.6,
+      "at": "Vietnam"
+     },
+     {
+      "flag": "cd",
+      "label": "DR Congo",
+      "value": 112.8,
+      "at": "Congo"
+     },
+     {
+      "flag": "ph",
+      "label": "Philippines",
+      "value": 116.8,
+      "at": "Philippines"
+     },
+     {
+      "flag": "eg",
+      "label": "Egypt",
+      "value": 118.4,
+      "at": "Egypt"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "Mexico. Ethiopia. Bangladesh. Brazil.",
+   "props": {
+    "tone": "Even faster, getting nervous and excited.",
+    "drops": [
+     {
+      "flag": "mx",
+      "label": "Mexico",
+      "value": 131.9,
+      "at": "Mexico"
+     },
+     {
+      "flag": "et",
+      "label": "Ethiopia",
+      "value": 135.5,
+      "at": "Ethiopia"
+     },
+     {
+      "flag": "bd",
+      "label": "Bangladesh",
+      "value": 175.7,
+      "at": "Bangladesh"
+     },
+     {
+      "flag": "br",
+      "label": "Brazil",
+      "value": 212.8,
+      "at": "Brazil"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Nigeria!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "ng",
+      "label": "Nigeria",
+      "value": 237.5,
+      "at": "Nigeria"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Nepal.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {}
+  }
+ ]
+}
