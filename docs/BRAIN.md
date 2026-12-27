@@ -93,8 +93,9 @@ Bij ons minder: we zitten rond 45% blijvers en toch op ongeveer 1.000 views. Kij
 Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige toren, alles op schaal, gemaakt met Blender. Het is de
 3D-versie van ons sterkste idee ("bigger than these 7 countries combined"). Voorbeeld: `episodes/h001.json`.
 - **Bestand** `episodes/hNNN.json` (eigen nummering h001, h002...; `id` gelijk), elke dag om 14:30.
-- **De spanning is dat het nét niet lukt.** Kies 5 tot 10 landen die samen 90 tot 99% van de toren halen, van klein naar groot, met
-  het bekendste land als laatste klap. Reken met Python alle combinaties uit; validate.py controleert elk getal met `data/worldbank`.
+- **De spanning is dat niemand weet of het lukt.** Kies 5 tot 10 landen die samen 90 tot 99% (**net niet**) of 101 tot 106% (**net wel**) van
+  de toren halen, van klein naar groot, met het bekendste land als laatste klap. Zonder dat laatste blok is de stapel altijd lager dan de toren.
+  Wissel de afloop af zonder vast patroon: validate.py weigert een derde keer na elkaar dezelfde. Beeld, lijn en confetti volgen vanzelf uit de cijfers. Reken met Python alle combinaties uit; validate.py controleert elk getal met `data/worldbank`.
 - **Velden**: `hero` {flag, label, value}, `indicator` en `year` (het CSV-bestand), `value` in miljoenen, `drops` [{flag, label, value, at}]
   in `props`; `at` is het woord waarop het blok landt. `headline` max. 24 tekens met " vs " ("10 countries vs *India*").
 - **Tekst** 18 tot 36 woorden: (1) uitdaging van max. 6 woorden die meteen zegt waarover het gaat ("Are seven countries bigger than America?"), (2) namen snel na elkaar, (3) het laatste land apart ("And now, all of
@@ -104,7 +105,8 @@ Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige to
   samen" is ons best bekeken idee (2.078 views). Andere cijfers tel je niet op. Bij oppervlakte vier cijfers na de komma (9.1474).
 - **Eerste bewijs (25 december 2026):** `h001` (10 landen tegen India, inwoners) haalde in twee dagen 3.294 views, drie keer de mediaan en het record
   van het kanaal. Maak daarom vóór 31 december een deel 2 met India als toren en andere landen, met "(Part 2)" in de titel.
-- **Maak het gaatje tastbaar** bij `reveal`: zoek met Python een land dat net iets groter is dan het tekort ("Short by less than one Costa Rica").
+- **Maak het verschil tastbaar** bij `reveal`: zoek met Python een land dat net iets groter is dan het verschil. Net niet: "Short by less than one
+  Costa Rica". Net wel: "They did it! By less than one Netherlands." Verklap de afloop niet in titel, `headline` of `description`.
 - De render is hero.yml (niet render.yml): ca. 35 minuten voor twee afleveringen tegelijk, daarna vanzelf in Telegram.
 - **Meet het**: na 6 hero's moet de mediaan van `stack3d` in `state/insights.md` boven die van `quiz` liggen. Zo niet: pas het idee aan
   (andere toren, ander laatste land), en meld het in de slotzin van de run.

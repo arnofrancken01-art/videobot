@@ -133,8 +133,22 @@ if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRA
             if abs(v - d.get("value", 0)) > (0.0006 if str(ep.get("indicator")).startswith("AG.LND") else max(0.06, v * 0.001)):
                 errors.append(f"{d.get('label')}: {d.get('value')} klopt niet met de data ({v:.4g} miljoen)")
     total = sum(d["value"] for d in drops)
-    if not 0.9 * hero.get("value", 1) <= total < 0.995 * hero.get("value", 1):
-        errors.append(f"de stapel is {total / hero.get('value', 1):.1%} van de toren; mik op 90 tot 99% (net niet, dat is de spanning)")
+    share = total / hero.get("value", 1)
+    if not (0.9 <= share < 0.995 or 1.01 <= share <= 1.06):
+        errors.append(f"de stapel is {share:.1%} van de toren; mik op 90 tot 99% (net niet) of 101 tot 106% (net wel)")
+    if drops and total - drops[-1]["value"] >= hero.get("value", 1):
+        errors.append("de stapel is al voor het laatste blok hoger dan de toren; dan is de spanning weg")
+    # De uitslag moet onzeker blijven: nooit drie keer na elkaar dezelfde afloop (vanaf h011; h001-h010 waren allemaal "net niet").
+    number = re.fullmatch(r"h(\d+)", str(ep.get("id")))
+    if number and int(number[1]) > 10:
+        before = []
+        for p in sorted((root / "episodes").glob("h[0-9]*.json")):
+            other = json.loads(p.read_text())
+            if other.get("format") == "stack3d" and p.stem < ep["id"]:
+                stack = sum(d["value"] for s in other["segments"] for d in s.get("props", {}).get("drops", []))
+                before.append(stack > other["hero"]["value"])
+        if before[-2:] == [share > 1] * 2:
+            errors.append(f"de laatste twee vergelijkingen eindigden ook op \"net {'wel' if share > 1 else 'niet'}\"; laat deze op \"net {'niet' if share > 1 else 'wel'}\" eindigen")
     if errors:
         sys.exit("FOUT:\n- " + "\n- ".join(errors))
     print(f"OK (3D): {len(drops)} blokken, stapel {total / hero['value']:.1%} van {hero['label']}, {words} woorden")
