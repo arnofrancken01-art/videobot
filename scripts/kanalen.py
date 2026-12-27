@@ -5,7 +5,8 @@
 Elke dag om 11:00 stuurt elke bot de post van die dag, met knoppen. Na een klik plant hij de post in via Buffer.
 De posts, namen en instellingen staan NIET in deze openbare repository, maar in een privéopslag. Het GitHub-secret KANALEN bevat:
   {"opslag": "git@github.com:...", "sleutel": "<ssh-sleutel>", "chat": -100..., "eigenaar": 1,
-   "kanalen": {"<sleutel>": {"token": "...", "naam": "...", "onderwerp": 5, "instagram": "<buffer-id>", "tiktok": "<buffer-id>"}}}
+   "kanalen": {"<sleutel>": {"token": "...", "naam": "...", "onderwerp": 5, "instagram": "<buffer-id>", "tiktok": "<buffer-id>",
+               "buffer": "<eigen Buffer-sleutel, alleen als het kanaal een ander Buffer-account heeft dan BUFFER_API_KEY>"}}}
 Tak `posts` (geschreven door de Mac): <kanaal>/<id>/post.json met de bestanden. Tak `staat` (geschreven door deze bot): <kanaal>.json.
 Print nooit namen, titels of foutteksten: de logs van deze repository zijn openbaar.
 """
@@ -24,16 +25,16 @@ class Onzeker(Exception):
     """Buffer kreeg de opdracht misschien wel: niet opnieuw proberen zonder te kijken."""
 
 
-def _key():
-    k = os.environ.get("BUFFER_API_KEY", "").strip()
+def _key(eigen=None):
+    k = eigen or os.environ.get("BUFFER_API_KEY", "").strip()
     if not k:
         raise RuntimeError("het GitHub-secret BUFFER_API_KEY ontbreekt nog")
     return k
 
 
-def _gql(query, variables=None):
+def _gql(query, variables=None, key=None):
     r = requests.post(API, json={"query": query, "variables": variables or {}},
-                      headers={"Authorization": f"Bearer {_key()}"}, timeout=45)
+                      headers={"Authorization": f"Bearer {_key(key)}"}, timeout=45)
     r.raise_for_status()
     d = r.json()
     if d.get("errors"):
@@ -41,10 +42,10 @@ def _gql(query, variables=None):
     return d["data"]
 
 
-def _upload(org, name, data):
+def _upload(org, name, data, key=None):
     mime = "video/mp4" if name.endswith(".mp4") else "image/png" if name.endswith(".png") else "image/jpeg"
     b = lambda s: base64.b64encode(s.encode()).decode()
-    h = {"Authorization": f"Bearer {_key()}", "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream"}
+    h = {"Authorization": f"Bearer {_key(key)}", "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream"}
     r = requests.post(UPLOAD, data=data, timeout=180, headers={**h, "Upload-Length": str(len(data)),
                       "Upload-Metadata": f"filename {b(name)},name {b(name)},filetype {b(mime)},organizationId {b(org)}"})
     r.raise_for_status()
@@ -62,15 +63,15 @@ def _upload(org, name, data):
     return aid
 
 
-def _plan(channel, org, tekst, files, due, ai=False):
-    info = _gql("query($o: OrganizationId!) { channels(input: { organizationId: $o }) { id service } }", {"o": org})
+def _plan(channel, org, tekst, files, due, ai=False, key=None):
+    info = _gql("query($o: OrganizationId!) { channels(input: { organizationId: $o }) { id service } }", {"o": org}, key)
     service = next((c["service"].lower() for c in info["channels"] if c["id"] == channel), None)
     if not service:
         raise RuntimeError("dit kanaal is niet (meer) gekoppeld in Buffer")
     video = files[0][0].endswith(".mp4")
     inp = {"channelId": channel, "text": tekst, "mode": "customScheduled" if due else "shareNow",
            "schedulingType": "automatic", "needsApproval": False,
-           "assets": [{"video" if video else "image": {"id": _upload(org, n, d)}} for n, d in files]}
+           "assets": [{"video" if video else "image": {"id": _upload(org, n, d, key)}} for n, d in files]}
     if due:
         inp["dueAt"] = dt.datetime.fromtimestamp(due, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     if service == "instagram":
@@ -78,7 +79,7 @@ def _plan(channel, org, tekst, files, due, ai=False):
     elif service == "tiktok":
         inp["metadata"] = {"tiktok": {"isAiGenerated": ai}}
     try:
-        res = _gql(MUTATION, {"input": inp}).get("createPost") or {}
+        res = _gql(MUTATION, {"input": inp}, key).get("createPost") or {}
     except (requests.RequestException, ValueError) as e:
         raise Onzeker(type(e).__name__) from None
     if not res.get("post"):
@@ -230,12 +231,12 @@ class Bot:
         self.label(msg, "⏳ Bezig...")
         doelen = [d for d in (["instagram", "tiktok"] if wat == "alle" else ["instagram"]) if d not in gedaan]
         try:
-            org = _gql("{ account { organizations { id } } }")["account"]["organizations"][0]["id"]
+            org = _gql("{ account { organizations { id } } }", key=self.k.get("buffer"))["account"]["organizations"][0]["id"]
             for d in doelen:
                 t = (p.get("tiktok") or {}) if d == "tiktok" else {}
                 namen = [p["video"]] if p.get("video") else (t.get("slides") or p["slides"])
                 files = [(Path(n).name, (p["map"] / n).read_bytes()) for n in namen]
-                _plan(self.k[d], org, t.get("bijschrift") or p["bijschrift"], files, None if nu else due, bool(p.get("ai")))
+                _plan(self.k[d], org, t.get("bijschrift") or p["bijschrift"], files, None if nu else due, bool(p.get("ai")), self.k.get("buffer"))
                 gedaan.append(d)
         except Onzeker:
             self.opslag.zet(self.sleutel, pid, status="onzeker", gedaan=gedaan)
@@ -337,7 +338,8 @@ def main():
         return print("Geen andere kanalen ingesteld.")
     cfg = json.loads(ruw)
     for k in cfg["kanalen"].values():
-        print(f"::add-mask::{k['token']}", flush=True)
+        for geheim in filter(None, (k["token"], k.get("buffer"))):
+            print(f"::add-mask::{geheim}", flush=True)
     opslag, tot = Opslag(cfg["opslag"], cfg.get("sleutel")), time.time() + float(sys.argv[1])
     draden = [threading.Thread(target=Bot(s, k, cfg, opslag).draai, args=(tot,)) for s, k in cfg["kanalen"].items()]
     for d in draden:
