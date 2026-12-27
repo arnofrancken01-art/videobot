@@ -15,12 +15,12 @@ import { P, Title, wordFrame, type SceneProps } from "./common";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const geo = feature(world as any, (world as any).objects.countries) as unknown as GeoJSON.FeatureCollection;
-const features = geo.features.filter((g) => String(g.id).padStart(3, "0") !== "010");
+export const features = geo.features.filter((g) => String(g.id).padStart(3, "0") !== "010");
 const numeric = (code: string) => countries.alpha2ToNumeric(code.toUpperCase()) ?? "";
 const byId = new Map(features.map((g) => [String(g.id).padStart(3, "0"), g]));
 
 /** Het vasteland van een land: het grootste stuk, zodat Frankrijk niet met Frans-Guyana komt. */
-const mainland = (code: string): GeoJSON.Feature | null => {
+export const mainland = (code: string, min = 0.15, reach = 0.35): GeoJSON.Feature | null => {
   const g = byId.get(numeric(code));
   if (!g) return null;
   if (g.geometry.type !== "MultiPolygon") return g;
@@ -29,7 +29,7 @@ const mainland = (code: string): GeoJSON.Feature | null => {
   const big = polys.sort((a, b) => probe.area(b) - probe.area(a));
   // Neem alle stukken die minstens 15% van het grootste zijn (Japan, Indonesië, Filipijnen blijven heel).
   const c0 = geoCentroid(big[0]);
-  const keep = big.filter((p) => probe.area(p) >= 0.15 * probe.area(big[0]) && geoDistance(geoCentroid(p), c0) < 0.35);
+  const keep = big.filter((p) => probe.area(p) >= min * probe.area(big[0]) && geoDistance(geoCentroid(p), c0) < reach);
   return { type: "Feature", properties: {}, geometry: { type: "MultiPolygon", coordinates: keep.map((p) => (p.geometry as GeoJSON.Polygon).coordinates) } };
 };
 

@@ -1,0 +1,550 @@
+{
+ "id": "f004",
+ "format": "fit",
+ "hook_type": "question",
+ "slot": "17:30",
+ "measure": "people",
+ "voiceless": false,
+ "title": "How many countries fit inside Pakistan's population? 🇵🇰",
+ "headline": "How many fit in *Pakistan*?",
+ "topic": "Fit: Pakistan, people",
+ "description": "Smallest first: we pour the world's countries into Pakistan until the next one no longer fits. By population, everything to scale, 192 UN countries with data. Which country should we fill next?",
+ "tags": [
+  "how big is pakistan",
+  "how many countries fit in pakistan",
+  "pakistan size comparison",
+  "true size",
+  "country comparison",
+  "geography"
+ ],
+ "hashtags": [
+  "pakistan",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "music": "run-amok",
+ "voice": "am_michael",
+ "question": "Which country should we fill next?",
+ "fit": {
+  "flag": "pk",
+  "label": "Pakistan",
+  "tag": "BY POPULATION",
+  "indicator": "SP.POP.TOTL",
+  "year": 2025,
+  "size": 255219554.0,
+  "items": [
+   [
+    "tv",
+    "Tuvalu",
+    9492.0
+   ],
+   [
+    "nr",
+    "Nauru",
+    12025.0
+   ],
+   [
+    "pw",
+    "Palau",
+    17663.0
+   ],
+   [
+    "sm",
+    "San Marino",
+    34109.0
+   ],
+   [
+    "mh",
+    "Marshall Islands",
+    36282.0
+   ],
+   [
+    "mc",
+    "Monaco",
+    38341.0
+   ],
+   [
+    "li",
+    "Liechtenstein",
+    41057.0
+   ],
+   [
+    "kn",
+    "St. Kitts",
+    46922.0
+   ],
+   [
+    "dm",
+    "Dominica",
+    65871.0
+   ],
+   [
+    "ad",
+    "Andorra",
+    82904.0
+   ],
+   [
+    "ag",
+    "Antigua",
+    94209.0
+   ],
+   [
+    "vc",
+    "St. Vincent",
+    99924.0
+   ],
+   [
+    "to",
+    "Tonga",
+    103742.0
+   ],
+   [
+    "fm",
+    "Micronesia",
+    113683.0
+   ],
+   [
+    "gd",
+    "Grenada",
+    117303.0
+   ],
+   [
+    "sc",
+    "Seychelles",
+    122730.0
+   ],
+   [
+    "ki",
+    "Kiribati",
+    136488.0
+   ],
+   [
+    "lc",
+    "St. Lucia",
+    180149.0
+   ],
+   [
+    "ws",
+    "Samoa",
+    219306.0
+   ],
+   [
+    "st",
+    "Sao Tome",
+    240254.0
+   ],
+   [
+    "bb",
+    "Barbados",
+    282623.0
+   ],
+   [
+    "vu",
+    "Vanuatu",
+    335169.0
+   ],
+   [
+    "is",
+    "Iceland",
+    391884.0
+   ],
+   [
+    "bs",
+    "Bahamas",
+    403033.0
+   ],
+   [
+    "bz",
+    "Belize",
+    422924.0
+   ],
+   [
+    "bn",
+    "Brunei",
+    466330.0
+   ],
+   [
+    "cv",
+    "Cape Verde",
+    527326.0
+   ],
+   [
+    "mv",
+    "Maldives",
+    529676.0
+   ],
+   [
+    "mt",
+    "Malta",
+    581252.0
+   ],
+   [
+    "me",
+    "Montenegro",
+    623115.0
+   ],
+   [
+    "sr",
+    "Suriname",
+    639850.0
+   ],
+   [
+    "lu",
+    "Luxembourg",
+    686466.0
+   ],
+   [
+    "bt",
+    "Bhutan",
+    796682.0
+   ],
+   [
+    "gy",
+    "Guyana",
+    835986.0
+   ],
+   [
+    "sb",
+    "Solomon Islands",
+    838645.0
+   ],
+   [
+    "km",
+    "Comoros",
+    882847.0
+   ],
+   [
+    "fj",
+    "Fiji",
+    933154.0
+   ],
+   [
+    "dj",
+    "Djibouti",
+    1184076.0
+   ],
+   [
+    "mu",
+    "Mauritius",
+    1243741.0
+   ],
+   [
+    "sz",
+    "Eswatini",
+    1256174.0
+   ],
+   [
+    "ee",
+    "Estonia",
+    1365370.0
+   ],
+   [
+    "tt",
+    "Trinidad",
+    1367764.0
+   ],
+   [
+    "cy",
+    "Cyprus",
+    1370754.0
+   ],
+   [
+    "tl",
+    "Timor-Leste",
+    1418517.0
+   ],
+   [
+    "bh",
+    "Bahrain",
+    1603260.0
+   ],
+   [
+    "mk",
+    "North Macedonia",
+    1820509.0
+   ],
+   [
+    "lv",
+    "Latvia",
+    1852831.0
+   ],
+   [
+    "gq",
+    "Equatorial Guinea",
+    1938431.0
+   ],
+   [
+    "si",
+    "Slovenia",
+    2132979.0
+   ],
+   [
+    "gw",
+    "Guinea-Bissau",
+    2249515.0
+   ],
+   [
+    "al",
+    "Albania",
+    2349622.0
+   ],
+   [
+    "ls",
+    "Lesotho",
+    2363325.0
+   ],
+   [
+    "md",
+    "Moldova",
+    2377108.0
+   ],
+   [
+    "bw",
+    "Botswana",
+    2562122.0
+   ],
+   [
+    "ga",
+    "Gabon",
+    2593130.0
+   ],
+   [
+    "gm",
+    "Gambia",
+    2822093.0
+   ],
+   [
+    "jm",
+    "Jamaica",
+    2837077.0
+   ],
+   [
+    "qa",
+    "Qatar",
+    2873401.0
+   ],
+   [
+    "lt",
+    "Lithuania",
+    2889128.0
+   ],
+   [
+    "am",
+    "Armenia",
+    3086600.0
+   ],
+   [
+    "na",
+    "Namibia",
+    3092816.0
+   ],
+   [
+    "ba",
+    "Bosnia",
+    3140095.0
+   ],
+   [
+    "uy",
+    "Uruguay",
+    3384688.0
+   ],
+   [
+    "mn",
+    "Mongolia",
+    3572835.0
+   ],
+   [
+    "er",
+    "Eritrea",
+    3607003.0
+   ],
+   [
+    "hr",
+    "Croatia",
+    3874993.0
+   ],
+   [
+    "ge",
+    "Georgia",
+    3935766.0
+   ],
+   [
+    "pa",
+    "Panama",
+    4571189.0
+   ],
+   [
+    "kw",
+    "Kuwait",
+    4865298.0
+   ],
+   [
+    "cr",
+    "Costa Rica",
+    5152950.0
+   ],
+   [
+    "mr",
+    "Mauritania",
+    5315065.0
+   ],
+   [
+    "nz",
+    "New Zealand",
+    5324700.0
+   ],
+   [
+    "sk",
+    "Slovakia",
+    5414429.0
+   ],
+   [
+    "ie",
+    "Ireland",
+    5475422.0
+   ],
+   [
+    "om",
+    "Oman",
+    5494691.0
+   ],
+   [
+    "cf",
+    "Central Africa",
+    5513282.0
+   ],
+   [
+    "no",
+    "Norway",
+    5610870.0
+   ],
+   [
+    "fi",
+    "Finland",
+    5644426.0
+   ],
+   [
+    "lr",
+    "Liberia",
+    5731206.0
+   ],
+   [
+    "lb",
+    "Lebanon",
+    5849421.0
+   ],
+   [
+    "dk",
+    "Denmark",
+    6009169.0
+   ],
+   [
+    "sg",
+    "Singapore",
+    6111175.0
+   ],
+   [
+    "sv",
+    "El Salvador",
+    6365503.0
+   ],
+   [
+    "bg",
+    "Bulgaria",
+    6430284.0
+   ],
+   [
+    "cg",
+    "Congo",
+    6484437.0
+   ],
+   [
+    "rs",
+    "Serbia",
+    6549901.0
+   ],
+   [
+    "ni",
+    "Nicaragua",
+    7007502.0
+   ],
+   [
+    "py",
+    "Paraguay",
+    7013078.0
+   ],
+   [
+    "kg",
+    "Kyrgyzstan",
+    7343064.0
+   ],
+   [
+    "ly",
+    "Libya",
+    7458555.0
+   ],
+   [
+    "tm",
+    "Turkmenistan",
+    7618847.0
+   ],
+   [
+    "la",
+    "Laos",
+    7873046.0
+   ],
+   [
+    "tg",
+    "Togo",
+    8591626.0
+   ],
+   [
+    "sl",
+    "Sierra Leone",
+    8819794.0
+   ]
+  ],
+  "total": 253794069.0,
+  "next": [
+   "by",
+   "Belarus",
+   9082690.0
+  ],
+  "universe": 192
+ },
+ "segments": [
+  {
+   "scene": "fit",
+   "text": "How many countries fit inside Pakistan's population?",
+   "start": 0.05,
+   "props": {
+    "tone": "Curious, a real question, starting instantly."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "Smallest first.",
+   "start": 3.4,
+   "props": {
+    "tone": "Quick and casual."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "It's getting tight!",
+   "start": 9.0,
+   "props": {
+    "tone": "Nervous and excited."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "Belarus doesn't fit!",
+   "start": 12.2,
+   "props": {
+    "tone": "Disbelief, laughing."
+   }
+  }
+ ]
+}

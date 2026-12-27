@@ -29,6 +29,29 @@ India, de Filipijnen, Nigeria, Brazilië, Pakistan, Indonesië en Mexico. Die la
 7. Commit en push naar `main`. GitHub Actions maakt dan de video en stuurt hem naar Telegram ter goedkeuring.
 8. Eindig met: het gekozen onderwerp, de drie scores, en welk trend-patroon je gebruikte.
 
+## De reeks: format `fit` (test 1 van de virale methode, eind december 2026)
+
+**Deze sectie gaat voor op het schema hieronder zolang er bestanden in `series/fit/` staan.**
+
+Waarom: Map Contest (7.890 abonnees) haalt met "How many countries fit in ...?" een mediaan van 188.000 (16 video's), met "Can X hold Y?" 49.000
+(11 video's) en met "How many European countries / US states fit ...?" 39.000 (8 video's). Wij nemen de vraag over, met een eigen draai:
+niet alleen op oppervlakte, ook op **inwoners** en **economie**.
+
+| slot | wat |
+|---|---|
+| `"14:30"` | `stack3d` op **inwoners** (`SP.POP.TOTL`): de drie video's op inwoners haalden 7.375, 5.527 en 2.475 views tegen een mediaan van 1.092 |
+| `"17:30"` | de volgende aflevering van de reeks; op **zondag** een `story3d` (één sterk conflict per week in plaats van elke dag een verhaal) |
+
+- **Zo zet je de volgende klaar**: neem het laagste nummer in `series/fit/`, verplaats het ongewijzigd met `git mv series/fit/fNNN.json episodes/`, en
+  draai `python3 scripts/validate.py episodes/fNNN.json`. Eén per dag. Schrijf zelf niets om: de volgorde is de test.
+- **De test**: 5 zonder stem en 5 met Aiden, verder gelijk (zelfde duur, muziek per paar, maatstaven gelijk verdeeld).
+- **Vaste regels**: vraag, kaart en teller vanaf beeld 1, altijd beweging, 15 seconden, nooit het antwoord in titel, kop of beschrijving.
+- **Beslis na 10 video's**: mediaan boven 2.100 views en minstens 60% blijft kijken: de reeks gaat door. Anders stopt ze.
+- **Uitschieters** staan in `state/insights.md` (minstens 5 keer de mediaan). Maak daar binnen 48 uur varianten van: zelfde format en vraag, ander land of
+  andere maatstaf (`python3 scripts/make_fit.py list` toont elk antwoord), en laat de rest van de reeks even wachten.
+- Is `series/fit/` leeg: geen nieuwe afleveringen maken voor er beslist is; meld dat in je slotzin.
+- Elke aflevering heeft een eigen verrassing nodig. Alleen de vlag wisselen lijkt op sjabloonwerk en dat betaalt YouTube niet uit.
+
 ## Twee 3D-video's per dag, één run om 4:41 (sinds 2026-12-24, keuze van Arno)
 
 Waarom: gewone Shorts hangen al vijf weken rond 1.000 views, ook al blijven er meer mensen kijken (35% werd 50%). Meer van hetzelfde helpt

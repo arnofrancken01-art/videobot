@@ -86,6 +86,14 @@ if stories:  # test van twee weken: welke soort 3D-verhaal houdt het best vast?
     rows = stories
     lines += ["", "## 3D-verhalen per soort (`kind`)", table("kind", "soort")]
     rows = recent
+fits = [{**r, "voice": "zonder stem" if eps[r["id"]].get("voiceless") else "met Aiden", "measure": eps[r["id"]].get("measure")} for r in recent if r["fmt"] == "fit"]
+if fits:  # reeks van 10: wat werkt, stem of geen stem, en welke maatstaf?
+    rows = fits
+    lines += ["", "## Reeks `fit`: stem of geen stem", table("voice", "stem"), "", "## Reeks `fit`: maatstaf", table("measure", "maatstaf")]
+    rows = recent
+hot = [r for r in recent if r["views"] >= 5 * med]
+if hot:  # beslisregel uit de virale methode
+    lines += ["", f"## UITSCHIETERS (minstens 5 keer de mediaan van {med:.0f}): maak hier 5 varianten van", *[f"- {r['id']}: {r['views']} views ({r['views'] / med:.1f} keer), {r['title']} ({r['fmt']})" for r in hot]]
 top = sorted(recent, key=lambda r: -r["views"])[:5]
 low = sorted([r for r in recent if r["age"] >= 2], key=lambda r: r["views"])[:3]
 lines += ["", "## Beste 5", *[f"- {r['views']} views, blijft {f'{100 * r['stay']:.0f}%' if r['stay'] else '-'}: {r['title']} ({r['fmt']}, {r['hook']})" for r in top],

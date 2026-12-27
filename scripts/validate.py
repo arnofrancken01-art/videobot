@@ -61,6 +61,36 @@ if ep.get("long"):  # lange video: eigen, lichte controle (regels in docs/LONG.m
     print(f"OK (lange video): {len(segs)} segmenten, {words} woorden, ca. {words / 2.7 / 60:.1f} min")
     sys.exit(0)
 
+if ep.get("format") == "fit":  # reeks "How many countries fit in ...?" (docs/BRAIN.md, "De reeks")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import make_fit
+    for key in ("id", "title", "headline", "description", "source", "hashtags", "hook_type", "slot", "music", "measure", "question", "voiceless", "fit", "segments"):
+        if key not in ep:
+            errors.append(f"veld '{key}' ontbreekt")
+    got = ep.get("fit", {})
+    real = make_fit.solve(got.get("flag"), ep["measure"]) if ep.get("measure") in make_fit.MEASURES and got.get("flag") in FLAGS else None
+    if not real:
+        errors.append("measure (area, people of money) of fit.flag klopt niet, of alle landen passen erin")
+    else:
+        if json.loads(json.dumps(real)) != {k: got.get(k) for k in real}:
+            errors.append("fit: de landen of cijfers wijken af van data/worldbank; maak het bestand opnieuw met scripts/make_fit.py")
+        if (got.get("indicator"), got.get("year")) != (make_fit.MEASURES[ep["measure"]]["indicator"], make_fit.MEASURES[ep["measure"]]["year"]):
+            errors.append("fit: indicator of year hoort niet bij measure")
+        if real["next"][1] not in ep["segments"][-1]["text"]:
+            errors.append(f"de laatste zin noemt het land dat niet past ({real['next'][1]})")
+        if not real["items"] or not all((Path(__file__).resolve().parent.parent / f"public/flags/{c}.svg").exists() for c, *_ in [*real["items"], real["next"]]):
+            errors.append("er ontbreekt een vlag in public/flags")
+        if re.search(rf"\b{len(real['items'])}\b", ep.get("title", "") + ep.get("headline", "") + ep.get("description", "")):
+            errors.append("het antwoord staat al in titel, kop of beschrijving; dat is de spanning")
+    if len(ep.get("title", "")) > 70:
+        errors.append("title: max. 70 tekens")
+    if not ep.get("title", "").startswith("How many countries fit"):
+        errors.append("title begint met 'How many countries fit' (vaste vraag van de reeks)")
+    if errors:
+        sys.exit("FOUT:\n- " + "\n- ".join(errors))
+    print(f"OK (reeks): {len(got['items'])} landen in {got['label']} ({got['total'] / got['size']:.1%} vol), {'zonder stem' if ep['voiceless'] else 'met Aiden'}")
+    sys.exit(0)
+
 if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRAIN.md, "3D-hero")
     import csv
     root = Path(__file__).resolve().parent.parent

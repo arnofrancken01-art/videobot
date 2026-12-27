@@ -1,0 +1,485 @@
+{
+ "id": "f006",
+ "format": "fit",
+ "hook_type": "question",
+ "slot": "17:30",
+ "measure": "area",
+ "voiceless": false,
+ "title": "How many countries fit inside Indonesia 🇮🇩?",
+ "headline": "How many fit in *Indonesia*?",
+ "topic": "Fit: Indonesia, area",
+ "description": "Smallest first: we pour the world's countries into Indonesia until the next one no longer fits. By land area, everything to scale, 192 UN countries with data. Which country should we fill next?",
+ "tags": [
+  "how big is indonesia",
+  "how many countries fit in indonesia",
+  "indonesia size comparison",
+  "true size",
+  "country comparison",
+  "geography"
+ ],
+ "hashtags": [
+  "indonesia",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area in square kilometers 2023 (AG.LND.TOTL.K2), data.worldbank.org",
+ "music": "pixel-peeker-polka-faster",
+ "voice": "am_michael",
+ "question": "Which country should we fill next?",
+ "fit": {
+  "flag": "id",
+  "label": "Indonesia",
+  "tag": "BY LAND AREA",
+  "indicator": "AG.LND.TOTL.K2",
+  "year": 2023,
+  "size": 1892410.09,
+  "items": [
+   [
+    "mc",
+    "Monaco",
+    2.084
+   ],
+   [
+    "nr",
+    "Nauru",
+    21.0
+   ],
+   [
+    "tv",
+    "Tuvalu",
+    26.0
+   ],
+   [
+    "sm",
+    "San Marino",
+    61.2
+   ],
+   [
+    "li",
+    "Liechtenstein",
+    160.0
+   ],
+   [
+    "mh",
+    "Marshall Islands",
+    181.0
+   ],
+   [
+    "kn",
+    "St. Kitts",
+    261.0
+   ],
+   [
+    "mv",
+    "Maldives",
+    298.0
+   ],
+   [
+    "mt",
+    "Malta",
+    315.15
+   ],
+   [
+    "gd",
+    "Grenada",
+    344.0
+   ],
+   [
+    "vc",
+    "St. Vincent",
+    389.0
+   ],
+   [
+    "bb",
+    "Barbados",
+    430.0
+   ],
+   [
+    "ag",
+    "Antigua",
+    440.298
+   ],
+   [
+    "sc",
+    "Seychelles",
+    457.0
+   ],
+   [
+    "pw",
+    "Palau",
+    459.0
+   ],
+   [
+    "ad",
+    "Andorra",
+    468.0
+   ],
+   [
+    "lc",
+    "St. Lucia",
+    610.0
+   ],
+   [
+    "fm",
+    "Micronesia",
+    701.0
+   ],
+   [
+    "to",
+    "Tonga",
+    720.0
+   ],
+   [
+    "sg",
+    "Singapore",
+    723.6
+   ],
+   [
+    "dm",
+    "Dominica",
+    751.0
+   ],
+   [
+    "bh",
+    "Bahrain",
+    800.0
+   ],
+   [
+    "ki",
+    "Kiribati",
+    811.0
+   ],
+   [
+    "st",
+    "Sao Tome",
+    960.0
+   ],
+   [
+    "km",
+    "Comoros",
+    1861.0
+   ],
+   [
+    "mu",
+    "Mauritius",
+    2000.0
+   ],
+   [
+    "lu",
+    "Luxembourg",
+    2574.46
+   ],
+   [
+    "ws",
+    "Samoa",
+    2780.0
+   ],
+   [
+    "cv",
+    "Cape Verde",
+    4030.0
+   ],
+   [
+    "tt",
+    "Trinidad",
+    5128.0
+   ],
+   [
+    "bn",
+    "Brunei",
+    5270.0
+   ],
+   [
+    "cy",
+    "Cyprus",
+    9240.0
+   ],
+   [
+    "bs",
+    "Bahamas",
+    10010.0
+   ],
+   [
+    "gm",
+    "Gambia",
+    10120.0
+   ],
+   [
+    "lb",
+    "Lebanon",
+    10230.0
+   ],
+   [
+    "jm",
+    "Jamaica",
+    10830.0
+   ],
+   [
+    "qa",
+    "Qatar",
+    11490.0
+   ],
+   [
+    "vu",
+    "Vanuatu",
+    12189.0
+   ],
+   [
+    "me",
+    "Montenegro",
+    13450.0
+   ],
+   [
+    "tl",
+    "Timor-Leste",
+    14870.0
+   ],
+   [
+    "sz",
+    "Eswatini",
+    17200.0
+   ],
+   [
+    "kw",
+    "Kuwait",
+    17820.0
+   ],
+   [
+    "fj",
+    "Fiji",
+    18270.0
+   ],
+   [
+    "si",
+    "Slovenia",
+    20134.5
+   ],
+   [
+    "sv",
+    "El Salvador",
+    20720.0
+   ],
+   [
+    "il",
+    "Israel",
+    21640.0
+   ],
+   [
+    "bz",
+    "Belize",
+    22810.0
+   ],
+   [
+    "dj",
+    "Djibouti",
+    23180.0
+   ],
+   [
+    "rw",
+    "Rwanda",
+    23770.0
+   ],
+   [
+    "mk",
+    "North Macedonia",
+    25220.0
+   ],
+   [
+    "bi",
+    "Burundi",
+    25680.0
+   ],
+   [
+    "al",
+    "Albania",
+    27400.0
+   ],
+   [
+    "ht",
+    "Haiti",
+    27560.0
+   ],
+   [
+    "sb",
+    "Solomon Islands",
+    27990.0
+   ],
+   [
+    "gq",
+    "Equatorial Guinea",
+    28051.5
+   ],
+   [
+    "gw",
+    "Guinea-Bissau",
+    28120.0
+   ],
+   [
+    "am",
+    "Armenia",
+    28199.44
+   ],
+   [
+    "ls",
+    "Lesotho",
+    30360.0
+   ],
+   [
+    "be",
+    "Belgium",
+    30494.0
+   ],
+   [
+    "md",
+    "Moldova",
+    32930.0
+   ],
+   [
+    "nl",
+    "Netherlands",
+    33670.0
+   ],
+   [
+    "bt",
+    "Bhutan",
+    38140.0
+   ],
+   [
+    "ch",
+    "Switzerland",
+    39509.63
+   ],
+   [
+    "dk",
+    "Denmark",
+    40000.0
+   ],
+   [
+    "ee",
+    "Estonia",
+    42730.0
+   ],
+   [
+    "sk",
+    "Slovakia",
+    48080.0
+   ],
+   [
+    "do",
+    "Dominican Republic",
+    48198.02
+   ],
+   [
+    "cr",
+    "Costa Rica",
+    50560.0
+   ],
+   [
+    "ba",
+    "Bosnia",
+    51200.0
+   ],
+   [
+    "tg",
+    "Togo",
+    54390.0
+   ],
+   [
+    "hr",
+    "Croatia",
+    55960.0
+   ],
+   [
+    "lk",
+    "Sri Lanka",
+    61860.0
+   ],
+   [
+    "lv",
+    "Latvia",
+    62230.0
+   ],
+   [
+    "lt",
+    "Lithuania",
+    62600.0
+   ],
+   [
+    "ie",
+    "Ireland",
+    68890.0
+   ],
+   [
+    "ge",
+    "Georgia",
+    69490.0
+   ],
+   [
+    "ae",
+    "UAE",
+    71020.0
+   ],
+   [
+    "sl",
+    "Sierra Leone",
+    72180.0
+   ],
+   [
+    "pa",
+    "Panama",
+    74180.0
+   ],
+   [
+    "cz",
+    "Czechia",
+    77167.31
+   ],
+   [
+    "at",
+    "Austria",
+    82520.0
+   ]
+  ],
+  "total": 1838586.192,
+  "next": [
+   "az",
+   "Azerbaijan",
+   82650.0
+  ],
+  "universe": 192
+ },
+ "segments": [
+  {
+   "scene": "fit",
+   "text": "How many countries fit inside Indonesia?",
+   "start": 0.05,
+   "props": {
+    "tone": "Curious, a real question, starting instantly."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "Smallest first.",
+   "start": 3.4,
+   "props": {
+    "tone": "Quick and casual."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "It's getting tight!",
+   "start": 9.0,
+   "props": {
+    "tone": "Nervous and excited."
+   }
+  },
+  {
+   "scene": "fit",
+   "text": "Azerbaijan doesn't fit!",
+   "start": 12.2,
+   "props": {
+    "tone": "Disbelief, laughing."
+   }
+  }
+ ]
+}

@@ -259,11 +259,38 @@ def loud(x, target=0.2, ceiling=0.72):
     return np.clip(y * gain, -ceiling, ceiling).astype(np.float32)
 
 
+FIT_SECONDS = 15.0
+
+
+def place_fixed(ep, say):
+    """Format fit: het beeld bepaalt de timing. Elke zin begint op zijn eigen seconde (`start`), of zodra de vorige klaar is.
+    Zo is de versie zonder stem (`say` is None) verder precies gelijk aan die met stem."""
+    parts, segs, end = [], [], 0.0
+    for s in ep["segments"]:
+        words = s["text"].split()
+        samples, toks = say(s) if say else (np.zeros(int(SR * 0.35 * len(words)), dtype=np.float32), [])
+        t, dur = max(float(s["start"]), end + 0.08), len(samples) / SR
+        times = fill_gaps(map_words(words, toks), 0.0, dur)
+        segs.append({**s, "start": round(t, 3), "end": round(t + dur, 3), "words": [{"word": w, "start": round(t + a, 3), "end": round(t + b, 3)} for w, (a, b) in zip(words, times)]})
+        parts.append((t, samples)); end = t + dur
+    total = max(FIT_SECONDS, end + 0.3)
+    audio = np.zeros(int(SR * total), dtype=np.float32)
+    for t, samples in parts:
+        audio[int(t * SR): int(t * SR) + len(samples)] += samples
+    (ROOT / "public").mkdir(exist_ok=True)
+    sf.write(ROOT / "public/voice.wav", loud(audio), SR)
+    timeline = {**ep, "segments": segs, "durationInFrames": int(total * FPS), "fps": FPS, "aligned": False if say else "tts"}
+    (ROOT / "src/timeline.json").write_text(json.dumps(timeline, indent=1))
+    print(f"{len(segs)} zinnen, {total:.1f} s, {'met' if say else 'zonder'} stem")
+
+
 def main():
     ep = json.loads(Path(sys.argv[1]).read_text())
     if ep.get("format") == "story3d":  # vaste groep: stem, vlag en kenmerk komen uit data/cast.json
         fixed = json.loads((ROOT / "data/cast.json").read_text())
         ep["cast"] = [{**fixed.get(c["id"], {}), **c} for c in ep["cast"]]
+    if ep.get("voiceless"):  # format fit zonder stem: alleen muziek en geluidseffecten, dus geen stemmodel laden
+        return place_fixed(ep, None)
     voice = ep.get("voice", "af_heart")
     import os
     engine = os.environ.get("VOICE_ENGINE") or ep.get("voice_engine", "kokoro")
@@ -298,6 +325,9 @@ def main():
             raise SystemExit(f"Exacte woordtiming niet beschikbaar: {e}")
         say, aligned = engine_onnx(voice)
         print("motor: kokoro-onnx (geschatte woordtiming)")
+
+    if ep.get("format") == "fit":
+        return place_fixed(ep, lambda s: say(speak(s["text"]), tone=s.get("props", {}).get("tone")) if engine == "qwen" and say.__code__.co_argcount == 5 else say(speak(s["text"])))
 
     t = 0.05
     audio = [np.zeros(int(SR * t), dtype=np.float32)]
