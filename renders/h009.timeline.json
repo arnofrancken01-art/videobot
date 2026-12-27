@@ -1,0 +1,346 @@
+{
+ "id": "h009",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "related": "lv001",
+ "title": "India \ud83c\uddee\ud83c\uddf3 vs 10 new countries: who is taller? (Part 2)",
+ "headline": "10 more vs *India*",
+ "topic": "Population in 3D",
+ "description": "Part 2: ten new countries, stacked on top of each other. Nigeria, Brazil and Bangladesh included. India is still taller, by less than one Nepal. All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "india population",
+  "india vs world",
+  "india vs nigeria",
+  "india vs brazil",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "india",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "in"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "in",
+  "label": "India",
+  "value": 1463.9
+ },
+ "localizations": {
+  "hi": {
+   "title": "\u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3 vs 10 \u0928\u090f \u0926\u0947\u0936: \u0915\u094c\u0928 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u090a\u0902\u091a\u093e? (\u092d\u093e\u0917 2)",
+   "description": "\u0926\u0938 \u0928\u090f \u0926\u0947\u0936\u094b\u0902 \u0915\u0940 \u0906\u092c\u093e\u0926\u0940 \u090f\u0915 \u0915\u0947 \u090a\u092a\u0930 \u090f\u0915\u0964 \u092b\u093f\u0930 \u092d\u0940 \u092d\u093e\u0930\u0924 \u0938\u092c\u0938\u0947 \u090a\u0902\u091a\u093e, \u090f\u0915 \u0928\u0947\u092a\u093e\u0932 \u0938\u0947 \u092d\u0940 \u0915\u092e \u0915\u0947 \u0905\u0902\u0924\u0930 \u0938\u0947\u0964 \u0905\u0938\u0932\u0940 \u0935\u093f\u0936\u094d\u0935 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947 2025\u0964 \u0905\u0917\u0932\u093e \u0926\u0947\u0936 \u0915\u094c\u0928 \u0938\u093e?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can ten more countries outnumber India?",
+   "props": {},
+   "start": 0.05,
+   "end": 2.26,
+   "words": [
+    {
+     "word": "Can",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "ten",
+     "start": 0.16,
+     "end": 0.46
+    },
+    {
+     "word": "more",
+     "start": 0.46,
+     "end": 0.78
+    },
+    {
+     "word": "countries",
+     "start": 0.78,
+     "end": 1.18
+    },
+    {
+     "word": "outnumber",
+     "start": 1.18,
+     "end": 1.58
+    },
+    {
+     "word": "India?",
+     "start": 1.58,
+     "end": 2.06
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Iran. Vietnam. Congo. Philippines. Egypt.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "ir",
+      "label": "Iran",
+      "value": 92.4,
+      "at": "Iran"
+     },
+     {
+      "flag": "vn",
+      "label": "Vietnam",
+      "value": 101.6,
+      "at": "Vietnam"
+     },
+     {
+      "flag": "cd",
+      "label": "DR Congo",
+      "value": 112.8,
+      "at": "Congo"
+     },
+     {
+      "flag": "ph",
+      "label": "Philippines",
+      "value": 116.8,
+      "at": "Philippines"
+     },
+     {
+      "flag": "eg",
+      "label": "Egypt",
+      "value": 118.4,
+      "at": "Egypt"
+     }
+    ]
+   },
+   "start": 2.3,
+   "end": 5.888,
+   "words": [
+    {
+     "word": "Iran.",
+     "start": 2.34,
+     "end": 2.52
+    },
+    {
+     "word": "Vietnam.",
+     "start": 2.98,
+     "end": 3.24
+    },
+    {
+     "word": "Congo.",
+     "start": 3.82,
+     "end": 4.06
+    },
+    {
+     "word": "Philippines.",
+     "start": 4.6,
+     "end": 4.96
+    },
+    {
+     "word": "Egypt.",
+     "start": 5.4,
+     "end": 5.72
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Mexico. Ethiopia. Bangladesh. Brazil.",
+   "props": {
+    "tone": "Even faster, getting nervous and excited.",
+    "drops": [
+     {
+      "flag": "mx",
+      "label": "Mexico",
+      "value": 131.9,
+      "at": "Mexico"
+     },
+     {
+      "flag": "et",
+      "label": "Ethiopia",
+      "value": 135.5,
+      "at": "Ethiopia"
+     },
+     {
+      "flag": "bd",
+      "label": "Bangladesh",
+      "value": 175.7,
+      "at": "Bangladesh"
+     },
+     {
+      "flag": "br",
+      "label": "Brazil",
+      "value": 212.8,
+      "at": "Brazil"
+     }
+    ]
+   },
+   "start": 5.928,
+   "end": 9.471,
+   "words": [
+    {
+     "word": "Mexico.",
+     "start": 5.96,
+     "end": 6.36
+    },
+    {
+     "word": "Ethiopia.",
+     "start": 6.66,
+     "end": 6.9
+    },
+    {
+     "word": "Bangladesh.",
+     "start": 7.94,
+     "end": 8.04
+    },
+    {
+     "word": "Brazil.",
+     "start": 8.68,
+     "end": 8.78
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Nigeria!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "ng",
+      "label": "Nigeria",
+      "value": 237.5,
+      "at": "Nigeria"
+     }
+    ]
+   },
+   "start": 9.511,
+   "end": 11.468,
+   "words": [
+    {
+     "word": "And",
+     "start": 9.58,
+     "end": 9.62
+    },
+    {
+     "word": "now,",
+     "start": 9.62,
+     "end": 9.9
+    },
+    {
+     "word": "all",
+     "start": 9.9,
+     "end": 10.46
+    },
+    {
+     "word": "of",
+     "start": 10.46,
+     "end": 10.66
+    },
+    {
+     "word": "Nigeria!",
+     "start": 10.66,
+     "end": 11.04
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Nepal.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   },
+   "start": 11.508,
+   "end": 14.675,
+   "words": [
+    {
+     "word": "So",
+     "start": 11.66,
+     "end": 11.7
+    },
+    {
+     "word": "close!",
+     "start": 11.7,
+     "end": 12.04
+    },
+    {
+     "word": "Short",
+     "start": 12.64,
+     "end": 12.64
+    },
+    {
+     "word": "by",
+     "start": 12.64,
+     "end": 12.9
+    },
+    {
+     "word": "less",
+     "start": 12.9,
+     "end": 13.1
+    },
+    {
+     "word": "than",
+     "start": 13.1,
+     "end": 13.32
+    },
+    {
+     "word": "one",
+     "start": 13.32,
+     "end": 13.58
+    },
+    {
+     "word": "Nepal.",
+     "start": 13.96,
+     "end": 13.98
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {},
+   "start": 14.715,
+   "end": 16.07,
+   "words": [
+    {
+     "word": "So",
+     "start": 14.74,
+     "end": 14.96
+    },
+    {
+     "word": "who",
+     "start": 15.36,
+     "end": 15.48
+    },
+    {
+     "word": "could",
+     "start": 15.48,
+     "end": 15.62
+    },
+    {
+     "word": "beat",
+     "start": 15.62,
+     "end": 15.8
+    },
+    {
+     "word": "it?",
+     "start": 15.8,
+     "end": 15.96
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 502,
+ "fps": 30,
+ "aligned": true
+}
