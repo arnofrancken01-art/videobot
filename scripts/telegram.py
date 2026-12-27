@@ -19,8 +19,51 @@ if not re.fullmatch(r"\d+:[\w-]{30,}", TOKEN):
 API = f"https://api.telegram.org/bot{TOKEN}"
 
 
+GROEP = ROOT / "state/telegram_groep.json"  # gemaakt door /koppel in de groep; zonder dit bestand gaat alles naar het privégesprek
+
+
 def chat_id():
+    """Het privégesprek met Arno. Dit is ook zijn gebruikersnummer: alleen zijn klikken en berichten tellen."""
     return json.loads(CFG.read_text())["chat_id"]
+
+
+def doel():
+    """Waar de berichten van deze videobot heen gaan: het onderwerp in de groep, of het privégesprek."""
+    if GROEP.exists():
+        g = json.loads(GROEP.read_text())
+        return {"chat_id": g["chat_id"], "message_thread_id": g["thread_id"]}
+    return {"chat_id": chat_id()}
+
+
+def naar_doel(method, data, **kw):
+    """Lukt de groep niet (bot verwijderd, onderwerp weg), dan komt het bericht in het privégesprek."""
+    try:
+        return call(method, data={**data, **doel()}, **kw)
+    except SystemExit:
+        if not GROEP.exists():
+            raise
+        for f in (kw.get("files") or {}).values():
+            f.seek(0)
+        return call(method, data={**data, "chat_id": chat_id()}, **kw)
+
+
+def koppel(msg):
+    """/koppel in een groep met onderwerpen: maak het onderwerp voor dit kanaal en stuur voortaan alles daarheen."""
+    chat = msg["chat"]
+    terug = {"chat_id": chat["id"], **({"message_thread_id": msg["message_thread_id"]} if msg.get("is_topic_message") else {})}
+    if not chat.get("is_forum"):
+        call("sendMessage", data={**terug, "text": "Zet eerst Onderwerpen aan in de instellingen van deze groep en stuur daarna opnieuw /koppel."})
+        return
+    if GROEP.exists() and json.loads(GROEP.read_text())["chat_id"] == chat["id"]:
+        call("sendMessage", data={**terug, "text": f"Deze groep is al gekoppeld. Groepsnummer: {chat['id']}"})
+        return
+    try:
+        t = call("createForumTopic", data={"chat_id": chat["id"], "name": "Money, Mapped"})
+    except SystemExit:
+        call("sendMessage", data={**terug, "text": "Maak mij beheerder met het recht Onderwerpen beheren en stuur daarna opnieuw /koppel."})
+        return
+    GROEP.write_text(json.dumps({"chat_id": chat["id"], "thread_id": t["message_thread_id"]}, indent=1))
+    call("sendMessage", data={**doel(), "text": f"Gekoppeld. Nieuwe video's komen voortaan hier. Groepsnummer: {chat['id']}"})
 
 
 def call(method, **kw):
@@ -49,18 +92,18 @@ def setup(wait_s=900):
 
 
 def send(text):
-    call("sendMessage", data={"chat_id": chat_id(), "text": text, "parse_mode": "HTML"})
+    naar_doel("sendMessage", {"text": text, "parse_mode": "HTML"})
 
 
 def video(path, caption="", episode=None):
-    data = {"chat_id": chat_id(), "caption": caption, "parse_mode": "HTML", "supports_streaming": "true"}
+    data = {"caption": caption, "parse_mode": "HTML", "supports_streaming": "true"}
     if episode:  # knoppen om goed te keuren of te weigeren
         data["reply_markup"] = json.dumps({"inline_keyboard": [[
             {"text": "Posten", "callback_data": f"ok:{episode}"},
             {"text": "Weg", "callback_data": f"no:{episode}"},
         ]]})
     with open(path, "rb") as f:
-        call("sendVideo", data=data, files={"video": f})
+        naar_doel("sendVideo", data, files={"video": f})
 
 
 def poll(wait=0):
@@ -75,6 +118,14 @@ def poll(wait=0):
     for u in updates:
         offset = max(offset, u["update_id"] + 1)
         cq = u.get("callback_query")
+        m = u.get("message") or {}
+        if m.get("text", "").split("@")[0].strip() == "/koppel" and str(m.get("from", {}).get("id")) == str(chat_id()):
+            try:
+                koppel(m)
+                changed.append(("groep", "gekoppeld"))
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                print("koppelen mislukt:", type(e).__name__)
+            continue
         if not cq or str(cq["from"]["id"]) != str(chat_id()):
             continue
         action, ep = cq["data"].split(":", 1)
