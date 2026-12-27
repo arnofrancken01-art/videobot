@@ -1,0 +1,771 @@
+{
+ "id": "h010",
+ "format": "story3d",
+ "kind": "history",
+ "hook_type": "claim",
+ "slot": "17:30",
+ "stage": "land",
+ "ground": "snow",
+ "decor": "forest",
+ "title": "Russia \ud83c\uddf7\ud83c\uddfa sold Alaska to America \ud83c\uddfa\ud83c\uddf8 for 2 cents an acre",
+ "headline": "Alaska: *2 cents* an acre",
+ "topic": "How America got Alaska",
+ "description": "In 1867 Russia sold Alaska to America for $7.2 million. Critics called it an icebox. Since 1977 more than 18 billion barrels of Alaskan oil have gone down the pipeline. Best deal ever? A true story.",
+ "tags": [
+  "alaska purchase",
+  "why did russia sell alaska",
+  "russia vs usa",
+  "seward's folly",
+  "alaska history",
+  "countryballs",
+  "3d animation"
+ ],
+ "hashtags": [
+  "alaska",
+  "usa",
+  "history"
+ ],
+ "source": "Wikipedia (Alaska Purchase), US National Archives, Library of Congress, Petroleum News",
+ "sources": [
+  "7,2 miljoen dollar, ongeveer 2 cent per acre, Rusland had geld nodig en vreesde de Britten, getekend om 4 uur 's nachts, 'polar bear garden' en 'Seward's icebox', pas de derde soldaat kreeg de Russische adelaar naar beneden: https://en.wikipedia.org/wiki/Alaska_Purchase",
+  "minder dan 2 cent per acre, 'Seward's Icebox': https://archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+  "goud eind jaren 1890 maakte Alaska meer waard: https://www.loc.gov/item/today-in-history/march-30/",
+  "18 miljardste vat olie door de pijpleiding sinds 20 juni 1977: https://www.petroleumnews.com/pnarchpop/40521483.shtml",
+  "2.500 vaten per betaalde dollar: 18 miljard gedeeld door 7,2 miljoen (dollars van 1867)"
+ ],
+ "music": "quirky-dog",
+ "gap": 0.08,
+ "cast": [
+  {
+   "id": "ru",
+   "flag": "ru",
+   "name": "Russia",
+   "voice": "Ryan-4",
+   "size": 2.0,
+   "at": -2.6
+  },
+  {
+   "flag": "us",
+   "name": "America",
+   "voice": "Ryan",
+   "item": "cowboyhat",
+   "character": "luid en zelfzeker, koopt liever dan te praten",
+   "id": "us",
+   "size": 1.6,
+   "at": 3.0
+  }
+ ],
+ "segments": [
+  {
+   "text": "Alaska! Two cents an acre!",
+   "props": {
+    "who": "ru",
+    "shot": "duo",
+    "mood": {
+     "ru": "happy",
+     "us": "shocked"
+    },
+    "do": [
+     {
+      "act": "prop",
+      "kind": "flag",
+      "flag": "ru",
+      "x": -0.5,
+      "y": -1.5,
+      "shots": 5
+     }
+    ]
+   },
+   "start": 0.05,
+   "end": 6.895,
+   "words": [
+    {
+     "word": "Alaska!",
+     "start": 1.6,
+     "end": 1.6
+    },
+    {
+     "word": "Two",
+     "start": 4.02,
+     "end": 4.22
+    },
+    {
+     "word": "cents",
+     "start": 4.22,
+     "end": 4.76
+    },
+    {
+     "word": "an",
+     "start": 4.76,
+     "end": 5.785
+    },
+    {
+     "word": "acre!",
+     "start": 5.785,
+     "end": 6.81
+    }
+   ]
+  },
+  {
+   "text": "Eighteen sixty-seven. Russia needs money. And fears Britain will grab Alaska.",
+   "props": {
+    "shot": "close:ru",
+    "tone": "Whispering, sharing a secret.",
+    "mood": {
+     "ru": "sad"
+    },
+    "big": "1867",
+    "at": "eighteen"
+   },
+   "start": 6.975,
+   "end": 11.931,
+   "words": [
+    {
+     "word": "Eighteen",
+     "start": 6.81,
+     "end": 7.835
+    },
+    {
+     "word": "sixty-seven.",
+     "start": 7.835,
+     "end": 8.86
+    },
+    {
+     "word": "Russia",
+     "start": 8.86,
+     "end": 9.04
+    },
+    {
+     "word": "needs",
+     "start": 9.04,
+     "end": 9.34
+    },
+    {
+     "word": "money.",
+     "start": 9.34,
+     "end": 9.6
+    },
+    {
+     "word": "And",
+     "start": 9.9,
+     "end": 10.04
+    },
+    {
+     "word": "fears",
+     "start": 10.04,
+     "end": 10.34
+    },
+    {
+     "word": "Britain",
+     "start": 10.34,
+     "end": 10.72
+    },
+    {
+     "word": "will",
+     "start": 10.72,
+     "end": 11.02
+    },
+    {
+     "word": "grab",
+     "start": 11.02,
+     "end": 11.3
+    },
+    {
+     "word": "Alaska.",
+     "start": 11.3,
+     "end": 11.62
+    }
+   ]
+  },
+  {
+   "text": "I'll take it!",
+   "props": {
+    "who": "us",
+    "shot": "meet",
+    "mood": {
+     "us": "happy",
+     "ru": "happy"
+    },
+    "do": [
+     {
+      "act": "go",
+      "who": "us",
+      "to": 2.2,
+      "dur": 0.4
+     }
+    ]
+   },
+   "start": 12.011,
+   "end": 14.352,
+   "words": [
+    {
+     "word": "I'll",
+     "start": 12.62,
+     "end": 13.66
+    },
+    {
+     "word": "take",
+     "start": 13.66,
+     "end": 13.98
+    },
+    {
+     "word": "it!",
+     "start": 13.98,
+     "end": 14.22
+    }
+   ]
+  },
+  {
+   "text": "Seven point two million dollars. Signed at four in the morning.",
+   "props": {
+    "shot": "prop:moneybag",
+    "tone": "Fast and excited, like an auctioneer closing a sale.",
+    "big": "*$7.2M*",
+    "at": "seven",
+    "do": [
+     {
+      "act": "prop",
+      "kind": "moneybag",
+      "x": -0.6,
+      "y": -2.2,
+      "shots": 1,
+      "scale": 1.2
+     },
+     {
+      "act": "prop",
+      "kind": "moneybag",
+      "x": 0.6,
+      "y": -2.0,
+      "shots": 1,
+      "scale": 1.2,
+      "at": "million"
+     }
+    ]
+   },
+   "start": 14.432,
+   "end": 17.699,
+   "words": [
+    {
+     "word": "Seven",
+     "start": 14.432,
+     "end": 14.708
+    },
+    {
+     "word": "point",
+     "start": 14.708,
+     "end": 14.984
+    },
+    {
+     "word": "two",
+     "start": 14.984,
+     "end": 15.26
+    },
+    {
+     "word": "million",
+     "start": 15.26,
+     "end": 15.72
+    },
+    {
+     "word": "dollars.",
+     "start": 15.72,
+     "end": 16.34
+    },
+    {
+     "word": "Signed",
+     "start": 16.4,
+     "end": 16.68
+    },
+    {
+     "word": "at",
+     "start": 16.68,
+     "end": 16.84
+    },
+    {
+     "word": "four",
+     "start": 16.84,
+     "end": 17.04
+    },
+    {
+     "word": "in",
+     "start": 17.04,
+     "end": 17.2
+    },
+    {
+     "word": "the",
+     "start": 17.2,
+     "end": 17.26
+    },
+    {
+     "word": "morning.",
+     "start": 17.26,
+     "end": 17.48
+    }
+   ]
+  },
+  {
+   "text": "Then Russia's flag got stuck. The third soldier freed it.",
+   "props": {
+    "shot": "prop:flag",
+    "tone": "Deadpan, trying not to laugh.",
+    "mood": {
+     "ru": "shocked",
+     "us": "neutral"
+    },
+    "big": "*Stuck!*",
+    "at": "stuck"
+   },
+   "start": 17.779,
+   "end": 21.085,
+   "words": [
+    {
+     "word": "Then",
+     "start": 17.84,
+     "end": 17.94
+    },
+    {
+     "word": "Russia's",
+     "start": 17.94,
+     "end": 18.48
+    },
+    {
+     "word": "flag",
+     "start": 18.48,
+     "end": 18.72
+    },
+    {
+     "word": "got",
+     "start": 18.72,
+     "end": 18.96
+    },
+    {
+     "word": "stuck.",
+     "start": 18.96,
+     "end": 19.32
+    },
+    {
+     "word": "The",
+     "start": 19.72,
+     "end": 19.74
+    },
+    {
+     "word": "third",
+     "start": 19.74,
+     "end": 20.02
+    },
+    {
+     "word": "soldier",
+     "start": 20.02,
+     "end": 20.42
+    },
+    {
+     "word": "freed",
+     "start": 20.42,
+     "end": 20.76
+    },
+    {
+     "word": "it.",
+     "start": 20.76,
+     "end": 21.0
+    }
+   ]
+  },
+  {
+   "text": "Critics called it an icebox. A polar bear garden.",
+   "props": {
+    "shot": "wide",
+    "tone": "Mocking, like a snobby newspaper critic.",
+    "mood": {
+     "us": "sad",
+     "ru": "smug"
+    },
+    "big": "an *icebox*",
+    "at": "icebox",
+    "do": [
+     {
+      "act": "prop",
+      "kind": "flag",
+      "flag": "us",
+      "x": -0.5,
+      "y": -1.5,
+      "shots": 3
+     }
+    ]
+   },
+   "start": 21.165,
+   "end": 24.047,
+   "words": [
+    {
+     "word": "Critics",
+     "start": 21.2,
+     "end": 21.24
+    },
+    {
+     "word": "called",
+     "start": 21.24,
+     "end": 21.6
+    },
+    {
+     "word": "it",
+     "start": 21.6,
+     "end": 21.76
+    },
+    {
+     "word": "an",
+     "start": 21.76,
+     "end": 22.02
+    },
+    {
+     "word": "icebox.",
+     "start": 22.02,
+     "end": 22.42
+    },
+    {
+     "word": "A",
+     "start": 22.88,
+     "end": 22.96
+    },
+    {
+     "word": "polar",
+     "start": 22.96,
+     "end": 23.14
+    },
+    {
+     "word": "bear",
+     "start": 23.14,
+     "end": 23.42
+    },
+    {
+     "word": "garden.",
+     "start": 23.42,
+     "end": 23.8
+    }
+   ]
+  },
+  {
+   "text": "Did I just buy a freezer?",
+   "props": {
+    "who": "us",
+    "shot": "close:us",
+    "mood": {
+     "us": "sad"
+    },
+    "do": [
+     {
+      "act": "cry",
+      "who": "us"
+     }
+    ]
+   },
+   "start": 24.127,
+   "end": 26.377,
+   "words": [
+    {
+     "word": "Did",
+     "start": 24.14,
+     "end": 24.24
+    },
+    {
+     "word": "I",
+     "start": 24.24,
+     "end": 24.44
+    },
+    {
+     "word": "just",
+     "start": 24.44,
+     "end": 24.72
+    },
+    {
+     "word": "buy",
+     "start": 24.72,
+     "end": 25.32
+    },
+    {
+     "word": "a",
+     "start": 25.32,
+     "end": 25.58
+    },
+    {
+     "word": "freezer?",
+     "start": 25.58,
+     "end": 25.88
+    }
+   ]
+  },
+  {
+   "text": "Then came the gold.",
+   "props": {
+    "shot": "prop:gold",
+    "tone": "Slow and mysterious, building up.",
+    "mood": {
+     "us": "shocked"
+    },
+    "big": "*Gold!*",
+    "at": "gold",
+    "do": [
+     {
+      "act": "prop",
+      "kind": "gold",
+      "x": 0.3,
+      "y": -2.8,
+      "scale": 1.2,
+      "shots": 1,
+      "at": "came"
+     }
+    ]
+   },
+   "start": 26.457,
+   "end": 27.398,
+   "words": [
+    {
+     "word": "Then",
+     "start": 26.46,
+     "end": 26.6
+    },
+    {
+     "word": "came",
+     "start": 26.6,
+     "end": 26.8
+    },
+    {
+     "word": "the",
+     "start": 26.8,
+     "end": 26.98
+    },
+    {
+     "word": "gold.",
+     "start": 26.98,
+     "end": 27.12
+    }
+   ]
+  },
+  {
+   "text": "Then the oil. Over eighteen billion barrels!",
+   "props": {
+    "shot": "city",
+    "tone": "Exploding with excitement, like a jackpot.",
+    "mood": {
+     "us": "happy",
+     "ru": "shocked"
+    },
+    "big": "18 *billion*",
+    "at": "eighteen",
+    "place": {
+     "us": 0.7
+    },
+    "do": [
+     {
+      "act": "factories",
+      "at": "oil"
+     },
+     {
+      "act": "prop",
+      "kind": "crate",
+      "x": -1.6,
+      "y": -2.8,
+      "at": "over"
+     },
+     {
+      "act": "prop",
+      "kind": "crate",
+      "x": 0.0,
+      "y": -3.2,
+      "turn": 0.4,
+      "at": "eighteen"
+     },
+     {
+      "act": "prop",
+      "kind": "crate",
+      "x": 1.6,
+      "y": -2.8,
+      "turn": -0.2,
+      "at": "billion"
+     }
+    ]
+   },
+   "start": 27.478,
+   "end": 30.039,
+   "words": [
+    {
+     "word": "Then",
+     "start": 27.478,
+     "end": 27.56
+    },
+    {
+     "word": "the",
+     "start": 27.56,
+     "end": 27.7
+    },
+    {
+     "word": "oil.",
+     "start": 27.7,
+     "end": 27.86
+    },
+    {
+     "word": "Over",
+     "start": 27.86,
+     "end": 28.34
+    },
+    {
+     "word": "eighteen",
+     "start": 28.34,
+     "end": 28.78
+    },
+    {
+     "word": "billion",
+     "start": 28.78,
+     "end": 29.36
+    },
+    {
+     "word": "barrels!",
+     "start": 29.36,
+     "end": 29.72
+    }
+   ]
+  },
+  {
+   "text": "Twenty-five hundred barrels for every dollar.",
+   "props": {
+    "shot": "duo",
+    "tone": "Stunned, slowly stressing every word.",
+    "mood": {
+     "us": "smug",
+     "ru": "sad"
+    },
+    "big": "*2,500* : $1",
+    "at": "twenty",
+    "place": {
+     "us": 2.6
+    },
+    "do": [
+     {
+      "act": "grow",
+      "who": "us",
+      "to": 1.9,
+      "at": "barrels"
+     }
+    ]
+   },
+   "start": 30.119,
+   "end": 32.32,
+   "words": [
+    {
+     "word": "Twenty-five",
+     "start": 30.119,
+     "end": 30.39
+    },
+    {
+     "word": "hundred",
+     "start": 30.39,
+     "end": 30.66
+    },
+    {
+     "word": "barrels",
+     "start": 30.66,
+     "end": 31.26
+    },
+    {
+     "word": "for",
+     "start": 31.26,
+     "end": 31.48
+    },
+    {
+     "word": "every",
+     "start": 31.48,
+     "end": 31.68
+    },
+    {
+     "word": "dollar.",
+     "start": 31.68,
+     "end": 32.14
+    }
+   ]
+  },
+  {
+   "text": "Best freezer ever.",
+   "props": {
+    "who": "us",
+    "shot": "close:us",
+    "mood": {
+     "us": "smug"
+    },
+    "do": [
+     {
+      "act": "shades",
+      "who": "us",
+      "at": "best"
+     }
+    ]
+   },
+   "start": 32.4,
+   "end": 34.174,
+   "words": [
+    {
+     "word": "Best",
+     "start": 32.42,
+     "end": 32.66
+    },
+    {
+     "word": "freezer",
+     "start": 32.66,
+     "end": 33.1
+    },
+    {
+     "word": "ever.",
+     "start": 33.1,
+     "end": 34.02
+    }
+   ]
+  },
+  {
+   "text": "I'll give you three cents!",
+   "props": {
+    "who": "ru",
+    "shot": "meet",
+    "mood": {
+     "ru": "happy",
+     "us": "smug"
+    },
+    "do": [
+     {
+      "act": "go",
+      "who": "ru",
+      "to": -1.9,
+      "dur": 0.4
+     }
+    ]
+   },
+   "start": 34.254,
+   "end": 41.124,
+   "words": [
+    {
+     "word": "I'll",
+     "start": 39.0,
+     "end": 39.28
+    },
+    {
+     "word": "give",
+     "start": 39.28,
+     "end": 39.46
+    },
+    {
+     "word": "you",
+     "start": 39.46,
+     "end": 39.7
+    },
+    {
+     "word": "three",
+     "start": 39.7,
+     "end": 40.16
+    },
+    {
+     "word": "cents!",
+     "start": 40.16,
+     "end": 40.68
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 1255,
+ "fps": 30,
+ "aligned": true
+}
