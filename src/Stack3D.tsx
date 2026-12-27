@@ -39,6 +39,20 @@ const Tag: React.FC<{ x: number; y: number; flag?: string; name: string; value: 
   </div>
 );
 
+/** Confetti als de stapel wint. Rekent alles uit het framenummer, dus elke render is gelijk. */
+const Confetti: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
+  <>
+    {Array.from({ length: 70 }, (_, i) => {
+      const r = (k: number) => { const v = Math.sin((i + 1) * k) * 43758.5; return v - Math.floor(v); };
+      const angle = -Math.PI / 2 + (r(12.9) - 0.5) * 2.4;
+      const speed = 700 + 900 * r(78.2);
+      return (
+        <div key={i} style={{ position: "absolute", left: x + Math.cos(angle) * speed * t, top: y + Math.sin(angle) * speed * t + 1100 * t * t, width: 16 + 14 * r(3.7), height: 12 + 10 * r(5.1), borderRadius: 3, background: [theme.pop, "#FFFFFF", "#FF5A5F", "#3DDC97", "#4DA3FF"][i % 5], transform: `rotate(${r(9.3) * 360 + t * 500 * (r(2.2) - 0.5)}deg) scaleY(${Math.cos(t * 9 + i)})`, opacity: interpolate(t, [0, 0.03, 1.3, 1.7], [0, 1, 1, 0], clamp) }} />
+      );
+    })}
+  </>
+);
+
 export const Stack3D: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / fps;
@@ -62,6 +76,8 @@ export const Stack3D: React.FC = () => {
   const heroOff = hy < 440;
   const topPt = active ? row.blocks[last]![1] : null;
   const gap = tl.hero.value - layout.drops.reduce((n, d) => n + d.value, 0);
+  const win = gap < 0; // "net wel": de stapel komt boven de toren uit
+  const diff = area ? `${(Math.round(Math.abs(gap) * 100) * 10000).toLocaleString("en-US")} km²` : mln(Math.abs(gap));
   const close = !!topPt && Math.abs(topPt[1] - hy) < 150; // tags naast elkaar: namen weg, anders overlappen ze
   const gapIn = spring({ frame: f - Math.round((layout.reveal + 1.55) * fps), fps, config: { damping: 11, stiffness: 190 } });
   const apart = topPt ? Math.max(0, 400 - (topPt[0] - hx)) / 2 : 0; // in het totaalbeeld staan de torens dicht bij elkaar
@@ -93,16 +109,25 @@ export const Stack3D: React.FC = () => {
         );
       })}
 
-      {/* Het gaatje: zoveel mensen komt de stapel tekort */}
-      {active && topPt && gapIn > 0.01 && (
+      {/* Net wel: de lijn loopt van de stapel over de toren, het verschil staat boven de toren */}
+      {win && active && topPt && gapIn > 0.01 && (
         <>
-          <div style={{ position: "absolute", left: hx, top: hy - 3, width: (topPt[0] - hx + 260) * gapIn, height: 7, background: theme.pop, boxShadow: "0 0 18px rgba(0,0,0,0.6)" }} />
-          <div style={{ position: "absolute", left: area ? 540 : topPt[0], top: hy - (area ? 125 : 34), transform: `translate(-50%, -100%) scale(${gapIn})`, color: theme.pop, fontSize: 88, fontWeight: 900, letterSpacing: -3, whiteSpace: "nowrap", textShadow: shadow(8) }}>{area ? `${(Math.round(gap * 100) * 10000).toLocaleString("en-US")} km²` : mln(gap)} SHORT</div>
+          <div style={{ position: "absolute", right: 1080 - topPt[0], top: topPt[1] - 3, width: (topPt[0] - hx + 260) * gapIn, height: 7, background: theme.pop, boxShadow: "0 0 18px rgba(0,0,0,0.6)" }} />
+          <div style={{ position: "absolute", left: area ? 540 : Math.max(315, hx), top: topPt[1] - (area ? 125 : 34), transform: `translate(-50%, -100%) scale(${gapIn})`, color: theme.pop, fontSize: 88, fontWeight: 900, letterSpacing: -3, whiteSpace: "nowrap", textShadow: shadow(8) }}>{diff} MORE</div>
+          <Confetti x={topPt[0]} y={topPt[1]} t={t - layout.reveal - 1.55} />
         </>
       )}
 
-      {t > t1 - 0.4 && !ending && <Tag x={Math.max((area ? 250 : 215) + 12 * tl.hero.label.length, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
-      {active && topPt && gapIn <= 0.01 && <Tag x={topPt[0] + apart} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
+      {/* Net niet, het gaatje: zoveel mensen komt de stapel tekort */}
+      {!win && active && topPt && gapIn > 0.01 && (
+        <>
+          <div style={{ position: "absolute", left: hx, top: hy - 3, width: (topPt[0] - hx + 260) * gapIn, height: 7, background: theme.pop, boxShadow: "0 0 18px rgba(0,0,0,0.6)" }} />
+          <div style={{ position: "absolute", left: area ? 540 : topPt[0], top: hy - (area ? 125 : 34), transform: `translate(-50%, -100%) scale(${gapIn})`, color: theme.pop, fontSize: 88, fontWeight: 900, letterSpacing: -3, whiteSpace: "nowrap", textShadow: shadow(8) }}>{diff} SHORT</div>
+        </>
+      )}
+
+      {t > t1 - 0.4 && !ending && !(win && gapIn > 0.01) && <Tag x={Math.max((area ? 250 : 215) + 12 * tl.hero.label.length, Math.min(420, hx) - apart)} y={heroOff ? 420 : hy - (gapIn > 0.01 ? 34 : 22)} flag={tl.hero.flag} name={close ? "" : tl.hero.label.toUpperCase()} value={mln(tl.hero.value)} color="#FFFFFF" up={heroOff} />}
+      {active && topPt && (win || gapIn <= 0.01) && <Tag x={topPt[0] + apart} y={Math.max(420, topPt[1] - 44)} name={close ? "" : `${landed.length} ${landed.length === 1 ? "COUNTRY" : "COUNTRIES"}`} value={mln(count)} color={theme.pop} />}
 
       {/* Kop: vult het openingsbeeld en blijft daarna klein bovenaan staan */}
       <div style={{ position: "absolute", top: interpolate(big, [0, 1], [150, 170]), width: "100%", textAlign: "center", color: "#FFF", fontWeight: 900, letterSpacing: -4, lineHeight: 0.98, fontSize: interpolate(big, [0, 1], [70, 142]), textShadow: shadow(interpolate(big, [0, 1], [6, 11])), textTransform: "uppercase", whiteSpace: "pre-line" }}>
