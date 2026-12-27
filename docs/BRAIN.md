@@ -88,6 +88,25 @@ Bij ons minder: we zitten rond 45% blijvers en toch op ongeveer 1.000 views. Kij
 - **Eigen verrassing en afloop** per aflevering. Alleen een andere vlag is een sjabloon.
 - **Beoordeel een video pas na 48 uur**, en laat minstens 3 uur tussen twee video's (14:30 en 17:30 is precies 3 uur).
 
+### Leren van wat al online staat (27 december 2026, ideeën om te testen)
+
+Bron: tips van andere makers, niet nagekeken. **Niet voor de reeks `fit` zolang die test loopt**: volgorde en inhoud liggen vast en de regels daar gaan voor.
+
+- **Verander alleen het stuk waar kijkers weggaan.** `state/stats.json` heeft geen kijkcurve, dus dit is een ruwe aanwijzing. Vergelijk met andere video's
+  van hetzelfde format, en pas als er minstens 5 zijn met `avg_view_pct` (loopt zo'n 3 dagen achter; op 27 december had `stack3d` er 1 en `story3d` 1):
+
+  | wat je ziet | waarschijnlijk | verander in de volgende video |
+  |---|---|---|
+  | weinig blijft (`engaged_views` / `an_views`) | de opening | `headline`, eerste beeld en zin 1 |
+  | genoeg blijft, maar `avg_view_pct` is laag | het midden of het einde | maak de vraag onderweg sterker, en geef het antwoord pas in de laatste scène |
+
+  Midden of einde weet je alleen met de kijkcurve uit YouTube Studio. Heb je die niet, schrijf dan "niet te zien" en gok niet.
+- **Herhaal een uitschieter (minstens 5 keer de mediaan) met 2 of 3 nieuwe eerste zinnen.** Houd format, soort vraag en opbouw gelijk, maar neem telkens een
+  ander land of een andere maatstaf: dezelfde video met alleen een nieuwe zin lijkt op spam. Kies per variant een andere `hook_type`, en hooguit één
+  variant per dag, in het slot van de uitschieter. De laatste zin moet weer aansluiten op de nieuwe eerste zin.
+- **Vergelijk op zondag de woorden** in titel en zin 1 van de 5 beste en 5 zwakste video's, binnen hetzelfde format en ouder dan 48 uur. Let op het werkwoord,
+  de lengte en waar het land staat. Heeft een format minder dan 10 video's, trek dan geen besluit. Probeer hooguit één verschil per week uit, en noem het in je slotzin.
+
 ## 3D-hero: format `stack3d` (sinds 2026-12-22, Arno: "naar een hoger niveau, doel 1 miljoen views")
 
 Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige toren, alles op schaal, gemaakt met Blender. Het is de
