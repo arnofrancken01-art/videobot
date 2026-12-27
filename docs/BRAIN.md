@@ -44,7 +44,7 @@ niet alleen op oppervlakte, ook op **inwoners** en **economie**.
 
 - **Zo zet je de volgende klaar**: neem het laagste nummer in `series/fit/`, verplaats het ongewijzigd met `git mv series/fit/fNNN.json episodes/`, en
   draai `python3 scripts/validate.py episodes/fNNN.json`. Eén per dag. Schrijf zelf niets om: de volgorde is de test.
-- **De test**: 5 zonder stem en 5 met Aiden, verder gelijk (zelfde duur, muziek per paar, maatstaven gelijk verdeeld).
+- **De test**: 5 zonder stem en 5 met Fenrir (`am_fenrir`, Kokoro, keuze van Arno op 27 december 2026), verder gelijk (zelfde duur, muziek per paar, maatstaven gelijk verdeeld).
 - **Vaste regels**: vraag, kaart en teller vanaf beeld 1, altijd beweging, 15 seconden, nooit het antwoord in titel, kop of beschrijving.
 - **Beslis na 10 video's**: mediaan boven 2.100 views en minstens 60% blijft kijken: de reeks gaat door. Anders stopt ze.
 - **Uitschieters** staan in `state/insights.md` (minstens 5 keer de mediaan). Maak daar binnen 48 uur varianten van: zelfde format en vraag, ander land of

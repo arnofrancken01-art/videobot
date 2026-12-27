@@ -131,8 +131,10 @@ export const Fit: React.FC = () => {
   const namePop = named ? spring({ frame: f - named.at, fps, config: { damping: 12, stiffness: 260, mass: 0.5 } }) : 0;
 
   // Het volgende land past niet: het valt op het gat, wordt rood en stuitert weg.
-  const nh = Math.sqrt(nextPx / 1.5), nw = nh * 1.5;
-  const fall = interpolate(f, [reject - 30, reject], [0, 1], { ...clamp, easing: (x) => x * x });
+  const nh = Math.max(140, Math.sqrt(nextPx / 1.5)), nw = nh * 1.5; // nooit zo klein dat je hem mist
+  const nx = Math.max(150, gap.x);
+  const from = nx < W / 2 ? -1 : 1; // hij vliegt van opzij binnen, net als de andere landen hoog op de kaart
+  const fall = interpolate(f, [reject - 30, reject], [0, 1], clamp);
   const away = interpolate(f, [reject + 26, reject + 44], [0, 1], { ...clamp, easing: (x) => x * x });
   const showNext = f >= reject - 30 && away < 1;
 
@@ -164,8 +166,11 @@ export const Fit: React.FC = () => {
           const t = (f - (p.at - dur)) / dur;
           const size = p.px > 700 ? Math.max(120, Math.min(330, Math.sqrt(p.px * 1.5))) : 84;
           const side = ((i * 137) % 100) / 100 - 0.5;
-          const x = p.cx + side * 520 * (1 - t);
-          const y = interpolate(t * t, [0, 1], [560, p.cy]);
+          // Hoog in het land is de val te kort om te zien (en zit de vlag achter de teller): dan vliegt hij van opzij binnen, over zee.
+          const flyIn = p.px > 700 && p.cy < 1080;
+          const dir = p.cx < W / 2 - 40 ? -1 : p.cx > W / 2 + 40 ? 1 : i % 2 ? 1 : -1;
+          const x = flyIn ? p.cx + dir * (dir < 0 ? p.cx + 120 : W - p.cx + 120) * (1 - t) : p.cx + side * 520 * (1 - t);
+          const y = flyIn ? p.cy + 230 * (1 - t) - 150 * Math.sin(Math.PI * t) : interpolate(t * t, [0, 1], [560, p.cy]);
           return <Flag key={p.code} code={p.code} style={{ left: x - size / 2, top: y - size / 3, width: size, height: size / 1.5, borderRadius: 8, border: "3px solid #FFF", boxShadow: "0 16px 26px rgba(0,0,0,0.4)", transform: `rotate(${side * 70 * (1 - t)}deg) scale(${t > 0.75 && p.px <= 700 ? 1 - (t - 0.75) * 2.8 : 1})` }} />;
         })}
 
@@ -174,7 +179,7 @@ export const Fit: React.FC = () => {
         )}
 
         {showNext && (
-          <div style={{ position: "absolute", left: gap.x + away * 760, top: interpolate(fall, [0, 1], [440, gap.y]) + (f > reject ? -Math.abs(Math.sin((f - reject) / 5)) * 60 * Math.exp(-(f - reject) / 9) : 0) - 500 * away * (1 - away), transform: `translate(-50%, -50%) rotate(${away * 80 + (f > reject ? 5 * Math.sin((f - reject) * 0.9) : 0)}deg)`, width: nw, height: nh }}>
+          <div style={{ position: "absolute", left: nx + from * (from < 0 ? nx + 160 : W - nx + 160) * (1 - fall) + away * 760, top: gap.y + 230 * (1 - fall) - 150 * Math.sin(Math.PI * fall) + (f > reject ? -Math.abs(Math.sin((f - reject) / 5)) * 60 * Math.exp(-(f - reject) / 22) : 0) - 500 * away * (1 - away), transform: `translate(-50%, -50%) rotate(${away * 80 + (f > reject ? 5 * Math.sin((f - reject) * 0.9) : 0)}deg)`, width: nw, height: nh }}>
             <Flag code={fit.next[0]} style={{ inset: 0, width: "100%", height: "100%", borderRadius: 8, border: `6px solid ${f >= reject ? "#FF2D46" : "#FFF"}`, boxSizing: "border-box", boxShadow: "0 22px 40px rgba(0,0,0,0.5)" }} />
           </div>
         )}

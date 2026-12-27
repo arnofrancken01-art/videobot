@@ -82,13 +82,15 @@ if ep.get("format") == "fit":  # reeks "How many countries fit in ...?" (docs/BR
             errors.append("er ontbreekt een vlag in public/flags")
         if re.search(rf"\b{len(real['items'])}\b", ep.get("title", "") + ep.get("headline", "") + ep.get("description", "")):
             errors.append("het antwoord staat al in titel, kop of beschrijving; dat is de spanning")
+    if ep.get("voice") != "am_fenrir":
+        errors.append("voice is am_fenrir (vaste stem van de reeks, keuze van Arno)")
     if len(ep.get("title", "")) > 70:
         errors.append("title: max. 70 tekens")
     if not ep.get("title", "").startswith("How many countries fit"):
         errors.append("title begint met 'How many countries fit' (vaste vraag van de reeks)")
     if errors:
         sys.exit("FOUT:\n- " + "\n- ".join(errors))
-    print(f"OK (reeks): {len(got['items'])} landen in {got['label']} ({got['total'] / got['size']:.1%} vol), {'zonder stem' if ep['voiceless'] else 'met Aiden'}")
+    print(f"OK (reeks): {len(got['items'])} landen in {got['label']} ({got['total'] / got['size']:.1%} vol), {'zonder stem' if ep['voiceless'] else 'met Fenrir'}")
     sys.exit(0)
 
 if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRAIN.md, "3D-hero")

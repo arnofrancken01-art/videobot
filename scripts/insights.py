@@ -86,7 +86,7 @@ if stories:  # test van twee weken: welke soort 3D-verhaal houdt het best vast?
     rows = stories
     lines += ["", "## 3D-verhalen per soort (`kind`)", table("kind", "soort")]
     rows = recent
-fits = [{**r, "voice": "zonder stem" if eps[r["id"]].get("voiceless") else "met Aiden", "measure": eps[r["id"]].get("measure")} for r in recent if r["fmt"] == "fit"]
+fits = [{**r, "voice": "zonder stem" if eps[r["id"]].get("voiceless") else "met Fenrir", "measure": eps[r["id"]].get("measure")} for r in recent if r["fmt"] == "fit"]
 if fits:  # reeks van 10: wat werkt, stem of geen stem, en welke maatstaf?
     rows = fits
     lines += ["", "## Reeks `fit`: stem of geen stem", table("voice", "stem"), "", "## Reeks `fit`: maatstaf", table("measure", "maatstaf")]

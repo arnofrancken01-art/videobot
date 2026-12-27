@@ -292,6 +292,10 @@ def main():
     if ep.get("voiceless"):  # format fit zonder stem: alleen muziek en geluidseffecten, dus geen stemmodel laden
         return place_fixed(ep, None)
     voice = ep.get("voice", "af_heart")
+    if ep.get("format") == "fit":  # de reeks heeft een vaste stem: Fenrir (Kokoro, keuze van Arno, 2026-12-27), wat VOICE_ENGINE ook zegt
+        say, _ = engine_onnx(voice)
+        print(f"motor: kokoro-onnx ({voice})")
+        return place_fixed(ep, lambda s: say(speak(s["text"])))
     import os
     engine = os.environ.get("VOICE_ENGINE") or ep.get("voice_engine", "kokoro")
     # Personages (format chat) hebben elk een eigen stem: dat kan alleen Kokoro.
@@ -325,9 +329,6 @@ def main():
             raise SystemExit(f"Exacte woordtiming niet beschikbaar: {e}")
         say, aligned = engine_onnx(voice)
         print("motor: kokoro-onnx (geschatte woordtiming)")
-
-    if ep.get("format") == "fit":
-        return place_fixed(ep, lambda s: say(speak(s["text"]), tone=s.get("props", {}).get("tone")) if engine == "qwen" and say.__code__.co_argcount == 5 else say(speak(s["text"])))
 
     t = 0.05
     audio = [np.zeros(int(SR * t), dtype=np.float32)]

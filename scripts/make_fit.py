@@ -3,7 +3,7 @@ De 193 VN-landen gaan van klein naar groot in de vorm van één land, op oppervl
 geeft altijd het hoogst mogelijke aantal, dus het antwoord klopt. Alle cijfers komen uit data/worldbank.
 
   python3 scripts/make_fit.py list                       antwoord per land en maatstaf (om te kiezen)
-  python3 scripts/make_fit.py in area f001 --slot 17:30  schrijft series/fit/f001.json (met --voice: met Aiden)
+  python3 scripts/make_fit.py in area f001 --slot 17:30  schrijft series/fit/f001.json (met --voice: met Fenrir)
 """
 import argparse, csv, json
 from pathlib import Path
@@ -68,7 +68,7 @@ def build(code, measure, eid, slot, voice, music):
         "tags": [f"how big is {label.lower()}", f"how many countries fit in {label.lower()}", f"{label.lower()} size comparison", "true size", "country comparison", "geography"],
         "hashtags": [label.lower().replace(" ", ""), "geography", "countrycomparison"],
         "source": f"World Bank, World Development Indicators: {m['what']} {m['year']} ({m['indicator']}), data.worldbank.org",
-        "music": music, "voice": "am_michael", "question": "Which country should we fill next?",
+        "music": music, "voice": "am_fenrir", "question": "Which country should we fill next?",
         "fit": {"flag": code, "label": label, "tag": m["tag"], "indicator": m["indicator"], "year": m["year"], **s},
         # start = seconde waarop de zin begint; zonder stem staan deze zinnen alleen in beeld.
         "segments": [
