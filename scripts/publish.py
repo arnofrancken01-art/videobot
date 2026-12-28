@@ -3,8 +3,9 @@ Leest state/queue.json (status "approved"), post naar elk platform waarvoor een
 token bestaat, en bewaart de resultaten. Platformen zonder token worden overgeslagen.
 Gebruik: python scripts/publish.py
 """
-import json, os, re, subprocess, sys, time
+import datetime as dt, json, os, re, subprocess, sys, time
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -190,7 +191,20 @@ def add_to_playlist(token, vid, name, ep):
         raise RuntimeError(r.text[:200])
 
 
-def youtube(name, ep, privacy="private"):  # privé: Arno kijkt na en zet zelf openbaar
+def zichtbaar(ep, nu=None):
+    """Na de tik van Arno: openbaar op het uur in 'slot' (YouTube doet dat zelf), of meteen als dat uur voorbij is.
+    Lange video's blijven privé: daar kiest Arno nog dingen in Studio."""
+    if ep.get("long"):
+        return {"privacyStatus": "private"}
+    nu = nu or dt.datetime.now(ZoneInfo("Europe/Brussels"))
+    if re.fullmatch(r"\d\d:\d\d", ep.get("slot") or ""):
+        uur = nu.replace(hour=int(ep["slot"][:2]), minute=int(ep["slot"][3:]), second=0, microsecond=0)
+        if uur > nu + dt.timedelta(minutes=10):  # YouTube heeft even nodig om de video te verwerken
+            return {"privacyStatus": "private", "publishAt": uur.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    return {"privacyStatus": "public"}
+
+
+def youtube(name, ep, privacy=None):  # privacy="private" alleen voor een test
     path = Path(f"/tmp/{name}.mp4")
     if not path.exists():
         subprocess.run(["git", "fetch", "-q", "origin", "renders:refs/remotes/origin/renders"], check=True, cwd=ROOT)
@@ -214,7 +228,7 @@ def youtube(name, ep, privacy="private"):  # privé: Arno kijkt na en zet zelf o
     meta = {
         "snippet": {"title": yt_title(ep), "description": desc, "categoryId": "27", "tags": yt_tags(ep),
                     "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
+        "status": {**({"privacyStatus": privacy} if privacy else zichtbaar(ep)), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
     }
     # Vertaalde titel en beschrijving (bv. Hindi): kijkers met die taal zien de video in hun eigen taal in de feed.
     loc = {lang: {"title": (v["title"][:90] + ("" if ep.get("long") else " #shorts")), "description": f"{v.get('description', '')}\n\n{' '.join(hashtags(ep))}"[:4900]}
@@ -241,7 +255,8 @@ def youtube(name, ep, privacy="private"):  # privé: Arno kijkt na en zet zelf o
             extra(token, vid, name, ep)
         except Exception as e:  # noqa: BLE001
             print(f"{extra.__name__} mislukt: {e}")
-    return {"id": vid, "url": f"https://youtube.com/{'watch?v=' if ep.get('long') else 'shorts/'}{vid}", "privacy": up.json()["status"]["privacyStatus"]}
+    return {"id": vid, "url": f"https://youtube.com/{'watch?v=' if ep.get('long') else 'shorts/'}{vid}", "privacy": up.json()["status"]["privacyStatus"],
+            **({"publish_at": up.json()["status"]["publishAt"]} if up.json()["status"].get("publishAt") else {})}
 
 
 PLATFORMS = {
@@ -269,7 +284,17 @@ def main():
                     # Short die reclame maakt voor een lange video: de API kan "Gerelateerde video" niet invullen, Arno wel.
                     long_post = queue.get(ep.get("related", ""), {}).get("posts", {}).get("youtube")
                     extra = f"\n\n<b>Kies daar ook bij \"Gerelateerde video\":</b> {json.loads(ep_path(ep['related']).read_text())['title']}\n{long_post['url']}" if long_post else ""
-                    telegram.send(f"<b>Staat (privé) op YouTube:</b> {ep['title']}\n{posts[platform]['url']}\n\nBekijk en zet openbaar in YouTube Studio: https://studio.youtube.com/video/{vid}/edit{extra}")
+                    p, studio = posts[platform], f"https://studio.youtube.com/video/{vid}/edit"
+                    if p.get("publish_at"):
+                        uur = dt.datetime.fromisoformat(p["publish_at"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Brussels"))
+                        kop, slot = f"Gaat vanzelf openbaar op {uur:%d/%m om %H:%M}", f"\n\nToch niet? {studio}"
+                    elif p["privacy"] == "public":
+                        kop, slot = "Staat openbaar op YouTube", ""
+                    else:
+                        kop, slot = "Staat (privé) op YouTube", f"\n\nBekijk en zet openbaar in YouTube Studio: {studio}"
+                    if extra and not slot:
+                        slot = f"\n\n{studio}"
+                    telegram.send(f"<b>{kop}:</b> {ep['title']}\n{p['url']}{slot}{extra}")
                 else:
                     telegram.send(f"Gepost op {platform}: {posts[platform]['url']}")
             except Exception as e:  # één platform mag de andere niet blokkeren

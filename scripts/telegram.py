@@ -106,6 +106,33 @@ def video(path, caption="", episode=None):
         naar_doel("sendVideo", data, files={"video": f})
 
 
+def cijfers():
+    """Live cijfers, rechtstreeks van YouTube: het kanaal, de vijf laatste en de vijf beste van de laatste 50 video's."""
+    from publish import youtube_token
+    kop = {"Authorization": f"Bearer {youtube_token()}"}
+
+    def yt(pad, **p):
+        r = requests.get(f"https://www.googleapis.com/youtube/v3/{pad}", params=p, headers=kop, timeout=30)
+        r.raise_for_status()
+        return r.json()["items"]
+    ch = yt("channels", part="contentDetails,statistics", mine="true")[0]
+    ids = [i["contentDetails"]["videoId"] for i in yt("playlistItems", part="contentDetails", playlistId=ch["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50)]
+    vids = [v for v in yt("videos", part="snippet,status,statistics", id=",".join(ids)) if v["status"]["privacyStatus"] == "public"] if ids else []
+    g = lambda v, s: int(v["statistics"].get(s, 0))
+    n = lambda x: f"{x:,}".replace(",", ".")
+    regel = lambda v: f"{v['snippet']['title'][:55]}\n   {n(g(v, 'viewCount'))} views, {n(g(v, 'likeCount'))} likes, {n(g(v, 'commentCount'))} reacties"
+    laatst = sorted(vids, key=lambda v: v["snippet"]["publishedAt"], reverse=True)[:5]
+    best = sorted(vids, key=lambda v: g(v, "viewCount"), reverse=True)[:5]
+    return "\n".join([f"📊 {n(g(ch, 'subscriberCount'))} abonnees, {n(g(ch, 'viewCount'))} views in totaal", "", "🕐 Laatst gepost", *map(regel, laatst),
+                      "", "🏆 Meeste views (laatste 50 video's)", *map(regel, best), "", "Live van YouTube."])
+
+
+def in_mijn_onderwerp(m):
+    """Alleen antwoorden in het eigen onderwerp of in het privégesprek: in de groep luisteren ook andere bots."""
+    d = doel()
+    return m["chat"]["id"] == chat_id() or (m["chat"]["id"] == d["chat_id"] and m.get("message_thread_id") == d.get("message_thread_id"))
+
+
 def poll(wait=0):
     """Verwerk knopdrukken: zet de status van elke aflevering in state/queue.json.
     wait > 0: wacht tot zoveel seconden op een nieuwe klik (long polling)."""
@@ -125,6 +152,16 @@ def poll(wait=0):
                 changed.append(("groep", "gekoppeld"))
             except (Exception, SystemExit) as e:  # noqa: BLE001
                 print("koppelen mislukt:", type(e).__name__)
+            continue
+        if m.get("text", "").split("@")[0].strip() == "/cijfers" and str(m.get("from", {}).get("id")) == str(chat_id()) and in_mijn_onderwerp(m):
+            try:
+                tekst = cijfers()
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                tekst = f"De cijfers zijn even niet bereikbaar ({type(e).__name__})."
+            try:
+                naar_doel("sendMessage", {"text": tekst[:4096]})
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                print("cijfers sturen mislukt:", type(e).__name__)
             continue
         if not cq or str(cq["from"]["id"]) != str(chat_id()):
             continue
