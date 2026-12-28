@@ -143,6 +143,16 @@ Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige to
   samen" is ons best bekeken idee (2.078 views). Andere cijfers tel je niet op. Bij oppervlakte vier cijfers na de komma (9.1474).
 - **Eerste bewijs (25 december 2026):** `h001` (10 landen tegen India, inwoners) haalde in twee dagen 3.294 views, drie keer de mediaan en het record
   van het kanaal. Maak daarom vóór 31 december een deel 2 met India als toren en andere landen, met "(Part 2)" in de titel.
+- **Winnaar (28 december 2026).** Alle vier de eerste video's op inwoners haalden 3.126 tot 8.430 views (India deel 2 na één dag, met een tweede golf na urenlange stilte); de beste van de 117 andere Shorts haalde 2.079. Hetzelfde idee in
+  2D bleef op een mediaan van 1.087 en de 3D-verhalen van dezelfde dagen rond 1.050. Het is dus de combinatie: 3D, stapelen en een onzekere afloop. Verander die drie niet.
+- **Volgende torens, in deze volgorde** (varianten van de winnaar; de regels hierboven blijven gelden, reken elk getal na met `data/`). Is een regel gemaakt, sla hem dan over:
+
+  | datum | toren | stapel, van klein naar groot | uitslag |
+  |---|---|---|---|
+  | 29 december | Pakistan | Belgium, Netherlands, France, Britain, Germany | 98,7%, net niet |
+  | 30 december | Bangladesh | New Zealand, Australia, Saudi Arabia, Canada, Britain | 103,1%, net wel |
+  | 31 december | India, "(Part 3)" | Bangladesh, Brazil, Nigeria, Pakistan, Indonesia, America: de 6 grootste landen na India en China | 103,1%, net wel |
+
 - **Maak het verschil tastbaar** bij `reveal`: zoek met Python een land dat net iets groter is dan het verschil. Net niet: "Short by less than one
   Costa Rica". Net wel: "They did it! By less than one Netherlands." Verklap de afloop niet in titel, `headline` of `description`.
 - De render is hero.yml (niet render.yml): ca. 35 minuten voor twee afleveringen tegelijk, daarna vanzelf in Telegram.
