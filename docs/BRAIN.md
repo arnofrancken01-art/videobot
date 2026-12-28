@@ -52,6 +52,25 @@ niet alleen op oppervlakte, ook op **inwoners** en **economie**.
 - Is `series/fit/` leeg: geen nieuwe afleveringen maken voor er beslist is; meld dat in je slotzin.
 - Elke aflevering heeft een eigen verrassing nodig. Alleen de vlag wisselen lijkt op sjabloonwerk en dat betaalt YouTube niet uit.
 
+## De wereldbol: format `globe` (derde video per dag, slot 11:30, gevraagd door Arno op 28 december 2026)
+
+Een wereldbol draait van land naar land en elk land komt als gouden toren omhoog, op schaal. De kijker zoekt zijn eigen land. Geen stem.
+
+- **Elke dag één**, naast de twee andere. Staat er een bestand in `series/globe/`: verplaats het laagste nummer ongewijzigd met
+  `git mv series/globe/gNNN.json episodes/` en draai `python3 scripts/validate.py episodes/gNNN.json`. g001 tot g005 zijn al als video gemaakt
+  (branch `globe-klaar`); GitHub stuurt die gewoon door.
+- **Is de map leeg, schrijf dan zelf de volgende** `episodes/gNNN.json`, met het vorige bestand als voorbeeld:
+  1. Kies een cijfer dat iedereen op zijn eigen leven kan plakken (loon, prijzen, lening, zorg, stroom) en dat nog niet in een `g`-bestand zat.
+     Bekijk de waarden met `python3 scripts/globe.py list <indicator>` (`--per` = per inwoner).
+  2. Nummer 1 moet verrassen en echt nummer 1 van de wereld zijn. Lijkt een waarde onmogelijk (een fout in de data), kies dan iets anders.
+  3. `route`: 8 tot 12 landen met veel kijkers (VS, India, Nigeria, Brazilië, VK, Filipijnen, Pakistan, Indonesië). Begin met een hoge of bekende toren,
+     wissel hoog en laag af, vlieg zo weinig mogelijk heen en weer en eindig met nummer 1. Ontbreekt een land in `LAND` in `scripts/globe.py`, voeg het toe.
+  4. `height`: 1.1 tot 1.25 voor een klein land op 1, 0.75 voor een groot land zoals de VS.
+  5. `end`: twee korte regels. `{times}` = hoeveel keer het land in `compare`, `{price}` = wat 1 dollar nu kost bij inflatie, `{of10}` = de hoogste waarde op 10 mensen (bij %).
+  6. `label` zegt precies wat het cijfer meet. Telt het cijfer meer mee dan de vraag laat denken (industrie, overheid), zeg dat dan ook.
+- De titel bevat YOUR en eindigt op "(in 3D)" met een emoji. Nummer 1 staat nooit in titel, kop of beschrijving.
+- **Beslis na 5 video's** (minstens 48 uur oud): is de mediaan hoger dan 2.100 views, dan gaat de reeks door. Anders: meld het in je slotzin en maak geen nieuwe.
+
 ## Twee 3D-video's per dag, één run om 4:41 (sinds 2026-12-24, keuze van Arno)
 
 Waarom: gewone Shorts hangen al vijf weken rond 1.000 views, ook al blijven er meer mensen kijken (35% werd 50%). Meer van hetzelfde helpt
