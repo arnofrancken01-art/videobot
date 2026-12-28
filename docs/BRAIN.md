@@ -63,13 +63,17 @@ De derde video is nooit een los nieuw idee. Hij is altijd een van deze twee:
 
 | dag | bestand | soort |
 |---|---|---|
-| 29, 30 en 31 december | `series/globe/` g001, g002, g003 | B |
+| 29 december | `series/globe/` g001 | B |
+| 30 december | `series/moon/m001.json` (de maan, goedgekeurd door Arno) | B |
+| 31 december | g002 | B |
 | 1 januari | `series/remake/r001.json` (Indonesië, oppervlakte) | A |
-| 2 en 3 januari | g004, g005 | B |
+| 2 en 3 januari | g003, g004 | B |
 | 4 januari | r002 (Pakistan, oppervlakte) | A |
-| 5 januari | g006 | B |
+| 5 januari | g005 | B |
 | 6 januari | r003 (India, oppervlakte) | A |
 
+- **De maan**: `git mv series/moon/m001.json episodes/m001.json`, niets aanpassen, validate.py draaien. moon.yml maakt de video en stuurt hem naar Telegram.
+  Een tweede maan of een andere planeet komt pas na 48 uur cijfers van m001, en alleen boven 2.100 views. g006 bewaar je voor de eerste vrije B-dag na 6 januari.
 - **Zo zet je een remake klaar**: `git mv series/remake/rNNN.json episodes/hNNN.json` met het volgende h-nummer, pas alleen `id` aan en draai validate.py. Schrijf hem
   **voor** de vergelijking van 14:30 (lager nummer), en kies de afloop van 14:30 zo dat er nooit drie dezelfde na elkaar komen.
 - Remake en 14:30 hebben op dezelfde dag nooit dezelfde toren, en ook hier geldt: niet twee keer dezelfde toren binnen vier dagen. Botst het, neem dan een wereldbol en

@@ -4,7 +4,7 @@
 set -euo pipefail
 file="$1"; name=$(basename "$file" .json)
 echo "::group::$name"
-globe=""; grep -q '"format": *"globe"' "$file" && globe=1  # wereldbol: eigen montage, geen stem (globe.yml)
+globe=""; grep -qE '"format": *"(globe|moon)"' "$file" && globe=1  # wereldbol en maan: eigen montage, geen stem (globe.yml, moon.yml)
 if [ -z "${SKIP_VOICE:-}$globe" ]; then  # hero.yml maakte stem en timing al in een vorige stap
   # Verteller Aiden (Qwen, eigen Python-omgeving); chat houdt zijn Chatterbox-stemmen. Lukt Aiden niet, dan Chatterbox.
   if [ -x ~/qwen/bin/python ] && ! grep -q '"format": *"chat"' "$file" && VOICE_ENGINE=qwen timeout 40m ~/qwen/bin/python scripts/tts.py "$file"; then :; else
@@ -14,7 +14,7 @@ if [ -z "${SKIP_VOICE:-}$globe" ]; then  # hero.yml maakte stem en timing al in 
   python scripts/fetch_images.py  # foto's voor scene photo + controle van de weetjes op Wikipedia
 fi
 if [ -n "$globe" ]; then
-  python scripts/globe.py montage "$file"
+  if grep -q '"format": *"moon"' "$file"; then python scripts/moon_montage.py "$file"; else python scripts/globe.py montage "$file"; fi
 elif [[ "$file" == long/* ]]; then
   # lange video (16:9): sterker samengedrukt zodat het bestand onder de 100 MB van GitHub blijft
   npx remotion render src/index.ts Short out/video.mp4 --concurrency=4 --crf=28
