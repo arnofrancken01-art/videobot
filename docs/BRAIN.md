@@ -24,7 +24,7 @@ India, de Filipijnen, Nigeria, Brazilië, Pakistan, Indonesië en Mexico. Die la
    volgende dan aan minder mensen.
 4. Haal de cijfers **alleen** uit de bestanden in `data/` (lees ze met Python). Verzin nooit een getal. Kies het meest
    recente jaar met data voor alle landen in de vergelijking en noem dat jaar.
-5. Schrijf de twee 3D-afleveringen `episodes/hNNN.json` (volgende nummers, drie cijfers; zie "Twee 3D-video's per dag").
+5. Schrijf de twee 3D-afleveringen `episodes/hNNN.json` (volgende nummers, drie cijfers; zie "Twee 3D-video's per dag") en zet de wereldbol klaar (zie "De wereldbol").
 6. Controleer elk bestand: `python3 scripts/validate.py episodes/hNNN.json`. Los elke FOUT op.
 7. Commit en push naar `main`. GitHub Actions maakt dan de video en stuurt hem naar Telegram ter goedkeuring.
 8. Eindig met: het gekozen onderwerp, de drie scores, en welk trend-patroon je gebruikte.
@@ -74,7 +74,7 @@ Een wereldbol draait van land naar land en elk land komt als gouden toren omhoog
 ## Twee 3D-video's per dag, één run om 4:41 (sinds 2026-12-24, keuze van Arno)
 
 Waarom: gewone Shorts hangen al vijf weken rond 1.000 views, ook al blijven er meer mensen kijken (35% werd 50%). Meer van hetzelfde helpt
-niet. Elke dag dus precies **twee** afleveringen, allebei 3D, in **één** commit. `quiz`, `facts`, `worldsplit`, `truesize`, `bubbles`, `chat` en
+niet. Elke dag dus precies **twee** afleveringen, allebei 3D, plus één wereldbol (sectie hierboven), samen in **één** commit. `quiz`, `facts`, `worldsplit`, `truesize`, `bubbles`, `chat` en
 `tale` maken we niet meer in de dagelijkse run (de uitleg verderop blijft staan als naslag).
 
 | slot | wat | bestand |
