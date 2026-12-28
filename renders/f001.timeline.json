@@ -1,0 +1,1021 @@
+{
+ "id": "f001",
+ "format": "fit",
+ "hook_type": "question",
+ "slot": "17:30",
+ "measure": "money",
+ "voiceless": true,
+ "title": "How many countries fit inside America's economy? \ud83c\uddfa\ud83c\uddf8",
+ "headline": "How many fit in *America*?",
+ "topic": "Fit: America, money",
+ "description": "Smallest first: we pour the world's countries into America until the next one no longer fits. By economy (GDP), everything to scale, 183 UN countries with data. Which country should we fill next?",
+ "tags": [
+  "how big is america",
+  "how many countries fit in america",
+  "america size comparison",
+  "true size",
+  "country comparison",
+  "geography"
+ ],
+ "hashtags": [
+  "america",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: GDP in current US dollars 2025 (NY.GDP.MKTP.CD), data.worldbank.org",
+ "music": "hyperfun",
+ "voice": "am_fenrir",
+ "question": "Which country should we fill next?",
+ "fit": {
+  "flag": "us",
+  "label": "America",
+  "tag": "BY ECONOMY (GDP)",
+  "indicator": "NY.GDP.MKTP.CD",
+  "year": 2025,
+  "size": 30769700000000.0,
+  "items": [
+   [
+    "tv",
+    "Tuvalu",
+    70232049.2681047
+   ],
+   [
+    "nr",
+    "Nauru",
+    176040043.932346
+   ],
+   [
+    "mh",
+    "Marshall Islands",
+    303160600.0
+   ],
+   [
+    "pw",
+    "Palau",
+    351677062.5
+   ],
+   [
+    "ki",
+    "Kiribati",
+    382771502.639539
+   ],
+   [
+    "fm",
+    "Micronesia",
+    514520300.0
+   ],
+   [
+    "to",
+    "Tonga",
+    683971011.823578
+   ],
+   [
+    "dm",
+    "Dominica",
+    738200000.0
+   ],
+   [
+    "st",
+    "Sao Tome",
+    971563700.555236
+   ],
+   [
+    "kn",
+    "St. Kitts",
+    1173518518.51852
+   ],
+   [
+    "vc",
+    "St. Vincent",
+    1195514814.81481
+   ],
+   [
+    "ws",
+    "Samoa",
+    1287936621.64619
+   ],
+   [
+    "vu",
+    "Vanuatu",
+    1343602742.5722
+   ],
+   [
+    "gd",
+    "Grenada",
+    1460345625.92593
+   ],
+   [
+    "sb",
+    "Solomon Islands",
+    1749572442.95016
+   ],
+   [
+    "km",
+    "Comoros",
+    1795766564.23615
+   ],
+   [
+    "tl",
+    "Timor-Leste",
+    2000599600.0
+   ],
+   [
+    "ag",
+    "Antigua",
+    2249425925.92593
+   ],
+   [
+    "sc",
+    "Seychelles",
+    2387022853.48583
+   ],
+   [
+    "ls",
+    "Lesotho",
+    2518975653.19022
+   ],
+   [
+    "gw",
+    "Guinea-Bissau",
+    2525431818.31308
+   ],
+   [
+    "lc",
+    "St. Lucia",
+    2656448148.14815
+   ],
+   [
+    "gm",
+    "Gambia",
+    2801736134.52412
+   ],
+   [
+    "cv",
+    "Cape Verde",
+    3056630435.32463
+   ],
+   [
+    "bz",
+    "Belize",
+    3334451637.9765
+   ],
+   [
+    "bi",
+    "Burundi",
+    3652227649.41631
+   ],
+   [
+    "bt",
+    "Bhutan",
+    3654054510.01147
+   ],
+   [
+    "dj",
+    "Djibouti",
+    4489378395.35001
+   ],
+   [
+    "ad",
+    "Andorra",
+    4571685776.70588
+   ],
+   [
+    "sr",
+    "Suriname",
+    4745177947.21276
+   ],
+   [
+    "cf",
+    "Central Africa",
+    4816325530.55948
+   ],
+   [
+    "lr",
+    "Liberia",
+    5216000000.0
+   ],
+   [
+    "sz",
+    "Eswatini",
+    5400996516.22365
+   ],
+   [
+    "fj",
+    "Fiji",
+    6175050852.85705
+   ],
+   [
+    "sl",
+    "Sierra Leone",
+    7464157904.43509
+   ],
+   [
+    "mv",
+    "Maldives",
+    7742275184.53776
+   ],
+   [
+    "bb",
+    "Barbados",
+    8016550000.0
+   ],
+   [
+    "me",
+    "Montenegro",
+    9343898473.94732
+   ],
+   [
+    "tg",
+    "Togo",
+    11889949067.4697
+   ],
+   [
+    "mc",
+    "Monaco",
+    11974544303.8039
+   ],
+   [
+    "mr",
+    "Mauritania",
+    12358009683.1811
+   ],
+   [
+    "gq",
+    "Equatorial Guinea",
+    12823210425.9217
+   ],
+   [
+    "so",
+    "Somalia",
+    13234000000.0
+   ],
+   [
+    "mw",
+    "Malawi",
+    14139877624.6877
+   ],
+   [
+    "bn",
+    "Brunei",
+    14997074782.3294
+   ],
+   [
+    "na",
+    "Namibia",
+    15080340653.5276
+   ],
+   [
+    "cg",
+    "Congo",
+    16306633778.765
+   ],
+   [
+    "rw",
+    "Rwanda",
+    16372132985.4512
+   ],
+   [
+    "bs",
+    "Bahamas",
+    17218700000.0
+   ],
+   [
+    "mu",
+    "Mauritius",
+    17616574588.4941
+   ],
+   [
+    "tj",
+    "Tajikistan",
+    17660626562.4832
+   ],
+   [
+    "la",
+    "Laos",
+    18302970218.2848
+   ],
+   [
+    "mg",
+    "Madagascar",
+    19478810485.9273
+   ],
+   [
+    "bw",
+    "Botswana",
+    19926211678.7119
+   ],
+   [
+    "mk",
+    "North Macedonia",
+    20222114609.8816
+   ],
+   [
+    "md",
+    "Moldova",
+    20351796275.2943
+   ],
+   [
+    "ne",
+    "Niger",
+    21229612234.7722
+   ],
+   [
+    "td",
+    "Chad",
+    21465515792.7129
+   ],
+   [
+    "ni",
+    "Nicaragua",
+    22237175864.1121
+   ],
+   [
+    "kg",
+    "Kyrgyzstan",
+    22623752095.4613
+   ],
+   [
+    "jm",
+    "Jamaica",
+    22704903217.5631
+   ],
+   [
+    "mz",
+    "Mozambique",
+    23538139595.9205
+   ],
+   [
+    "ga",
+    "Gabon",
+    23752244220.0247
+   ],
+   [
+    "mn",
+    "Mongolia",
+    25369107325.4549
+   ],
+   [
+    "tt",
+    "Trinidad",
+    25925646607.4884
+   ],
+   [
+    "gy",
+    "Guyana",
+    26764944844.1247
+   ],
+   [
+    "bf",
+    "Burkina Faso",
+    27627297461.3181
+   ],
+   [
+    "mt",
+    "Malta",
+    27898853474.2431
+   ],
+   [
+    "bj",
+    "Benin",
+    29088701135.9867
+   ],
+   [
+    "am",
+    "Armenia",
+    29308526136.2756
+   ],
+   [
+    "ml",
+    "Mali",
+    30134169939.2029
+   ],
+   [
+    "al",
+    "Albania",
+    30511562038.7526
+   ],
+   [
+    "zm",
+    "Zambia",
+    31278084482.3512
+   ],
+   [
+    "ht",
+    "Haiti",
+    32077278491.0407
+   ],
+   [
+    "pg",
+    "Papua New Guinea",
+    33105616141.1727
+   ],
+   [
+    "ba",
+    "Bosnia",
+    33509972470.0722
+   ],
+   [
+    "sv",
+    "El Salvador",
+    36708110000.0
+   ],
+   [
+    "lb",
+    "Lebanon",
+    36878382491.6201
+   ],
+   [
+    "is",
+    "Iceland",
+    38470520937.5694
+   ],
+   [
+    "ge",
+    "Georgia",
+    39536648803.585
+   ],
+   [
+    "hn",
+    "Honduras",
+    39601409103.3005
+   ],
+   [
+    "gn",
+    "Guinea",
+    42451085899.5138
+   ],
+   [
+    "sn",
+    "Senegal",
+    42486288397.5256
+   ],
+   [
+    "cy",
+    "Cyprus",
+    43294241719.7725
+   ],
+   [
+    "ly",
+    "Libya",
+    44553798501.5151
+   ],
+   [
+    "np",
+    "Nepal",
+    45489810283.1132
+   ],
+   [
+    "ee",
+    "Estonia",
+    47317799796.1913
+   ],
+   [
+    "zw",
+    "Zimbabwe",
+    48763723498.0328
+   ],
+   [
+    "bh",
+    "Bahrain",
+    48965725531.9149
+   ],
+   [
+    "py",
+    "Paraguay",
+    49278227554.3339
+   ],
+   [
+    "lv",
+    "Latvia",
+    49328176525.3274
+   ],
+   [
+    "tm",
+    "Turkmenistan",
+    49828621355.6516
+   ],
+   [
+    "kh",
+    "Cambodia",
+    51267065842.9641
+   ],
+   [
+    "tn",
+    "Tunisia",
+    57278949476.0729
+   ],
+   [
+    "cm",
+    "Cameroon",
+    59240956793.7954
+   ],
+   [
+    "sd",
+    "Sudan",
+    60162634574.4599
+   ],
+   [
+    "jo",
+    "Jordan",
+    61610052535.2113
+   ],
+   [
+    "ug",
+    "Uganda",
+    61985829290.0566
+   ],
+   [
+    "bo",
+    "Bolivia",
+    64768947525.3256
+   ],
+   [
+    "az",
+    "Azerbaijan",
+    75937647058.8235
+   ],
+   [
+    "si",
+    "Slovenia",
+    80421666006.9983
+   ],
+   [
+    "mm",
+    "Myanmar",
+    84501873571.4286
+   ],
+   [
+    "uy",
+    "Uruguay",
+    85346772165.8182
+   ],
+   [
+    "pa",
+    "Panama",
+    90698788152.6334
+   ],
+   [
+    "cd",
+    "DR Congo",
+    92833570213.0598
+   ],
+   [
+    "by",
+    "Belarus",
+    93397215864.198
+   ],
+   [
+    "tz",
+    "Tanzania",
+    95897488049.9796
+   ],
+   [
+    "lt",
+    "Lithuania",
+    96175331564.9532
+   ],
+   [
+    "ve",
+    "Venezuela",
+    99661244155.6306
+   ],
+   [
+    "ci",
+    "Ivory Coast",
+    99773555666.1988
+   ],
+   [
+    "lu",
+    "Luxembourg",
+    101157829491.107
+   ],
+   [
+    "rs",
+    "Serbia",
+    101547466035.235
+   ],
+   [
+    "cr",
+    "Costa Rica",
+    102904921157.478
+   ],
+   [
+    "hr",
+    "Croatia",
+    106247911303.786
+   ],
+   [
+    "lk",
+    "Sri Lanka",
+    108825231840.617
+   ],
+   [
+    "om",
+    "Oman",
+    109726984321.35
+   ],
+   [
+    "gh",
+    "Ghana",
+    114209908310.227
+   ],
+   [
+    "ao",
+    "Angola",
+    121273965486.524
+   ],
+   [
+    "gt",
+    "Guatemala",
+    123306008821.471
+   ],
+   [
+    "et",
+    "Ethiopia",
+    126358758691.674
+   ],
+   [
+    "do",
+    "Dominican Republic",
+    127407463759.043
+   ],
+   [
+    "ec",
+    "Ecuador",
+    130320560400.0
+   ],
+   [
+    "bg",
+    "Bulgaria",
+    131374927524.045
+   ],
+   [
+    "ke",
+    "Kenya",
+    135941278878.815
+   ],
+   [
+    "sk",
+    "Slovakia",
+    154530066506.895
+   ],
+   [
+    "kw",
+    "Kuwait",
+    157209026926.418
+   ],
+   [
+    "uz",
+    "Uzbekistan",
+    169071621507.608
+   ],
+   [
+    "ma",
+    "Morocco",
+    183972813706.512
+   ],
+   [
+    "ua",
+    "Ukraine",
+    214233312784.397
+   ],
+   [
+    "qa",
+    "Qatar",
+    215559590919.661
+   ],
+   [
+    "iq",
+    "Iraq",
+    229225210891.748
+   ],
+   [
+    "hu",
+    "Hungary",
+    246490213513.054
+   ],
+   [
+    "nz",
+    "New Zealand",
+    264057413739.965
+   ],
+   [
+    "gr",
+    "Greece",
+    280635521324.441
+   ],
+   [
+    "dz",
+    "Algeria",
+    287031225987.736
+   ],
+   [
+    "ng",
+    "Nigeria",
+    290794361542.112
+   ],
+   [
+    "kz",
+    "Kazakhstan",
+    306329810665.31
+   ],
+   [
+    "fi",
+    "Finland",
+    318410038365.098
+   ],
+   [
+    "pe",
+    "Peru",
+    334854659181.893
+   ],
+   [
+    "pt",
+    "Portugal",
+    348643001618.407
+   ],
+   [
+    "cl",
+    "Chile",
+    357371159574.862
+   ],
+   [
+    "eg",
+    "Egypt",
+    365254631390.544
+   ],
+   [
+    "cz",
+    "Czechia",
+    391026962800.475
+   ],
+   [
+    "pk",
+    "Pakistan",
+    408629049469.252
+   ],
+   [
+    "ro",
+    "Romania",
+    431700170005.307
+   ],
+   [
+    "ir",
+    "Iran",
+    443227989277.014
+   ],
+   [
+    "za",
+    "South Africa",
+    449658292723.544
+   ],
+   [
+    "bd",
+    "Bangladesh",
+    456319229255.578
+   ],
+   [
+    "co",
+    "Colombia",
+    457095462916.268
+   ],
+   [
+    "dk",
+    "Denmark",
+    470948359667.358
+   ],
+   [
+    "my",
+    "Malaysia",
+    472730756806.516
+   ],
+   [
+    "ph",
+    "Philippines",
+    487086127339.286
+   ],
+   [
+    "vn",
+    "Vietnam",
+    514697215171.937
+   ],
+   [
+    "no",
+    "Norway",
+    530755719438.879
+   ],
+   [
+    "th",
+    "Thailand",
+    576949980155.284
+   ],
+   [
+    "at",
+    "Austria",
+    585552838971.49
+   ],
+   [
+    "sg",
+    "Singapore",
+    603869516998.738
+   ],
+   [
+    "ae",
+    "UAE",
+    614398363861.427
+   ],
+   [
+    "il",
+    "Israel",
+    616594871568.678
+   ],
+   [
+    "se",
+    "Sweden",
+    676540484618.291
+   ],
+   [
+    "ie",
+    "Ireland",
+    680748080792.328
+   ],
+   [
+    "ar",
+    "Argentina",
+    685206867644.208
+   ],
+   [
+    "be",
+    "Belgium",
+    725466462859.646
+   ],
+   [
+    "pl",
+    "Poland",
+    1041178199053.41
+   ],
+   [
+    "ch",
+    "Switzerland",
+    1043529899250.92
+   ],
+   [
+    "sa",
+    "Saudi Arabia",
+    1273554666666.67
+   ],
+   [
+    "nl",
+    "Netherlands",
+    1322734530824.7
+   ],
+   [
+    "id",
+    "Indonesia",
+    1445642584144.51
+   ],
+   [
+    "tr",
+    "Turkey",
+    1602859554620.12
+   ],
+   [
+    "au",
+    "Australia",
+    1804898443663.63
+   ]
+  ],
+  "total": 30234911311481.867,
+  "next": [
+   "mx",
+   "Mexico",
+   1835039399229.88
+  ],
+  "universe": 183
+ },
+ "segments": [
+  {
+   "scene": "fit",
+   "text": "How many countries fit inside America's economy?",
+   "start": 0.08,
+   "props": {
+    "tone": "Curious, a real question, starting instantly."
+   },
+   "end": 2.53,
+   "words": [
+    {
+     "word": "How",
+     "start": 0.08,
+     "end": 0.43
+    },
+    {
+     "word": "many",
+     "start": 0.43,
+     "end": 0.78
+    },
+    {
+     "word": "countries",
+     "start": 0.78,
+     "end": 1.13
+    },
+    {
+     "word": "fit",
+     "start": 1.13,
+     "end": 1.48
+    },
+    {
+     "word": "inside",
+     "start": 1.48,
+     "end": 1.83
+    },
+    {
+     "word": "America's",
+     "start": 1.83,
+     "end": 2.18
+    },
+    {
+     "word": "economy?",
+     "start": 2.18,
+     "end": 2.53
+    }
+   ]
+  },
+  {
+   "scene": "fit",
+   "text": "Smallest first.",
+   "start": 3.4,
+   "props": {
+    "tone": "Quick and casual."
+   },
+   "end": 4.1,
+   "words": [
+    {
+     "word": "Smallest",
+     "start": 3.4,
+     "end": 3.75
+    },
+    {
+     "word": "first.",
+     "start": 3.75,
+     "end": 4.1
+    }
+   ]
+  },
+  {
+   "scene": "fit",
+   "text": "It's getting tight!",
+   "start": 9.0,
+   "props": {
+    "tone": "Nervous and excited."
+   },
+   "end": 10.05,
+   "words": [
+    {
+     "word": "It's",
+     "start": 9.0,
+     "end": 9.35
+    },
+    {
+     "word": "getting",
+     "start": 9.35,
+     "end": 9.7
+    },
+    {
+     "word": "tight!",
+     "start": 9.7,
+     "end": 10.05
+    }
+   ]
+  },
+  {
+   "scene": "fit",
+   "text": "Mexico doesn't fit!",
+   "start": 12.2,
+   "props": {
+    "tone": "Disbelief, laughing."
+   },
+   "end": 13.25,
+   "words": [
+    {
+     "word": "Mexico",
+     "start": 12.2,
+     "end": 12.55
+    },
+    {
+     "word": "doesn't",
+     "start": 12.55,
+     "end": 12.9
+    },
+    {
+     "word": "fit!",
+     "start": 12.9,
+     "end": 13.25
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 450,
+ "fps": 30,
+ "aligned": "tts",
+ "credits": []
+}
