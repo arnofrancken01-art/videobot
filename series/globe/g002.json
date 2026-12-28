@@ -1,0 +1,61 @@
+{
+ "id": "g002",
+ "format": "globe",
+ "hook_type": "question",
+ "slot": "11:30",
+ "voiceless": true,
+ "title": "How fast do prices rise in YOUR country? (in 3D) 💸",
+ "headline": "How fast do *yours* rise?",
+ "topic": "Globe: inflation",
+ "description": "Inflation in one year, country by country, as towers on a 3D globe. Every tower is to scale. Borders are simplified and take no position. What got most expensive where you live?",
+ "tags": [
+  "countries in 3d",
+  "country comparison",
+  "3d map",
+  "world map",
+  "geography",
+  "inflation by country",
+  "highest inflation"
+ ],
+ "hashtags": [
+  "inflation",
+  "economy",
+  "countries"
+ ],
+ "source": "World Bank, World Development Indicators: inflation, consumer prices, annual % (FP.CPI.TOTL.ZG), data.worldbank.org",
+ "music": "volatile-reaction",
+ "question": "What got most expensive where you live?",
+ "globe": {
+  "indicator": "FP.CPI.TOTL.ZG",
+  "per_person": false,
+  "route": [
+   "ar",
+   "us",
+   "gb",
+   "ng",
+   "in",
+   "jp",
+   "cn",
+   "tr",
+   "ve"
+  ],
+  "height": 1.1,
+  "prefix": "",
+  "suffix": "%",
+  "decimals": 1,
+  "question": [
+   "HOW FAST DO YOUR",
+   "PRICES RISE?"
+  ],
+  "short": [
+   "HOW FAST DO ",
+   "YOURS RISE?"
+  ],
+  "label": "Price rise in one year (inflation)",
+  "compare": null,
+  "end": [
+   "WHAT COST $1",
+   "NOW COSTS ${price}"
+  ]
+ }
+}

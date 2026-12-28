@@ -1,0 +1,62 @@
+{
+ "id": "g006",
+ "format": "globe",
+ "hook_type": "question",
+ "slot": "11:30",
+ "voiceless": true,
+ "title": "How many young people have no job in YOUR country? (in 3D)",
+ "headline": "No job: how many in *yours*?",
+ "topic": "Globe: youth unemployment",
+ "description": "Youth unemployment (age 15 to 24, share of those who want to work), country by country, as towers on a 3D globe. Every tower is to scale. Borders are simplified and take no position. Is it hard to find a job where you live?",
+ "tags": [
+  "countries in 3d",
+  "youth unemployment",
+  "unemployment by country",
+  "country comparison",
+  "world map",
+  "geography"
+ ],
+ "hashtags": [
+  "jobs",
+  "economy",
+  "countries"
+ ],
+ "source": "World Bank, World Development Indicators: youth unemployment, % of labor force ages 15-24, modeled ILO estimate (SL.UEM.1524.ZS), data.worldbank.org",
+ "music": "volatile-reaction",
+ "question": "Is it hard to find a job where you live?",
+ "globe": {
+  "indicator": "SL.UEM.1524.ZS",
+  "per_person": false,
+  "route": [
+   "us",
+   "br",
+   "ng",
+   "in",
+   "cn",
+   "jp",
+   "ph",
+   "id",
+   "gb",
+   "es",
+   "dj"
+  ],
+  "height": 1.1,
+  "prefix": "",
+  "suffix": "%",
+  "decimals": 1,
+  "question": [
+   "HOW MANY YOUNG PEOPLE",
+   "HAVE NO JOB?"
+  ],
+  "short": [
+   "HOW MANY ",
+   "IN YOURS?"
+  ],
+  "label": "Youth unemployment, age 15-24",
+  "compare": null,
+  "end": [
+   "YOUNG WORKERS IN DJIBOUTI",
+   "{of10} IN 10 FIND NO JOB"
+  ]
+ }
+}

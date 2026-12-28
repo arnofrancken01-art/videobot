@@ -1,0 +1,62 @@
+{
+ "id": "g004",
+ "format": "globe",
+ "hook_type": "question",
+ "slot": "11:30",
+ "voiceless": true,
+ "title": "How much is spent on YOUR health? (in 3D) 🏥",
+ "headline": "What is spent on *yours*?",
+ "topic": "Globe: health spending per person",
+ "description": "Health spending per person, country by country, as towers on a 3D globe. Every tower is to scale. Borders are simplified and take no position. Do you get good care for that money?",
+ "tags": [
+  "countries in 3d",
+  "country comparison",
+  "3d map",
+  "world map",
+  "geography",
+  "healthcare cost by country",
+  "health spending"
+ ],
+ "hashtags": [
+  "healthcare",
+  "economy",
+  "countries"
+ ],
+ "source": "World Bank, World Development Indicators: current health expenditure per person in current US dollars (SH.XPD.CHEX.PC.CD), data.worldbank.org",
+ "music": "clash-defiant",
+ "question": "Do you get good care for that money?",
+ "globe": {
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "per_person": false,
+  "route": [
+   "gb",
+   "ng",
+   "in",
+   "jp",
+   "ph",
+   "au",
+   "cn",
+   "br",
+   "ch",
+   "us"
+  ],
+  "height": 0.75,
+  "prefix": "$",
+  "suffix": "",
+  "decimals": 0,
+  "question": [
+   "WHAT IS SPENT ON",
+   "YOUR HEALTH?"
+  ],
+  "short": [
+   "WHAT IS SPENT ON ",
+   "YOURS?"
+  ],
+  "label": "Health spending per person",
+  "compare": "ng",
+  "end": [
+   "1 PERSON IN THE USA",
+   "= {times} IN NIGERIA"
+  ]
+ }
+}

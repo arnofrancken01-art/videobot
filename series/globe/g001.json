@@ -1,0 +1,64 @@
+{
+ "id": "g001",
+ "format": "globe",
+ "hook_type": "question",
+ "slot": "11:30",
+ "voiceless": true,
+ "title": "How rich is YOUR country? (in 3D) 🌍",
+ "headline": "How rich is *yours*?",
+ "topic": "Globe: GDP per person",
+ "description": "GDP per person, country by country, as towers on a 3D globe. Every tower is to scale. Borders are simplified and take no position. Which country should we add next?",
+ "tags": [
+  "countries in 3d",
+  "country comparison",
+  "3d map",
+  "world map",
+  "geography",
+  "richest country",
+  "gdp per capita"
+ ],
+ "hashtags": [
+  "geography",
+  "economy",
+  "countries"
+ ],
+ "source": "World Bank, World Development Indicators: GDP per person in current US dollars (NY.GDP.PCAP.CD), data.worldbank.org",
+ "music": "volatile-reaction",
+ "question": "Is your country taller or shorter than you expected?",
+ "globe": {
+  "indicator": "NY.GDP.PCAP.CD",
+  "per_person": false,
+  "route": [
+   "us",
+   "br",
+   "ng",
+   "in",
+   "pk",
+   "cn",
+   "id",
+   "ph",
+   "jp",
+   "gb",
+   "ch",
+   "mc"
+  ],
+  "height": 1.2256,
+  "prefix": "$",
+  "suffix": "",
+  "decimals": 0,
+  "question": [
+   "HOW RICH IS",
+   "YOUR COUNTRY?"
+  ],
+  "short": [
+   "HOW RICH IS ",
+   "YOURS?"
+  ],
+  "label": "GDP per person",
+  "compare": "in",
+  "end": [
+   "1 PERSON IN MONACO",
+   "= {times} IN INDIA"
+  ]
+ }
+}

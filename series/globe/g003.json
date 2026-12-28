@@ -1,0 +1,63 @@
+{
+ "id": "g003",
+ "format": "globe",
+ "hook_type": "question",
+ "slot": "11:30",
+ "voiceless": true,
+ "title": "How much has YOUR country saved? (in 3D) 🏦",
+ "headline": "How much has *yours* saved?",
+ "topic": "Globe: reserves per person",
+ "description": "Gold and foreign currency reserves per person, as towers on a 3D globe. Every tower is to scale. Borders are simplified and take no position. Did you expect more from your country?",
+ "tags": [
+  "countries in 3d",
+  "country comparison",
+  "3d map",
+  "world map",
+  "geography",
+  "gold reserves by country",
+  "richest countries"
+ ],
+ "hashtags": [
+  "gold",
+  "economy",
+  "countries"
+ ],
+ "source": "World Bank, World Development Indicators: total reserves including gold in current US dollars (FI.RES.TOTL.CD) divided by population (SP.POP.TOTL), data.worldbank.org",
+ "music": "impact-prelude",
+ "question": "Did you expect more from your country?",
+ "globe": {
+  "indicator": "FI.RES.TOTL.CD",
+  "per_person": true,
+  "route": [
+   "us",
+   "br",
+   "ng",
+   "sa",
+   "in",
+   "ph",
+   "jp",
+   "cn",
+   "gb",
+   "sg",
+   "ch"
+  ],
+  "height": 1.2,
+  "prefix": "$",
+  "suffix": "",
+  "decimals": 0,
+  "question": [
+   "HOW MUCH HAS YOUR",
+   "COUNTRY SAVED?"
+  ],
+  "short": [
+   "HOW MUCH HAS ",
+   "YOURS SAVED?"
+  ],
+  "label": "Gold + currency reserves per person",
+  "compare": "in",
+  "end": [
+   "1 PERSON IN SWITZERLAND",
+   "= {times} IN INDIA"
+  ]
+ }
+}
