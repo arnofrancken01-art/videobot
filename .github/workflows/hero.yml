@@ -25,7 +25,7 @@ jobs:
         id: ep
         run: |
           if [ -n "${{ inputs.episode }}" ]; then files="${{ inputs.episode }}"
-          elif [ "$GITHUB_REF_NAME" != main ]; then files=$(ls episodes/h*.json | tail -2)
+          elif [ "$GITHUB_REF_NAME" != main ]; then files=episodes/hz3.json
           else
             before="${{ github.event.before }}"
             git cat-file -e "$before" 2>/dev/null || before=HEAD~1
