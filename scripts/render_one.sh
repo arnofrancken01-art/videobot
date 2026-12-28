@@ -44,5 +44,7 @@ if [[ "$file" == long/* ]]; then
   npx remotion ffmpeg -loglevel error -y -i "/tmp/$name.mp4" -vf scale=-2:540 -c:v libx264 -crf 31 -preset veryfast -c:a aac -b:a 64k out/preview.mp4 && send=out/preview.mp4
 fi
 plan=""; [ -n "$slot" ] && plan=$'\n'"<b>Openbaar zetten om $slot</b> (Belgische tijd)"
+voice=$(python -c "import json,sys;print({'fenrir':'Fenrir','aiden':'Aiden','kokoro':'Kokoro (reserve)'}.get(json.load(open(sys.argv[1])).get('narrator'),''))" "/tmp/$name.timeline.json")
+[ -z "$voice" ] || plan="$plan"$'\n'"Stem: $voice"
 python scripts/telegram.py video "$send" "<b>$kind:</b> $title$plan" "$name"
 echo "::endgroup::"

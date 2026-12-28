@@ -228,6 +228,69 @@ def engine_qwen(ep):
     return say, False
 
 
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
+
+
+def gemini_line(text, style, key, voice="Fenrir"):
+    """Eén zin van Google Gemini TTS (gratis laag). De regie gaat in `style`, nooit in de tekst: die wordt letterlijk voorgelezen."""
+    import base64, io, os, time, urllib.error, urllib.request
+    body = {"model": os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts"),
+            "input": [{"type": "user_input", "content": [{"type": "text", "text": text, "annotations": [{"type": "speech_metadata", "style": style}]}]}],
+            "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": voice}]}}
+    for wait in (20, 65, None):  # 429 = even te veel per minuut; 5xx of netwerk = opnieuw proberen
+        try:
+            req = urllib.request.Request(GEMINI_URL, json.dumps(body).encode(), {"x-goog-api-key": key, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                steps = json.load(r).get("steps", [])
+            data = [c["data"] for st in steps if st.get("type") == "model_output" for c in st.get("content", []) if c.get("type") == "audio"]
+            if not data:
+                raise ValueError("geen geluid in het antwoord")
+            a, sr = sf.read(io.BytesIO(base64.b64decode(data[-1])), dtype="float32", always_2d=True)
+            a = a.mean(axis=1)
+            return a if sr == SR else np.interp(np.arange(0, len(a), sr / SR), np.arange(len(a)), a).astype(np.float32)
+        except urllib.error.HTTPError as e:
+            if wait is None or (e.code != 429 and e.code < 500):
+                raise RuntimeError(f"Gemini gaf fout {e.code}: {e.read()[:300].decode(errors='replace')}") from None
+        except (OSError, ValueError):
+            if wait is None:
+                raise
+        time.sleep(wait)
+
+
+def engine_gemini(ep):
+    """Fenrir van Google (test, gevraagd door Arno op 2026-12-28). Maakt eerst alle vertelzinnen: lukt er één niet, dan volgt een fout en
+    spreekt Aiden de hele video in, zodat er nooit twee vertellers in één video zitten. Personages houden hun Qwen-stem."""
+    import os
+    key = os.environ["GEMINI_API_KEY"].strip()
+    style = os.environ.get("GEMINI_STYLE") or ep.get("fenrir_style", "Excited, warm storyteller. Fast and lively, without long pauses.")
+    tempo = float(ep.get("fenrir_tempo", 1.08))
+    cast = {c["id"]: c.get("voice") for c in ep.get("cast", [])}
+    made = {}
+    for s in ep["segments"]:
+        props = s.get("props") or {}
+        k = (speak(s["text"]), props.get("tone"))
+        if props.get("who") in cast or k in made:
+            continue
+        a = gemini_line(k[0], " ".join(filter(None, [style, k[1]])), key)
+        sec, words = len(a) / SR, len(k[0].split())
+        if not np.abs(a).max() > 0.02 or not 0.1 * words < sec < 3 + 1.2 * words:
+            raise ValueError(f"vreemde opname ({sec:.1f} s voor {words} woorden)")
+        made[k] = a
+    actors = engine_qwen(ep)[0] if any((s.get("props") or {}).get("who") in cast for s in ep["segments"]) else None
+
+    def say(text, v=None, speed=None, mood=None, tone=None):
+        if (text, tone) not in made:
+            return actors(text, v, speed, mood, tone)
+        return trim_and_guess(tighten(stretch(made[text, tone], tempo)), text)
+    return say, False
+
+
+def wants_fenrir(ep):
+    """Fenrir op alle torens (stack3d) en op elke aflevering met "narrator": "fenrir", zolang de sleutel er is. "narrator": "aiden" zet hem uit."""
+    import os
+    return bool(os.environ.get("GEMINI_API_KEY", "").strip()) and ep.get("narrator", "fenrir" if ep.get("format") == "stack3d" else "aiden") == "fenrir"
+
+
 # Hoe uitgesproken de emotie klinkt per stemming (Chatterbox exaggeration).
 MOOD_EX = {"neutral": 0.5, "happy": 0.7, "smug": 0.6, "angry": 0.85, "shocked": 0.9, "sad": 0.45}
 
@@ -300,14 +363,26 @@ def main():
     engine = os.environ.get("VOICE_ENGINE") or ep.get("voice_engine", "kokoro")
     # Personages (format chat) hebben elk een eigen stem: dat kan alleen Kokoro.
     cast = {c["id"]: c for c in ep.get("cast", [])}
-    if engine == "qwen":
+    say, narrator = None, engine
+    if engine == "qwen" and wants_fenrir(ep):
+      try:
+        say, aligned = engine_gemini(ep)
+        narrator = "fenrir"
+        print("motor: Fenrir van Google Gemini (timing via Whisper)")
+      except Exception as e:  # noqa: BLE001  daglimiet, sleutel of storing: Aiden neemt de hele video over
+        print(f"::warning::Fenrir lukte niet, Aiden spreekt deze video in. {e}")
+    if say:
+        pass
+    elif engine == "qwen":
       try:
         say, aligned = engine_qwen(ep)
+        narrator = "aiden"
         print("motor: qwen3-tts (timing via Whisper)")
       except Exception:  # noqa: BLE001  model niet te downloaden: liever de oude stem dan geen video
         import traceback
         traceback.print_exc()
         say, aligned = engine_onnx("am_michael")
+        narrator = "kokoro"
         print("motor: kokoro-onnx (terugval; qwen lukte niet)")
     elif engine == "chatterbox":
       try:
@@ -359,7 +434,7 @@ def main():
     (ROOT / "public").mkdir(exist_ok=True)
     sf.write(ROOT / "public/voice.wav", loud(np.concatenate(audio)), SR)
     timeline = {k2: v for k2, v in ep.items() if k2 != "segments"}
-    timeline.update({"segments": segs, "durationInFrames": int(t * FPS) + 1, "fps": FPS, "aligned": aligned})
+    timeline.update({"segments": segs, "durationInFrames": int(t * FPS) + 1, "fps": FPS, "aligned": aligned, "narrator": narrator})
     (ROOT / "src/timeline.json").write_text(json.dumps(timeline, indent=1))
     print(f"{len(segs)} segmenten, {t:.1f} s")
 

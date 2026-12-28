@@ -187,6 +187,17 @@ Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige to
 - **Meet het**: na 6 hero's moet de mediaan van `stack3d` in `state/insights.md` boven die van `quiz` liggen. Zo niet: pas het idee aan
   (andere toren, ander laatste land), en meld het in de slotzin van de run.
 
+### Test: Fenrir als verteller (gevraagd door Arno op 28 december 2026)
+
+- **Elke toren (`stack3d`, ook de remakes) krijgt vanzelf de stem Fenrir van Google Gemini**, zodra de sleutel `GEMINI_API_KEY` bij de GitHub-secrets staat.
+  Je hoeft niets in het bestand te zetten. Zonder sleutel, bij de daglimiet of bij een storing spreekt Aiden de hele video in.
+- **Andere video's**: zet bij de `story3d` van zondag om de beurt `"narrator": "fenrir"` in het bestand (3 januari wel, 10 januari niet, enzovoort).
+  Personages houden hun eigen stem. De reeks `fit` blijft zoals ze is: die test loopt al.
+- `tone` werkt ook bij Fenrir: korte regie in gewoon Engels. Schrijf nooit regie in `text`, want die wordt letterlijk voorgelezen.
+- Welke stem een video echt kreeg, staat in Telegram en als `narrator` in `renders/<id>.timeline.json` (branch `renders`).
+- **Beslis na 5 torens met Fenrir** (minstens 48 uur oud): vergelijk de mediaan van views en van % dat blijft kijken met de torens met Aiden. Tel remakes
+  en gewone torens apart. Zijn beide hoger, stel Arno dan voor om Fenrir overal te gebruiken. Hij beslist; Aiden blijft tot dan de vaste stem.
+
 ## 3D-verhaal: format `story3d` (sinds 2026-12-22, Arno: "van de landen personages maken en een verhaaltje vertellen, zodat mensen blijven kijken")
 
 Een waargebeurd verhaal van 20 tot 32 seconden met twee landen als bollen met ogen in een 3D-wereld. Aiden vertelt, de landen praten zelf.
