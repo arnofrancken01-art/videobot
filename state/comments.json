@@ -1,45 +1,81 @@
 {
  "channel_id": "UCNgjx9NmMXteXl3VmttjE0A",
- "fetched_at": "2026-12-23T14:42:47Z",
+ "fetched_at": "2026-12-28T14:42:24Z",
  "videos": [
   {
-   "video_id": "AVXKTCK3dPo",
-   "title": "India 🇮🇳 vs China 🇨🇳: who wins? (Part 4) #shorts",
-   "views": 79,
+   "video_id": "Ro4ytb3dutk",
+   "title": "6 neighbors vs Indonesia 🇮🇩: who has more people? #shorts",
+   "views": 514,
    "question_posted": false,
-   "question": "India or China?",
+   "question": "So could just five do it?",
    "comments": []
   },
   {
-   "video_id": "mqNP5sHU46E",
-   "title": "India 🇮🇳 is bigger than 5 countries that had colonies there #shorts",
-   "views": 908,
-   "question_posted": false,
-   "question": "Did you know all five?",
-   "comments": []
-  },
-  {
-   "video_id": "Nnd-tzFH_60",
-   "title": "Indonesia 🇮🇩 vs Australia 🇦🇺: who flexes harder? #shorts",
-   "views": 934,
+   "video_id": "w5Q8rSxOiKA",
+   "title": "Russia 🇷🇺 sold Alaska to America 🇺🇸 for 2 cents an acre #shorts",
+   "views": 923,
    "question_posted": true,
-   "question": null,
+   "question": "Best deal ever?",
    "comments": []
   },
   {
-   "video_id": "ebvX-1Krg8Q",
-   "title": "India 🇮🇳 vs Japan 🇯🇵: who wins? (Part 4) #shorts",
-   "views": 798,
+   "video_id": "aqoHvX8dyKE",
+   "title": "India 🇮🇳 vs 10 new countries: who is taller? (Part 2) #shorts",
+   "views": 5955,
    "question_posted": true,
-   "question": "India or Japan?",
+   "question": "So who could beat it?",
+   "comments": [
+    {
+     "id": "UgykZ7gFYdeJOcG9TjZ4AaABAg",
+     "author": "@SoranshSethi-m9i",
+     "text": "China",
+     "answered": false,
+     "replies": []
+    },
+    {
+     "id": "Ugz4trtxZJGpIHn_LHZ4AaABAg",
+     "author": "@sudhayogeeshwarsudhayogees5630",
+     "text": "Russia",
+     "answered": false,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "video_id": "TtF47-U4Ie8",
+   "title": "A British 🇬🇧 company ruled India 🇮🇳. Guess who bought it? #shorts",
+   "views": 1132,
+   "question_posted": true,
+   "question": "Want your company back?",
    "comments": []
   },
   {
-   "video_id": "Sjdget8Ygqo",
-   "title": "India 🇮🇳: only 4 countries hold more cash and gold #shorts",
-   "views": 85,
+   "video_id": "1NlHeDojxHg",
+   "title": "7 countries vs China 🇨🇳: who has more people? #shorts",
+   "views": 3126,
    "question_posted": true,
-   "question": "Can you name all four?",
+   "question": "So who could beat it?",
+   "comments": [
+    {
+     "id": "UgxrJ3y_Q-xA1D1lU5t4AaABAg",
+     "author": "@KennedyMara-e2e",
+     "text": "India solo😂",
+     "answered": true,
+     "replies": [
+      {
+       "author": "@Money_mapped1",
+       "text": "Seven countries couldn't do it, and India walks in alone 😂 Correct, it's the only one that beats China! Where are you watching from?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video_id": "l8k6yLnIRGM",
+   "title": "America 🇺🇸 pays China 🇨🇳 $1 million a year for pandas #shorts",
+   "views": 985,
+   "question_posted": true,
+   "question": "Good deal or not?",
    "comments": []
   }
  ]
