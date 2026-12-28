@@ -93,6 +93,25 @@ if ep.get("format") == "fit":  # reeks "How many countries fit in ...?" (docs/BR
     print(f"OK (reeks): {len(got['items'])} landen in {got['label']} ({got['total'] / got['size']:.1%} vol), {'zonder stem' if ep['voiceless'] else 'met Fenrir'}")
     sys.exit(0)
 
+if ep.get("format") == "moon":  # landen op de maan (docs/NICHE.md, recept 2)
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import moon
+    for key in ("id", "title", "headline", "description", "source", "hashtags", "tags", "hook_type", "slot", "music", "question", "voiceless"):
+        if key not in ep:
+            errors.append(f"veld '{key}' ontbreekt")
+    if ep.get("id") != path.stem or not re.fullmatch(r"m\d{3}", path.stem):
+        errors.append("id is gelijk aan de bestandsnaam: mNNN")
+    if len(ep.get("title", "")) > 70:
+        errors.append("title: max. 70 tekens")
+    if not (moon.ROOT / f"public/music/{ep.get('music')}.mp3").exists():
+        errors.append("music: onbekend nummer")
+    errors += moon.check(ep)
+    if errors:
+        sys.exit("FOUT:\n- " + "\n- ".join(errors))
+    x = moon.expand()
+    print(f"OK (maan): {x['n']} van {x['total']} landen passen, {x['full']:.0%} vol, {x['frames'] / 30:.1f} s")
+    sys.exit(0)
+
 if ep.get("format") == "globe":  # wereldbol met torens (docs/BRAIN.md, "De wereldbol")
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import globe

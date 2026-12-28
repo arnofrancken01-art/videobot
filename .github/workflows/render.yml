@@ -40,9 +40,9 @@ jobs:
             git cat-file -e "$before" 2>/dev/null || before=HEAD~1
             files=$(git diff --name-only --diff-filter=AM "$before" HEAD -- 'episodes/*.json' 'long/*.json' | sort | tr '\n' ' ')
           fi
-          # 3D-video's maakt een andere workflow, met Blender op veel servers: hero.yml (stack3d, story3d) en globe.yml (globe).
+          # 3D-video's maakt een andere workflow, met Blender op veel servers: hero.yml (stack3d, story3d), globe.yml (globe) en moon.yml (moon).
           keep=""
-          for f in $files; do grep -qE '"format": *"((stack|story)3d|globe)"' "$f" || keep="$keep $f"; done
+          for f in $files; do grep -qE '"format": *"((stack|story)3d|globe|moon)"' "$f" || keep="$keep $f"; done
           files="$keep"
           echo "files=$files" >> "$GITHUB_OUTPUT"
           echo "Te maken: $files"

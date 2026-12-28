@@ -48,14 +48,15 @@ def credits(name, ep):
         tl = {}
     tracks = json.loads((ROOT / "src/music.json").read_text())
     m = tl.get("music") or ep.get("music")
-    if not (isinstance(m, str) and any(t["file"] == m for t in tracks)):
+    if m != "moon-phonk" and not (isinstance(m, str) and any(t["file"] == m for t in tracks)):
         n = int(re.sub(r"\D", "", str(ep.get("id", name))) or 0)
         # Zelfde keuze als src/Video.tsx: verhalen (mood tense) uit de spannende nummers, de rest uit de vrolijke.
         tense = (tl.get("mood") or ep.get("mood")) == "tense"
         pool = [t for t in tracks if (t.get("mood") == "tense") == tense] or tracks
         m = pool[n % len(pool)]["file"]
-    title = next(t["title"] for t in tracks if t["file"] == m)
-    lines.append(f'Music: "{title}" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0')
+    title = next((t["title"] for t in tracks if t["file"] == m), None)
+    if title:  # onze eigen muziek (scripts/make_phonk.py) staat niet in src/music.json en heeft geen vermelding nodig
+        lines.append(f'Music: "{title}" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0')
     for c in tl.get("credits", []):
         lines.append("Photo: " + c)
     return "\n".join(lines)
@@ -166,6 +167,8 @@ def series_of(ep):
         return "India vs the World 🇮🇳", "India against every big country, with real data. Who wins?"
     if ep.get("format") == "globe":
         return "Your country in 3D 🌍", "Find your country on the globe. Real data, every tower to scale."
+    if ep.get("format") == "moon":
+        return "Countries in space 🌕", "Every country, moved to the Moon. Real land areas, to scale."
     if ep.get("format") in ("quiz", "choice", "truefalse", "clues"):
         return "Guess the country 🌍", "Can you beat the quiz? Real data, surprising answers."
     if " vs " in title or ep.get("format") in ("battle", "race"):

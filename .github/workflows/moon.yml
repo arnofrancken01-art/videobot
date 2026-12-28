@@ -1,0 +1,134 @@
+name: Maan renderen (Blender)
+
+# Format moon: zoekt de maanafleveringen in deze push, maakt de 3D-beelden op 12 servers en stuurt de video naar Telegram.
+# Op een claude/**-branch is het een test van series/moon/m001.json: de video komt op `moontest-<id>`.
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["episodes/m*.json", "scripts/moon*.py", ".github/workflows/moon.yml"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Pad naar het episode-bestand"
+        default: "episodes/m001.json"
+
+permissions:
+  contents: write
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.ep.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Welke afleveringen?
+        id: ep
+        env:
+          EPISODE: ${{ inputs.episode }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$EPISODE" ]; then files="$EPISODE"
+          elif [ "$GITHUB_REF_NAME" != main ]; then files=$(ls series/moon/m*.json episodes/m*.json 2>/dev/null | tail -1)
+          else
+            git cat-file -e "$BEFORE" 2>/dev/null || BEFORE=HEAD~1
+            files=$(git diff --name-only --diff-filter=AR "$BEFORE" HEAD -- 'episodes/m*.json')
+          fi
+          list=""
+          for f in $files; do python scripts/validate.py "$f"; list="$list{\"file\":\"$f\",\"id\":\"$(basename "$f" .json)\"},"; done
+          echo "list=[${list%,}]" >> "$GITHUB_OUTPUT"; echo "Manen: [${list%,}]"
+      - name: Landen verdelen over de maan
+        if: steps.ep.outputs.list != '[]'
+        run: pip install numpy pillow resvg-py && python scripts/moon_tiles.py
+      - uses: actions/upload-artifact@v4
+        if: steps.ep.outputs.list != '[]'
+        with:
+          name: maantegels
+          path: public/plate/moon
+
+  frames:
+    needs: pick
+    if: needs.pick.outputs.list != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          name: maantegels
+          path: public/plate/moon
+      - run: pip install bpy==4.2.0
+      - run: |
+          set -o pipefail
+          python scripts/moon_scene.py -- part ${{ matrix.part }} ${{ strategy.job-total }} | grep -v "^Fra:\|^ Time\|^$"
+        env:
+          MOON_PCT: "100"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maan-${{ matrix.part }}
+          path: |
+            public/plate/moon/*.jpg
+            public/plate/moon/info.json
+
+  finish:
+    needs: [pick, frames]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        ep: ${{ fromJSON(needs.pick.outputs.list) }}
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ github.ref_name == 'main' && secrets.TELEGRAM_BOT_TOKEN || '' }}
+      FILE: ${{ matrix.ep.file }}
+      ID: ${{ matrix.ep.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: maan-*
+          path: public/plate/moon
+          merge-multiple: true
+      - run: |
+          pip install requests pillow numpy fonttools brotli resvg-py
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+          mkdir -p node_modules/@fontsource && cd /tmp && npm pack @fontsource/inter@5 && tar xzf fontsource-inter-*.tgz && mv package "$GITHUB_WORKSPACE/node_modules/@fontsource/inter"
+      - name: Montage
+        env:
+          NO_SEND: ${{ github.ref_name != 'main' && '1' || '' }}
+        run: |
+          git config user.name "videobot"; git config user.email "videobot@users.noreply.github.com"
+          bash scripts/render_one.sh "$FILE"
+      - name: Test bewaren op branch moontest-<id>
+        if: github.ref_name != 'main'
+        run: |
+          mkdir /tmp/t && cp "out/$ID.mp4" /tmp/t/ && cd /tmp/t && git init -q -b "moontest-$ID" && git add .
+          git -c user.name=videobot -c user.email=videobot@users.noreply.github.com commit -qm "Test maan"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "moontest-$ID"
+
+  alarm:
+    needs: [pick, frames, finish]
+    if: failure() && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install requests
+          python scripts/telegram.py send "Maan mislukt. Bekijk: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
