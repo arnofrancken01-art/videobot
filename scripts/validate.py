@@ -93,6 +93,27 @@ if ep.get("format") == "fit":  # reeks "How many countries fit in ...?" (docs/BR
     print(f"OK (reeks): {len(got['items'])} landen in {got['label']} ({got['total'] / got['size']:.1%} vol), {'zonder stem' if ep['voiceless'] else 'met Fenrir'}")
     sys.exit(0)
 
+if ep.get("format") == "globe":  # wereldbol met torens (docs/BRAIN.md, "De wereldbol")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import globe
+    for key in ("id", "title", "headline", "description", "source", "hashtags", "tags", "hook_type", "slot", "music", "question", "voiceless", "globe"):
+        if key not in ep:
+            errors.append(f"veld '{key}' ontbreekt")
+    if ep.get("id") != path.stem or not re.fullmatch(r"g\d{3}", path.stem):
+        errors.append("id is gelijk aan de bestandsnaam: gNNN")
+    if len(ep.get("title", "")) > 70:
+        errors.append("title: max. 70 tekens")
+    if "YOUR" not in ep.get("title", ""):
+        errors.append("title bevat YOUR: de kijker moet zijn eigen land zoeken")
+    if not (Path(__file__).resolve().parent.parent / f"public/music/{ep.get('music')}.mp3").exists():
+        errors.append("music: onbekend nummer (zie src/music.json)")
+    errors += globe.check(ep)
+    if errors:
+        sys.exit("FOUT:\n- " + "\n- ".join(errors))
+    x = globe.expand(ep)
+    print(f"OK (wereldbol): {len(x['landen'])} landen, {x['frames'] / 30:.1f} s, slot: {' '.join(x['end'])}")
+    sys.exit(0)
+
 if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRAIN.md, "3D-hero")
     import csv
     root = Path(__file__).resolve().parent.parent
