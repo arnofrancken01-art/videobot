@@ -1,0 +1,130 @@
+name: Wereldbol renderen (Blender)
+
+# Format globe: zoekt de wereldbolafleveringen in deze push, maakt de beelden op 12 servers en stuurt de video naar Telegram.
+# Staat <id>.mp4 al op de branch globe-klaar, dan wordt die gebruikt en slaan we het renderen over.
+# Op een claude/**-branch is het een test van het laatste g-bestand: de video komt op `globetest-<id>`.
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["episodes/g*.json", "scripts/globe*.py", ".github/workflows/globe.yml"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Pad naar het episode-bestand"
+        default: "episodes/g001.json"
+
+permissions:
+  contents: write
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.ep.outputs.list }}
+      render: ${{ steps.ep.outputs.render }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - name: Welke afleveringen?
+        id: ep
+        env:
+          EPISODE: ${{ inputs.episode }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$EPISODE" ]; then files="$EPISODE"
+          elif [ "$GITHUB_REF_NAME" != main ]; then files=$(ls series/globe/g*.json episodes/g*.json 2>/dev/null | sort -t/ -k2 | awk -F/ '{print $NF" "$0}' | sort | tail -1 | cut -d' ' -f2)
+          else
+            git cat-file -e "$BEFORE" 2>/dev/null || BEFORE=HEAD~1
+            files=$(git diff --name-only --diff-filter=AR "$BEFORE" HEAD -- 'episodes/g*.json')
+          fi
+          git fetch -q --depth 1 origin globe-klaar 2>/dev/null && ready=$(git ls-tree --name-only FETCH_HEAD) || ready=""
+          list=""; render=""
+          for f in $files; do
+            id=$(basename "$f" .json); python3 scripts/validate.py "$f"
+            list="$list{\"file\":\"$f\",\"id\":\"$id\"},"
+            grep -qx "$id.mp4" <<< "$ready" || render="$render{\"file\":\"$f\",\"id\":\"$id\"},"
+          done
+          echo "list=[${list%,}]" >> "$GITHUB_OUTPUT"; echo "render=[${render%,}]" >> "$GITHUB_OUTPUT"
+          echo "Wereldbollen: [${list%,}], te renderen: [${render%,}]"
+
+  frames:
+    needs: pick
+    if: needs.pick.outputs.render != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        ep: ${{ fromJSON(needs.pick.outputs.render) }}
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install bpy==4.2.0 resvg-py numpy
+      - run: |
+          set -o pipefail
+          python scripts/globe_scene.py "${{ matrix.ep.file }}" ${{ matrix.part }} 12 | grep -v "^Fra:\|^Saved\|^ Time\|^$"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: globe-${{ matrix.ep.id }}-${{ matrix.part }}
+          path: public/plate
+
+  finish:
+    needs: [pick, frames]
+    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.pick.outputs.list != '[]' && (needs.frames.result == 'success' || needs.frames.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        ep: ${{ fromJSON(needs.pick.outputs.list) }}
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ github.ref_name == 'main' && secrets.TELEGRAM_BOT_TOKEN || '' }}
+      FILE: ${{ matrix.ep.file }}
+      ID: ${{ matrix.ep.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: globe-${{ matrix.ep.id }}-*
+          path: public/plate
+          merge-multiple: true
+      - name: Kant-en-klare video ophalen
+        run: |
+          if git fetch -q --depth 1 origin globe-klaar 2>/dev/null && git cat-file -e "FETCH_HEAD:$ID.mp4" 2>/dev/null; then
+            mkdir -p klaar && git show "FETCH_HEAD:$ID.mp4" > "klaar/$ID.mp4"
+          fi
+      - run: |
+          pip install requests pillow numpy fonttools brotli
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+          mkdir -p node_modules/@fontsource && cd /tmp && npm pack @fontsource/inter@5 && tar xzf fontsource-inter-*.tgz && mv package "$GITHUB_WORKSPACE/node_modules/@fontsource/inter"
+      - name: Montage
+        env:
+          NO_SEND: ${{ github.ref_name != 'main' && '1' || '' }}
+        run: |
+          git config user.name "videobot"; git config user.email "videobot@users.noreply.github.com"
+          bash scripts/render_one.sh "$FILE"
+      - name: Test bewaren op branch globetest-<id>
+        if: github.ref_name != 'main'
+        run: |
+          mkdir /tmp/t && cp "out/$ID.mp4" /tmp/t/ && cd /tmp/t && git init -q -b "globetest-$ID" && git add .
+          git -c user.name=videobot -c user.email=videobot@users.noreply.github.com commit -qm "Test wereldbol"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "globetest-$ID"
+
+  alarm:
+    needs: [pick, frames, finish]
+    if: failure() && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install requests
+          python scripts/telegram.py send "Wereldbol mislukt. Bekijk: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
