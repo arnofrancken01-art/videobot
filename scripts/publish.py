@@ -164,6 +164,8 @@ def series_of(ep):
         return "Country battles: the long versions", "Full country comparisons with real World Bank data."
     if "india" in title:
         return "India vs the World 🇮🇳", "India against every big country, with real data. Who wins?"
+    if ep.get("format") == "globe":
+        return "Your country in 3D 🌍", "Find your country on the globe. Real data, every tower to scale."
     if ep.get("format") in ("quiz", "choice", "truefalse", "clues"):
         return "Guess the country 🌍", "Can you beat the quiz? Real data, surprising answers."
     if " vs " in title or ep.get("format") in ("battle", "race"):

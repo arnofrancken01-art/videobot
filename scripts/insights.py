@@ -43,7 +43,7 @@ for v in s["videos"]:
     if not e or v["privacy"] != "public":
         continue
     pub = datetime.fromisoformat(v["published"].replace("Z", "+00:00"))
-    words = sum(len(x.get("text", "").split()) for x in e["segments"])
+    words = sum(len(x.get("text", "").split()) for x in e.get("segments", []))
     # YouTube Analytics loopt ca. 3 dagen achter: jongere video's tellen nog niet mee voor 'blijft'.
     # Deel door de views van Analytics zelf (zelfde periode); de gewone teller loopt dagen voor.
     base = v.get("an_views") or v["views"]
