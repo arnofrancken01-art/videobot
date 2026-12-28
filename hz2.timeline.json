@@ -1,0 +1,317 @@
+{
+ "id": "hz2",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "11:30",
+ "related": "lv001",
+ "title": "8 big countries vs India \ud83c\uddee\ud83c\uddf3: who is bigger?",
+ "headline": "8 countries vs *India*",
+ "topic": "Land area in 3D",
+ "description": "Eight big countries, stacked on top of each other: Britain, Italy, Poland, Vietnam, Germany, Japan, Spain and France. Can their land beat India? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "india size",
+  "how big is india",
+  "india vs europe",
+  "country size comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "india",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "in"
+  ]
+ },
+ "indicator": "AG.LND.TOTL.K2",
+ "year": 2024,
+ "hero": {
+  "flag": "in",
+  "label": "India",
+  "value": 2.9732
+ },
+ "remake_of": "ep082",
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Are eight countries bigger than India?",
+   "props": {},
+   "start": 0.05,
+   "end": 1.932,
+   "words": [
+    {
+     "word": "Are",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "eight",
+     "start": 0.14,
+     "end": 0.4
+    },
+    {
+     "word": "countries",
+     "start": 0.4,
+     "end": 0.82
+    },
+    {
+     "word": "bigger",
+     "start": 0.82,
+     "end": 1.16
+    },
+    {
+     "word": "than",
+     "start": 1.16,
+     "end": 1.4
+    },
+    {
+     "word": "India?",
+     "start": 1.4,
+     "end": 1.66
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Britain. Italy. Poland. Vietnam.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "gb",
+      "label": "Britain",
+      "value": 0.2419,
+      "at": "Britain"
+     },
+     {
+      "flag": "it",
+      "label": "Italy",
+      "value": 0.2957,
+      "at": "Italy"
+     },
+     {
+      "flag": "pl",
+      "label": "Poland",
+      "value": 0.3061,
+      "at": "Poland"
+     },
+     {
+      "flag": "vn",
+      "label": "Vietnam",
+      "value": 0.3134,
+      "at": "Vietnam"
+     }
+    ]
+   },
+   "start": 1.972,
+   "end": 4.376,
+   "words": [
+    {
+     "word": "Britain.",
+     "start": 1.98,
+     "end": 2.14
+    },
+    {
+     "word": "Italy.",
+     "start": 2.52,
+     "end": 2.82
+    },
+    {
+     "word": "Poland.",
+     "start": 3.18,
+     "end": 3.38
+    },
+    {
+     "word": "Vietnam.",
+     "start": 3.8,
+     "end": 3.96
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Germany. Japan. Spain.",
+   "props": {
+    "tone": "Even faster, getting nervous and excited.",
+    "drops": [
+     {
+      "flag": "de",
+      "label": "Germany",
+      "value": 0.3494,
+      "at": "Germany"
+     },
+     {
+      "flag": "jp",
+      "label": "Japan",
+      "value": 0.3645,
+      "at": "Japan"
+     },
+     {
+      "flag": "es",
+      "label": "Spain",
+      "value": 0.4997,
+      "at": "Spain"
+     }
+    ]
+   },
+   "start": 4.416,
+   "end": 6.178,
+   "words": [
+    {
+     "word": "Germany.",
+     "start": 4.4,
+     "end": 4.56
+    },
+    {
+     "word": "Japan.",
+     "start": 5.02,
+     "end": 5.12
+    },
+    {
+     "word": "Spain.",
+     "start": 5.58,
+     "end": 5.88
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of France!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "fr",
+      "label": "France",
+      "value": 0.539,
+      "at": "France"
+     }
+    ]
+   },
+   "start": 6.218,
+   "end": 8.104,
+   "words": [
+    {
+     "word": "And",
+     "start": 6.26,
+     "end": 6.34
+    },
+    {
+     "word": "now,",
+     "start": 6.34,
+     "end": 6.58
+    },
+    {
+     "word": "all",
+     "start": 6.96,
+     "end": 7.08
+    },
+    {
+     "word": "of",
+     "start": 7.08,
+     "end": 7.22
+    },
+    {
+     "word": "France!",
+     "start": 7.22,
+     "end": 7.54
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Ireland.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   },
+   "start": 8.144,
+   "end": 11.07,
+   "words": [
+    {
+     "word": "So",
+     "start": 8.36,
+     "end": 8.36
+    },
+    {
+     "word": "close!",
+     "start": 8.36,
+     "end": 8.7
+    },
+    {
+     "word": "Short",
+     "start": 9.24,
+     "end": 9.32
+    },
+    {
+     "word": "by",
+     "start": 9.32,
+     "end": 9.58
+    },
+    {
+     "word": "less",
+     "start": 9.58,
+     "end": 9.84
+    },
+    {
+     "word": "than",
+     "start": 9.84,
+     "end": 10.06
+    },
+    {
+     "word": "one",
+     "start": 10.06,
+     "end": 10.28
+    },
+    {
+     "word": "Ireland.",
+     "start": 10.28,
+     "end": 10.68
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {},
+   "start": 11.11,
+   "end": 12.465,
+   "words": [
+    {
+     "word": "So",
+     "start": 11.16,
+     "end": 11.36
+    },
+    {
+     "word": "who",
+     "start": 11.72,
+     "end": 11.86
+    },
+    {
+     "word": "could",
+     "start": 11.86,
+     "end": 12.02
+    },
+    {
+     "word": "beat",
+     "start": 12.02,
+     "end": 12.2
+    },
+    {
+     "word": "it?",
+     "start": 12.2,
+     "end": 12.36
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 394,
+ "fps": 30,
+ "aligned": true
+}
