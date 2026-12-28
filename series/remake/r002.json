@@ -1,0 +1,123 @@
+{
+ "id": "r002",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "11:30",
+ "related": "lv001",
+ "title": "6 countries vs Pakistan 🇵🇰: who is bigger?",
+ "headline": "6 countries vs *Pakistan*",
+ "topic": "Land area in 3D",
+ "description": "Six countries, stacked on top of each other: Kuwait, Sri Lanka, the UAE, Bangladesh, Nepal and Oman. Can their land beat Pakistan? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "pakistan size",
+  "how big is pakistan",
+  "pakistan vs bangladesh",
+  "country size comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "pakistan",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "pk"
+  ]
+ },
+ "indicator": "AG.LND.TOTL.K2",
+ "year": 2024,
+ "hero": {
+  "flag": "pk",
+  "label": "Pakistan",
+  "value": 0.7709
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Are six countries bigger than Pakistan?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Kuwait. Sri Lanka. The Emirates.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "kw",
+      "label": "Kuwait",
+      "value": 0.0178,
+      "at": "Kuwait"
+     },
+     {
+      "flag": "lk",
+      "label": "Sri Lanka",
+      "value": 0.0619,
+      "at": "Sri"
+     },
+     {
+      "flag": "ae",
+      "label": "UAE",
+      "value": 0.071,
+      "at": "Emirates"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "Bangladesh. Nepal.",
+   "props": {
+    "tone": "Even faster, getting nervous and excited.",
+    "drops": [
+     {
+      "flag": "bd",
+      "label": "Bangladesh",
+      "value": 0.1302,
+      "at": "Bangladesh"
+     },
+     {
+      "flag": "np",
+      "label": "Nepal",
+      "value": 0.1434,
+      "at": "Nepal"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Oman!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "om",
+      "label": "Oman",
+      "value": 0.3095,
+      "at": "Oman"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Switzerland.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {}
+  }
+ ],
+ "remake_of": "ep069"
+}

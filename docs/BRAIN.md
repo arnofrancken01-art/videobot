@@ -24,7 +24,7 @@ India, de Filipijnen, Nigeria, Brazilië, Pakistan, Indonesië en Mexico. Die la
    volgende dan aan minder mensen.
 4. Haal de cijfers **alleen** uit de bestanden in `data/` (lees ze met Python). Verzin nooit een getal. Kies het meest
    recente jaar met data voor alle landen in de vergelijking en noem dat jaar.
-5. Schrijf de twee 3D-afleveringen `episodes/hNNN.json` (volgende nummers, drie cijfers; zie "Twee 3D-video's per dag") en zet de wereldbol klaar (zie "De wereldbol").
+5. Schrijf de twee 3D-afleveringen `episodes/hNNN.json` (volgende nummers, drie cijfers; zie "Twee 3D-video's per dag") en zet de derde video klaar (zie "De derde video: slot 11:30").
 6. Controleer elk bestand: `python3 scripts/validate.py episodes/hNNN.json`. Los elke FOUT op.
 7. Commit en push naar `main`. GitHub Actions maakt dan de video en stuurt hem naar Telegram ter goedkeuring.
 8. Eindig met: het gekozen onderwerp, de drie scores, en welk trend-patroon je gebruikte.
@@ -52,14 +52,42 @@ niet alleen op oppervlakte, ook op **inwoners** en **economie**.
 - Is `series/fit/` leeg: geen nieuwe afleveringen maken voor er beslist is; meld dat in je slotzin.
 - Elke aflevering heeft een eigen verrassing nodig. Alleen de vlag wisselen lijkt op sjabloonwerk en dat betaalt YouTube niet uit.
 
+## De derde video: slot 11:30 (keuze van Arno, 28 december 2026)
+
+De derde video is nooit een los nieuw idee. Hij is altijd een van deze twee:
+
+- **A. Een betere versie van een eigen hit.** Een oude video van ons die ver boven de rest zat, opnieuw gemaakt in de vorm die nu het best werkt (nu: `stack3d`).
+  Zelfde onderwerp en hoek, maar met onzekere afloop, laatste klap en verschil dat je je kunt voorstellen. Klaargezet in `series/remake/`.
+- **B. Een sterke video uit de niche, stap voor stap nagemaakt.** Hoek, eerste beeld, wendingen, tempo en einde nemen we over; beeld, tekst, cijfers, muziek en
+  minstens één twist zijn van ons. Alleen met een ontleed recept uit `docs/NICHE.md`. De wereldbol (`globe`) is recept 1.
+
+| dag | bestand | soort |
+|---|---|---|
+| 29, 30 en 31 december | `series/globe/` g001, g002, g003 | B |
+| 1 januari | `series/remake/r001.json` (Indonesië, oppervlakte) | A |
+| 2 en 3 januari | g004, g005 | B |
+| 4 januari | r002 (Pakistan, oppervlakte) | A |
+| 5 januari | g006 | B |
+| 6 januari | r003 (India, oppervlakte) | A |
+
+- **Zo zet je een remake klaar**: `git mv series/remake/rNNN.json episodes/hNNN.json` met het volgende h-nummer, pas alleen `id` aan en draai validate.py. Schrijf hem
+  **voor** de vergelijking van 14:30 (lager nummer), en kies de afloop van 14:30 zo dat er nooit drie dezelfde na elkaar komen.
+- Remake en 14:30 hebben op dezelfde dag nooit dezelfde toren, en ook hier geldt: niet twee keer dezelfde toren binnen vier dagen. Botst het, neem dan een wereldbol en
+  schuif de remake een dag op.
+- **Op zondag geen remake**: dan maakt GitHub al een `stack3d` en een `story3d`, en een derde komt te laat.
+- **Vanaf 7 januari** wissel je A en B af. Is `series/remake/` leeg, schrijf dan zelf een remake: neem uit `state/stats.json` de best bekeken video van minstens 14 dagen
+  oud die nog geen remake kreeg (veld `remake_of`) en waarvan het idee in `stack3d` past. Is er geen klaar recept voor B, maak dan A.
+- Een recept dat een nieuw beeld vraagt, komt pas in de dagelijkse run als Arno één voorbeeld goedkeurde.
+- **Beslis per soort na 5 video's** van minstens 48 uur oud: mediaan boven 2.100 views gaat door.
+
 ## De wereldbol: format `globe` (derde video per dag, slot 11:30, gevraagd door Arno op 28 december 2026)
 
 Een wereldbol draait van land naar land en elk land komt als gouden toren omhoog, op schaal. De kijker zoekt zijn eigen land. Geen stem.
 
-- **Elke dag één**, naast de twee andere. Staat er een bestand in `series/globe/`: verplaats het laagste nummer ongewijzigd met
+- **Op de dagen in "De derde video"** (dat schema gaat voor), naast de twee andere. Staat er een bestand in `series/globe/`: verplaats het laagste nummer ongewijzigd met
   `git mv series/globe/gNNN.json episodes/` en draai `python3 scripts/validate.py episodes/gNNN.json`. g001 tot g005 zijn al als video gemaakt
   (branch `globe-klaar`); GitHub stuurt die gewoon door.
-- **Is de map leeg, schrijf dan zelf de volgende** `episodes/gNNN.json`, met het vorige bestand als voorbeeld:
+- **Is de map leeg en is het een B-dag, schrijf dan zelf de volgende** `episodes/gNNN.json`, met het vorige bestand als voorbeeld:
   1. Kies een cijfer dat iedereen op zijn eigen leven kan plakken (loon, prijzen, lening, zorg, stroom) en dat nog niet in een `g`-bestand zat.
      Bekijk de waarden met `python3 scripts/globe.py list <indicator>` (`--per` = per inwoner).
   2. Nummer 1 moet verrassen en echt nummer 1 van de wereld zijn. Lijkt een waarde onmogelijk (een fout in de data), kies dan iets anders.
