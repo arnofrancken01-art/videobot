@@ -1,0 +1,279 @@
+{
+ "id": "h012",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "5 European countries vs Pakistan \ud83c\uddf5\ud83c\uddf0: who has more people?",
+ "headline": "5 countries vs *Pakistan*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of five European countries on top of each other: Belgium, the Netherlands, France, Britain and Germany. Is Pakistan still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "pakistan population",
+  "pakistan vs europe",
+  "pakistan vs germany",
+  "pakistan vs uk",
+  "population comparison",
+  "country comparison",
+  "3d comparison",
+  "how many people live in pakistan"
+ ],
+ "hashtags": [
+  "pakistan",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "clash-defiant",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "pk"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "pk",
+  "label": "Pakistan",
+  "value": 255.2
+ },
+ "localizations": {
+  "ur": {
+   "title": "\u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \ud83c\uddf5\ud83c\uddf0 \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 5 \u06cc\u0648\u0631\u067e\u06cc \u0645\u0645\u0627\u0644\u06a9: \u06a9\u0633 \u06a9\u06cc \u0622\u0628\u0627\u062f\u06cc \u0632\u06cc\u0627\u062f\u06c1 \u06c1\u06d2\u061f",
+   "description": "\u067e\u0627\u0646\u0686 \u06cc\u0648\u0631\u067e\u06cc \u0645\u0645\u0627\u0644\u06a9 \u06a9\u06cc \u0622\u0628\u0627\u062f\u06cc \u0627\u06cc\u06a9 \u06a9\u06d2 \u0627\u0648\u067e\u0631 \u0627\u06cc\u06a9\u06d4 \u06a9\u06cc\u0627 \u067e\u0627\u06a9\u0633\u062a\u0627\u0646 \u067e\u06be\u0631 \u0628\u06be\u06cc \u0633\u0628 \u0633\u06d2 \u0627\u0648\u0646\u0686\u0627 \u06c1\u06d2\u061f \u0648\u0631\u0644\u0688 \u0628\u06cc\u0646\u06a9 \u06a9\u06d2 \u0627\u0635\u0644 \u0627\u0639\u062f\u0627\u062f \u0648 \u0634\u0645\u0627\u0631 2025\u06d4 \u0627\u06af\u0644\u0627 \u0645\u0644\u06a9 \u06a9\u0648\u0646 \u0633\u0627\u061f"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can five European countries outnumber Pakistan?",
+   "props": {},
+   "start": 0.05,
+   "end": 2.93,
+   "words": [
+    {
+     "word": "Can",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "five",
+     "start": 0.16,
+     "end": 0.46
+    },
+    {
+     "word": "European",
+     "start": 0.46,
+     "end": 0.96
+    },
+    {
+     "word": "countries",
+     "start": 0.96,
+     "end": 1.48
+    },
+    {
+     "word": "outnumber",
+     "start": 1.48,
+     "end": 2.04
+    },
+    {
+     "word": "Pakistan?",
+     "start": 2.04,
+     "end": 2.54
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Belgium. Netherlands. France. Britain.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "be",
+      "label": "Belgium",
+      "value": 11.9,
+      "at": "Belgium"
+     },
+     {
+      "flag": "nl",
+      "label": "Netherlands",
+      "value": 18.1,
+      "at": "Netherlands"
+     },
+     {
+      "flag": "fr",
+      "label": "France",
+      "value": 69.0,
+      "at": "France"
+     },
+     {
+      "flag": "gb",
+      "label": "Britain",
+      "value": 69.5,
+      "at": "Britain"
+     }
+    ]
+   },
+   "start": 2.97,
+   "end": 5.33,
+   "words": [
+    {
+     "word": "Belgium.",
+     "start": 3.02,
+     "end": 3.1
+    },
+    {
+     "word": "Netherlands.",
+     "start": 3.8,
+     "end": 3.8
+    },
+    {
+     "word": "France.",
+     "start": 4.22,
+     "end": 4.42
+    },
+    {
+     "word": "Britain.",
+     "start": 4.82,
+     "end": 5.08
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Germany!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "de",
+      "label": "Germany",
+      "value": 83.5,
+      "at": "Germany"
+     }
+    ]
+   },
+   "start": 5.37,
+   "end": 7.448,
+   "words": [
+    {
+     "word": "And",
+     "start": 5.4,
+     "end": 5.52
+    },
+    {
+     "word": "now,",
+     "start": 5.52,
+     "end": 5.8
+    },
+    {
+     "word": "all",
+     "start": 6.04,
+     "end": 6.4
+    },
+    {
+     "word": "of",
+     "start": 6.4,
+     "end": 6.58
+    },
+    {
+     "word": "Germany!",
+     "start": 6.58,
+     "end": 7.02
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Uruguay.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   },
+   "start": 7.488,
+   "end": 10.788,
+   "words": [
+    {
+     "word": "So",
+     "start": 7.8,
+     "end": 7.8
+    },
+    {
+     "word": "close!",
+     "start": 7.8,
+     "end": 8.42
+    },
+    {
+     "word": "Short",
+     "start": 8.78,
+     "end": 9.08
+    },
+    {
+     "word": "by",
+     "start": 9.08,
+     "end": 9.34
+    },
+    {
+     "word": "less",
+     "start": 9.34,
+     "end": 9.48
+    },
+    {
+     "word": "than",
+     "start": 9.48,
+     "end": 9.64
+    },
+    {
+     "word": "one",
+     "start": 9.64,
+     "end": 10.0
+    },
+    {
+     "word": "Uruguay.",
+     "start": 10.0,
+     "end": 10.28
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who would you add?",
+   "props": {},
+   "start": 10.828,
+   "end": 11.728,
+   "words": [
+    {
+     "word": "So",
+     "start": 10.9,
+     "end": 10.98
+    },
+    {
+     "word": "who",
+     "start": 10.98,
+     "end": 11.18
+    },
+    {
+     "word": "would",
+     "start": 11.18,
+     "end": 11.3
+    },
+    {
+     "word": "you",
+     "start": 11.3,
+     "end": 11.4
+    },
+    {
+     "word": "add?",
+     "start": 11.4,
+     "end": 11.58
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 372,
+ "fps": 30,
+ "aligned": true,
+ "narrator": "fenrir"
+}
