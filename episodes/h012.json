@@ -1,0 +1,32 @@
+{
+ "id": "h012",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "5 European countries vs Pakistan 🇵🇰: who has more people?",
+ "headline": "5 countries vs *Pakistan*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of five European countries on top of each other: Belgium, the Netherlands, France, Britain and Germany. Is Pakistan still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": ["pakistan population", "pakistan vs europe", "pakistan vs germany", "pakistan vs uk", "population comparison", "country comparison", "3d comparison", "how many people live in pakistan"],
+ "hashtags": ["pakistan", "population", "countrycomparison"],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "clash-defiant",
+ "gap": 0.04,
+ "cover": {"flags": ["pk"]},
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {"flag": "pk", "label": "Pakistan", "value": 255.2},
+ "localizations": {"ur": {"title": "پاکستان 🇵🇰 بمقابلہ 5 یورپی ممالک: کس کی آبادی زیادہ ہے؟", "description": "پانچ یورپی ممالک کی آبادی ایک کے اوپر ایک۔ کیا پاکستان پھر بھی سب سے اونچا ہے؟ ورلڈ بینک کے اصل اعداد و شمار 2025۔ اگلا ملک کون سا؟"}},
+ "segments": [
+  {"scene": "stack3d", "text": "Can five European countries outnumber Pakistan?", "props": {}},
+  {"scene": "stack3d", "text": "Belgium. Netherlands. France. Britain.", "props": {"tone": "Counting up fast, each name bigger than the last.", "drops": [
+   {"flag": "be", "label": "Belgium", "value": 11.9, "at": "Belgium"},
+   {"flag": "nl", "label": "Netherlands", "value": 18.1, "at": "Netherlands"},
+   {"flag": "fr", "label": "France", "value": 69.0, "at": "France"},
+   {"flag": "gb", "label": "Britain", "value": 69.5, "at": "Britain"}]}},
+  {"scene": "stack3d", "text": "And now, all of Germany!", "props": {"tone": "Huge build-up, almost shouting.", "drops": [{"flag": "de", "label": "Germany", "value": 83.5, "at": "Germany"}]}},
+  {"scene": "stack3d", "text": "So close! Short by less than one Uruguay.", "props": {"reveal": true, "tone": "Disbelief, laughing."}},
+  {"scene": "stack3d", "text": "So who would you add?", "props": {}}
+ ]
+}
