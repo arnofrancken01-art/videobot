@@ -18,6 +18,8 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # een run die lang wachtte moet de nieuwste code en afleveringen hebben
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -53,7 +55,9 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run poll.yml --ref main
+        run: |
+          gh workflow run poll.yml --ref main
+          gh workflow run dag.yml --ref main || true  # reserve als GitHub de ochtendklok oversloeg; is de dag al klaar, dan doet dit niets
       - name: Foutmelding naar Telegram
         if: failure()
         run: |

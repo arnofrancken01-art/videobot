@@ -1,10 +1,12 @@
 name: Reactieronde YouTube
 
 on:
+  schedule:  # slotvraag onder nieuwe video's, zonder Claude: kort na 11:30, 14:30 en 17:30 (Belgische winter- en zomertijd)
+    - cron: "50 9,10,12,13,15,16 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "fetch (reacties ophalen) of apply (antwoorden plaatsen)"
+        description: "fetch (reacties ophalen), vraag (slotvraag plaatsen) of apply (antwoorden plaatsen)"
         default: fetch
   push:
     branches: [main]
@@ -29,7 +31,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Reactieronde
-        run: python scripts/comments.py ${{ github.event_name == 'push' && 'apply' || inputs.mode }}
+        run: python scripts/comments.py ${{ github.event_name == 'push' && 'apply' || github.event_name == 'schedule' && 'vraag' || inputs.mode }}
       - name: Bewaren
         if: always()
         run: |

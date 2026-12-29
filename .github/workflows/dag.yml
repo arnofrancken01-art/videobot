@@ -1,0 +1,51 @@
+name: Dag klaarzetten (zonder Claude)
+
+# Zet elke ochtend de drie video's van vandaag klaar uit de voorraad en start hun render (scripts/dag.py).
+# Meerdere starttijden, want GitHub slaat er soms een over: een tweede ronde op dezelfde dag doet niets meer.
+on:
+  schedule:
+    - cron: "53 2 * * *"
+    - cron: "23 3 * * *"
+    - cron: "53 3 * * *"
+    - cron: "37 4 * * *"
+  workflow_dispatch:
+    inputs:
+      datum:
+        description: "Dag (jjjj-mm-dd), leeg = vandaag"
+        default: ""
+      controle:
+        description: "Alleen naspelen: aantal dagen (0 = echt klaarzetten)"
+        default: "0"
+
+concurrency: dag
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  dag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      DATUM: ${{ inputs.datum }}
+      CONTROLE: ${{ inputs.controle || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Klaarzetten
+        run: |
+          git config user.name "videobot"
+          git config user.email "videobot@users.noreply.github.com"
+          python scripts/dag.py --datum "$DATUM" --controle "$CONTROLE"
+      - name: Foutmelding naar Telegram
+        if: failure() && env.CONTROLE == '0'
+        run: |
+          python scripts/telegram.py send "Video's van vandaag klaarzetten mislukt. Bekijk: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
