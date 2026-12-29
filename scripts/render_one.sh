@@ -43,7 +43,7 @@ if [[ "$file" == long/* ]]; then
   # Telegram neemt van een bot maximaal 50 MB aan: stuur een kleinere kopie ter controle.
   npx remotion ffmpeg -loglevel error -y -i "/tmp/$name.mp4" -vf scale=-2:540 -c:v libx264 -crf 31 -preset veryfast -c:a aac -b:a 64k out/preview.mp4 && send=out/preview.mp4
 fi
-plan=""; [ -n "$slot" ] && plan=$'\n'"<b>Gaat na jouw tik openbaar om $slot</b> (Belgische tijd)"
+plan=""; [[ -n "$slot" && "$file" != long/* ]] && plan=$'\n'"<b>Gaat na jouw tik openbaar om $slot</b> (Belgische tijd), op alle gekoppelde platformen"
 voice=$(python -c "import json,sys;print({'fenrir':'Fenrir','aiden':'Aiden','kokoro':'Kokoro (reserve)'}.get(json.load(open(sys.argv[1])).get('narrator'),''))" "/tmp/$name.timeline.json")
 [ -z "$voice" ] || plan="$plan"$'\n'"Stem: $voice"
 python scripts/telegram.py video "$send" "<b>$kind:</b> $title$plan" "$name"

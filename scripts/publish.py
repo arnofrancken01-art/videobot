@@ -1,4 +1,4 @@
-"""Post goedgekeurde video's naar Instagram en YouTube.
+"""Post goedgekeurde video's naar YouTube; Instagram, TikTok en Facebook doet scripts/overal.py.
 Leest state/queue.json (status "approved"), post naar elk platform waarvoor een
 token bestaat, en bewaart de resultaten. Platformen zonder token worden overgeslagen.
 Gebruik: python scripts/publish.py
@@ -10,11 +10,10 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-import telegram  # noqa: E402
+import overal, telegram  # noqa: E402
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "arnofrancken01-art/videobot")
 Q_PATH = ROOT / "state/queue.json"
-IG_API = "https://graph.instagram.com/v23.0"
 
 
 DEFAULT_TAGS = ["money", "economy", "finance", "data", "countries", "top 5", "world", "dataviz", "facts"]
@@ -98,26 +97,13 @@ def video_url(name):
     return f"https://raw.githubusercontent.com/{REPO}/renders/renders/{name}.mp4"
 
 
-def instagram(name, ep):
-    token = os.environ["INSTAGRAM_ACCESS_TOKEN"].strip()
-    r = requests.post(f"{IG_API}/me/media", data={
-        "media_type": "REELS", "video_url": video_url(name), "caption": caption(ep),
-        "share_to_feed": "true", "access_token": token}, timeout=60).json()
-    if "id" not in r:
-        raise RuntimeError(f"Instagram: {r.get('error', r)}")
-    cid = r["id"]
-    for _ in range(60):  # Instagram verwerkt de video, max ca. 10 minuten
-        st = requests.get(f"{IG_API}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=30).json()
-        if st.get("status_code") == "FINISHED":
-            break
-        if st.get("status_code") == "ERROR":
-            raise RuntimeError(f"Instagram verwerking mislukt: {st.get('status')}")
-        time.sleep(10)
-    pub = requests.post(f"{IG_API}/me/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60).json()
-    if "id" not in pub:
-        raise RuntimeError(f"Instagram publiceren: {pub.get('error', pub)}")
-    link = requests.get(f"{IG_API}/{pub['id']}", params={"fields": "permalink", "access_token": token}, timeout=30).json().get("permalink", "")
-    return {"id": pub["id"], "url": link}
+def bestand(name):
+    """De afgewerkte video van de renders-branch, als bestand."""
+    path = Path(f"/tmp/{name}.mp4")
+    if not path.exists():
+        subprocess.run(["git", "fetch", "-q", "origin", "renders:refs/remotes/origin/renders"], check=True, cwd=ROOT)
+        path.write_bytes(subprocess.run(["git", "show", f"origin/renders:renders/{name}.mp4"], check=True, capture_output=True, cwd=ROOT).stdout)
+    return path
 
 
 def youtube_token():
@@ -194,24 +180,29 @@ def add_to_playlist(token, vid, name, ep):
         raise RuntimeError(r.text[:200])
 
 
+def slot_uur(ep, nu=None):
+    """Het uur in 'slot' van vandaag (Belgische tijd), of None als dat uur er niet is of voorbij is."""
+    nu = nu or dt.datetime.now(ZoneInfo("Europe/Brussels"))
+    if not re.fullmatch(r"\d\d:\d\d", ep.get("slot") or ""):
+        return None
+    uur = nu.replace(hour=int(ep["slot"][:2]), minute=int(ep["slot"][3:]), second=0, microsecond=0)
+    return uur if uur > nu else None
+
+
 def zichtbaar(ep, nu=None):
     """Na de tik van Arno: openbaar op het uur in 'slot' (YouTube doet dat zelf), of meteen als dat uur voorbij is.
     Lange video's blijven privé: daar kiest Arno nog dingen in Studio."""
     if ep.get("long"):
         return {"privacyStatus": "private"}
     nu = nu or dt.datetime.now(ZoneInfo("Europe/Brussels"))
-    if re.fullmatch(r"\d\d:\d\d", ep.get("slot") or ""):
-        uur = nu.replace(hour=int(ep["slot"][:2]), minute=int(ep["slot"][3:]), second=0, microsecond=0)
-        if uur > nu + dt.timedelta(minutes=10):  # YouTube heeft even nodig om de video te verwerken
-            return {"privacyStatus": "private", "publishAt": uur.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    uur = slot_uur(ep, nu)
+    if uur and uur > nu + dt.timedelta(minutes=10):  # YouTube heeft even nodig om de video te verwerken
+        return {"privacyStatus": "private", "publishAt": uur.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     return {"privacyStatus": "public"}
 
 
 def youtube(name, ep, privacy=None):  # privacy="private" alleen voor een test
-    path = Path(f"/tmp/{name}.mp4")
-    if not path.exists():
-        subprocess.run(["git", "fetch", "-q", "origin", "renders:refs/remotes/origin/renders"], check=True, cwd=ROOT)
-        path.write_bytes(subprocess.run(["git", "show", f"origin/renders:renders/{name}.mp4"], check=True, capture_output=True, cwd=ROOT).stdout)
+    path = bestand(name)
     token = youtube_token()
     desc = caption(ep)
     try:
@@ -263,7 +254,6 @@ def youtube(name, ep, privacy=None):  # privacy="private" alleen voor een test
 
 
 PLATFORMS = {
-    "instagram": (instagram, ["INSTAGRAM_ACCESS_TOKEN"]),
     "youtube": (youtube, ["YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"]),
 }
 
@@ -282,6 +272,7 @@ def main():
                 continue  # na 3 mislukte pogingen niet blijven proberen
             try:
                 posts[platform] = {**fn(name, ep), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+                Q_PATH.write_text(json.dumps(queue, indent=1))  # meteen bewaren: een mislukt bericht mag nooit tot een dubbele post leiden
                 if platform == "youtube":
                     vid = posts[platform]["id"]
                     # Short die reclame maakt voor een lange video: de API kan "Gerelateerde video" niet invullen, Arno wel.
@@ -304,6 +295,7 @@ def main():
                 item.setdefault("errors", []).append(f"{platform}: {e}")
                 telegram.send(f"Posten van {name} op {platform} mislukt: {e}")
         Q_PATH.write_text(json.dumps(queue, indent=1))
+    overal.verwerk(queue, lambda n: json.loads(ep_path(n).read_text()), lambda: Q_PATH.write_text(json.dumps(queue, indent=1)))
 
 
 if __name__ == "__main__":

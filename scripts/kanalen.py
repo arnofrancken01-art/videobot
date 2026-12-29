@@ -126,15 +126,21 @@ def _titel(titel, tekst):
     return ((titel or "").strip() or next((x.strip() for x in tekst.splitlines() if x.strip()), "Video")).replace("<", "").replace(">", "")[:100]
 
 
-def _zernio(sleutel, soort, account, tekst, titel, naam, data, due, ai=False):
-    """Eén video via Zernio: uploaden, bevestigen, inplannen. Geeft het nummer van de post terug."""
-    def vraag(pad, body):
-        r = requests.post(ZERNIO + pad, json=body, headers={"Authorization": f"Bearer {sleutel}", "Idempotency-Key": str(uuid.uuid4())}, timeout=90)
+def _zernio(sleutel, soort, account, tekst, titel, naam, data, due, ai=False, vast=None):
+    """Eén video via Zernio: uploaden, bevestigen, inplannen. Geeft het nummer van de post terug.
+    vast: een nummer dat bij deze post hoort. Komt dezelfde opdracht twee keer, dan maakt Zernio er toch maar één post van."""
+    def vraag(pad, body, merk=None):
+        r = requests.post(ZERNIO + pad, json=body, headers={"Authorization": f"Bearer {sleutel}", "Idempotency-Key": merk or str(uuid.uuid4())}, timeout=90)
         if 400 <= r.status_code < 500:
             try:
-                reden = r.json()["error"]["message"]
+                fout = r.json()["error"]
+                reden = fout["message"]
             except (ValueError, KeyError, TypeError):
-                reden = f"code {r.status_code}"
+                fout, reden = {}, f"code {r.status_code}"
+            if fout.get("code") == "duplicate_content" and (fout.get("details") or {}).get("existingPostId"):
+                return {"id": fout["details"]["existingPostId"]}  # stond er al
+            if fout.get("code") in ("idempotency_conflict", "idempotency_key_reused"):
+                raise requests.RequestException(fout["code"])  # een vorige opdracht kwam misschien wel aan
             raise RuntimeError(f"Zernio weigert de post: {reden}")
         r.raise_for_status()
         return r.json() if r.text.strip() else {}
@@ -144,11 +150,20 @@ def _zernio(sleutel, soort, account, tekst, titel, naam, data, due, ai=False):
     body = {"content": tekst, "mediaItems": [{"type": "video", "url": url}], "platforms": [{"platform": soort, "accountId": account}]}
     if soort == "youtube":
         body["platforms"][0]["platformOptions"] = {"title": _titel(titel, tekst), "visibility": "public", "categoryId": YT_CATEGORIE, "madeForKids": False, "containsSyntheticMedia": ai}
+    if soort == "facebook":
+        body["platforms"][0]["platformOptions"] = {"contentType": "reel"}
+    if soort == "tiktok" and ai:
+        body["platforms"][0]["platformOptions"] = {"videoMadeWithAi": True}
     body.update({"scheduledFor": dt.datetime.fromtimestamp(due, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")} if due else {"publishNow": True})
-    try:
-        nr = (vraag("/posts", body).get("id") or "").removeprefix("job_post_")  # bij "nu posten" komt er een taaknummer terug: job_post_<post>
-    except (requests.RequestException, ValueError) as e:
-        raise Onzeker(type(e).__name__) from None
+    for poging in range(2 if vast else 1):  # met een vast nummer mag dezelfde vraag veilig nog eens
+        try:
+            nr = (vraag("/posts", body, vast).get("id") or "").removeprefix("job_post_")  # bij "nu posten" komt er een taaknummer terug: job_post_<post>
+            break
+        except (requests.RequestException, ValueError) as e:
+            fout = type(e).__name__
+            time.sleep(5 if vast and not poging else 0)
+    else:
+        raise Onzeker(fout)
     if not nr:
         raise Onzeker("geen nummer")
     return nr

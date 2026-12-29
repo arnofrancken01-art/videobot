@@ -157,7 +157,13 @@ def poll(wait=0):
             try:
                 tekst = cijfers()
             except (Exception, SystemExit) as e:  # noqa: BLE001
-                tekst = f"De cijfers zijn even niet bereikbaar ({type(e).__name__})."
+                tekst = f"De cijfers van YouTube zijn even niet bereikbaar ({type(e).__name__})."
+            try:
+                import overal
+                meer = overal.cijfers()
+                tekst += f"\n\n📱 Instagram, TikTok en Facebook\n{meer}" if meer else ""
+            except Exception as e:  # noqa: BLE001
+                tekst += f"\n\nInstagram, TikTok en Facebook zijn even niet bereikbaar ({type(e).__name__})."
             try:
                 naar_doel("sendMessage", {"text": tekst[:4096]})
             except (Exception, SystemExit) as e:  # noqa: BLE001
@@ -167,10 +173,23 @@ def poll(wait=0):
             continue
         action, ep = cq["data"].split(":", 1)
         status = "approved" if action == "ok" else "rejected"
-        queue.setdefault(ep, {})["status"] = status
+        item = queue.setdefault(ep, {})
+        item["status"] = status
+        waar = ""
+        if status == "approved":
+            try:
+                import overal, publish
+                if not publish.ep_path(ep).exists():  # deze video is gemaakt nadat deze luisterbeurt begon: haal hem op
+                    import subprocess
+                    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT, timeout=120)
+                e = json.loads(publish.ep_path(ep).read_text())
+                overal.tik(item, e, publish.slot_uur(e))
+                waar = " op " + ", ".join("TikTok/Facebook" if d == "zernio" else overal.NAMEN[d] for d in item["waar"]) if item["waar"] else ""
+            except Exception as fout:  # noqa: BLE001  de tik zelf telt altijd
+                print("plaatsen bepalen mislukt:", type(fout).__name__)
         changed.append((ep, status))
         try:  # een oude klik kan niet meer beantwoord worden; de status telt wel
-            call("answerCallbackQuery", data={"callback_query_id": cq["id"], "text": "Wordt gepost" if status == "approved" else "Weggegooid"})
+            call("answerCallbackQuery", data={"callback_query_id": cq["id"], "text": f"Wordt gepost{waar}" if status == "approved" else "Weggegooid"})
         except (Exception, SystemExit) as e:  # noqa: BLE001
             print("antwoord op klik mislukt:", e)
     queue["_offset"] = offset
@@ -202,6 +221,12 @@ if __name__ == "__main__":
                 traceback.print_exc()
                 time.sleep(15)
                 continue
-            if changed:
+            try:  # ook zonder klik: is het uur van een goedgekeurde video daar, of moet er iets nagekeken worden?
+                import overal
+                werk = overal.te_doen(json.loads((ROOT / "state/queue.json").read_text()))
+            except Exception as e:  # noqa: BLE001
+                print("wachtrij nakijken mislukt:", type(e).__name__)
+                werk = False
+            if changed or werk:
                 subprocess.run([sys.executable, str(ROOT / "scripts/publish.py")])
                 subprocess.run(["bash", "-c", 'git add state && (git diff --cached --quiet || (git commit -qm "Status bijgewerkt" && git pull -q --rebase && git push -q))'], cwd=ROOT)
