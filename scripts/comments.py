@@ -1,6 +1,7 @@
 """Reactieronde voor YouTube.
-  python scripts/comments.py fetch   -> state/comments.json: openbare video's van de laatste 3 dagen,
+  python scripts/comments.py fetch   -> state/comments.json: openbare video's van de laatste 5 dagen,
                                         hun reacties en welke nog geen antwoord van het kanaal hebben
+  python scripts/comments.py vraag   -> zet zelf de slotvraag onder nieuwe video's (zonder Claude, drie keer per dag)
   python scripts/comments.py apply   -> plaatst wat in state/replies.json staat en meldt het in Telegram
 
 state/replies.json (geschreven door Claude):
@@ -41,6 +42,8 @@ def question_for(title):
             if out:
                 q = re.split(r"(?<=\?)", out[0]["text"])[0].strip()
                 return q if q.endswith("?") else None
+            if ep.get("format") == "stack3d" and ep["segments"][-1]["text"].endswith("?"):
+                return ep["segments"][-1]["text"]
     return None
 
 
@@ -52,7 +55,7 @@ def fetch():
     items = get(token, "playlistItems", part="contentDetails", playlistId=uploads, maxResults=25)["items"]
     ids = [i["contentDetails"]["videoId"] for i in items]
     vids = get(token, "videos", part="snippet,status,statistics", id=",".join(ids))["items"] if ids else []
-    since = datetime.now(timezone.utc) - timedelta(days=3)
+    since = datetime.now(timezone.utc) - timedelta(days=5)
     out = {"channel_id": me, "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "videos": []}
     for v in vids:
         if v["status"]["privacyStatus"] != "public":
@@ -78,9 +81,20 @@ def fetch():
     print(f"{len(out['videos'])} openbare video's, {todo} reacties zonder antwoord")
 
 
-def apply():
+def vraag():
+    """De slotvraag onder elke openbare video waar het kanaal zelf nog niets schreef. Antwoorden van Claude blijven staan."""
+    fetch()
+    log = [r for r in (json.loads(LOG.read_text()) if LOG.exists() else []) if not r.get("parent_id")]
+    klaar = {r["video_id"] for r in log if r["ok"]}  # YouTube toont een nieuwe reactie soms pas later: nooit twee keer
+    mis = [r["video_id"] for r in log if not r["ok"]]  # reacties uitgeschakeld of zo: na twee keer stoppen
+    apply([{"video_id": v["video_id"], "parent_id": None, "text": f"{v['question']} 👇"}
+           for v in json.loads(OUT.read_text())["videos"]
+           if not v["question_posted"] and v["question"] and v["video_id"] not in klaar and mis.count(v["video_id"]) < 2])
+
+
+def apply(vragen=None):
     import telegram
-    todo = json.loads(REPLIES.read_text()) if REPLIES.exists() else []
+    todo = vragen if vragen is not None else json.loads(REPLIES.read_text()) if REPLIES.exists() else []
     if not todo:
         print("niets te plaatsen")
         return
@@ -100,7 +114,8 @@ def apply():
         log.append({**r, "ok": res.status_code == 200, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
         time.sleep(1)
     LOG.write_text(json.dumps(log[-500:], indent=1, ensure_ascii=False))
-    REPLIES.write_text("[]\n")
+    if vragen is None:
+        REPLIES.write_text("[]\n")
     lines = []
     for r, _ in done:
         kind = "Vraag geplaatst (pin hem!)" if not r.get("parent_id") else f"Antwoord aan {r.get('to', 'kijker')}"
@@ -113,4 +128,4 @@ def apply():
 
 
 if __name__ == "__main__":
-    {"fetch": fetch, "apply": apply}[sys.argv[1]]()
+    {"fetch": fetch, "vraag": vraag, "apply": apply}[sys.argv[1]]()

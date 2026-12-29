@@ -181,11 +181,14 @@ def add_to_playlist(token, vid, name, ep):
 
 
 def slot_uur(ep, nu=None):
-    """Het uur in 'slot' van vandaag (Belgische tijd), of None als dat uur er niet is of voorbij is."""
+    """Het uur in 'slot' (Belgische tijd), of None als dat uur er niet is of voorbij is. De dag is vandaag, of een latere
+    dag als die in 'datum' staat (scripts/dag.py zet hem erin): zo mag Arno een video ook een dag eerder goedkeuren."""
     nu = nu or dt.datetime.now(ZoneInfo("Europe/Brussels"))
     if not re.fullmatch(r"\d\d:\d\d", ep.get("slot") or ""):
         return None
     uur = nu.replace(hour=int(ep["slot"][:2]), minute=int(ep["slot"][3:]), second=0, microsecond=0)
+    if re.fullmatch(r"\d{4}-\d\d-\d\d", ep.get("datum") or "") and ep["datum"] > nu.strftime("%Y-%m-%d"):
+        uur = dt.datetime.combine(dt.date.fromisoformat(ep["datum"]), uur.time(), tzinfo=ZoneInfo("Europe/Brussels"))
     return uur if uur > nu else None
 
 
