@@ -1,5 +1,9 @@
 # Brein: zo schrijft Claude een nieuwe video
 
+> **Sinds 29 december 2026 is er geen dagelijkse Claude-beurt meer.** `scripts/dag.py` zet elke ochtend de video's klaar uit `series/`, en Claude vult die voorraad één keer
+> per week volgens `docs/WEEK.md`. Dat bestand gaat voor. Hieronder blijven de regels per format gelden (hook, cijfers, bronnen, titels). Waar staat "elke dag",
+> "de run van 4:41", "`git mv`" of "push voor 5:35": dat doet Python nu, en jij zet het bestand in `series/` en in `series/planning.json`.
+
 Kanaal: **Money, Mapped**. Korte video's (15 tot 25 seconden) over geld en de wereld, gebouwd op echte data.
 Taal van de video's: Engels. Doelgroep: iedereen die trots is op zijn land of wil weten hoe het zich meet met een ander: de VS, maar net zo goed
 India, de Filipijnen, Nigeria, Brazilië, Pakistan, Indonesië en Mexico. Die landen hebben een enorm publiek dat reageert en deelt.
