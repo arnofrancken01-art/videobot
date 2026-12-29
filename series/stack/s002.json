@@ -1,0 +1,122 @@
+{
+ "id": "h000",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "related": "lv001",
+ "title": "6 countries vs India 🇮🇳: who has more people? (Part 3)",
+ "headline": "6 countries vs *India*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of six countries on top of each other: Bangladesh, Brazil, Nigeria, Pakistan, Indonesia and America. Is India still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "india population",
+  "india vs america",
+  "india vs indonesia",
+  "india vs pakistan",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "india",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "hitman",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "PART 3"
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "in",
+  "label": "India",
+  "value": 1463.9
+ },
+ "localizations": {
+  "hi": {
+   "title": "6 देश बनाम भारत 🇮🇳: किसकी आबादी ज़्यादा है?",
+   "description": "6 देशों की आबादी एक के ऊपर एक। क्या भारत फिर भी सबसे ऊंचा है? असली विश्व बैंक आंकड़े 2025। अगला देश कौन सा?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can six countries outnumber India?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Bangladesh. Brazil. Nigeria. Pakistan. Indonesia.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "bd",
+      "label": "Bangladesh",
+      "value": 175.7,
+      "at": "Bangladesh"
+     },
+     {
+      "flag": "br",
+      "label": "Brazil",
+      "value": 212.8,
+      "at": "Brazil"
+     },
+     {
+      "flag": "ng",
+      "label": "Nigeria",
+      "value": 237.5,
+      "at": "Nigeria"
+     },
+     {
+      "flag": "pk",
+      "label": "Pakistan",
+      "value": 255.2,
+      "at": "Pakistan"
+     },
+     {
+      "flag": "id",
+      "label": "Indonesia",
+      "value": 285.7,
+      "at": "Indonesia"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of America!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "us",
+      "label": "America",
+      "value": 341.8,
+      "at": "America"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "They did it! By less than one Argentina!",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So which country is next?",
+   "props": {}
+  }
+ ]
+}

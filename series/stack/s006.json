@@ -1,0 +1,114 @@
+{
+ "id": "h000",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "5 countries vs Brazil 🇧🇷: who has more people?",
+ "headline": "5 countries vs *Brazil*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of five countries on top of each other: Poland, Saudi Arabia, Canada, Spain and Colombia. Is Brazil still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "brazil population",
+  "brazil vs colombia",
+  "brazil vs spain",
+  "brazil vs canada",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "brazil",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "br"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "br",
+  "label": "Brazil",
+  "value": 212.8
+ },
+ "localizations": {
+  "pt": {
+   "title": "5 países vs Brasil 🇧🇷: quem tem mais gente?",
+   "description": "A população de 5 países, um em cima do outro. O Brasil ainda é mais alto? Dados reais do Banco Mundial, 2025. Qual país vem depois?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Do five countries outnumber Brazil?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Poland. Saudi Arabia. Canada. Spain.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "pl",
+      "label": "Poland",
+      "value": 36.4,
+      "at": "Poland"
+     },
+     {
+      "flag": "sa",
+      "label": "Saudi Arabia",
+      "value": 37.0,
+      "at": "Saudi"
+     },
+     {
+      "flag": "ca",
+      "label": "Canada",
+      "value": 41.7,
+      "at": "Canada"
+     },
+     {
+      "flag": "es",
+      "label": "Spain",
+      "value": 49.4,
+      "at": "Spain"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Colombia!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "co",
+      "label": "Colombia",
+      "value": 53.4,
+      "at": "Colombia"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "They did it! By less than one Costa Rica!",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {}
+  }
+ ]
+}

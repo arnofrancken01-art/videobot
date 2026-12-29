@@ -1,0 +1,108 @@
+{
+ "id": "h000",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "5 African countries vs Nigeria 🇳🇬: who has more people?",
+ "headline": "5 countries vs *Nigeria*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of five African countries on top of each other: Mozambique, Angola, Algeria, Sudan and Tanzania. Is Nigeria still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "nigeria population",
+  "nigeria vs tanzania",
+  "nigeria vs sudan",
+  "nigeria vs algeria",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "nigeria",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "clash-defiant",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "ng"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "ng",
+  "label": "Nigeria",
+  "value": 237.5
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can five African countries outnumber Nigeria?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Mozambique. Angola. Algeria. Sudan.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "mz",
+      "label": "Mozambique",
+      "value": 35.6,
+      "at": "Mozambique"
+     },
+     {
+      "flag": "ao",
+      "label": "Angola",
+      "value": 39.0,
+      "at": "Angola"
+     },
+     {
+      "flag": "dz",
+      "label": "Algeria",
+      "value": 47.4,
+      "at": "Algeria"
+     },
+     {
+      "flag": "sd",
+      "label": "Sudan",
+      "value": 51.7,
+      "at": "Sudan"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Tanzania!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "tz",
+      "label": "Tanzania",
+      "value": 70.5,
+      "at": "Tanzania"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "They did it! By less than one Switzerland!",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {}
+  }
+ ]
+}

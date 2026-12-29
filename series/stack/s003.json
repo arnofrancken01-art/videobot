@@ -1,0 +1,120 @@
+{
+ "id": "h000",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "7 European countries vs America 🇺🇸: who has more people?",
+ "headline": "7 countries vs *America*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of seven European countries on top of each other: Austria, Poland, Ukraine, Spain, Italy, Britain and Germany. Is America still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "america population",
+  "america vs germany",
+  "america vs britain",
+  "america vs italy",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "america",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "hitman",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "us"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "us",
+  "label": "America",
+  "value": 341.8
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can seven European countries outnumber America?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Austria. Poland. Ukraine. Spain. Italy. Britain.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "at",
+      "label": "Austria",
+      "value": 9.2,
+      "at": "Austria"
+     },
+     {
+      "flag": "pl",
+      "label": "Poland",
+      "value": 36.4,
+      "at": "Poland"
+     },
+     {
+      "flag": "ua",
+      "label": "Ukraine",
+      "value": 39.0,
+      "at": "Ukraine"
+     },
+     {
+      "flag": "es",
+      "label": "Spain",
+      "value": 49.4,
+      "at": "Spain"
+     },
+     {
+      "flag": "it",
+      "label": "Italy",
+      "value": 58.9,
+      "at": "Italy"
+     },
+     {
+      "flag": "gb",
+      "label": "Britain",
+      "value": 69.5,
+      "at": "Britain"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Germany!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "de",
+      "label": "Germany",
+      "value": 83.5,
+      "at": "Germany"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "They did it! By less than one Panama!",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {}
+  }
+ ]
+}
