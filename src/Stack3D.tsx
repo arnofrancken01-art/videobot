@@ -139,7 +139,7 @@ export const Stack3D: React.FC = () => {
         <span style={{ display: "inline-block", padding: "8px 26px 10px", borderRadius: 40, background: theme.pop, color: "#0A0F1E", fontSize: 44, fontWeight: 900 }}>{area ? "BY LAND SIZE" : "BY POPULATION"}</span>
       </div>
 
-      {talking && <Captions segments={spoken} fps={fps} />}
+      {talking && <Captions segments={spoken} fps={fps} hold={1.5} />}{/* hold: anders flitst de vraag terug na de landnamen */}
       <div style={{ position: "absolute", bottom: 40, width: "100%", textAlign: "center", color: "rgba(255,255,255,0.85)", fontSize: 24, fontWeight: 700, textShadow: "0 2px 6px #000" }}>
         Money, Mapped · Heights to scale · Source: {String(tl.source).split(",")[0]}
       </div>

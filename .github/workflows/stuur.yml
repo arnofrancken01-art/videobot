@@ -1,0 +1,37 @@
+name: Video opnieuw naar Telegram sturen
+
+# De render lukte maar het versturen niet: haal de video van de renders-branch en stuur hem opnieuw. Geen nieuwe render.
+# Starten: met de knop "Run workflow", of door het id in state/opnieuw.txt te zetten en te pushen. Alleen Shorts.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id van de video, bijvoorbeeld h012"
+        required: true
+  push:
+    branches: [main]
+    paths: ["state/opnieuw.txt"]
+
+jobs:
+  stuur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      ID: ${{ inputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Ophalen en sturen
+        run: |
+          id="${ID:-$(tr -d '[:space:]' < state/opnieuw.txt)}"
+          [[ "$id" =~ ^[a-z]+[0-9]+$ ]] && [ -f "episodes/$id.json" ] || { echo "::error::Geen Short met id '$id'"; exit 1; }
+          git fetch -q --depth 1 origin renders
+          git show "FETCH_HEAD:renders/$id.mp4" > "/tmp/$id.mp4"
+          git show "FETCH_HEAD:renders/$id.timeline.json" > "/tmp/$id.timeline.json"
+          bash scripts/stuur.sh "episodes/$id.json"

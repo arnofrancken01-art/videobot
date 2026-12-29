@@ -19,11 +19,11 @@ const chunk = (words: W[]) => {
   return out;
 };
 
-export const Captions: React.FC<{ segments: Seg[]; fps: number; wide?: boolean }> = ({ segments, fps, wide }) => {
+export const Captions: React.FC<{ segments: Seg[]; fps: number; wide?: boolean; hold?: number }> = ({ segments, fps, wide, hold = Infinity }) => {
   const f = useCurrentFrame();
   const t = f / fps;
   const chunks = segments.flatMap((s) => chunk(s.words));
-  const ci = chunks.findIndex((c, i) => t >= c[0].start && t < (chunks[i + 1]?.[0].start ?? c[c.length - 1].end + 0.3));
+  const ci = chunks.findIndex((c, i) => t >= c[0].start && t < Math.min(chunks[i + 1]?.[0].start ?? Infinity, c[c.length - 1].end + (chunks[i + 1] ? hold : 0.3)));
   if (ci < 0) return null;
   const c = chunks[ci];
   const chars = c.reduce((n, w) => n + w.word.length, 0);

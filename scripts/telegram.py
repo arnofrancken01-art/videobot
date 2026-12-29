@@ -4,7 +4,7 @@
   python scripts/telegram.py video pad.mp4 "bijschrift"  -> stuurt een video
 Token komt uit de omgevingsvariabele TELEGRAM_BOT_TOKEN (GitHub-secret).
 """
-import json, os, sys
+import json, os, sys, time
 from pathlib import Path
 import requests
 
@@ -35,16 +35,28 @@ def doel():
     return {"chat_id": chat_id()}
 
 
+def probeer(method, data, pogingen=4, **kw):
+    """Antwoordt Telegram niet (29 december: 120 s stil bij h012), probeer dan opnieuw. Een keer dubbel is beter dan geen video."""
+    for i in range(pogingen):
+        for f in (kw.get("files") or {}).values():
+            f.seek(0)
+        try:
+            return call(method, data=data, **kw)
+        except requests.RequestException as e:  # alleen de soort fout tonen: in de tekst staat het adres met de sleutel
+            print(f"Telegram antwoordt niet bij {method} ({type(e).__name__}), poging {i + 1} van {pogingen}", flush=True)
+            if i + 1 < pogingen:
+                time.sleep(10 * (i + 1))
+    raise SystemExit(f"Telegram bleef stil bij {method}, {pogingen} keer geprobeerd.")
+
+
 def naar_doel(method, data, **kw):
     """Lukt de groep niet (bot verwijderd, onderwerp weg), dan komt het bericht in het privégesprek."""
     try:
-        return call(method, data={**data, **doel()}, **kw)
+        return probeer(method, {**data, **doel()}, **kw)
     except SystemExit:
         if not GROEP.exists():
             raise
-        for f in (kw.get("files") or {}).values():
-            f.seek(0)
-        return call(method, data={**data, "chat_id": chat_id()}, **kw)
+        return probeer(method, {**data, "chat_id": chat_id()}, **kw)
 
 
 def koppel(msg):
