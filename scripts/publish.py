@@ -68,6 +68,11 @@ def ep_path(name):
     return p if p.exists() else ROOT / f"long/{name}.json"
 
 
+def aflevering(name, item):
+    """De gegevens van een video, met het uur dat Arno in de app koos als hij hem verplaatste."""
+    return {**json.loads(ep_path(name).read_text()), **item.get("verplaatst", {})}
+
+
 def chapters(name):
     """Hoofdstukken met tijdstip voor de beschrijving van een lange video (YouTube maakt er klikbare hoofdstukken van)."""
     try:
@@ -266,7 +271,7 @@ def main():
     for name, item in queue.items():
         if name.startswith("_") or item.get("status") != "approved":
             continue
-        ep = json.loads(ep_path(name).read_text())
+        ep = aflevering(name, item)
         posts = item.setdefault("posts", {})
         for platform, (fn, needs) in PLATFORMS.items():
             if platform in posts or not all(os.environ.get(n, "").strip() for n in needs):
@@ -298,7 +303,7 @@ def main():
                 item.setdefault("errors", []).append(f"{platform}: {e}")
                 telegram.send(f"Posten van {name} op {platform} mislukt: {e}")
         Q_PATH.write_text(json.dumps(queue, indent=1))
-    overal.verwerk(queue, lambda n: json.loads(ep_path(n).read_text()), lambda: Q_PATH.write_text(json.dumps(queue, indent=1)))
+    overal.verwerk(queue, lambda n: aflevering(n, queue[n]), lambda: Q_PATH.write_text(json.dumps(queue, indent=1)))
 
 
 if __name__ == "__main__":

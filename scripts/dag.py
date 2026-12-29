@@ -227,6 +227,8 @@ if __name__ == "__main__":
     datum = dt.date.fromisoformat(a.datum).isoformat() if a.datum else nu.date().isoformat()
     if not a.datum and not a.controle and nu.hour < 3:
         sys.exit(print("Te vroeg: 's nachts sturen we niets."))
+    if not a.datum and not a.controle and lees("state/queue.json", {}).get("_pauze"):
+        sys.exit(print("Het kanaal staat op pauze (gekozen in de app van Arno)."))
     log = lees("state/dag.json", {})
     if a.controle:
         slecht = 0

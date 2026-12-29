@@ -12,9 +12,12 @@ De posts, namen en instellingen staan NIET in deze openbare repository, maar in 
                "youtube": "<refresh-token>", met "extra": {"youtube": {"id": "eigen", "via": "youtube"}}  (naar keuze; client uit YOUTUBE_CLIENT_ID en _SECRET)
                "avond": 19   (naar keuze: toon om 19:00 de posts van morgen, in plaats van om 11:00 die van vandaag)}}}
 Tak `posts` (geschreven door de Mac): <kanaal>/<id>/post.json met de bestanden. Tak `staat` (geschreven door deze bot): <kanaal>.json.
+Tak `app` (geschreven door de app Kanalen op de Mac van Arno): app.json met zijn kliks. Elke klik heeft een nummer en telt hooguit
+één keer en één dag lang: {"kanalen": {"<kanaal>": {"tik": [{"nr": "...", "post": "...", "actie": "alle", "op": 1798541166}]}}}.
+Die van Money, Mapped geeft deze bot via het bestand APP_MM door aan telegram.py.
 Print nooit namen, titels of foutteksten: de logs van deze repository zijn openbaar.
 """
-import base64, datetime as dt, html, json, os, subprocess, sys, tempfile, threading, time, uuid
+import base64, datetime as dt, html, json, os, re, subprocess, sys, tempfile, threading, time, uuid
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
@@ -297,11 +300,21 @@ def verslag(rijen, nu, namen=None):
     return "\n".join(delen + ["", f"Laatst ververst: {_uur(max(bij)):%d/%m om %H:%M}." if bij else "Cijfers komen binnen de 24 uur."])
 
 
+APP_MM = Path(os.environ.get("RUNNER_TEMP") or tempfile.gettempdir()) / "app-money-mapped.json"
+
+
+def nieuwe_kliks(rij, klaar):
+    """Kliks uit de app die nog moeten gebeuren: niet eerder gedaan, niet ouder dan een dag en goed ingevuld."""
+    return [c for c in rij or [] if isinstance(c, dict) and re.fullmatch(r"[0-9a-f]{12}", str(c.get("nr"))) and c["nr"] not in klaar
+            and re.fullmatch(r"[\w-]{1,50}", str(c.get("post"))) and isinstance(c.get("op"), (int, float)) and time.time() - 86400 < c["op"] < time.time() + 600]
+
+
 class Opslag:
     """Privéopslag in git. Eén slot voor alle bots, want ze delen dezelfde map."""
 
     def __init__(self, url, sleutel):
         self.map, self.slot = Path(tempfile.mkdtemp()), threading.RLock()
+        self.kliks, self.app_na = {}, 0
         self.env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
         if sleutel:
             f = self.map / "sleutel"
@@ -321,6 +334,22 @@ class Opslag:
             for tak in ("posts", "staat"):  # de Mac vervangt de tak posts telkens volledig
                 self._git(self.map / tak, "fetch", "-q", "--depth", "1", "origin", tak)
                 self._git(self.map / tak, "reset", "-q", "--hard", "FETCH_HEAD")
+
+    def app(self, kanaal):
+        """Wat Arno in de app koos voor dit kanaal, hooguit 20 seconden oud. Lukt het ophalen niet, dan geldt het vorige."""
+        with self.slot:
+            if time.time() >= self.app_na:
+                self.app_na = time.time() + 20
+                try:
+                    self._git(self.map / "staat", "fetch", "-q", "--depth", "1", "origin", "app")
+                    r = subprocess.run(["git", "show", "FETCH_HEAD:app.json"], cwd=self.map / "staat", capture_output=True, text=True, timeout=60)
+                    self.kliks = json.loads(r.stdout)["kanalen"]
+                    t = APP_MM.with_suffix(".nieuw")
+                    t.write_text(json.dumps(self.kliks.get("money-mapped", {})))
+                    t.replace(APP_MM)
+                except (RuntimeError, OSError, ValueError, KeyError, TypeError, subprocess.TimeoutExpired):
+                    pass  # de tak bestaat pas na de eerste klik
+            return self.kliks.get(kanaal, {})
 
     def posts(self, kanaal):
         uit = []
@@ -386,6 +415,8 @@ class Bot:
         return json.dumps({"inline_keyboard": [[{"text": t, "callback_data": c} for t, c in rij] for rij in [*rijen, [("⏭️ Overslaan", d("weg"))]]]})
 
     def label(self, msg, tekst):
+        if not msg:  # een klik uit de app hoort bij geen bericht
+            return
         self.call("editMessageReplyMarkup", {"chat_id": msg["chat"]["id"], "message_id": msg["message_id"],
                   "reply_markup": json.dumps({"inline_keyboard": [[{"text": tekst, "callback_data": "k:klaar:-"}]]})})
 
@@ -417,6 +448,26 @@ class Bot:
                 self.zeg(t["uitleg"])
         self.zeg(f"Tik op de tekst om hem te kopiëren:\n\n<code>{html.escape((t.get('bijschrift') or p['bijschrift'])[:3500])}</code>", parse_mode="HTML")
 
+    def app_kliks(self):
+        """Voer uit wat Arno in de app koos. Eerst vastleggen, dan pas doen: zo gebeurt een klik nooit twee keer."""
+        goed = []
+        klaar = self.opslag.staat(self.sleutel).get("_app", {}).get("klaar", [])
+        for c in nieuwe_kliks(self.opslag.app(self.sleutel).get("tik"), klaar):
+            klaar = [*klaar, c["nr"]][-300:]
+            self.opslag.zet(self.sleutel, "_app", klaar=klaar)
+            if c.get("actie") not in ("alle", "allenu", "weg"):
+                continue
+            al = self.opslag.staat(self.sleutel).get(c["post"], {}).get("status")
+            try:
+                self.klik({"message": None, "data": f"k:{c['actie']}:{c['post']}"})
+            except Exception as e:  # noqa: BLE001  één post mag de andere niet stoppen
+                print("fout:", type(e).__name__, flush=True)
+                self.zeg(f"⚠️ {c['post']}: dat lukte niet ({e if isinstance(e, RuntimeError) else type(e).__name__}).")
+            if al not in ("ingepland", "wacht") and self.opslag.staat(self.sleutel).get(c["post"], {}).get("status") in ("ingepland", "wacht"):
+                goed.append(c["post"])
+        if goed:
+            self.zeg("✅ Goedgekeurd in de app: " + ", ".join(goed))
+
     def klik(self, cq):
         msg = cq["message"]
         _, actie, pid = cq["data"].split(":", 2)
@@ -442,7 +493,8 @@ class Bot:
         nu, wat = actie.endswith("nu"), actie.removesuffix("nu")
         due = dt.datetime.fromisoformat(p["wanneer"]).timestamp()
         if not nu and due < time.time() + 120:  # te laat goedgekeurd: nooit ongevraagd meteen posten
-            self.call("editMessageReplyMarkup", {"chat_id": msg["chat"]["id"], "message_id": msg["message_id"], "reply_markup": self.toetsen(pid, True)})
+            if msg:
+                self.call("editMessageReplyMarkup", {"chat_id": msg["chat"]["id"], "message_id": msg["message_id"], "reply_markup": self.toetsen(pid, True)})
             self.zeg("Het geplande uur is voorbij. Kies Nu posten als hij toch nog online mag.")
             return
         self.opslag.zet(self.sleutel, pid, status="bezig")  # eerst vastleggen, dan pas posten: zo komt er nooit een dubbele
@@ -453,7 +505,8 @@ class Bot:
             self.zeg(uitleg)
             return
         if status == "mislukt":
-            self.call("editMessageReplyMarkup", {"chat_id": msg["chat"]["id"], "message_id": msg["message_id"], "reply_markup": self.toetsen(pid, nu)})
+            if msg:
+                self.call("editMessageReplyMarkup", {"chat_id": msg["chat"]["id"], "message_id": msg["message_id"], "reply_markup": self.toetsen(pid, nu)})
             self.zeg(f"{uitleg} Je kunt opnieuw tikken.")
             return
         self.label(msg, "🚀 Doorgestuurd om nu te posten" if nu else f"✅ Ingepland op {dt.datetime.fromtimestamp(due, TZ):%d/%m om %H:%M}")
@@ -717,6 +770,7 @@ class Bot:
         while time.time() < tot:
             try:
                 self.dagelijks(dt.datetime.now(TZ))
+                self.app_kliks()
                 self.werk()
                 self.controle()
                 self.avondverslag(dt.datetime.now(TZ))

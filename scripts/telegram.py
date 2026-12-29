@@ -145,6 +145,65 @@ def in_mijn_onderwerp(m):
     return m["chat"]["id"] == chat_id() or (m["chat"]["id"] == d["chat_id"] and m.get("message_thread_id") == d.get("message_thread_id"))
 
 
+def app():
+    """Wat Arno koos in de app Kanalen. kanalen.py haalt het uit de privéopslag en zet het in dit bestand."""
+    import kanalen
+    try:
+        d = json.loads(kanalen.APP_MM.read_text())
+        return d if isinstance(d, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def keur(queue, ep, status):
+    """Leg de keuze van Arno vast. Geeft terug waar de video naartoe gaat, als tekst."""
+    item = queue.setdefault(ep, {})
+    item["status"] = status
+    if status != "approved":
+        return ""
+    try:
+        import overal, publish
+        if not publish.ep_path(ep).exists():  # deze video is gemaakt nadat deze luisterbeurt begon: haal hem op
+            import subprocess
+            subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT, timeout=120)
+        w = re.fullmatch(r"(\d{4}-\d\d-\d\d)T(\d\d:\d\d)", str((app().get("uur") or {}).get(ep)))
+        if w and "youtube" not in item.get("posts", {}):  # in de app verplaatst; staat hij al op YouTube, dan ligt het uur vast
+            item["verplaatst"] = {"datum": w[1], "slot": w[2]}
+        e = publish.aflevering(ep, item)
+        overal.tik(item, e, publish.slot_uur(e))
+        return " op " + ", ".join("TikTok/Facebook" if d == "zernio" else overal.NAMEN[d] for d in item["waar"]) if item["waar"] else ""
+    except Exception as fout:  # noqa: BLE001  de tik zelf telt altijd
+        print("plaatsen bepalen mislukt:", type(fout).__name__)
+        return ""
+
+
+def app_kliks():
+    """Kliks uit de app: goedkeuren, weggooien en pauze. Elke klik telt één keer; het nummer staat in state/queue.json."""
+    import kanalen, publish
+    q_path, d = ROOT / "state/queue.json", app()
+    if not d:
+        return []
+    queue = json.loads(q_path.read_text()) if q_path.exists() else {}
+    klaar, changed = queue.get("_app", []), []
+    if bool(d.get("pauze")) != bool(queue.get("_pauze")):  # scripts/dag.py maakt niets nieuws zolang dit aanstaat
+        queue["_pauze"] = bool(d.get("pauze"))
+        changed.append(("pauze", str(queue["_pauze"])))
+    for c in kanalen.nieuwe_kliks(d.get("tik"), klaar):
+        klaar = [*klaar, c["nr"]][-300:]
+        changed.append((c["post"], "app"))
+        if c.get("actie") not in ("alle", "weg") or queue.get(c["post"], {}).get("status") == "approved":
+            continue
+        if not publish.ep_path(c["post"]).exists():
+            import subprocess
+            subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT, timeout=120)
+        if publish.ep_path(c["post"]).exists():
+            keur(queue, c["post"], "approved" if c["actie"] == "alle" else "rejected")
+    if changed:
+        queue["_app"] = klaar
+        q_path.write_text(json.dumps(queue, indent=1))
+    return changed
+
+
 def poll(wait=0):
     """Verwerk knopdrukken: zet de status van elke aflevering in state/queue.json.
     wait > 0: wacht tot zoveel seconden op een nieuwe klik (long polling)."""
@@ -185,20 +244,7 @@ def poll(wait=0):
             continue
         action, ep = cq["data"].split(":", 1)
         status = "approved" if action == "ok" else "rejected"
-        item = queue.setdefault(ep, {})
-        item["status"] = status
-        waar = ""
-        if status == "approved":
-            try:
-                import overal, publish
-                if not publish.ep_path(ep).exists():  # deze video is gemaakt nadat deze luisterbeurt begon: haal hem op
-                    import subprocess
-                    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT, timeout=120)
-                e = json.loads(publish.ep_path(ep).read_text())
-                overal.tik(item, e, publish.slot_uur(e))
-                waar = " op " + ", ".join("TikTok/Facebook" if d == "zernio" else overal.NAMEN[d] for d in item["waar"]) if item["waar"] else ""
-            except Exception as fout:  # noqa: BLE001  de tik zelf telt altijd
-                print("plaatsen bepalen mislukt:", type(fout).__name__)
+        waar = keur(queue, ep, status)
         changed.append((ep, status))
         try:  # een oude klik kan niet meer beantwoord worden; de status telt wel
             call("answerCallbackQuery", data={"callback_query_id": cq["id"], "text": f"Wordt gepost{waar}" if status == "approved" else "Weggegooid"})
@@ -233,6 +279,10 @@ if __name__ == "__main__":
                 traceback.print_exc()
                 time.sleep(15)
                 continue
+            try:
+                changed += app_kliks()
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                print("kliks uit de app mislukt:", type(e).__name__)
             try:  # ook zonder klik: is het uur van een goedgekeurde video daar, of moet er iets nagekeken worden?
                 import overal
                 werk = overal.te_doen(json.loads((ROOT / "state/queue.json").read_text()))
