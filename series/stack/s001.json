@@ -1,0 +1,114 @@
+{
+ "id": "h000",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "5 countries vs Bangladesh 🇧🇩: who has more people?",
+ "headline": "5 nations vs *Bangladesh*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of five countries on top of each other: New Zealand, Australia, Saudi Arabia, Canada and Britain. Is Bangladesh still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "bangladesh population",
+  "bangladesh vs britain",
+  "bangladesh vs canada",
+  "bangladesh vs saudi arabia",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "bangladesh",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "clash-defiant",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "bd"
+  ]
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "bd",
+  "label": "Bangladesh",
+  "value": 175.7
+ },
+ "localizations": {
+  "bn": {
+   "title": "5টি দেশ বনাম বাংলাদেশ 🇧🇩: কার জনসংখ্যা বেশি?",
+   "description": "5টি দেশের জনসংখ্যা একটির উপর আরেকটি। বাংলাদেশ কি তবুও সবচেয়ে উঁচু? বিশ্বব্যাংকের আসল তথ্য ২০২৫। পরের দেশ কোনটি?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can five countries outnumber Bangladesh?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "New Zealand. Australia. Saudi Arabia. Canada.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "nz",
+      "label": "New Zealand",
+      "value": 5.3,
+      "at": "New"
+     },
+     {
+      "flag": "au",
+      "label": "Australia",
+      "value": 27.6,
+      "at": "Australia"
+     },
+     {
+      "flag": "sa",
+      "label": "Saudi Arabia",
+      "value": 37.0,
+      "at": "Saudi"
+     },
+     {
+      "flag": "ca",
+      "label": "Canada",
+      "value": 41.7,
+      "at": "Canada"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of Britain!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "gb",
+      "label": "Britain",
+      "value": 69.5,
+      "at": "Britain"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "They did it! By less than one Ireland!",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So which country is next?",
+   "props": {}
+  }
+ ]
+}

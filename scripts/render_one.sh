@@ -4,7 +4,8 @@
 set -euo pipefail
 file="$1"; name=$(basename "$file" .json)
 echo "::group::$name"
-if [ -z "${SKIP_VOICE:-}" ]; then  # hero.yml maakte stem en timing al in een vorige stap
+globe=""; grep -qE '"format": *"(globe|moon)"' "$file" && globe=1  # wereldbol en maan: eigen montage, geen stem (globe.yml, moon.yml)
+if [ -z "${SKIP_VOICE:-}$globe" ]; then  # hero.yml maakte stem en timing al in een vorige stap
   # Verteller Aiden (Qwen, eigen Python-omgeving); chat houdt zijn Chatterbox-stemmen. Lukt Aiden niet, dan Chatterbox.
   if [ -x ~/qwen/bin/python ] && ! grep -q '"format": *"chat"' "$file" && VOICE_ENGINE=qwen timeout 40m ~/qwen/bin/python scripts/tts.py "$file"; then :; else
     REQUIRE_EXACT_TIMING=${REQUIRE_EXACT_TIMING-1} python scripts/tts.py "$file"
@@ -12,7 +13,9 @@ if [ -z "${SKIP_VOICE:-}" ]; then  # hero.yml maakte stem en timing al in een vo
   python scripts/align.py
   python scripts/fetch_images.py  # foto's voor scene photo + controle van de weetjes op Wikipedia
 fi
-if [[ "$file" == long/* ]]; then
+if [ -n "$globe" ]; then
+  if grep -q '"format": *"moon"' "$file"; then python scripts/moon_montage.py "$file"; else python scripts/globe.py montage "$file"; fi
+elif [[ "$file" == long/* ]]; then
   # lange video (16:9): sterker samengedrukt zodat het bestand onder de 100 MB van GitHub blijft
   npx remotion render src/index.ts Short out/video.mp4 --concurrency=4 --crf=28
   npx remotion still src/index.ts Thumb "/tmp/$name.thumb.jpg" --image-format=jpeg --jpeg-quality=92
@@ -32,14 +35,5 @@ for i in 1 2 3; do git push -q origin renders && break || { sleep 5; git pull -q
 git checkout -q -f "$here"
 git checkout -q -- src/timeline.json 2>/dev/null || true
 
-title=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['title'])" "$file")
-slot=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('slot',''))" "$file")
-send="/tmp/$name.mp4"; kind="Nieuwe video"
-if [[ "$file" == long/* ]]; then
-  kind="Nieuwe LANGE video (voorbeeld in lagere kwaliteit)"
-  # Telegram neemt van een bot maximaal 50 MB aan: stuur een kleinere kopie ter controle.
-  npx remotion ffmpeg -loglevel error -y -i "/tmp/$name.mp4" -vf scale=-2:540 -c:v libx264 -crf 31 -preset veryfast -c:a aac -b:a 64k out/preview.mp4 && send=out/preview.mp4
-fi
-plan=""; [ -n "$slot" ] && plan=$'\n'"<b>Openbaar zetten om $slot</b> (Belgische tijd)"
-python scripts/telegram.py video "$send" "<b>$kind:</b> $title$plan" "$name"
+bash scripts/stuur.sh "$file"
 echo "::endgroup::"

@@ -33,6 +33,7 @@ for d in drops:
     d["z"], d["h"] = z, d["value"] * UNIT
     z += d["h"]
 STACK = z
+OVER = max(0.0, STACK - TOP)      # "net wel": zoveel steekt de stapel boven de toren uit (0 bij "net niet")
 T1 = drops[0]["t"]                # tot vlak voor het eerste blok blijft het openingsbeeld staan: nooit een leeg moment
 END = N / FPS
 
@@ -76,8 +77,8 @@ def camera(t):
     k_out = smooth((t - reveal + 0.1) / 0.9)
     k = k_in * (1 - k_out)
     pos, look = wide[0].lerp(near[0], k), wide[1].lerp(near[1], k)
-    # Na de onthulling: inzoomen op het gaatje bovenaan, daarna terug naar het begin.
-    gap = (Vector((3.5, -25, 26.5)), Vector((0.2, 0, 23.0)))
+    # Na de onthulling: inzoomen op het verschil bovenaan (gaatje of voorsprong), daarna terug naar het begin.
+    gap = (Vector((3.5, -25, 26.5 + OVER)), Vector((0.2, 0, 23.0 + OVER)))
     g = smooth((t - reveal - 1.1) / 0.9) * (1 - smooth((t - END + 0.75) / 0.7))
     pos, look = pos.lerp(gap[0], g), look.lerp(gap[1], g)
     for d in drops:  # schok bij elke landing

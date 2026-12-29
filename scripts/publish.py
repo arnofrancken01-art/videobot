@@ -1,19 +1,19 @@
-"""Post goedgekeurde video's naar Instagram en YouTube.
+"""Post goedgekeurde video's naar YouTube; Instagram, TikTok en Facebook doet scripts/overal.py.
 Leest state/queue.json (status "approved"), post naar elk platform waarvoor een
 token bestaat, en bewaart de resultaten. Platformen zonder token worden overgeslagen.
 Gebruik: python scripts/publish.py
 """
-import json, os, re, subprocess, sys, time
+import datetime as dt, json, os, re, subprocess, sys, time
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-import telegram  # noqa: E402
+import overal, telegram  # noqa: E402
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "arnofrancken01-art/videobot")
 Q_PATH = ROOT / "state/queue.json"
-IG_API = "https://graph.instagram.com/v23.0"
 
 
 DEFAULT_TAGS = ["money", "economy", "finance", "data", "countries", "top 5", "world", "dataviz", "facts"]
@@ -48,14 +48,15 @@ def credits(name, ep):
         tl = {}
     tracks = json.loads((ROOT / "src/music.json").read_text())
     m = tl.get("music") or ep.get("music")
-    if not (isinstance(m, str) and any(t["file"] == m for t in tracks)):
+    if m != "moon-phonk" and not (isinstance(m, str) and any(t["file"] == m for t in tracks)):
         n = int(re.sub(r"\D", "", str(ep.get("id", name))) or 0)
         # Zelfde keuze als src/Video.tsx: verhalen (mood tense) uit de spannende nummers, de rest uit de vrolijke.
         tense = (tl.get("mood") or ep.get("mood")) == "tense"
         pool = [t for t in tracks if (t.get("mood") == "tense") == tense] or tracks
         m = pool[n % len(pool)]["file"]
-    title = next(t["title"] for t in tracks if t["file"] == m)
-    lines.append(f'Music: "{title}" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0')
+    title = next((t["title"] for t in tracks if t["file"] == m), None)
+    if title:  # onze eigen muziek (scripts/make_phonk.py) staat niet in src/music.json en heeft geen vermelding nodig
+        lines.append(f'Music: "{title}" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0')
     for c in tl.get("credits", []):
         lines.append("Photo: " + c)
     return "\n".join(lines)
@@ -96,26 +97,13 @@ def video_url(name):
     return f"https://raw.githubusercontent.com/{REPO}/renders/renders/{name}.mp4"
 
 
-def instagram(name, ep):
-    token = os.environ["INSTAGRAM_ACCESS_TOKEN"].strip()
-    r = requests.post(f"{IG_API}/me/media", data={
-        "media_type": "REELS", "video_url": video_url(name), "caption": caption(ep),
-        "share_to_feed": "true", "access_token": token}, timeout=60).json()
-    if "id" not in r:
-        raise RuntimeError(f"Instagram: {r.get('error', r)}")
-    cid = r["id"]
-    for _ in range(60):  # Instagram verwerkt de video, max ca. 10 minuten
-        st = requests.get(f"{IG_API}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=30).json()
-        if st.get("status_code") == "FINISHED":
-            break
-        if st.get("status_code") == "ERROR":
-            raise RuntimeError(f"Instagram verwerking mislukt: {st.get('status')}")
-        time.sleep(10)
-    pub = requests.post(f"{IG_API}/me/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60).json()
-    if "id" not in pub:
-        raise RuntimeError(f"Instagram publiceren: {pub.get('error', pub)}")
-    link = requests.get(f"{IG_API}/{pub['id']}", params={"fields": "permalink", "access_token": token}, timeout=30).json().get("permalink", "")
-    return {"id": pub["id"], "url": link}
+def bestand(name):
+    """De afgewerkte video van de renders-branch, als bestand."""
+    path = Path(f"/tmp/{name}.mp4")
+    if not path.exists():
+        subprocess.run(["git", "fetch", "-q", "origin", "renders:refs/remotes/origin/renders"], check=True, cwd=ROOT)
+        path.write_bytes(subprocess.run(["git", "show", f"origin/renders:renders/{name}.mp4"], check=True, capture_output=True, cwd=ROOT).stdout)
+    return path
 
 
 def youtube_token():
@@ -164,6 +152,10 @@ def series_of(ep):
         return "Country battles: the long versions", "Full country comparisons with real World Bank data."
     if "india" in title:
         return "India vs the World 🇮🇳", "India against every big country, with real data. Who wins?"
+    if ep.get("format") == "globe":
+        return "Your country in 3D 🌍", "Find your country on the globe. Real data, every tower to scale."
+    if ep.get("format") == "moon":
+        return "Countries in space 🌕", "Every country, moved to the Moon. Real land areas, to scale."
     if ep.get("format") in ("quiz", "choice", "truefalse", "clues"):
         return "Guess the country 🌍", "Can you beat the quiz? Real data, surprising answers."
     if " vs " in title or ep.get("format") in ("battle", "race"):
@@ -188,11 +180,32 @@ def add_to_playlist(token, vid, name, ep):
         raise RuntimeError(r.text[:200])
 
 
-def youtube(name, ep, privacy="private"):  # privé: Arno kijkt na en zet zelf openbaar
-    path = Path(f"/tmp/{name}.mp4")
-    if not path.exists():
-        subprocess.run(["git", "fetch", "-q", "origin", "renders:refs/remotes/origin/renders"], check=True, cwd=ROOT)
-        path.write_bytes(subprocess.run(["git", "show", f"origin/renders:renders/{name}.mp4"], check=True, capture_output=True, cwd=ROOT).stdout)
+def slot_uur(ep, nu=None):
+    """Het uur in 'slot' (Belgische tijd), of None als dat uur er niet is of voorbij is. De dag is vandaag, of een latere
+    dag als die in 'datum' staat (scripts/dag.py zet hem erin): zo mag Arno een video ook een dag eerder goedkeuren."""
+    nu = nu or dt.datetime.now(ZoneInfo("Europe/Brussels"))
+    if not re.fullmatch(r"\d\d:\d\d", ep.get("slot") or ""):
+        return None
+    uur = nu.replace(hour=int(ep["slot"][:2]), minute=int(ep["slot"][3:]), second=0, microsecond=0)
+    if re.fullmatch(r"\d{4}-\d\d-\d\d", ep.get("datum") or "") and ep["datum"] > nu.strftime("%Y-%m-%d"):
+        uur = dt.datetime.combine(dt.date.fromisoformat(ep["datum"]), uur.time(), tzinfo=ZoneInfo("Europe/Brussels"))
+    return uur if uur > nu else None
+
+
+def zichtbaar(ep, nu=None):
+    """Na de tik van Arno: openbaar op het uur in 'slot' (YouTube doet dat zelf), of meteen als dat uur voorbij is.
+    Lange video's blijven privé: daar kiest Arno nog dingen in Studio."""
+    if ep.get("long"):
+        return {"privacyStatus": "private"}
+    nu = nu or dt.datetime.now(ZoneInfo("Europe/Brussels"))
+    uur = slot_uur(ep, nu)
+    if uur and uur > nu + dt.timedelta(minutes=10):  # YouTube heeft even nodig om de video te verwerken
+        return {"privacyStatus": "private", "publishAt": uur.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    return {"privacyStatus": "public"}
+
+
+def youtube(name, ep, privacy=None):  # privacy="private" alleen voor een test
+    path = bestand(name)
     token = youtube_token()
     desc = caption(ep)
     try:
@@ -212,7 +225,7 @@ def youtube(name, ep, privacy="private"):  # privé: Arno kijkt na en zet zelf o
     meta = {
         "snippet": {"title": yt_title(ep), "description": desc, "categoryId": "27", "tags": yt_tags(ep),
                     "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
+        "status": {**({"privacyStatus": privacy} if privacy else zichtbaar(ep)), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
     }
     # Vertaalde titel en beschrijving (bv. Hindi): kijkers met die taal zien de video in hun eigen taal in de feed.
     loc = {lang: {"title": (v["title"][:90] + ("" if ep.get("long") else " #shorts")), "description": f"{v.get('description', '')}\n\n{' '.join(hashtags(ep))}"[:4900]}
@@ -239,11 +252,11 @@ def youtube(name, ep, privacy="private"):  # privé: Arno kijkt na en zet zelf o
             extra(token, vid, name, ep)
         except Exception as e:  # noqa: BLE001
             print(f"{extra.__name__} mislukt: {e}")
-    return {"id": vid, "url": f"https://youtube.com/{'watch?v=' if ep.get('long') else 'shorts/'}{vid}", "privacy": up.json()["status"]["privacyStatus"]}
+    return {"id": vid, "url": f"https://youtube.com/{'watch?v=' if ep.get('long') else 'shorts/'}{vid}", "privacy": up.json()["status"]["privacyStatus"],
+            **({"publish_at": up.json()["status"]["publishAt"]} if up.json()["status"].get("publishAt") else {})}
 
 
 PLATFORMS = {
-    "instagram": (instagram, ["INSTAGRAM_ACCESS_TOKEN"]),
     "youtube": (youtube, ["YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"]),
 }
 
@@ -262,18 +275,30 @@ def main():
                 continue  # na 3 mislukte pogingen niet blijven proberen
             try:
                 posts[platform] = {**fn(name, ep), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+                Q_PATH.write_text(json.dumps(queue, indent=1))  # meteen bewaren: een mislukt bericht mag nooit tot een dubbele post leiden
                 if platform == "youtube":
                     vid = posts[platform]["id"]
                     # Short die reclame maakt voor een lange video: de API kan "Gerelateerde video" niet invullen, Arno wel.
                     long_post = queue.get(ep.get("related", ""), {}).get("posts", {}).get("youtube")
                     extra = f"\n\n<b>Kies daar ook bij \"Gerelateerde video\":</b> {json.loads(ep_path(ep['related']).read_text())['title']}\n{long_post['url']}" if long_post else ""
-                    telegram.send(f"<b>Staat (privé) op YouTube:</b> {ep['title']}\n{posts[platform]['url']}\n\nBekijk en zet openbaar in YouTube Studio: https://studio.youtube.com/video/{vid}/edit{extra}")
+                    p, studio = posts[platform], f"https://studio.youtube.com/video/{vid}/edit"
+                    if p.get("publish_at"):
+                        uur = dt.datetime.fromisoformat(p["publish_at"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Brussels"))
+                        kop, slot = f"Gaat vanzelf openbaar op {uur:%d/%m om %H:%M}", f"\n\nToch niet? {studio}"
+                    elif p["privacy"] == "public":
+                        kop, slot = "Staat openbaar op YouTube", ""
+                    else:
+                        kop, slot = "Staat (privé) op YouTube", f"\n\nBekijk en zet openbaar in YouTube Studio: {studio}"
+                    if extra and not slot:
+                        slot = f"\n\n{studio}"
+                    telegram.send(f"<b>{kop}:</b> {ep['title']}\n{p['url']}{slot}{extra}")
                 else:
                     telegram.send(f"Gepost op {platform}: {posts[platform]['url']}")
             except Exception as e:  # één platform mag de andere niet blokkeren
                 item.setdefault("errors", []).append(f"{platform}: {e}")
                 telegram.send(f"Posten van {name} op {platform} mislukt: {e}")
         Q_PATH.write_text(json.dumps(queue, indent=1))
+    overal.verwerk(queue, lambda n: json.loads(ep_path(n).read_text()), lambda: Q_PATH.write_text(json.dumps(queue, indent=1)))
 
 
 if __name__ == "__main__":

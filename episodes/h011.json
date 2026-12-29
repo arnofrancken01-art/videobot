@@ -1,0 +1,34 @@
+{
+ "id": "h011",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "related": "lv003",
+ "title": "6 neighbors vs Indonesia 🇮🇩: who has more people?",
+ "headline": "6 neighbors vs *Indonesia*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of six neighbors on top of each other: Singapore, Papua New Guinea, Australia, Malaysia, Vietnam and the Philippines. Is Indonesia still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": ["indonesia population", "indonesia vs philippines", "indonesia vs malaysia", "indonesia vs australia", "population comparison", "country comparison", "3d comparison", "southeast asia"],
+ "hashtags": ["indonesia", "population", "countrycomparison"],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "volatile-reaction",
+ "gap": 0.04,
+ "cover": {"flags": ["id"]},
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {"flag": "id", "label": "Indonesia", "value": 285.7},
+ "localizations": {"id": {"title": "6 tetangga vs Indonesia 🇮🇩: siapa lebih banyak penduduknya?", "description": "Penduduk enam negara tetangga ditumpuk jadi satu. Apakah Indonesia masih lebih tinggi? Data asli Bank Dunia 2025. Negara mana berikutnya?"}},
+ "segments": [
+  {"scene": "stack3d", "text": "Can six neighbors outnumber Indonesia?", "props": {}},
+  {"scene": "stack3d", "text": "Singapore. Papua New Guinea. Australia. Malaysia. Vietnam.", "props": {"tone": "Counting up fast, each name bigger than the last.", "drops": [
+   {"flag": "sg", "label": "Singapore", "value": 6.1, "at": "Singapore"},
+   {"flag": "pg", "label": "Papua N.G.", "value": 10.8, "at": "Papua"},
+   {"flag": "au", "label": "Australia", "value": 27.6, "at": "Australia"},
+   {"flag": "my", "label": "Malaysia", "value": 36.0, "at": "Malaysia"},
+   {"flag": "vn", "label": "Vietnam", "value": 101.6, "at": "Vietnam"}]}},
+  {"scene": "stack3d", "text": "And now, all of the Philippines!", "props": {"tone": "Huge build-up, almost shouting.", "drops": [{"flag": "ph", "label": "Philippines", "value": 116.8, "at": "Philippines"}]}},
+  {"scene": "stack3d", "text": "They did it! By less than half an Australia!", "props": {"reveal": true, "tone": "Disbelief, laughing."}},
+  {"scene": "stack3d", "text": "So could just five do it?", "props": {}}
+ ]
+}

@@ -1,5 +1,9 @@
 # Brein: zo schrijft Claude een nieuwe video
 
+> **Sinds 29 december 2026 is er geen dagelijkse Claude-beurt meer.** `scripts/dag.py` zet elke ochtend de video's klaar uit `series/`, en Claude vult die voorraad één keer
+> per week volgens `docs/WEEK.md`. Dat bestand gaat voor. Hieronder blijven de regels per format gelden (hook, cijfers, bronnen, titels). Waar staat "elke dag",
+> "de run van 4:41", "`git mv`" of "push voor 5:35": dat doet Python nu, en jij zet het bestand in `series/` en in `series/planning.json`.
+
 Kanaal: **Money, Mapped**. Korte video's (15 tot 25 seconden) over geld en de wereld, gebouwd op echte data.
 Taal van de video's: Engels. Doelgroep: iedereen die trots is op zijn land of wil weten hoe het zich meet met een ander: de VS, maar net zo goed
 India, de Filipijnen, Nigeria, Brazilië, Pakistan, Indonesië en Mexico. Die landen hebben een enorm publiek dat reageert en deelt.
@@ -24,7 +28,7 @@ India, de Filipijnen, Nigeria, Brazilië, Pakistan, Indonesië en Mexico. Die la
    volgende dan aan minder mensen.
 4. Haal de cijfers **alleen** uit de bestanden in `data/` (lees ze met Python). Verzin nooit een getal. Kies het meest
    recente jaar met data voor alle landen in de vergelijking en noem dat jaar.
-5. Schrijf de twee 3D-afleveringen `episodes/hNNN.json` (volgende nummers, drie cijfers; zie "Twee 3D-video's per dag").
+5. Schrijf de twee 3D-afleveringen `episodes/hNNN.json` (volgende nummers, drie cijfers; zie "Twee 3D-video's per dag") en zet de derde video klaar (zie "De derde video: slot 11:30").
 6. Controleer elk bestand: `python3 scripts/validate.py episodes/hNNN.json`. Los elke FOUT op.
 7. Commit en push naar `main`. GitHub Actions maakt dan de video en stuurt hem naar Telegram ter goedkeuring.
 8. Eindig met: het gekozen onderwerp, de drie scores, en welk trend-patroon je gebruikte.
@@ -52,10 +56,61 @@ niet alleen op oppervlakte, ook op **inwoners** en **economie**.
 - Is `series/fit/` leeg: geen nieuwe afleveringen maken voor er beslist is; meld dat in je slotzin.
 - Elke aflevering heeft een eigen verrassing nodig. Alleen de vlag wisselen lijkt op sjabloonwerk en dat betaalt YouTube niet uit.
 
+## De derde video: slot 11:30 (keuze van Arno, 28 december 2026)
+
+De derde video is nooit een los nieuw idee. Hij is altijd een van deze twee:
+
+- **A. Een betere versie van een eigen hit.** Een oude video van ons die ver boven de rest zat, opnieuw gemaakt in de vorm die nu het best werkt (nu: `stack3d`).
+  Zelfde onderwerp en hoek, maar met onzekere afloop, laatste klap en verschil dat je je kunt voorstellen. Klaargezet in `series/remake/`.
+- **B. Een sterke video uit de niche, stap voor stap nagemaakt.** Hoek, eerste beeld, wendingen, tempo en einde nemen we over; beeld, tekst, cijfers, muziek en
+  minstens één twist zijn van ons. Alleen met een ontleed recept uit `docs/NICHE.md`. De wereldbol (`globe`) is recept 1.
+
+| dag | bestand | soort |
+|---|---|---|
+| 29 december | `series/globe/` g001 | B |
+| 30 december | `series/moon/m001.json` (de maan, goedgekeurd door Arno) | B |
+| 31 december | g002 | B |
+| 1 januari | `series/remake/r001.json` (Indonesië, oppervlakte) | A |
+| 2 en 3 januari | g003, g004 | B |
+| 4 januari | r002 (Pakistan, oppervlakte) | A |
+| 5 januari | g005 | B |
+| 6 januari | r003 (India, oppervlakte) | A |
+
+- **De maan**: `git mv series/moon/m001.json episodes/m001.json`, niets aanpassen, validate.py draaien. moon.yml maakt de video en stuurt hem naar Telegram.
+  Een tweede maan of een andere planeet komt pas na 48 uur cijfers van m001, en alleen boven 2.100 views. g006 bewaar je voor de eerste vrije B-dag na 6 januari.
+- **Zo zet je een remake klaar**: `git mv series/remake/rNNN.json episodes/hNNN.json` met het volgende h-nummer, pas alleen `id` aan en draai validate.py. Schrijf hem
+  **voor** de vergelijking van 14:30 (lager nummer), en kies de afloop van 14:30 zo dat er nooit drie dezelfde na elkaar komen.
+- Remake en 14:30 hebben op dezelfde dag nooit dezelfde toren, en ook hier geldt: niet twee keer dezelfde toren binnen vier dagen. Botst het, neem dan een wereldbol en
+  schuif de remake een dag op.
+- **Op zondag geen remake**: dan maakt GitHub al een `stack3d` en een `story3d`, en een derde komt te laat.
+- **Vanaf 7 januari** wissel je A en B af. Is `series/remake/` leeg, schrijf dan zelf een remake: neem uit `state/stats.json` de best bekeken video van minstens 14 dagen
+  oud die nog geen remake kreeg (veld `remake_of`) en waarvan het idee in `stack3d` past. Is er geen klaar recept voor B, maak dan A.
+- Een recept dat een nieuw beeld vraagt, komt pas in de dagelijkse run als Arno één voorbeeld goedkeurde.
+- **Beslis per soort na 5 video's** van minstens 48 uur oud: mediaan boven 2.100 views gaat door.
+
+## De wereldbol: format `globe` (derde video per dag, slot 11:30, gevraagd door Arno op 28 december 2026)
+
+Een wereldbol draait van land naar land en elk land komt als gouden toren omhoog, op schaal. De kijker zoekt zijn eigen land. Geen stem.
+
+- **Op de dagen in "De derde video"** (dat schema gaat voor), naast de twee andere. Staat er een bestand in `series/globe/`: verplaats het laagste nummer ongewijzigd met
+  `git mv series/globe/gNNN.json episodes/` en draai `python3 scripts/validate.py episodes/gNNN.json`. g001 tot g005 zijn al als video gemaakt
+  (branch `globe-klaar`); GitHub stuurt die gewoon door.
+- **Is de map leeg en is het een B-dag, schrijf dan zelf de volgende** `episodes/gNNN.json`, met het vorige bestand als voorbeeld:
+  1. Kies een cijfer dat iedereen op zijn eigen leven kan plakken (loon, prijzen, lening, zorg, stroom) en dat nog niet in een `g`-bestand zat.
+     Bekijk de waarden met `python3 scripts/globe.py list <indicator>` (`--per` = per inwoner).
+  2. Nummer 1 moet verrassen en echt nummer 1 van de wereld zijn. Lijkt een waarde onmogelijk (een fout in de data), kies dan iets anders.
+  3. `route`: 8 tot 12 landen met veel kijkers (VS, India, Nigeria, Brazilië, VK, Filipijnen, Pakistan, Indonesië). Begin met een hoge of bekende toren,
+     wissel hoog en laag af, vlieg zo weinig mogelijk heen en weer en eindig met nummer 1. Ontbreekt een land in `LAND` in `scripts/globe.py`, voeg het toe.
+  4. `height`: 1.1 tot 1.25 voor een klein land op 1, 0.75 voor een groot land zoals de VS.
+  5. `end`: twee korte regels. `{times}` = hoeveel keer het land in `compare`, `{price}` = wat 1 dollar nu kost bij inflatie, `{of10}` = de hoogste waarde op 10 mensen (bij %).
+  6. `label` zegt precies wat het cijfer meet. Telt het cijfer meer mee dan de vraag laat denken (industrie, overheid), zeg dat dan ook.
+- De titel bevat YOUR en eindigt op "(in 3D)" met een emoji. Nummer 1 staat nooit in titel, kop of beschrijving.
+- **Beslis na 5 video's** (minstens 48 uur oud): is de mediaan hoger dan 2.100 views, dan gaat de reeks door. Anders: meld het in je slotzin en maak geen nieuwe.
+
 ## Twee 3D-video's per dag, één run om 4:41 (sinds 2026-12-24, keuze van Arno)
 
 Waarom: gewone Shorts hangen al vijf weken rond 1.000 views, ook al blijven er meer mensen kijken (35% werd 50%). Meer van hetzelfde helpt
-niet. Elke dag dus precies **twee** afleveringen, allebei 3D, in **één** commit. `quiz`, `facts`, `worldsplit`, `truesize`, `bubbles`, `chat` en
+niet. Elke dag dus precies **twee** afleveringen, allebei 3D, plus één wereldbol (sectie hierboven), samen in **één** commit. `quiz`, `facts`, `worldsplit`, `truesize`, `bubbles`, `chat` en
 `tale` maken we niet meer in de dagelijkse run (de uitleg verderop blijft staan als naslag).
 
 | slot | wat | bestand |
@@ -73,13 +128,48 @@ niet. Elke dag dus precies **twee** afleveringen, allebei 3D, in **één** commi
 - Verwijder nooit een video om hem opnieuw te posten: YouTube ziet dat als spam.
 - **24 december 2026: h003 en h004 zijn al gemaakt voor die dag. Schrijf dan niets en eindig met één zin.**
 
+### Extra controle voor 3D-video's en nieuwe reeksen (27 december 2026)
+
+Niet voor de 10 klaargezette `fit`-afleveringen: die blijven ongewijzigd, anders is de test met en zonder stem niet eerlijk.
+Bron: Arno's overzicht van twee andere kanalen (Body Fact, Oddly Genius), niet nagerekend. Daar hing de hook het duidelijkst samen met views.
+Bij ons minder: we zitten rond 45% blijvers en toch op ongeveer 1.000 views. Kijk dus eerst naar **idee, titel en doorsturen**, dan pas naar de hook.
+
+- **Doorsturen**: schrijf voor jezelf in één zin wie dit naar wie stuurt en waarom ("een Pakistaan naar zijn Indiase collega"). Lukt dat niet, neem
+  een ander idee.
+- **Vraag alleen als de uitslag onzeker is.** Geen vraag waarvan de kijker het antwoord al weet. Titel, `headline` en beschrijving verklappen het nooit.
+- **Zin 1**: iets bekends dat iets geks doet, max. 10 woorden voor een kind van 10 (de strengere grens van het format gaat voor). Geen los getal, geen
+  vakwoord. **Zin 2** is licht: max. 12 woorden, geen uitleg.
+- **Conflict toon je in beeld**, niet als discussie tussen twee stemmen.
+- **Eigen verrassing en afloop** per aflevering. Alleen een andere vlag is een sjabloon.
+- **Beoordeel een video pas na 48 uur**, en laat minstens 3 uur tussen twee video's (14:30 en 17:30 is precies 3 uur).
+
+### Leren van wat al online staat (27 december 2026, ideeën om te testen)
+
+Bron: tips van andere makers, niet nagekeken. **Niet voor de reeks `fit` zolang die test loopt**: volgorde en inhoud liggen vast en de regels daar gaan voor.
+
+- **Verander alleen het stuk waar kijkers weggaan.** `state/stats.json` heeft geen kijkcurve, dus dit is een ruwe aanwijzing. Vergelijk met andere video's
+  van hetzelfde format, en pas als er minstens 5 zijn met `avg_view_pct` (loopt zo'n 3 dagen achter; op 27 december had `stack3d` er 1 en `story3d` 1):
+
+  | wat je ziet | waarschijnlijk | verander in de volgende video |
+  |---|---|---|
+  | weinig blijft (`engaged_views` / `an_views`) | de opening | `headline`, eerste beeld en zin 1 |
+  | genoeg blijft, maar `avg_view_pct` is laag | het midden of het einde | maak de vraag onderweg sterker, en geef het antwoord pas in de laatste scène |
+
+  Midden of einde weet je alleen met de kijkcurve uit YouTube Studio. Heb je die niet, schrijf dan "niet te zien" en gok niet.
+- **Herhaal een uitschieter (minstens 5 keer de mediaan) met 2 of 3 nieuwe eerste zinnen.** Houd format, soort vraag en opbouw gelijk, maar neem telkens een
+  ander land of een andere maatstaf: dezelfde video met alleen een nieuwe zin lijkt op spam. Kies per variant een andere `hook_type`, en hooguit één
+  variant per dag, in het slot van de uitschieter. De laatste zin moet weer aansluiten op de nieuwe eerste zin.
+- **Vergelijk op zondag de woorden** in titel en zin 1 van de 5 beste en 5 zwakste video's, binnen hetzelfde format en ouder dan 48 uur. Let op het werkwoord,
+  de lengte en waar het land staat. Heeft een format minder dan 10 video's, trek dan geen besluit. Probeer hooguit één verschil per week uit, en noem het in je slotzin.
+
 ## 3D-hero: format `stack3d` (sinds 2026-12-22, Arno: "naar een hoger niveau, doel 1 miljoen views")
 
 Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige toren, alles op schaal, gemaakt met Blender. Het is de
 3D-versie van ons sterkste idee ("bigger than these 7 countries combined"). Voorbeeld: `episodes/h001.json`.
 - **Bestand** `episodes/hNNN.json` (eigen nummering h001, h002...; `id` gelijk), elke dag om 14:30.
-- **De spanning is dat het nét niet lukt.** Kies 5 tot 10 landen die samen 90 tot 99% van de toren halen, van klein naar groot, met
-  het bekendste land als laatste klap. Reken met Python alle combinaties uit; validate.py controleert elk getal met `data/worldbank`.
+- **De spanning is dat niemand weet of het lukt.** Kies 5 tot 10 landen die samen 90 tot 99% (**net niet**) of 101 tot 106% (**net wel**) van
+  de toren halen, van klein naar groot, met het bekendste land als laatste klap. Zonder dat laatste blok is de stapel altijd lager dan de toren.
+  Wissel de afloop af zonder vast patroon: validate.py weigert een derde keer na elkaar dezelfde. Beeld, lijn en confetti volgen vanzelf uit de cijfers. Reken met Python alle combinaties uit; validate.py controleert elk getal met `data/worldbank`.
 - **Velden**: `hero` {flag, label, value}, `indicator` en `year` (het CSV-bestand), `value` in miljoenen, `drops` [{flag, label, value, at}]
   in `props`; `at` is het woord waarop het blok landt. `headline` max. 24 tekens met " vs " ("10 countries vs *India*").
 - **Tekst** 18 tot 36 woorden: (1) uitdaging van max. 6 woorden die meteen zegt waarover het gaat ("Are seven countries bigger than America?"), (2) namen snel na elkaar, (3) het laatste land apart ("And now, all of
@@ -89,10 +179,32 @@ Blokken met vlaggen vallen in een 3D-wereld op elkaar naast één reusachtige to
   samen" is ons best bekeken idee (2.078 views). Andere cijfers tel je niet op. Bij oppervlakte vier cijfers na de komma (9.1474).
 - **Eerste bewijs (25 december 2026):** `h001` (10 landen tegen India, inwoners) haalde in twee dagen 3.294 views, drie keer de mediaan en het record
   van het kanaal. Maak daarom vóór 31 december een deel 2 met India als toren en andere landen, met "(Part 2)" in de titel.
-- **Maak het gaatje tastbaar** bij `reveal`: zoek met Python een land dat net iets groter is dan het tekort ("Short by less than one Costa Rica").
+- **Winnaar (28 december 2026).** Alle vier de eerste video's op inwoners haalden 3.126 tot 8.430 views (India deel 2 na één dag, met een tweede golf na urenlange stilte); de beste van de 117 andere Shorts haalde 2.079. Hetzelfde idee in
+  2D bleef op een mediaan van 1.087 en de 3D-verhalen van dezelfde dagen rond 1.050. Het is dus de combinatie: 3D, stapelen en een onzekere afloop. Verander die drie niet.
+- **Volgende torens, in deze volgorde** (varianten van de winnaar; de regels hierboven blijven gelden, reken elk getal na met `data/`). Is een regel gemaakt, sla hem dan over:
+
+  | datum | toren | stapel, van klein naar groot | uitslag |
+  |---|---|---|---|
+  | 29 december | Pakistan | Belgium, Netherlands, France, Britain, Germany | 98,7%, net niet |
+  | 30 december | Bangladesh | New Zealand, Australia, Saudi Arabia, Canada, Britain | 103,1%, net wel |
+  | 31 december | India, "(Part 3)" | Bangladesh, Brazil, Nigeria, Pakistan, Indonesia, America: de 6 grootste landen na India en China | 103,1%, net wel |
+
+- **Maak het verschil tastbaar** bij `reveal`: zoek met Python een land dat net iets groter is dan het verschil. Net niet: "Short by less than one
+  Costa Rica". Net wel: "They did it! By less than one Netherlands." Verklap de afloop niet in titel, `headline` of `description`.
 - De render is hero.yml (niet render.yml): ca. 35 minuten voor twee afleveringen tegelijk, daarna vanzelf in Telegram.
 - **Meet het**: na 6 hero's moet de mediaan van `stack3d` in `state/insights.md` boven die van `quiz` liggen. Zo niet: pas het idee aan
   (andere toren, ander laatste land), en meld het in de slotzin van de run.
+
+### Test: Fenrir als verteller (gevraagd door Arno op 28 december 2026)
+
+- **Elke toren (`stack3d`, ook de remakes) krijgt vanzelf de stem Fenrir van Google Gemini**, zodra de sleutel `GEMINI_API_KEY` bij de GitHub-secrets staat.
+  Je hoeft niets in het bestand te zetten. Zonder sleutel, bij de daglimiet of bij een storing spreekt Aiden de hele video in.
+- **Andere video's**: zet bij de `story3d` van zondag om de beurt `"narrator": "fenrir"` in het bestand (3 januari wel, 10 januari niet, enzovoort).
+  Personages houden hun eigen stem. De reeks `fit` blijft zoals ze is: die test loopt al.
+- `tone` werkt ook bij Fenrir: korte regie in gewoon Engels. Schrijf nooit regie in `text`, want die wordt letterlijk voorgelezen.
+- Welke stem een video echt kreeg, staat in Telegram en als `narrator` in `renders/<id>.timeline.json` (branch `renders`).
+- **Beslis na 5 torens met Fenrir** (minstens 48 uur oud): vergelijk de mediaan van views en van % dat blijft kijken met de torens met Aiden. Tel remakes
+  en gewone torens apart. Zijn beide hoger, stel Arno dan voor om Fenrir overal te gebruiken. Hij beslist; Aiden blijft tot dan de vaste stem.
 
 ## 3D-verhaal: format `story3d` (sinds 2026-12-22, Arno: "van de landen personages maken en een verhaaltje vertellen, zodat mensen blijven kijken")
 

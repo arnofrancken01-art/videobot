@@ -1,0 +1,63 @@
+{
+ "id": "g005",
+ "format": "globe",
+ "hook_type": "question",
+ "slot": "11:30",
+ "voiceless": true,
+ "title": "How much power does YOUR country use? (in 3D) ⚡",
+ "headline": "How much does *yours* use?",
+ "topic": "Globe: electricity per person",
+ "description": "Electricity use per person, factories included, as towers on a 3D globe. Every tower is to scale. Borders are simplified and take no position. Can you guess why number one uses so much?",
+ "tags": [
+  "countries in 3d",
+  "country comparison",
+  "3d map",
+  "world map",
+  "geography",
+  "electricity use by country",
+  "energy consumption"
+ ],
+ "hashtags": [
+  "energy",
+  "geography",
+  "countries"
+ ],
+ "source": "World Bank, World Development Indicators: electric power consumption, kWh per person (EG.USE.ELEC.KH.PC), data.worldbank.org",
+ "music": "galactic-rap",
+ "question": "Can you guess why number one uses so much?",
+ "globe": {
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "per_person": false,
+  "route": [
+   "us",
+   "br",
+   "ng",
+   "in",
+   "jp",
+   "ph",
+   "au",
+   "cn",
+   "gb",
+   "no",
+   "is"
+  ],
+  "height": 1.1,
+  "prefix": "",
+  "suffix": " kWh",
+  "decimals": 0,
+  "question": [
+   "HOW MUCH POWER DOES",
+   "YOUR COUNTRY USE?"
+  ],
+  "short": [
+   "HOW MUCH DOES ",
+   "YOURS USE?"
+  ],
+  "label": "Electricity per person, with industry",
+  "compare": "ng",
+  "end": [
+   "1 PERSON IN ICELAND",
+   "= {times} IN NIGERIA"
+  ]
+ }
+}

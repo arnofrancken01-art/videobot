@@ -1,0 +1,9 @@
+{
+ "2026-12-27": {"14:30": {"bestand": "episodes/h009.json", "format": "stack3d", "gestart": true, "toren": "in"}},
+ "2026-12-28": {"14:30": {"bestand": "episodes/h011.json", "format": "stack3d", "gestart": true, "toren": "id"}},
+ "2026-12-29": {
+  "11:30": {"bestand": "episodes/g001.json", "format": "globe", "gestart": true},
+  "14:30": {"bestand": "episodes/h012.json", "format": "stack3d", "gestart": true, "toren": "pk"},
+  "17:30": {"bestand": "episodes/f002.json", "format": "fit", "gestart": true}
+ }
+}

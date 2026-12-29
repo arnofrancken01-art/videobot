@@ -1,0 +1,28 @@
+{
+ "id": "m001",
+ "format": "moon",
+ "hook_type": "question",
+ "slot": "11:30",
+ "voiceless": true,
+ "title": "Who gets a spot on the Moon? Richest countries first 🌕",
+ "headline": "Who fits on *the Moon*?",
+ "topic": "Moon: richest countries first",
+ "description": "Every country, in order of GDP per person, gets its own real land area on the Moon until the next one no longer fits. Areas are to scale; the tiniest countries are drawn larger so you can see them. Is your country in?",
+ "tags": [
+  "countries in 3d",
+  "country comparison",
+  "how many countries fit on the moon",
+  "moon size",
+  "country size comparison",
+  "richest countries",
+  "geography"
+ ],
+ "hashtags": [
+  "moon",
+  "geography",
+  "countries"
+ ],
+ "source": "World Bank, World Development Indicators: GDP per person (NY.GDP.PCAP.CD) and land area (AG.LND.TOTL.K2), data.worldbank.org. Moon radius: NASA NSSDC Moon Fact Sheet.",
+ "music": "moon-phonk",
+ "question": "Where is your country in line?"
+}

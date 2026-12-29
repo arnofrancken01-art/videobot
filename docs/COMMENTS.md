@@ -1,6 +1,7 @@
 # Reactieronde: zo beantwoordt Claude de reacties
 
-Doel: in het eerste uur na publicatie reageert het kanaal op elke kijker. Dat verhoogt de betrokkenheid, en YouTube toont de video dan aan meer mensen.
+Doel: elke kijker krijgt een antwoord. Sinds 29 december 2026 twee keer per week (woensdag en zaterdag), om Claude te sparen. De slotvraag onder nieuwe video's zet Python
+zelf (`comments.py vraag`, kort na elk slot): die hoef je dus niet meer te schrijven. De lijst gaat 5 dagen terug.
 
 ## Werkwijze per run
 
@@ -9,7 +10,6 @@ Doel: in het eerste uur na publicatie reageert het kanaal op elke kijker. Dat ve
    Volg de run (`gh api "repos/arnofrancken01-art/videobot/actions/workflows/comments.yml/runs?per_page=1"`) tot `status` = `completed`. Bij `failure`: stop en beschrijf het probleem.
 2. `git pull` en lees `state/comments.json`.
 3. Schrijf `state/replies.json` (een JSON-lijst):
-   - Voor elke video met `"question_posted": false` en een `question`: één item `{"video_id": "...", "parent_id": null, "text": "<question> 👇"}`.
    - Voor elke reactie met `"answered": false`: één item `{"video_id": "...", "parent_id": "<id van de reactie>", "to": "<author>", "text": "..."}`.
 4. Commit alleen `state/replies.json` en push naar `main`. De workflow plaatst de antwoorden dan zelf en stuurt Arno een overzicht in Telegram.
 5. Is er niets te doen, push dan niets en eindig met "Geen nieuwe reacties."

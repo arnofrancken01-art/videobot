@@ -93,6 +93,46 @@ if ep.get("format") == "fit":  # reeks "How many countries fit in ...?" (docs/BR
     print(f"OK (reeks): {len(got['items'])} landen in {got['label']} ({got['total'] / got['size']:.1%} vol), {'zonder stem' if ep['voiceless'] else 'met Fenrir'}")
     sys.exit(0)
 
+if ep.get("format") == "moon":  # landen op de maan (docs/NICHE.md, recept 2)
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import moon
+    for key in ("id", "title", "headline", "description", "source", "hashtags", "tags", "hook_type", "slot", "music", "question", "voiceless"):
+        if key not in ep:
+            errors.append(f"veld '{key}' ontbreekt")
+    if ep.get("id") != path.stem or not re.fullmatch(r"m\d{3}", path.stem):
+        errors.append("id is gelijk aan de bestandsnaam: mNNN")
+    if len(ep.get("title", "")) > 70:
+        errors.append("title: max. 70 tekens")
+    if not (moon.ROOT / f"public/music/{ep.get('music')}.mp3").exists():
+        errors.append("music: onbekend nummer")
+    errors += moon.check(ep)
+    if errors:
+        sys.exit("FOUT:\n- " + "\n- ".join(errors))
+    x = moon.expand()
+    print(f"OK (maan): {x['n']} van {x['total']} landen passen, {x['full']:.0%} vol, {x['frames'] / 30:.1f} s")
+    sys.exit(0)
+
+if ep.get("format") == "globe":  # wereldbol met torens (docs/BRAIN.md, "De wereldbol")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import globe
+    for key in ("id", "title", "headline", "description", "source", "hashtags", "tags", "hook_type", "slot", "music", "question", "voiceless", "globe"):
+        if key not in ep:
+            errors.append(f"veld '{key}' ontbreekt")
+    if ep.get("id") != path.stem or not re.fullmatch(r"g\d{3}", path.stem):
+        errors.append("id is gelijk aan de bestandsnaam: gNNN")
+    if len(ep.get("title", "")) > 70:
+        errors.append("title: max. 70 tekens")
+    if "YOUR" not in ep.get("title", ""):
+        errors.append("title bevat YOUR: de kijker moet zijn eigen land zoeken")
+    if not (Path(__file__).resolve().parent.parent / f"public/music/{ep.get('music')}.mp3").exists():
+        errors.append("music: onbekend nummer (zie src/music.json)")
+    errors += globe.check(ep)
+    if errors:
+        sys.exit("FOUT:\n- " + "\n- ".join(errors))
+    x = globe.expand(ep)
+    print(f"OK (wereldbol): {len(x['landen'])} landen, {x['frames'] / 30:.1f} s, slot: {' '.join(x['end'])}")
+    sys.exit(0)
+
 if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRAIN.md, "3D-hero")
     import csv
     root = Path(__file__).resolve().parent.parent
@@ -133,8 +173,22 @@ if ep.get("format") == "stack3d":  # 3D-hero: eigen controle (regels in docs/BRA
             if abs(v - d.get("value", 0)) > (0.0006 if str(ep.get("indicator")).startswith("AG.LND") else max(0.06, v * 0.001)):
                 errors.append(f"{d.get('label')}: {d.get('value')} klopt niet met de data ({v:.4g} miljoen)")
     total = sum(d["value"] for d in drops)
-    if not 0.9 * hero.get("value", 1) <= total < 0.995 * hero.get("value", 1):
-        errors.append(f"de stapel is {total / hero.get('value', 1):.1%} van de toren; mik op 90 tot 99% (net niet, dat is de spanning)")
+    share = total / hero.get("value", 1)
+    if not (0.9 <= share < 0.995 or 1.01 <= share <= 1.06):
+        errors.append(f"de stapel is {share:.1%} van de toren; mik op 90 tot 99% (net niet) of 101 tot 106% (net wel)")
+    if drops and total - drops[-1]["value"] >= hero.get("value", 1):
+        errors.append("de stapel is al voor het laatste blok hoger dan de toren; dan is de spanning weg")
+    # De uitslag moet onzeker blijven: nooit drie keer na elkaar dezelfde afloop (vanaf h011; h001-h010 waren allemaal "net niet").
+    number = re.fullmatch(r"h(\d+)", str(ep.get("id")))
+    if number and int(number[1]) > 10:
+        before = []
+        for p in sorted((root / "episodes").glob("h[0-9]*.json")):
+            other = json.loads(p.read_text())
+            if other.get("format") == "stack3d" and p.stem < ep["id"]:
+                stack = sum(d["value"] for s in other["segments"] for d in s.get("props", {}).get("drops", []))
+                before.append(stack > other["hero"]["value"])
+        if before[-2:] == [share > 1] * 2:
+            errors.append(f"de laatste twee vergelijkingen eindigden ook op \"net {'wel' if share > 1 else 'niet'}\"; laat deze op \"net {'niet' if share > 1 else 'wel'}\" eindigen")
     if errors:
         sys.exit("FOUT:\n- " + "\n- ".join(errors))
     print(f"OK (3D): {len(drops)} blokken, stapel {total / hero['value']:.1%} van {hero['label']}, {words} woorden")

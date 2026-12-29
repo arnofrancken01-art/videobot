@@ -4,7 +4,7 @@
   python scripts/telegram.py video pad.mp4 "bijschrift"  -> stuurt een video
 Token komt uit de omgevingsvariabele TELEGRAM_BOT_TOKEN (GitHub-secret).
 """
-import json, os, sys
+import json, os, sys, time
 from pathlib import Path
 import requests
 
@@ -19,8 +19,63 @@ if not re.fullmatch(r"\d+:[\w-]{30,}", TOKEN):
 API = f"https://api.telegram.org/bot{TOKEN}"
 
 
+GROEP = ROOT / "state/telegram_groep.json"  # gemaakt door /koppel in de groep; zonder dit bestand gaat alles naar het privégesprek
+
+
 def chat_id():
+    """Het privégesprek met Arno. Dit is ook zijn gebruikersnummer: alleen zijn klikken en berichten tellen."""
     return json.loads(CFG.read_text())["chat_id"]
+
+
+def doel():
+    """Waar de berichten van deze videobot heen gaan: het onderwerp in de groep, of het privégesprek."""
+    if GROEP.exists():
+        g = json.loads(GROEP.read_text())
+        return {"chat_id": g["chat_id"], "message_thread_id": g["thread_id"]}
+    return {"chat_id": chat_id()}
+
+
+def probeer(method, data, pogingen=4, **kw):
+    """Antwoordt Telegram niet (29 december: 120 s stil bij h012), probeer dan opnieuw. Een keer dubbel is beter dan geen video."""
+    for i in range(pogingen):
+        for f in (kw.get("files") or {}).values():
+            f.seek(0)
+        try:
+            return call(method, data=data, **kw)
+        except requests.RequestException as e:  # alleen de soort fout tonen: in de tekst staat het adres met de sleutel
+            print(f"Telegram antwoordt niet bij {method} ({type(e).__name__}), poging {i + 1} van {pogingen}", flush=True)
+            if i + 1 < pogingen:
+                time.sleep(10 * (i + 1))
+    raise SystemExit(f"Telegram bleef stil bij {method}, {pogingen} keer geprobeerd.")
+
+
+def naar_doel(method, data, **kw):
+    """Lukt de groep niet (bot verwijderd, onderwerp weg), dan komt het bericht in het privégesprek."""
+    try:
+        return probeer(method, {**data, **doel()}, **kw)
+    except SystemExit:
+        if not GROEP.exists():
+            raise
+        return probeer(method, {**data, "chat_id": chat_id()}, **kw)
+
+
+def koppel(msg):
+    """/koppel in een groep met onderwerpen: maak het onderwerp voor dit kanaal en stuur voortaan alles daarheen."""
+    chat = msg["chat"]
+    terug = {"chat_id": chat["id"], **({"message_thread_id": msg["message_thread_id"]} if msg.get("is_topic_message") else {})}
+    if not chat.get("is_forum"):
+        call("sendMessage", data={**terug, "text": "Zet eerst Onderwerpen aan in de instellingen van deze groep en stuur daarna opnieuw /koppel."})
+        return
+    if GROEP.exists() and json.loads(GROEP.read_text())["chat_id"] == chat["id"]:
+        call("sendMessage", data={**terug, "text": f"Deze groep is al gekoppeld. Groepsnummer: {chat['id']}"})
+        return
+    try:
+        t = call("createForumTopic", data={"chat_id": chat["id"], "name": "Money, Mapped"})
+    except SystemExit:
+        call("sendMessage", data={**terug, "text": "Maak mij beheerder met het recht Onderwerpen beheren en stuur daarna opnieuw /koppel."})
+        return
+    GROEP.write_text(json.dumps({"chat_id": chat["id"], "thread_id": t["message_thread_id"]}, indent=1))
+    call("sendMessage", data={**doel(), "text": f"Gekoppeld. Nieuwe video's komen voortaan hier. Groepsnummer: {chat['id']}"})
 
 
 def call(method, **kw):
@@ -49,18 +104,45 @@ def setup(wait_s=900):
 
 
 def send(text):
-    call("sendMessage", data={"chat_id": chat_id(), "text": text, "parse_mode": "HTML"})
+    naar_doel("sendMessage", {"text": text, "parse_mode": "HTML"})
 
 
 def video(path, caption="", episode=None):
-    data = {"chat_id": chat_id(), "caption": caption, "parse_mode": "HTML", "supports_streaming": "true"}
+    data = {"caption": caption, "parse_mode": "HTML", "supports_streaming": "true"}
     if episode:  # knoppen om goed te keuren of te weigeren
         data["reply_markup"] = json.dumps({"inline_keyboard": [[
             {"text": "Posten", "callback_data": f"ok:{episode}"},
             {"text": "Weg", "callback_data": f"no:{episode}"},
         ]]})
     with open(path, "rb") as f:
-        call("sendVideo", data=data, files={"video": f})
+        naar_doel("sendVideo", data, files={"video": f})
+
+
+def cijfers():
+    """Live cijfers, rechtstreeks van YouTube: het kanaal, de vijf laatste en de vijf beste van de laatste 50 video's."""
+    from publish import youtube_token
+    kop = {"Authorization": f"Bearer {youtube_token()}"}
+
+    def yt(pad, **p):
+        r = requests.get(f"https://www.googleapis.com/youtube/v3/{pad}", params=p, headers=kop, timeout=30)
+        r.raise_for_status()
+        return r.json()["items"]
+    ch = yt("channels", part="contentDetails,statistics", mine="true")[0]
+    ids = [i["contentDetails"]["videoId"] for i in yt("playlistItems", part="contentDetails", playlistId=ch["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50)]
+    vids = [v for v in yt("videos", part="snippet,status,statistics", id=",".join(ids)) if v["status"]["privacyStatus"] == "public"] if ids else []
+    g = lambda v, s: int(v["statistics"].get(s, 0))
+    n = lambda x: f"{x:,}".replace(",", ".")
+    regel = lambda v: f"{v['snippet']['title'][:55]}\n   {n(g(v, 'viewCount'))} views, {n(g(v, 'likeCount'))} likes, {n(g(v, 'commentCount'))} reacties"
+    laatst = sorted(vids, key=lambda v: v["snippet"]["publishedAt"], reverse=True)[:5]
+    best = sorted(vids, key=lambda v: g(v, "viewCount"), reverse=True)[:5]
+    return "\n".join([f"📊 {n(g(ch, 'subscriberCount'))} abonnees, {n(g(ch, 'viewCount'))} views in totaal", "", "🕐 Laatst gepost", *map(regel, laatst),
+                      "", "🏆 Meeste views (laatste 50 video's)", *map(regel, best), "", "Live van YouTube."])
+
+
+def in_mijn_onderwerp(m):
+    """Alleen antwoorden in het eigen onderwerp of in het privégesprek: in de groep luisteren ook andere bots."""
+    d = doel()
+    return m["chat"]["id"] == chat_id() or (m["chat"]["id"] == d["chat_id"] and m.get("message_thread_id") == d.get("message_thread_id"))
 
 
 def poll(wait=0):
@@ -75,14 +157,51 @@ def poll(wait=0):
     for u in updates:
         offset = max(offset, u["update_id"] + 1)
         cq = u.get("callback_query")
+        m = u.get("message") or {}
+        if m.get("text", "").split("@")[0].strip() == "/koppel" and str(m.get("from", {}).get("id")) == str(chat_id()):
+            try:
+                koppel(m)
+                changed.append(("groep", "gekoppeld"))
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                print("koppelen mislukt:", type(e).__name__)
+            continue
+        if m.get("text", "").split("@")[0].strip() == "/cijfers" and str(m.get("from", {}).get("id")) == str(chat_id()) and in_mijn_onderwerp(m):
+            try:
+                tekst = cijfers()
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                tekst = f"De cijfers van YouTube zijn even niet bereikbaar ({type(e).__name__})."
+            try:
+                import overal
+                meer = overal.cijfers()
+                tekst += f"\n\n📱 Instagram, TikTok en Facebook\n{meer}" if meer else ""
+            except Exception as e:  # noqa: BLE001
+                tekst += f"\n\nInstagram, TikTok en Facebook zijn even niet bereikbaar ({type(e).__name__})."
+            try:
+                naar_doel("sendMessage", {"text": tekst[:4096]})
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                print("cijfers sturen mislukt:", type(e).__name__)
+            continue
         if not cq or str(cq["from"]["id"]) != str(chat_id()):
             continue
         action, ep = cq["data"].split(":", 1)
         status = "approved" if action == "ok" else "rejected"
-        queue.setdefault(ep, {})["status"] = status
+        item = queue.setdefault(ep, {})
+        item["status"] = status
+        waar = ""
+        if status == "approved":
+            try:
+                import overal, publish
+                if not publish.ep_path(ep).exists():  # deze video is gemaakt nadat deze luisterbeurt begon: haal hem op
+                    import subprocess
+                    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT, timeout=120)
+                e = json.loads(publish.ep_path(ep).read_text())
+                overal.tik(item, e, publish.slot_uur(e))
+                waar = " op " + ", ".join("TikTok/Facebook" if d == "zernio" else overal.NAMEN[d] for d in item["waar"]) if item["waar"] else ""
+            except Exception as fout:  # noqa: BLE001  de tik zelf telt altijd
+                print("plaatsen bepalen mislukt:", type(fout).__name__)
         changed.append((ep, status))
         try:  # een oude klik kan niet meer beantwoord worden; de status telt wel
-            call("answerCallbackQuery", data={"callback_query_id": cq["id"], "text": "Wordt gepost" if status == "approved" else "Weggegooid"})
+            call("answerCallbackQuery", data={"callback_query_id": cq["id"], "text": f"Wordt gepost{waar}" if status == "approved" else "Weggegooid"})
         except (Exception, SystemExit) as e:  # noqa: BLE001
             print("antwoord op klik mislukt:", e)
     queue["_offset"] = offset
@@ -114,6 +233,12 @@ if __name__ == "__main__":
                 traceback.print_exc()
                 time.sleep(15)
                 continue
-            if changed:
+            try:  # ook zonder klik: is het uur van een goedgekeurde video daar, of moet er iets nagekeken worden?
+                import overal
+                werk = overal.te_doen(json.loads((ROOT / "state/queue.json").read_text()))
+            except Exception as e:  # noqa: BLE001
+                print("wachtrij nakijken mislukt:", type(e).__name__)
+                werk = False
+            if changed or werk:
                 subprocess.run([sys.executable, str(ROOT / "scripts/publish.py")])
                 subprocess.run(["bash", "-c", 'git add state && (git diff --cached --quiet || (git commit -qm "Status bijgewerkt" && git pull -q --rebase && git push -q))'], cwd=ROOT)

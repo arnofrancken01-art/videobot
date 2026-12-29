@@ -36,6 +36,7 @@ jobs:
       - name: Stem en timing
         env:
           VOICE_ENGINE: qwen  # Aiden, gekozen door Arno op 2026-12-22
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # test: Fenrir van Google op de torens; zonder sleutel of bij een fout spreekt Aiden
         run: |
           pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements.txt qwen-tts faster-whisper==1.1.1

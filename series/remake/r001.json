@@ -1,0 +1,123 @@
+{
+ "id": "r001",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "11:30",
+ "related": "lv001",
+ "title": "6 European countries vs Indonesia 🇮🇩: who is bigger?",
+ "headline": "6 countries vs *Indonesia*",
+ "topic": "Land area in 3D",
+ "description": "Six European countries, stacked on top of each other: Netherlands, Portugal, Italy, Germany, Spain and France. Can their land beat Indonesia? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "indonesia size",
+  "indonesia vs europe",
+  "how big is indonesia",
+  "country size comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "indonesia",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "id"
+  ]
+ },
+ "indicator": "AG.LND.TOTL.K2",
+ "year": 2024,
+ "hero": {
+  "flag": "id",
+  "label": "Indonesia",
+  "value": 1.8924
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Are six European countries bigger than Indonesia?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Netherlands. Portugal. Italy.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "nl",
+      "label": "Netherlands",
+      "value": 0.0337,
+      "at": "Netherlands"
+     },
+     {
+      "flag": "pt",
+      "label": "Portugal",
+      "value": 0.0916,
+      "at": "Portugal"
+     },
+     {
+      "flag": "it",
+      "label": "Italy",
+      "value": 0.2957,
+      "at": "Italy"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "Germany. Spain.",
+   "props": {
+    "tone": "Even faster, getting nervous and excited.",
+    "drops": [
+     {
+      "flag": "de",
+      "label": "Germany",
+      "value": 0.3494,
+      "at": "Germany"
+     },
+     {
+      "flag": "es",
+      "label": "Spain",
+      "value": 0.4997,
+      "at": "Spain"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of France!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "fr",
+      "label": "France",
+      "value": 0.539,
+      "at": "France"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Hungary.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {}
+  }
+ ],
+ "remake_of": "ep106"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "r003",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "11:30",
+ "related": "lv001",
+ "title": "8 big countries vs India 🇮🇳: who is bigger?",
+ "headline": "8 countries vs *India*",
+ "topic": "Land area in 3D",
+ "description": "Eight big countries, stacked on top of each other: Britain, Italy, Poland, Vietnam, Germany, Japan, Spain and France. Can their land beat India? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "india size",
+  "how big is india",
+  "india vs europe",
+  "country size comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "india",
+  "geography",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: land area 2024 (AG.LND.TOTL.K2), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "galactic-rap",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "in"
+  ]
+ },
+ "indicator": "AG.LND.TOTL.K2",
+ "year": 2024,
+ "hero": {
+  "flag": "in",
+  "label": "India",
+  "value": 2.9732
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Are eight countries bigger than India?",
+   "props": {}
+  },
+  {
+   "scene": "stack3d",
+   "text": "Britain. Italy. Poland. Vietnam.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "gb",
+      "label": "Britain",
+      "value": 0.2419,
+      "at": "Britain"
+     },
+     {
+      "flag": "it",
+      "label": "Italy",
+      "value": 0.2957,
+      "at": "Italy"
+     },
+     {
+      "flag": "pl",
+      "label": "Poland",
+      "value": 0.3061,
+      "at": "Poland"
+     },
+     {
+      "flag": "vn",
+      "label": "Vietnam",
+      "value": 0.3134,
+      "at": "Vietnam"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "Germany. Japan. Spain.",
+   "props": {
+    "tone": "Even faster, getting nervous and excited.",
+    "drops": [
+     {
+      "flag": "de",
+      "label": "Germany",
+      "value": 0.3494,
+      "at": "Germany"
+     },
+     {
+      "flag": "jp",
+      "label": "Japan",
+      "value": 0.3645,
+      "at": "Japan"
+     },
+     {
+      "flag": "es",
+      "label": "Spain",
+      "value": 0.4997,
+      "at": "Spain"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of France!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "fr",
+      "label": "France",
+      "value": 0.539,
+      "at": "France"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Ireland.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   }
+  },
+  {
+   "scene": "stack3d",
+   "text": "So who could beat it?",
+   "props": {}
+  }
+ ],
+ "remake_of": "ep082"
+}
