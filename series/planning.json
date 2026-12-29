@@ -1,0 +1,10 @@
+{
+ "2026-12-30": {"11:30": "series/moon/m001.json", "14:30": "series/stack/s001.json", "17:30": "series/fit/f003.json"},
+ "2026-12-31": {"11:30": "series/globe/g002.json", "14:30": "series/stack/s002.json", "17:30": "series/fit/f004.json"},
+ "2027-01-01": {"11:30": "series/remake/r001.json", "14:30": "series/stack/s003.json", "17:30": "series/fit/f005.json"},
+ "2027-01-02": {"11:30": "series/globe/g003.json", "14:30": "series/stack/s004.json", "17:30": "series/fit/f006.json"},
+ "2027-01-03": {"11:30": "series/globe/g004.json", "14:30": "series/stack/s005.json"},
+ "2027-01-04": {"11:30": "series/remake/r002.json", "14:30": "series/stack/s006.json", "17:30": "series/fit/f007.json"},
+ "2027-01-05": {"11:30": "series/globe/g005.json", "17:30": "series/fit/f008.json"},
+ "2027-01-06": {"11:30": "series/remake/r003.json", "17:30": "series/fit/f009.json"}
+}
