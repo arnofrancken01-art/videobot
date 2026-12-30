@@ -38,14 +38,14 @@
    "bestand": "episodes/m001.json",
    "bron": "series/moon/m001.json",
    "format": "moon",
-   "gestart": false,
+   "gestart": true,
    "titel": "Who gets a spot on the Moon? Richest countries first 🌕"
   },
   "14:30": {
    "bestand": "episodes/h013.json",
    "bron": "series/stack/s001.json",
    "format": "stack3d",
-   "gestart": false,
+   "gestart": true,
    "titel": "5 countries vs Bangladesh 🇧🇩: who has more people?",
    "toren": "bd"
   },
@@ -53,7 +53,7 @@
    "bestand": "episodes/f003.json",
    "bron": "series/fit/f003.json",
    "format": "fit",
-   "gestart": false,
+   "gestart": true,
    "titel": "How many countries fit inside the Philippines 🇵🇭?"
   }
  }
