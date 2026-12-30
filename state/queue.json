@@ -1565,13 +1565,22 @@
    },
    "instagram": {
     "id": "6b3531d98340139b2c032448",
-    "at": "2026-12-30T16:31:23Z"
+    "at": "2026-12-30T16:31:23Z",
+    "url": "https://www.instagram.com/reel/DhlFl3VhVtD/"
    },
    "tiktok": {
     "id": "6b3531de44c1b846b5715a5b",
-    "at": "2026-12-30T16:31:28Z"
+    "at": "2026-12-30T16:31:28Z",
+    "url": "https://www.tiktok.com/@money.mapped91/video/7725135645257125153"
    }
-  }
+  },
+  "klaar": [
+   "youtube",
+   "instagram",
+   "tiktok"
+  ],
+  "kijk": 1798649449,
+  "af": true
  },
  "_app": [
   "6a1487bd1e63",
