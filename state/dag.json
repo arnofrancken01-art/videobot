@@ -1,9 +1,60 @@
 {
- "2026-12-27": {"14:30": {"bestand": "episodes/h009.json", "format": "stack3d", "gestart": true, "toren": "in"}},
- "2026-12-28": {"14:30": {"bestand": "episodes/h011.json", "format": "stack3d", "gestart": true, "toren": "id"}},
+ "2026-12-27": {
+  "14:30": {
+   "bestand": "episodes/h009.json",
+   "format": "stack3d",
+   "gestart": true,
+   "toren": "in"
+  }
+ },
+ "2026-12-28": {
+  "14:30": {
+   "bestand": "episodes/h011.json",
+   "format": "stack3d",
+   "gestart": true,
+   "toren": "id"
+  }
+ },
  "2026-12-29": {
-  "11:30": {"bestand": "episodes/g001.json", "format": "globe", "gestart": true},
-  "14:30": {"bestand": "episodes/h012.json", "format": "stack3d", "gestart": true, "toren": "pk"},
-  "17:30": {"bestand": "episodes/f002.json", "format": "fit", "gestart": true}
+  "11:30": {
+   "bestand": "episodes/g001.json",
+   "format": "globe",
+   "gestart": true
+  },
+  "14:30": {
+   "bestand": "episodes/h012.json",
+   "format": "stack3d",
+   "gestart": true,
+   "toren": "pk"
+  },
+  "17:30": {
+   "bestand": "episodes/f002.json",
+   "format": "fit",
+   "gestart": true
+  }
+ },
+ "2026-12-30": {
+  "11:30": {
+   "bestand": "episodes/m001.json",
+   "bron": "series/moon/m001.json",
+   "format": "moon",
+   "gestart": false,
+   "titel": "Who gets a spot on the Moon? Richest countries first 🌕"
+  },
+  "14:30": {
+   "bestand": "episodes/h013.json",
+   "bron": "series/stack/s001.json",
+   "format": "stack3d",
+   "gestart": false,
+   "titel": "5 countries vs Bangladesh 🇧🇩: who has more people?",
+   "toren": "bd"
+  },
+  "17:30": {
+   "bestand": "episodes/f003.json",
+   "bron": "series/fit/f003.json",
+   "format": "fit",
+   "gestart": false,
+   "titel": "How many countries fit inside the Philippines 🇵🇭?"
+  }
  }
 }

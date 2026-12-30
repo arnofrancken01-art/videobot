@@ -1,5 +1,5 @@
 {
- "id": "m001",
+ "id": "m001", "datum": "2026-12-30",
  "format": "moon",
  "hook_type": "question",
  "slot": "11:30",
