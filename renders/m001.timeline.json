@@ -1,0 +1,11 @@
+{
+ "id": "m001",
+ "format": "moon",
+ "title": "Who gets a spot on the Moon? Richest countries first \ud83c\udf15",
+ "music": "moon-phonk",
+ "source": "World Bank, World Development Indicators: GDP per person (NY.GDP.PCAP.CD) and land area (AG.LND.TOTL.K2), data.worldbank.org. Moon radius: NASA NSSDC Moon Fact Sheet.",
+ "voiceless": true,
+ "fps": 30,
+ "durationInFrames": 498,
+ "segments": []
+}
