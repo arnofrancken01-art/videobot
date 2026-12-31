@@ -56,5 +56,29 @@
    "gestart": true,
    "titel": "How many countries fit inside the Philippines 🇵🇭?"
   }
+ },
+ "2026-12-31": {
+  "11:30": {
+   "bestand": "episodes/g002.json",
+   "bron": "series/globe/g002.json",
+   "format": "globe",
+   "gestart": false,
+   "titel": "How fast do prices rise in YOUR country? (in 3D) 💸"
+  },
+  "14:30": {
+   "bestand": "episodes/h014.json",
+   "bron": "series/stack/s002.json",
+   "format": "stack3d",
+   "gestart": false,
+   "titel": "6 countries vs India 🇮🇳: who has more people? (Part 3)",
+   "toren": "in"
+  },
+  "17:30": {
+   "bestand": "episodes/f004.json",
+   "bron": "series/fit/f004.json",
+   "format": "fit",
+   "gestart": false,
+   "titel": "How many countries fit inside Pakistan's population? 🇵🇰"
+  }
  }
 }
