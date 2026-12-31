@@ -1,0 +1,287 @@
+{
+ "id": "h014",
+ "datum": "2026-12-31",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "related": "lv001",
+ "title": "6 countries vs India \ud83c\uddee\ud83c\uddf3: who has more people? (Part 3)",
+ "headline": "6 countries vs *India*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of six countries on top of each other: Bangladesh, Brazil, Nigeria, Pakistan, Indonesia and America. Is India still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "india population",
+  "india vs america",
+  "india vs indonesia",
+  "india vs pakistan",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "india",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "hitman",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "in"
+  ],
+  "badge": "PART 3"
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "in",
+  "label": "India",
+  "value": 1463.9
+ },
+ "localizations": {
+  "hi": {
+   "title": "6 \u0926\u0947\u0936 \u092c\u0928\u093e\u092e \u092d\u093e\u0930\u0924 \ud83c\uddee\ud83c\uddf3: \u0915\u093f\u0938\u0915\u0940 \u0906\u092c\u093e\u0926\u0940 \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0939\u0948?",
+   "description": "6 \u0926\u0947\u0936\u094b\u0902 \u0915\u0940 \u0906\u092c\u093e\u0926\u0940 \u090f\u0915 \u0915\u0947 \u090a\u092a\u0930 \u090f\u0915\u0964 \u0915\u094d\u092f\u093e \u092d\u093e\u0930\u0924 \u092b\u093f\u0930 \u092d\u0940 \u0938\u092c\u0938\u0947 \u090a\u0902\u091a\u093e \u0939\u0948? \u0905\u0938\u0932\u0940 \u0935\u093f\u0936\u094d\u0935 \u092c\u0948\u0902\u0915 \u0906\u0902\u0915\u0921\u093c\u0947 2025\u0964 \u0905\u0917\u0932\u093e \u0926\u0947\u0936 \u0915\u094c\u0928 \u0938\u093e?"
+  }
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Can six countries outnumber India?",
+   "props": {},
+   "start": 0.05,
+   "end": 2.37,
+   "words": [
+    {
+     "word": "Can",
+     "start": 0.05,
+     "end": 0.325
+    },
+    {
+     "word": "six",
+     "start": 0.325,
+     "end": 0.6
+    },
+    {
+     "word": "countries",
+     "start": 0.6,
+     "end": 0.92
+    },
+    {
+     "word": "outnumber",
+     "start": 0.92,
+     "end": 1.66
+    },
+    {
+     "word": "India?",
+     "start": 1.66,
+     "end": 2.16
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Bangladesh. Brazil. Nigeria. Pakistan. Indonesia.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "bd",
+      "label": "Bangladesh",
+      "value": 175.7,
+      "at": "Bangladesh"
+     },
+     {
+      "flag": "br",
+      "label": "Brazil",
+      "value": 212.8,
+      "at": "Brazil"
+     },
+     {
+      "flag": "ng",
+      "label": "Nigeria",
+      "value": 237.5,
+      "at": "Nigeria"
+     },
+     {
+      "flag": "pk",
+      "label": "Pakistan",
+      "value": 255.2,
+      "at": "Pakistan"
+     },
+     {
+      "flag": "id",
+      "label": "Indonesia",
+      "value": 285.7,
+      "at": "Indonesia"
+     }
+    ]
+   },
+   "start": 2.41,
+   "end": 6.453,
+   "words": [
+    {
+     "word": "Bangladesh.",
+     "start": 2.48,
+     "end": 2.56
+    },
+    {
+     "word": "Brazil.",
+     "start": 3.64,
+     "end": 3.64
+    },
+    {
+     "word": "Nigeria.",
+     "start": 3.94,
+     "end": 4.3
+    },
+    {
+     "word": "Pakistan.",
+     "start": 4.84,
+     "end": 5.04
+    },
+    {
+     "word": "Indonesia.",
+     "start": 5.66,
+     "end": 6.04
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of America!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "us",
+      "label": "America",
+      "value": 341.8,
+      "at": "America"
+     }
+    ]
+   },
+   "start": 6.493,
+   "end": 8.673,
+   "words": [
+    {
+     "word": "And",
+     "start": 6.56,
+     "end": 6.64
+    },
+    {
+     "word": "now,",
+     "start": 6.64,
+     "end": 7.02
+    },
+    {
+     "word": "all",
+     "start": 7.02,
+     "end": 7.56
+    },
+    {
+     "word": "of",
+     "start": 7.56,
+     "end": 7.74
+    },
+    {
+     "word": "America!",
+     "start": 7.74,
+     "end": 8.1
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "They did it! By less than one Argentina!",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   },
+   "start": 8.713,
+   "end": 11.113,
+   "words": [
+    {
+     "word": "They",
+     "start": 8.84,
+     "end": 8.84
+    },
+    {
+     "word": "did",
+     "start": 8.84,
+     "end": 9.14
+    },
+    {
+     "word": "it!",
+     "start": 9.14,
+     "end": 9.3
+    },
+    {
+     "word": "By",
+     "start": 9.3,
+     "end": 9.76
+    },
+    {
+     "word": "less",
+     "start": 9.76,
+     "end": 9.94
+    },
+    {
+     "word": "than",
+     "start": 9.94,
+     "end": 10.1
+    },
+    {
+     "word": "one",
+     "start": 10.1,
+     "end": 10.28
+    },
+    {
+     "word": "Argentina!",
+     "start": 10.28,
+     "end": 10.64
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So which country is next?",
+   "props": {},
+   "start": 11.153,
+   "end": 12.293,
+   "words": [
+    {
+     "word": "So",
+     "start": 11.22,
+     "end": 11.28
+    },
+    {
+     "word": "which",
+     "start": 11.28,
+     "end": 11.42
+    },
+    {
+     "word": "country",
+     "start": 11.42,
+     "end": 11.64
+    },
+    {
+     "word": "is",
+     "start": 11.64,
+     "end": 11.84
+    },
+    {
+     "word": "next?",
+     "start": 11.84,
+     "end": 12.02
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 388,
+ "fps": 30,
+ "aligned": true,
+ "narrator": "fenrir"
+}
