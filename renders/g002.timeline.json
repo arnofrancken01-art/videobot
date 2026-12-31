@@ -1,0 +1,131 @@
+{
+ "id": "g002",
+ "format": "globe",
+ "title": "How fast do prices rise in YOUR country? (in 3D) \ud83d\udcb8",
+ "music": "volatile-reaction",
+ "source": "World Bank, World Development Indicators: inflation, consumer prices, annual % (FP.CPI.TOTL.ZG), data.worldbank.org",
+ "voiceless": true,
+ "fps": 30,
+ "durationInFrames": 549,
+ "segments": [],
+ "globe": {
+  "landen": [
+   {
+    "c": "ar",
+    "naam": "ARGENTINA",
+    "atlas": "Argentina",
+    "v": 219.883929014578,
+    "H": 0.9596577322582452,
+    "cam": 0,
+    "vlucht": 0.62,
+    "t0": -0.35,
+    "duur": 1.5,
+    "mini": 0.03
+   },
+   {
+    "c": "us",
+    "naam": "USA",
+    "atlas": "United States of America",
+    "v": 2.94952520485207,
+    "H": 0.012872858339452417,
+    "cam": 1.75,
+    "vlucht": 0.62,
+    "t0": 2.15,
+    "duur": 0.55,
+    "mid": [
+     -97,
+     39
+    ]
+   },
+   {
+    "c": "gb",
+    "naam": "UNITED KINGDOM",
+    "atlas": "United Kingdom",
+    "v": 3.88306881625999,
+    "H": 0.0169472004212173,
+    "cam": 3.37,
+    "vlucht": 0.62,
+    "t0": 3.77,
+    "duur": 0.55,
+    "mini": 0.03
+   },
+   {
+    "c": "ng",
+    "naam": "NIGERIA",
+    "atlas": "Nigeria",
+    "v": 23.0101235833333,
+    "H": 0.10042499747900906,
+    "cam": 4.99,
+    "vlucht": 0.62,
+    "t0": 5.39,
+    "duur": 0.55,
+    "zoom": 1.25
+   },
+   {
+    "c": "in",
+    "naam": "INDIA",
+    "atlas": "India",
+    "v": 2.39884954182294,
+    "H": 0.010469498710758024,
+    "cam": 6.61,
+    "vlucht": 0.62,
+    "t0": 7.01,
+    "duur": 0.55,
+    "zoom": 1.15
+   },
+   {
+    "c": "jp",
+    "naam": "JAPAN",
+    "atlas": "Japan",
+    "v": 3.17253034260247,
+    "H": 0.013846138222773486,
+    "cam": 8.23,
+    "vlucht": 0.62,
+    "t0": 8.63,
+    "duur": 0.55,
+    "mini": 0.012
+   },
+   {
+    "c": "cn",
+    "naam": "CHINA",
+    "atlas": "China",
+    "v": 0.0595646916565402,
+    "H": 0.00025996314134439197,
+    "cam": 9.85,
+    "vlucht": 0.62,
+    "t0": 10.25,
+    "duur": 0.55
+   },
+   {
+    "c": "tr",
+    "naam": "TURKEY",
+    "atlas": "Turkey",
+    "v": 34.8811700293777,
+    "H": 0.15223479350638489,
+    "cam": 11.47,
+    "vlucht": 0.62,
+    "t0": 11.87,
+    "duur": 0.55
+   },
+   {
+    "c": "ve",
+    "naam": "VENEZUELA",
+    "atlas": "Venezuela",
+    "v": 252.040194942073,
+    "H": 1.1,
+    "cam": 13.09,
+    "vlucht": 0.62,
+    "t0": 14.04,
+    "duur": 2.0,
+    "mini": 0.01,
+    "slot": 1
+   }
+  ],
+  "frames": 549,
+  "label": "Price rise in one year (inflation), 2024-25",
+  "end": [
+   "WHAT COST $1",
+   "NOW COSTS $3.52"
+  ]
+ }
+}
