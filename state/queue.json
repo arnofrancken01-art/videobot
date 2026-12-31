@@ -1626,7 +1626,8 @@
   "status": "approved",
   "waar": [
    "youtube",
-   "zernio"
+   "instagram",
+   "tiktok"
   ],
   "uur": 1798734600,
   "posts": {
@@ -1636,6 +1637,14 @@
     "privacy": "private",
     "publish_at": "2026-12-31T16:30:00Z",
     "at": "2026-12-31T08:52:45Z"
+   },
+   "instagram": {
+    "id": "6b368311b47afb30bead697f",
+    "at": "2026-12-31T16:30:10Z"
+   },
+   "tiktok": {
+    "id": "6b368315ff27065c1b8f45ae",
+    "at": "2026-12-31T16:30:14Z"
    }
   }
  },
