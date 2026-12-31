@@ -1,5 +1,5 @@
 {
- "_offset": 607496549,
+ "_offset": 607496550,
  "ep006": {
   "status": "approved",
   "posts": {
@@ -1586,5 +1586,22 @@
   "6a1487bd1e63",
   "cfdafeca11df",
   "dde80fd09503"
- ]
+ ],
+ "g002": {
+  "status": "approved",
+  "waar": [
+   "youtube",
+   "zernio"
+  ],
+  "uur": 1798713000,
+  "posts": {
+   "youtube": {
+    "id": "wsD_IvMgwXM",
+    "url": "https://youtube.com/shorts/wsD_IvMgwXM",
+    "privacy": "private",
+    "publish_at": "2026-12-31T10:30:00Z",
+    "at": "2026-12-31T08:52:31Z"
+   }
+  }
+ }
 }
