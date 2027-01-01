@@ -486,6 +486,10 @@ de eerste zin werkt**, zodat kijkers een tweede keer kijken zonder het te merken
 "This country's money is almost worthless.", outro "Would your salary survive there?", en dan start de video opnieuw.
 Zeg nooit "Follow for more": dat is het sein om weg te vegen. De vraag dient ook als reactie onder de video.
 
+**Oproep voor het landenspel (gevraagd door Arno, 30 december 2026).** Na de `outro` plakt `scripts/oproep.py` bij elke Short zelf een kaart van
+2,9 seconden met de zin "Play the free country game! Link in bio." Schrijf die oproep dus **nooit** in de aflevering: de `outro` blijft de korte vraag.
+Niet bij `fit`, want die test moet gelijk blijven, en niet bij lange video's. Aan of uit: `config/oproep.json`.
+
 ## De hook (eerste 2 seconden beslissen alles)
 
 **Stand 2026-11-30 (onderzoek + eigen cijfers):** wie blijft, kijkt goed: gemiddeld 75 tot 140% van de video. Maar maar 30 tot 48%
