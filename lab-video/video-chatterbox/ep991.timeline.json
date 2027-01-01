@@ -1,0 +1,458 @@
+{
+ "id": "ep991",
+ "title": "Sounds fake, but it's true \ud83c\udf0d (5 country facts)",
+ "headline": "Sounds *fake*. It's true.",
+ "slot": "07:30",
+ "hook_type": "claim",
+ "format": "facts",
+ "topic": "Unbelievable country facts",
+ "description": "Five real facts about countries that sound made up. All checked on Wikipedia.",
+ "source": "Wikipedia",
+ "voice": "am_michael",
+ "hashtags": [
+  "facts",
+  "geography",
+  "didyouknow"
+ ],
+ "tags": [
+  "sounds fake but true",
+  "country facts",
+  "fun facts"
+ ],
+ "cover": {
+  "flags": [
+   "ch"
+  ],
+  "badge": "ALL TRUE"
+ },
+ "segments": [
+  {
+   "scene": "photo",
+   "text": "In Switzerland, owning just one guinea pig is illegal.",
+   "props": {
+    "image": {
+     "wiki": "Guinea pig"
+    },
+    "kicker": "Switzerland",
+    "flag": "ch",
+    "big": "One guinea pig = *ILLEGAL*",
+    "at": "illegal",
+    "source": {
+     "wiki": "Guinea pig",
+     "check": [
+      "Switzerland",
+      "single guinea pig",
+      "illegal"
+     ]
+    }
+   },
+   "start": 0.05,
+   "end": 2.659,
+   "words": [
+    {
+     "word": "In",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "Switzerland,",
+     "start": 0.14,
+     "end": 0.38
+    },
+    {
+     "word": "owning",
+     "start": 0.82,
+     "end": 0.92
+    },
+    {
+     "word": "just",
+     "start": 0.92,
+     "end": 1.18
+    },
+    {
+     "word": "one",
+     "start": 1.18,
+     "end": 1.46
+    },
+    {
+     "word": "guinea",
+     "start": 1.46,
+     "end": 1.66
+    },
+    {
+     "word": "pig",
+     "start": 1.66,
+     "end": 1.9
+    },
+    {
+     "word": "is",
+     "start": 1.9,
+     "end": 2.1
+    },
+    {
+     "word": "illegal.",
+     "start": 2.1,
+     "end": 2.36
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Dubai Police patrol in a Bugatti Veyron.",
+   "props": {
+    "image": {
+     "wiki": "Bugatti Veyron"
+    },
+    "kicker": "Dubai",
+    "flag": "ae",
+    "big": "Police drive a *BUGATTI*",
+    "at": "bugatti",
+    "source": {
+     "wiki": "Dubai Police Force",
+     "check": [
+      "Bugatti Veyron",
+      "fastest police car"
+     ]
+    }
+   },
+   "start": 2.719,
+   "end": 4.979,
+   "words": [
+    {
+     "word": "Dubai",
+     "start": 2.719,
+     "end": 2.94
+    },
+    {
+     "word": "Police",
+     "start": 2.94,
+     "end": 3.22
+    },
+    {
+     "word": "patrol",
+     "start": 3.22,
+     "end": 3.6
+    },
+    {
+     "word": "in",
+     "start": 3.6,
+     "end": 3.88
+    },
+    {
+     "word": "a",
+     "start": 3.88,
+     "end": 3.96
+    },
+    {
+     "word": "Bugatti",
+     "start": 3.96,
+     "end": 4.26
+    },
+    {
+     "word": "Veyron.",
+     "start": 4.26,
+     "end": 4.74
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "This temple in India serves over one hundred thousand free meals. Every single day.",
+   "props": {
+    "image": {
+     "wiki": "Golden Temple"
+    },
+    "kicker": "India",
+    "flag": "in",
+    "big": "*100,000* free meals a day",
+    "at": "hundred",
+    "source": {
+     "wiki": "Golden Temple",
+     "check": [
+      "100,000",
+      "langar"
+     ]
+    }
+   },
+   "start": 5.039,
+   "end": 9.685,
+   "words": [
+    {
+     "word": "This",
+     "start": 5.08,
+     "end": 5.14
+    },
+    {
+     "word": "temple",
+     "start": 5.14,
+     "end": 5.38
+    },
+    {
+     "word": "in",
+     "start": 5.38,
+     "end": 5.62
+    },
+    {
+     "word": "India",
+     "start": 5.62,
+     "end": 5.82
+    },
+    {
+     "word": "serves",
+     "start": 5.82,
+     "end": 6.1
+    },
+    {
+     "word": "over",
+     "start": 6.1,
+     "end": 6.46
+    },
+    {
+     "word": "one",
+     "start": 6.46,
+     "end": 6.753
+    },
+    {
+     "word": "hundred",
+     "start": 6.753,
+     "end": 7.047
+    },
+    {
+     "word": "thousand",
+     "start": 7.047,
+     "end": 7.34
+    },
+    {
+     "word": "free",
+     "start": 7.34,
+     "end": 7.56
+    },
+    {
+     "word": "meals.",
+     "start": 7.56,
+     "end": 7.88
+    },
+    {
+     "word": "Every",
+     "start": 8.6,
+     "end": 8.6
+    },
+    {
+     "word": "single",
+     "start": 8.6,
+     "end": 8.9
+    },
+    {
+     "word": "day.",
+     "start": 8.9,
+     "end": 9.46
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Nepal has the only flag in the world that is not a rectangle.",
+   "props": {
+    "image": {
+     "flag": "np"
+    },
+    "kicker": "Nepal",
+    "flag": "np",
+    "big": "The only *non-rectangle* flag",
+    "at": "rectangle",
+    "source": {
+     "wiki": "Flag of Nepal",
+     "check": [
+      "only non-rectangular national flag"
+     ]
+    }
+   },
+   "start": 9.745,
+   "end": 12.514,
+   "words": [
+    {
+     "word": "Nepal",
+     "start": 9.8,
+     "end": 9.84
+    },
+    {
+     "word": "has",
+     "start": 9.84,
+     "end": 10.18
+    },
+    {
+     "word": "the",
+     "start": 10.18,
+     "end": 10.3
+    },
+    {
+     "word": "only",
+     "start": 10.3,
+     "end": 10.46
+    },
+    {
+     "word": "flag",
+     "start": 10.46,
+     "end": 10.7
+    },
+    {
+     "word": "in",
+     "start": 10.7,
+     "end": 10.86
+    },
+    {
+     "word": "the",
+     "start": 10.86,
+     "end": 10.92
+    },
+    {
+     "word": "world",
+     "start": 10.92,
+     "end": 11.1
+    },
+    {
+     "word": "that",
+     "start": 11.1,
+     "end": 11.28
+    },
+    {
+     "word": "is",
+     "start": 11.28,
+     "end": 11.38
+    },
+    {
+     "word": "not",
+     "start": 11.38,
+     "end": 11.66
+    },
+    {
+     "word": "a",
+     "start": 11.66,
+     "end": 11.88
+    },
+    {
+     "word": "rectangle.",
+     "start": 11.88,
+     "end": 12.16
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "And Nauru? It doesn't even have an official capital.",
+   "props": {
+    "image": null,
+    "kicker": "Nauru",
+    "flag": "nr",
+    "big": "*NO* official capital",
+    "at": "capital",
+    "source": {
+     "wiki": "Nauru",
+     "check": [
+      "de facto capital",
+      "Yaren"
+     ]
+    }
+   },
+   "start": 12.574,
+   "end": 15.028,
+   "words": [
+    {
+     "word": "And",
+     "start": 12.66,
+     "end": 12.66
+    },
+    {
+     "word": "Nauru?",
+     "start": 12.66,
+     "end": 13.38
+    },
+    {
+     "word": "It",
+     "start": 13.38,
+     "end": 13.42
+    },
+    {
+     "word": "doesn't",
+     "start": 13.42,
+     "end": 13.66
+    },
+    {
+     "word": "even",
+     "start": 13.66,
+     "end": 13.8
+    },
+    {
+     "word": "have",
+     "start": 13.8,
+     "end": 14.0
+    },
+    {
+     "word": "an",
+     "start": 14.0,
+     "end": 14.08
+    },
+    {
+     "word": "official",
+     "start": 14.08,
+     "end": 14.26
+    },
+    {
+     "word": "capital.",
+     "start": 14.26,
+     "end": 14.6
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "text": "Which one did you already know?",
+   "props": {
+    "question": "Which one did you already know?"
+   },
+   "start": 15.088,
+   "end": 16.33,
+   "words": [
+    {
+     "word": "Which",
+     "start": 15.16,
+     "end": 15.16
+    },
+    {
+     "word": "one",
+     "start": 15.16,
+     "end": 15.28
+    },
+    {
+     "word": "did",
+     "start": 15.28,
+     "end": 15.42
+    },
+    {
+     "word": "you",
+     "start": 15.42,
+     "end": 15.54
+    },
+    {
+     "word": "already",
+     "start": 15.54,
+     "end": 15.7
+    },
+    {
+     "word": "know?",
+     "start": 15.7,
+     "end": 16.04
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 510,
+ "fps": 30,
+ "aligned": true,
+ "narrator": "chatterbox",
+ "credits": [
+  "George the amazing guinea pig.jpg by unknown (CC BY-SA 3.0), via Wikimedia Commons",
+  "Bugatti Veyron 16.4 \u2013 Frontansicht (1), 5. April 2012, D\u00fcsseldorf.jpg by M 93 (CC BY-SA 3.0 de), via Wikimedia Commons",
+  "The Golden Temple of Amrithsar 7.jpg by Shagil Kannur (CC BY-SA 4.0), via Wikimedia Commons"
+ ]
+}
