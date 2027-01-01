@@ -22,6 +22,9 @@ elif [[ "$file" == long/* ]]; then
 else
   npx remotion render src/index.ts Short out/video.mp4 --concurrency=2
 fi
+# Oproep "speel het landenspel" op het einde. Lukt dat niet, dan gaat de video gewoon zonder door.
+command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg) >/dev/null 2>&1 || true
+python scripts/oproep.py out/video.mp4 "$file" || echo "::warning::De oproep op het einde lukte niet voor $name"
 cp out/video.mp4 "/tmp/$name.mp4" && cp src/timeline.json "/tmp/$name.timeline.json"
 if [ -n "${NO_SEND:-}" ]; then cp "/tmp/$name.mp4" "out/$name.mp4"; cp "/tmp/$name.timeline.json" "out/$name.timeline.json"; [ ! -f "/tmp/$name.thumb.jpg" ] || cp "/tmp/$name.thumb.jpg" out/; echo "::endgroup::"; exit 0; fi  # lab: niet bewaren of versturen
 here=$(git rev-parse HEAD)
