@@ -86,7 +86,7 @@
    "bestand": "episodes/h015.json",
    "bron": "series/remake/r001.json",
    "format": "stack3d",
-   "gestart": false,
+   "gestart": true,
    "titel": "6 European countries vs Indonesia 🇮🇩: who is bigger?",
    "toren": "id"
   },
@@ -94,7 +94,7 @@
    "bestand": "episodes/h016.json",
    "bron": "series/stack/s003.json",
    "format": "stack3d",
-   "gestart": false,
+   "gestart": true,
    "titel": "7 European countries vs America 🇺🇸: who has more people?",
    "toren": "us"
   },
@@ -102,7 +102,7 @@
    "bestand": "episodes/f005.json",
    "bron": "series/fit/f005.json",
    "format": "fit",
-   "gestart": false,
+   "gestart": true,
    "titel": "How many countries fit inside Bangladesh's population? 🇧🇩"
   }
  }
