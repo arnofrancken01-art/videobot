@@ -1,0 +1,156 @@
+{
+ "id": "g003",
+ "format": "globe",
+ "title": "How much has YOUR country saved? (in 3D) \ud83c\udfe6",
+ "music": "impact-prelude",
+ "source": "World Bank, World Development Indicators: total reserves including gold in current US dollars (FI.RES.TOTL.CD) divided by population (SP.POP.TOTL), data.worldbank.org",
+ "voiceless": true,
+ "fps": 30,
+ "durationInFrames": 646,
+ "segments": [],
+ "globe": {
+  "landen": [
+   {
+    "c": "us",
+    "naam": "USA",
+    "atlas": "United States of America",
+    "v": 4053.5649344953276,
+    "H": 0.0410948389758826,
+    "cam": 0,
+    "vlucht": 0.62,
+    "t0": -0.35,
+    "duur": 1.5,
+    "mid": [
+     -97,
+     39
+    ]
+   },
+   {
+    "c": "br",
+    "naam": "BRAZIL",
+    "atlas": "Brazil",
+    "v": 1684.643941350388,
+    "H": 0.017078836189930093,
+    "cam": 1.75,
+    "vlucht": 0.62,
+    "t0": 2.15,
+    "duur": 0.55
+   },
+   {
+    "c": "ng",
+    "naam": "NIGERIA",
+    "atlas": "Nigeria",
+    "v": 193.76645704293026,
+    "H": 0.001964394669823605,
+    "cam": 3.37,
+    "vlucht": 0.62,
+    "t0": 3.77,
+    "duur": 0.55,
+    "zoom": 1.25
+   },
+   {
+    "c": "sa",
+    "naam": "SAUDI ARABIA",
+    "atlas": "Saudi Arabia",
+    "v": 13662.846136786007,
+    "H": 0.13851325216611693,
+    "cam": 4.99,
+    "vlucht": 0.62,
+    "t0": 5.39,
+    "duur": 0.55
+   },
+   {
+    "c": "in",
+    "naam": "INDIA",
+    "atlas": "India",
+    "v": 478.236413307637,
+    "H": 0.004848336887374373,
+    "cam": 6.61,
+    "vlucht": 0.62,
+    "t0": 7.01,
+    "duur": 0.55,
+    "zoom": 1.15
+   },
+   {
+    "c": "ph",
+    "naam": "PHILIPPINES",
+    "atlas": "Philippines",
+    "v": 949.838737410337,
+    "H": 0.009629417709523662,
+    "cam": 8.23,
+    "vlucht": 0.62,
+    "t0": 8.63,
+    "duur": 0.55,
+    "mid": [
+     122.5,
+     12
+    ]
+   },
+   {
+    "c": "jp",
+    "naam": "JAPAN",
+    "atlas": "Japan",
+    "v": 11116.46692995512,
+    "H": 0.1126981868674827,
+    "cam": 9.85,
+    "vlucht": 0.62,
+    "t0": 10.25,
+    "duur": 0.55,
+    "mini": 0.012
+   },
+   {
+    "c": "cn",
+    "naam": "CHINA",
+    "atlas": "China",
+    "v": 2665.1392932655617,
+    "H": 0.027019049127106575,
+    "cam": 11.47,
+    "vlucht": 0.62,
+    "t0": 11.87,
+    "duur": 0.55
+   },
+   {
+    "c": "gb",
+    "naam": "UNITED KINGDOM",
+    "atlas": "United Kingdom",
+    "v": 3084.160873818969,
+    "H": 0.03126706899567344,
+    "cam": 13.09,
+    "vlucht": 0.62,
+    "t0": 13.49,
+    "duur": 0.55,
+    "mini": 0.03
+   },
+   {
+    "c": "sg",
+    "naam": "SINGAPORE",
+    "atlas": "Singapore",
+    "v": 70708.75551579818,
+    "H": 0.7168418340555207,
+    "cam": 14.71,
+    "vlucht": 0.62,
+    "t0": 15.11,
+    "duur": 0.55,
+    "breder": 16
+   },
+   {
+    "c": "ch",
+    "naam": "SWITZERLAND",
+    "atlas": "Switzerland",
+    "v": 118367.12450069704,
+    "H": 1.2,
+    "cam": 16.33,
+    "vlucht": 0.62,
+    "t0": 17.28,
+    "duur": 2.0,
+    "slot": 1
+   }
+  ],
+  "frames": 646,
+  "label": "Gold + currency reserves per person, 2025",
+  "end": [
+   "1 PERSON IN SWITZERLAND",
+   "= 248 IN INDIA"
+  ]
+ }
+}
