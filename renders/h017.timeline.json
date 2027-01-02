@@ -1,0 +1,296 @@
+{
+ "id": "h017",
+ "datum": "2027-01-02",
+ "format": "stack3d",
+ "hook_type": "challenge",
+ "slot": "14:30",
+ "title": "7 countries vs China \ud83c\udde8\ud83c\uddf3: who has more people? (Part 2)",
+ "headline": "7 countries vs *China*",
+ "topic": "Population in 3D",
+ "description": "We stacked the people of seven countries on top of each other: Saudi Arabia, Iran, Russia, Nigeria, Pakistan, Indonesia and America. Is China still taller? All heights are to scale. Which country should go on the stack next?",
+ "tags": [
+  "china population",
+  "china vs america",
+  "china vs indonesia",
+  "china vs pakistan",
+  "population comparison",
+  "country comparison",
+  "3d comparison"
+ ],
+ "hashtags": [
+  "china",
+  "population",
+  "countrycomparison"
+ ],
+ "source": "World Bank, World Development Indicators: population 2025 (SP.POP.TOTL), data.worldbank.org",
+ "voice": "am_michael",
+ "music": "run-amok",
+ "gap": 0.04,
+ "cover": {
+  "flags": [
+   "cn"
+  ],
+  "badge": "PART 2"
+ },
+ "indicator": "SP.POP.TOTL",
+ "year": 2025,
+ "hero": {
+  "flag": "cn",
+  "label": "China",
+  "value": 1406.6
+ },
+ "segments": [
+  {
+   "scene": "stack3d",
+   "text": "Do seven countries outnumber China?",
+   "props": {},
+   "start": 0.05,
+   "end": 2.164,
+   "words": [
+    {
+     "word": "Do",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "seven",
+     "start": 0.14,
+     "end": 0.52
+    },
+    {
+     "word": "countries",
+     "start": 0.52,
+     "end": 0.96
+    },
+    {
+     "word": "outnumber",
+     "start": 0.96,
+     "end": 1.44
+    },
+    {
+     "word": "China?",
+     "start": 1.44,
+     "end": 1.92
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "Saudi Arabia. Iran. Russia. Nigeria. Pakistan. Indonesia.",
+   "props": {
+    "tone": "Counting up fast, each name bigger than the last.",
+    "drops": [
+     {
+      "flag": "sa",
+      "label": "Saudi Arabia",
+      "value": 37.0,
+      "at": "Saudi"
+     },
+     {
+      "flag": "ir",
+      "label": "Iran",
+      "value": 92.4,
+      "at": "Iran"
+     },
+     {
+      "flag": "ru",
+      "label": "Russia",
+      "value": 143.5,
+      "at": "Russia"
+     },
+     {
+      "flag": "ng",
+      "label": "Nigeria",
+      "value": 237.5,
+      "at": "Nigeria"
+     },
+     {
+      "flag": "pk",
+      "label": "Pakistan",
+      "value": 255.2,
+      "at": "Pakistan"
+     },
+     {
+      "flag": "id",
+      "label": "Indonesia",
+      "value": 285.7,
+      "at": "Indonesia"
+     }
+    ]
+   },
+   "start": 2.204,
+   "end": 7.924,
+   "words": [
+    {
+     "word": "Saudi",
+     "start": 2.34,
+     "end": 2.42
+    },
+    {
+     "word": "Arabia.",
+     "start": 2.42,
+     "end": 2.94
+    },
+    {
+     "word": "Iran.",
+     "start": 3.4,
+     "end": 3.6
+    },
+    {
+     "word": "Russia.",
+     "start": 4.12,
+     "end": 4.6
+    },
+    {
+     "word": "Nigeria.",
+     "start": 4.96,
+     "end": 5.14
+    },
+    {
+     "word": "Pakistan.",
+     "start": 5.9,
+     "end": 6.26
+    },
+    {
+     "word": "Indonesia.",
+     "start": 6.9,
+     "end": 7.22
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "And now, all of America!",
+   "props": {
+    "tone": "Huge build-up, almost shouting.",
+    "drops": [
+     {
+      "flag": "us",
+      "label": "America",
+      "value": 341.8,
+      "at": "America"
+     }
+    ]
+   },
+   "start": 7.964,
+   "end": 9.684,
+   "words": [
+    {
+     "word": "And",
+     "start": 8.02,
+     "end": 8.06
+    },
+    {
+     "word": "now,",
+     "start": 8.06,
+     "end": 8.36
+    },
+    {
+     "word": "all",
+     "start": 8.36,
+     "end": 8.78
+    },
+    {
+     "word": "of",
+     "start": 8.78,
+     "end": 8.94
+    },
+    {
+     "word": "America!",
+     "start": 8.94,
+     "end": 9.24
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So close! Short by less than one Netherlands.",
+   "props": {
+    "reveal": true,
+    "tone": "Disbelief, laughing."
+   },
+   "start": 9.724,
+   "end": 13.144,
+   "words": [
+    {
+     "word": "So",
+     "start": 9.94,
+     "end": 10.02
+    },
+    {
+     "word": "close!",
+     "start": 10.02,
+     "end": 10.76
+    },
+    {
+     "word": "Short",
+     "start": 11.24,
+     "end": 11.42
+    },
+    {
+     "word": "by",
+     "start": 11.42,
+     "end": 11.6
+    },
+    {
+     "word": "less",
+     "start": 11.6,
+     "end": 11.78
+    },
+    {
+     "word": "than",
+     "start": 11.78,
+     "end": 11.96
+    },
+    {
+     "word": "one",
+     "start": 11.96,
+     "end": 12.3
+    },
+    {
+     "word": "Netherlands.",
+     "start": 12.3,
+     "end": 12.68
+    }
+   ]
+  },
+  {
+   "scene": "stack3d",
+   "text": "So which country is next?",
+   "props": {},
+   "start": 13.184,
+   "end": 14.444,
+   "words": [
+    {
+     "word": "So",
+     "start": 13.26,
+     "end": 13.38
+    },
+    {
+     "word": "which",
+     "start": 13.38,
+     "end": 13.64
+    },
+    {
+     "word": "country",
+     "start": 13.64,
+     "end": 13.84
+    },
+    {
+     "word": "is",
+     "start": 13.84,
+     "end": 14.04
+    },
+    {
+     "word": "next?",
+     "start": 14.04,
+     "end": 14.18
+    }
+   ]
+  }
+ ],
+ "durationInFrames": 453,
+ "fps": 30,
+ "aligned": true,
+ "narrator": "fenrir"
+}
