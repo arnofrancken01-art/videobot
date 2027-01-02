@@ -105,5 +105,29 @@
    "gestart": true,
    "titel": "How many countries fit inside Bangladesh's population? 🇧🇩"
   }
+ },
+ "2027-01-02": {
+  "11:30": {
+   "bestand": "episodes/g003.json",
+   "bron": "series/globe/g003.json",
+   "format": "globe",
+   "gestart": false,
+   "titel": "How much has YOUR country saved? (in 3D) 🏦"
+  },
+  "14:30": {
+   "bestand": "episodes/h017.json",
+   "bron": "series/stack/s004.json",
+   "format": "stack3d",
+   "gestart": false,
+   "titel": "7 countries vs China 🇨🇳: who has more people? (Part 2)",
+   "toren": "cn"
+  },
+  "17:30": {
+   "bestand": "episodes/f006.json",
+   "bron": "series/fit/f006.json",
+   "format": "fit",
+   "gestart": false,
+   "titel": "How many countries fit inside Indonesia 🇮🇩?"
+  }
  }
 }
